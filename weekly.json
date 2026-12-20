@@ -60,13 +60,13 @@
    "diff": 13
   },
   {
-   "name": "rhysida",
+   "name": "metaencryptor",
    "current": 12,
    "previous": 0,
    "diff": 12
   },
   {
-   "name": "metaencryptor",
+   "name": "rhysida",
    "current": 12,
    "previous": 0,
    "diff": 12
@@ -78,15 +78,15 @@
    "diff": 12
   },
   {
-   "name": "emperador",
-   "current": 11,
-   "previous": 0,
-   "diff": 11
-  },
-  {
    "name": "qilin",
    "current": 15,
    "previous": 4,
+   "diff": 11
+  },
+  {
+   "name": "emperador",
+   "current": 11,
+   "previous": 0,
    "diff": 11
   },
   {
@@ -146,7 +146,7 @@
    "diff": 4
   },
   {
-   "name": "BR",
+   "name": "Canada",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -161,63 +161,63 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 688,
-   "previous": 6,
-   "diff": 682
+   "current": 523,
+   "previous": 5,
+   "diff": 518
   },
   {
    "name": "Not Found",
-   "current": 15,
+   "current": 65,
    "previous": 0,
-   "diff": 15
+   "diff": 65
   },
   {
-   "name": "Professional Services",
-   "current": 11,
+   "name": "Healthcare",
+   "current": 31,
    "previous": 0,
-   "diff": 11
-  },
-  {
-   "name": "Financial Services",
-   "current": 11,
-   "previous": 0,
-   "diff": 11
-  },
-  {
-   "name": "Manufacturing",
-   "current": 10,
-   "previous": 0,
-   "diff": 10
+   "diff": 31
   },
   {
    "name": "Technology",
-   "current": 10,
+   "current": 25,
    "previous": 0,
-   "diff": 10
+   "diff": 25
+  },
+  {
+   "name": "Financial Services",
+   "current": 22,
+   "previous": 0,
+   "diff": 22
+  },
+  {
+   "name": "Manufacturing",
+   "current": 19,
+   "previous": 0,
+   "diff": 19
   },
   {
    "name": "Government & Defense",
-   "current": 9,
+   "current": 17,
    "previous": 0,
-   "diff": 9
+   "diff": 17
   },
   {
-   "name": "Energy & Utilities",
-   "current": 6,
+   "name": "Professional Services",
+   "current": 16,
    "previous": 0,
-   "diff": 6
+   "diff": 16
   },
   {
    "name": "Hospitality",
-   "current": 6,
+   "current": 13,
    "previous": 0,
-   "diff": 6
+   "diff": 13
   },
   {
    "name": "Other",
-   "current": 6,
+   "current": 11,
    "previous": 0,
-   "diff": 6
+   "diff": 11
   }
  ],
  "new_groups": [
