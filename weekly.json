@@ -153,7 +153,7 @@
    "diff": 4
   },
   {
-   "name": "osiris",
+   "name": "booba team",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -209,9 +209,9 @@
    "diff": 5
   },
   {
-   "name": "BR",
-   "current": 11,
-   "previous": 7,
+   "name": "Israel",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -247,15 +247,15 @@
    "diff": 5
   },
   {
-   "name": "Construction",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "Energy & Utilities",
    "current": 12,
    "previous": 8,
+   "diff": 4
+  },
+  {
+   "name": "Construction",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -271,13 +271,13 @@
    "diff": 2
   },
   {
-   "name": "Insurance",
+   "name": "Automotive",
    "current": 1,
    "previous": 0,
    "diff": 1
   },
   {
-   "name": "Automotive",
+   "name": "Insurance",
    "current": 1,
    "previous": 0,
    "diff": 1
