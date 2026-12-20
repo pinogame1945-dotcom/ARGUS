@@ -1,24 +1,24 @@
 {
  "note": "日本関連は推定分類であり、確定ではない。根拠スコア3以上を集計",
- "total_incidents": 31031,
- "japan_related": 207,
- "group_count": 58,
+ "total_incidents": 31943,
+ "japan_related": 214,
+ "group_count": 60,
  "by_group": [
   {
    "name": "qilin",
-   "count": 35
+   "count": 36
   },
   {
    "name": "thegentlemen",
-   "count": 25
+   "count": 27
   },
   {
    "name": "safepay",
-   "count": 11
+   "count": 12
   },
   {
    "name": "everest",
-   "count": 11
+   "count": 12
   },
   {
    "name": "incransom",
@@ -68,11 +68,11 @@
  "by_sector": [
   {
    "name": "製造業",
-   "count": 64
+   "count": 67
   },
   {
    "name": "テクノロジー",
-   "count": 42
+   "count": 44
   },
   {
    "name": "不明",
@@ -87,11 +87,11 @@
    "count": 14
   },
   {
-   "name": "農業・食品",
-   "count": 11
+   "name": "専門サービス",
+   "count": 12
   },
   {
-   "name": "専門サービス",
+   "name": "農業・食品",
    "count": 11
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "name": "金融",
-   "count": 7
+   "count": 8
   },
   {
    "name": "教育",
@@ -190,12 +190,12 @@
   },
   {
    "month": "2026-12",
-   "count": 2
+   "count": 9
   }
  ],
  "reason_breakdown": {
-  "country=JP": 204,
-  "domain=.jp": 97,
+  "country=JP": 211,
+  "domain=.jp": 102,
   "漢字名（中国等と区別不可）": 1
  }
 }
