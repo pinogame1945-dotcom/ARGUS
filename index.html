@@ -1,64 +1,42 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARGUS — ランサムウェア動向</title>
-<style>
-body{font-family:system-ui,sans-serif;margin:0;background:#0f141a;color:#e6edf3}
-header{padding:24px 20px 8px}h1{margin:0;font-size:22px}
-.sub{color:#9fb0c0;font-size:13px;margin-top:6px}
-main{padding:16px 20px 40px;display:grid;gap:16px;max-width:960px;margin:auto}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.card{background:#161d26;border:1px solid #26313f;border-radius:10px;padding:14px}
-.num{font-size:28px;font-weight:700}.lbl{color:#9fb0c0;font-size:12px}
-section{background:#161d26;border:1px solid #26313f;border-radius:10px;padding:16px}
-h2{font-size:16px;margin:0 0 10px}
-.bar{display:flex;align-items:center;gap:8px;font-size:13px;margin:4px 0}
-.bar .name{width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bar .track{flex:1;background:#26313f;border-radius:4px;height:14px}
-.bar .fill{background:#4da3ff;height:14px;border-radius:4px}
-footer{color:#9fb0c0;font-size:12px;padding:0 20px 30px;max-width:960px;margin:auto}
-</style>
-</head>
-<body>
-<header>
-<h1>ARGUS</h1>
-<div class="sub">ランサムウェア攻撃グループの動向を、日本語で継続観測・解析するメディア（Phase 1 試作）</div>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0f141a;color:#e6edf3}
+main{padding:20px;max-width:960px;margin:auto}h1{font-size:22px}h2{font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.card,section{background:#161d26;border:1px solid #26313f;border-radius:10px;padding:14px;margin:10px 0}
+.num{font-size:26px;font-weight:700}.sub{color:#9fb0c0;font-size:12px}
+.bar{display:flex;gap:8px;font-size:13px;margin:4px 0}.name{width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{flex:1;background:#26313f;border-radius:4px;height:14px}.fill{background:#4da3ff;height:14px;border-radius:4px}
+.row{font-size:14px;margin:6px 0}a{color:#4da3ff}</style></head><body><main>
+<h1>ARGUS — ランサムウェア動向</h1>
 <div class="sub" id="updated"></div>
-<div class="sub"><a href="search.html" style="color:#4da3ff">企業名検索</a> / <a href="japan.html" style="color:#4da3ff">日本関連</a></div>
-</header>
-<main>
+<div class="sub"><a href="search.html">企業名検索</a> / <a href="japan.html">日本関連</a> / <a href="feed.xml">RSS</a> / <a href="feed-japan.xml">日本関連RSS</a></div>
 <div class="cards" id="cards"></div>
-<section><h2>直近30日 グループ別掲載件数</h2><div id="groups"></div></section>
+<section><h2>最新掲載</h2><div id="latest"></div></section>
+<section><h2>月別推移</h2><div id="months"></div></section>
+<section><h2>直近30日 グループ別</h2><div id="groups"></div></section>
 <section><h2>直近30日 国別</h2><div id="countries"></div></section>
 <section><h2>直近30日 業種別</h2><div id="sectors"></div></section>
-<section><h2>月別推移</h2><div id="months"></div></section>
-</main>
-<footer>
-掲載は攻撃グループの主張であり、侵害の確認ではありません。事実・主張・推測を区別し、出典を明示します。<br>
-出典: RansomLook (CC BY 4.0) / ransomwatch (Unlicense) / Ransomware.live / RansomFeed / MISP galaxy (CC0)
-</footer>
-<script>
-function bars(el, items){
-  const max = Math.max(...items.map(i=>i.count), 1);
-  el.innerHTML = items.map(i =>
-    `<div class="bar"><span class="name">${i.name ?? i.month}</span>` +
-    `<span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span>` +
-    `<span>${i.count}</span></div>`).join("");
-}
-fetch("dashboard.json").then(r=>r.json()).then(d=>{
-  const a = d.all_sources;
-  document.getElementById("updated").textContent =
-    "最終更新: " + new Date(d.generated_at).toLocaleString("ja-JP");
-  document.getElementById("cards").innerHTML = [
-    ["統合事案 総数", a.total], ["直近30日", a.recent_30d], ["日本（国コード）", a.jp_total]
-  ].map(([l,n])=>`<div class="card"><div class="num">${n.toLocaleString()}</div><div class="lbl">${l}</div></div>`).join("");
-  bars(document.getElementById("groups"), a.by_group_30d);
-  bars(document.getElementById("countries"), a.by_country_30d);
-  bars(document.getElementById("sectors"), a.by_sector_30d);
-  bars(document.getElementById("months"), a.by_month.slice(-24));
-});
-</script>
-</body>
-</html>
+<p class="sub">掲載は攻撃グループの主張であり、侵害の確認ではありません。出典: RansomLook (CC BY 4.0) / ransomwatch (Unlicense) / Ransomware.live / RansomFeed / MISP galaxy (CC0)</p>
+</main><script>
+function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
+ el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${i.name??i.month}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
+Promise.all(["dashboard.json","japan.json","search.json"].map(u=>fetch(u).then(r=>r.json())))
+.then(([d,jp,search])=>{
+ const a=d.all_sources;
+ document.getElementById("updated").textContent="更新: "+d.generated_at;
+ const unkC=(a.by_country_30d.find(x=>x.name==="不明")||{}).count||0;
+ const unkS=(a.by_sector_30d.find(x=>x.name==="不明")||{}).count||0;
+ document.getElementById("cards").innerHTML=[
+  [a.total,"統合事案"],[a.recent_30d,"直近30日"],[jp.japan_related,"日本関連（推定）"],
+  [Math.round((1-unkC/a.recent_30d)*100)+"%","国 判明率（30日）"],
+  [Math.round((1-unkS/a.recent_30d)*100)+"%","業種 判明率（30日）"]
+ ].map(([n,l])=>`<div class="card"><div class="num">${typeof n==="number"?n.toLocaleString():n}</div><div class="sub">${l}</div></div>`).join("");
+ document.getElementById("latest").innerHTML=search.slice(0,15).map(x=>
+  `<div class="row"><a href="victim.html?name=${encodeURIComponent(x.victim)}">${x.victim}</a> <span class="sub">${x.date} / <a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> / ${x.country} / ${x.sector} / ${x.grade||""}</span></div>`).join("");
+ bars(document.getElementById("months"),a.by_month.slice(-24));
+ bars(document.getElementById("groups"),a.by_group_30d);
+ bars(document.getElementById("countries"),a.by_country_30d);
+ bars(document.getElementById("sectors"),a.by_sector_30d);});
+</script></body></html>
