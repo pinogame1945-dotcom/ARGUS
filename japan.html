@@ -1,7 +1,6 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARGUS — 日本関連</title>
-<style>
+<title>ARGUS — 日本関連</title><style>
 :root{--bg:#0b0f14;--panel:#131a22;--line:#22303f;--text:#e8eef4;--muted:#93a5b5;--accent:#5aa9ff;--accent2:#7ee2b8}
 *{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.6}
 main{padding:24px 16px 48px;max-width:980px;margin:auto}
@@ -24,16 +23,30 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 @media(max-width:640px){.bar{grid-template-columns:100px 1fr 40px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
 </style></head><body><main>
 <h1>日本関連事案</h1>
-<p class="sub" id="note"></p><div id="cards"></div>
+<div class="sub" id="note"></div>
+<div class="nav"><a href="index.html">ダッシュボード</a><a href="search.html">企業名検索</a><a href="feed-japan.xml">日本関連RSS</a></div>
+<div class="cards" id="cards"></div>
+<section><h2>最新掲載（日本関連）</h2><div id="latest"></div></section>
 <section><h2>月別推移</h2><div id="months"></div></section>
 <section><h2>グループ別</h2><div id="groups"></div></section>
 <section><h2>業種別</h2><div id="sectors"></div></section>
-<p><a href="search.html">企業名検索（日本関連のみ）</a> / <a href="index.html">ダッシュボード</a></p></main>
-<script>
+<footer>日本関連は国・ドメイン・組織名からの推定分類です。掲載は攻撃グループの主張であり、侵害の確認ではありません。</footer>
+</main><script>
 function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
  el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${i.name??i.month}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
-fetch("japan.json").then(r=>r.json()).then(d=>{
- document.getElementById("note").textContent=d.note+"。全"+d.total_incidents.toLocaleString()+"件中、日本関連（推定）"+d.japan_related.toLocaleString()+"件。";
+Promise.all([fetch("japan.json").then(r=>r.json()),fetch("search.json").then(r=>r.json())])
+.then(([d,search])=>{
+ const jp=search.filter(x=>x.japan);
+ const now=new Date(), cut=new Date(now-30*864e5).toISOString().slice(0,10);
+ document.getElementById("note").textContent=d.note;
+ document.getElementById("cards").innerHTML=[
+  [d.japan_related,"日本関連（推定）"],
+  [jp.filter(x=>x.date>=cut).length,"直近30日"],
+  [d.by_group.length,"関与グループ"],
+  [Math.round(d.japan_related/d.total_incidents*1000)/10+"%","全体に占める割合"]
+ ].map(([n,l])=>`<div class="card"><div class="num">${typeof n==="number"?n.toLocaleString():n}</div><div class="sub">${l}</div></div>`).join("");
+ document.getElementById("latest").innerHTML=jp.slice(0,15).map(x=>
+  `<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${x.victim}</a><span class="badge">${x.grade||""}</span></div><div class="meta">${x.date}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> · ${x.sector}</div></div>`).join("");
  bars(document.getElementById("months"),d.by_month.slice(-24));
  bars(document.getElementById("groups"),d.by_group);
  bars(document.getElementById("sectors"),d.by_sector);});
