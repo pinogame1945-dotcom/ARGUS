@@ -31,13 +31,15 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const name=new URLSearchParams(location.search).get("name")||"";
 document.getElementById("title").textContent=name;
 Promise.all([fetch("search.json?v="+Date.now()).then(r=>r.json()),fetch("aliases.json?v="+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([data,aliases])=>{
- const norm=v=>(v||'').toLowerCase().replace(/株式会社|有限会社|合同会社|\b(inc|ltd|llc|corp)\b\.?/g,'').replace(/[^0-9a-z\u3040-\u30ff\u4e00-\u9fff]/g,'');
+ const norm=v=>(v||'').toLowerCase().replace(/株式会社|有限会社|合同会社|\b(inc|ltd|llc|corp|gmbh|s\.?a\.?|b\.?v\.?)\b\.?/g,'').replace(/[^0-9a-z\u3040-\u30ff\u4e00-\u9fff]/g,'');
  const rows=data.filter(x=>x.victim===name||(x.norm&&x.norm===norm(name)));
  document.getElementById("meta").textContent=
   `掲載 ${rows.length}件。日付はリークサイトへの掲載日で、事案の発生日ではありません。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
- const al=aliases[norm(name)]||aliases[rows[0]?.norm];
+ const al=(aliases.orgs||{})[norm(name)]||(aliases.orgs||{})[rows[0]?.norm];
+ const incs=Object.entries(aliases.incidents||{}).filter(([k])=>k.startsWith((rows[0]?.norm||norm(name))+"|"));
  if(al?.ja)document.getElementById("title").textContent=al.ja+"（"+name+"）";
- if(al?.timeline?.length)document.getElementById("timeline").innerHTML=al.timeline.map(t=>
+ const tl=incs.flatMap(([,v])=>v.timeline||[]);
+ if(tl.length)document.getElementById("timeline").innerHTML=tl.map(t=>
   `<div class="row"><div>${esc(t.date)} ${esc(t.title)}</div><div class="meta">${/^https:\/\//.test(t.url||"")?`<a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">出典</a>`:""}</div></div>`).join("");
  const st=rows.find(x=>x.status)?.status; if(st)document.getElementById("status").textContent=st;
  document.getElementById("out").innerHTML=rows.map(x=>
