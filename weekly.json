@@ -1,0 +1,300 @@
+{
+ "label": "週間",
+ "days": 7,
+ "current_total": 794,
+ "previous_total": 0,
+ "change_pct": null,
+ "group_contribution": [
+  {
+   "name": "bavacai",
+   "current": 246,
+   "previous": 0,
+   "diff": 246
+  },
+  {
+   "name": "medusalocker",
+   "current": 89,
+   "previous": 0,
+   "diff": 89
+  },
+  {
+   "name": "2027 dataleaks",
+   "current": 87,
+   "previous": 0,
+   "diff": 87
+  },
+  {
+   "name": "n0n",
+   "current": 49,
+   "previous": 0,
+   "diff": 49
+  },
+  {
+   "name": "brain cipher",
+   "current": 22,
+   "previous": 0,
+   "diff": 22
+  },
+  {
+   "name": "memory hole",
+   "current": 20,
+   "previous": 0,
+   "diff": 20
+  },
+  {
+   "name": "qilin",
+   "current": 19,
+   "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "sanguis",
+   "current": 15,
+   "previous": 0,
+   "diff": 15
+  },
+  {
+   "name": "gorgona",
+   "current": 14,
+   "previous": 0,
+   "diff": 14
+  },
+  {
+   "name": "ven0m",
+   "current": 13,
+   "previous": 0,
+   "diff": 13
+  },
+  {
+   "name": "metaencryptor",
+   "current": 12,
+   "previous": 0,
+   "diff": 12
+  },
+  {
+   "name": "rhysida",
+   "current": 12,
+   "previous": 0,
+   "diff": 12
+  },
+  {
+   "name": "tempest",
+   "current": 12,
+   "previous": 0,
+   "diff": 12
+  },
+  {
+   "name": "emperador",
+   "current": 11,
+   "previous": 0,
+   "diff": 11
+  },
+  {
+   "name": "genesis",
+   "current": 10,
+   "previous": 0,
+   "diff": 10
+  }
+ ],
+ "country_bias": [
+  {
+   "name": "不明",
+   "current": 625,
+   "previous": 0,
+   "diff": 625
+  },
+  {
+   "name": "Non Disponibile",
+   "current": 43,
+   "previous": 0,
+   "diff": 43
+  },
+  {
+   "name": "US",
+   "current": 28,
+   "previous": 0,
+   "diff": 28
+  },
+  {
+   "name": "USA",
+   "current": 10,
+   "previous": 0,
+   "diff": 10
+  },
+  {
+   "name": "Brazil",
+   "current": 9,
+   "previous": 0,
+   "diff": 9
+  },
+  {
+   "name": "CH",
+   "current": 8,
+   "previous": 0,
+   "diff": 8
+  },
+  {
+   "name": "GB",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "India",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "ES",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "China",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  }
+ ],
+ "sector_bias": [
+  {
+   "name": "不明",
+   "current": 694,
+   "previous": 0,
+   "diff": 694
+  },
+  {
+   "name": "Not Found",
+   "current": 15,
+   "previous": 0,
+   "diff": 15
+  },
+  {
+   "name": "Financial Services",
+   "current": 11,
+   "previous": 0,
+   "diff": 11
+  },
+  {
+   "name": "Professional Services",
+   "current": 11,
+   "previous": 0,
+   "diff": 11
+  },
+  {
+   "name": "Technology",
+   "current": 10,
+   "previous": 0,
+   "diff": 10
+  },
+  {
+   "name": "Manufacturing",
+   "current": 10,
+   "previous": 0,
+   "diff": 10
+  },
+  {
+   "name": "Government & Defense",
+   "current": 9,
+   "previous": 0,
+   "diff": 9
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "Hospitality",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "Other",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  }
+ ],
+ "new_groups": [
+  "2027 Dataleaks",
+  "2027 dataleaks",
+  "Alduin",
+  "Barracuda",
+  "Climax Inc",
+  "Eclipse",
+  "EndZone",
+  "Falcon",
+  "HYFLOCK",
+  "Handsome Boy Hacking Club",
+  "Panzer",
+  "Sanguis",
+  "Shiba",
+  "SoulGroup",
+  "Sub-Rosa",
+  "Syntax",
+  "TheCabal",
+  "Vortex",
+  "Wallstreet",
+  "ailock",
+  "alduin",
+  "anubis",
+  "aoqin leaks",
+  "aurora",
+  "azur group",
+  "barracuda",
+  "bavacai",
+  "black nevas",
+  "blacknevas",
+  "booba team",
+  "brain cipher",
+  "climax",
+  "emperador",
+  "endzone",
+  "everstake",
+  "falcon",
+  "genesis",
+  "gorgona",
+  "hyflock",
+  "iah647",
+  "inc ransom",
+  "kazu",
+  "leakeddata",
+  "lockbit5",
+  "m3rx",
+  "medusalocker",
+  "memory hole",
+  "morpheus",
+  "n0n",
+  "netrunner",
+  "nightspire",
+  "osiris2026",
+  "payload",
+  "payoutsking",
+  "pear",
+  "redwire",
+  "run some wares",
+  "sanguis",
+  "scarlettgroup",
+  "shard",
+  "shiba",
+  "soul",
+  "space bears",
+  "spirals",
+  "sub-rosa",
+  "syntax",
+  "takahashi",
+  "takeover",
+  "tempest",
+  "the cabal",
+  "ven0m",
+  "vortex",
+  "wallstreet",
+  "whitearmor"
+ ],
+ "jp_current": 2
+}
