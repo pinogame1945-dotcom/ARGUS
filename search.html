@@ -45,7 +45,7 @@ function render(){
     return (x.victim||"").toLowerCase().includes(t)||(x.norm||"").includes(t)||x.group.includes(t);});
   const all=data.filter(x=>(!jp||x.japan)&&match(x));const hits=all.slice(0,100);
   document.getElementById("out").innerHTML=`<p class="sub">${all.length}件中 ${hits.length}件を表示</p>`+hits.map(x=>
-    `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim)}</a></b> <span class="sub">${esc(x.date)} / <a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> / ${esc(x.country)} / ${esc(x.sector)}${x.japan?" / 日本関連（推定）":""} / ${esc(x.grade||"")}</span></div>`).join("")
+    `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a></b> <span class="sub">${esc(x.date)} / <a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> / ${esc(x.country)} / ${esc(x.sector)}${x.japan?" / 日本関連（推定）":""} / ${esc(x.grade||"")}</span></div>`).join("")
     || '<p class="sub">該当なし</p>';
 }
 const w=document.getElementById("watch");
@@ -56,7 +56,7 @@ function renderWatch(){
   const hits=data.filter(x=>names.some(n=>(x.victim||"").toLowerCase().includes(n)||(x.norm||"").includes(n)));
   document.getElementById("hits").innerHTML=hits.length?
     '<p class="sub">ウォッチリスト該当 '+hits.length+'件</p>'+hits.slice(0,20).map(x=>
-    `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim)}</a></b> <span class="sub">${esc(x.date)} / ${esc(x.group)}</span></div>`).join(""):"";
+    `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a></b> <span class="sub">${esc(x.date)} / ${esc(x.group)}</span></div>`).join(""):"";
 }
 document.getElementById("q").addEventListener("input",render);
 document.getElementById("jp").addEventListener("change",render);
