@@ -78,15 +78,15 @@
    "diff": 5
   },
   {
-   "name": "eclipse",
-   "current": 7,
-   "previous": 3,
-   "diff": 4
-  },
-  {
    "name": "spacebears",
    "current": 9,
    "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "Barracuda",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -128,25 +128,25 @@
    "diff": 4
   },
   {
-   "name": "Germany",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
    "name": "China",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "Canada",
+   "name": "Germany",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "Italy",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -172,13 +172,13 @@
    "diff": 5
   },
   {
-   "name": "Legal",
+   "name": "Insurance",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Insurance",
+   "name": "Legal",
    "current": 2,
    "previous": 0,
    "diff": 2
