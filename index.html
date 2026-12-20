@@ -38,7 +38,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 </head><body><main>
 <h1>ARGUS — ランサムウェア動向</h1>
 <div class="sub" id="updated"></div>
-<nav class="nav"><a href="search.html">企業名検索</a><a href="japan.html">日本関連</a><a href="report.html">週間レポート</a><a href="vuln.html">脆弱性情報</a><a href="about.html">このサイトについて</a><a href="feed.xml">RSS</a><a href="vuln.html">脆弱性情報</a><a href="feed-japan.xml">日本関連RSS</a></nav>
+<nav class="nav"><a href="search.html">企業名検索</a><a href="japan.html">日本関連</a><a href="report.html">週間レポート</a><a href="vuln.html">脆弱性情報</a><a href="about.html">このサイトについて</a></nav>
 <div class="kpi" id="kpi"></div><div class="cards" id="cards"></div>
 <section><h2>最新掲載</h2><div id="latest"></div></section>
 <section><h2>月別推移</h2><div id="months"></div></section>
@@ -54,14 +54,14 @@ function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
 
 function spark(vals){const max=Math.max(...vals,1);const pts=vals.map((v,i)=>`${i/(vals.length-1)*100},${34-v/max*30}`).join(" ");
  return `<svg class="spark" viewBox="0 0 100 36" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="#7ee2b8" stroke-width="2"/></svg>`;}
-function delta(cur,prev){if(!prev)return '<span class="delta flat">前期間なし</span>';
+function delta(cur,prev){if(!prev||prev<50)return '<span class="delta flat">参考値</span>';
  const p=Math.round((cur-prev)/prev*100);const cls=p>0?"up":p<0?"down":"flat";
  return `<span class="delta ${cls}">${p>0?"+":""}${p}%</span>`;}
 function daily(search,days,offset=0){const out=new Array(days).fill(0);const today=new Date();today.setHours(0,0,0,0);
  for(const x of search){const d=new Date(x.date+"T00:00:00");const diff=Math.round((today-d)/86400000)-offset;
   if(diff>=0&&diff<days)out[days-1-diff]++;}
  return out;}
-Promise.all(["dashboard.json","japan.json","search.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.json())))
+Promise.all(["dashboard.json","japan.json","search-recent.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.json())))
 .then(([d,jp,search])=>{
  const a=d.all_sources;
  document.getElementById("updated").textContent="最終更新: "+new Date(d.generated_at).toLocaleString("ja-JP",{timeZone:"Asia/Tokyo"})+"（毎時更新）";
