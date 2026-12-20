@@ -34,6 +34,6 @@ Promise.all([fetch("groups.json").then(r=>r.json()),fetch("search.json").then(r=
  const g=gs.find(x=>x.name===name);
  if(g)document.getElementById("meta").textContent=`掲載 ${g.total}件 / 初出 ${g.first_seen} / 最終確認 ${g.last_seen}。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
  document.getElementById("out").innerHTML=data.filter(x=>x.group===name).slice(0,100).map(x=>
-  `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim)}</a></b> <span class="sub">${esc(x.date)} / ${esc(x.country)} / ${esc(x.sector)}</span></div>`).join("");});
+  `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a></b> <span class="sub">${esc(x.date)} / ${esc(x.country)} / ${esc(x.sector)}</span></div>`).join("");});
 window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#ff8a8a;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
 </script></body></html>
