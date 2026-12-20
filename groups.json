@@ -1,0 +1,2525 @@
+[
+ {
+  "name": "lockbit3",
+  "total": 2043,
+  "first_seen": "2022-06-29",
+  "last_seen": "2025-05-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "lockbit2",
+  "total": 1006,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-06-28",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomhub",
+  "total": 963,
+  "first_seen": "2024-02-13",
+  "last_seen": "2025-04-01",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "play",
+  "total": 882,
+  "first_seen": "2022-12-11",
+  "last_seen": "2026-12-17",
+  "top_countries": [
+   [
+    "GB",
+    1
+   ],
+   [
+    "US",
+    1
+   ],
+   [
+    "DE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    2
+   ],
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "alphv",
+  "total": 756,
+  "first_seen": "2021-09-09",
+  "last_seen": "2024-03-03",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "bianlian",
+  "total": 609,
+  "first_seen": "2022-07-14",
+  "last_seen": "2025-03-31",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "clop",
+  "total": 476,
+  "first_seen": "2021-09-09",
+  "last_seen": "2023-10-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "blackbasta",
+  "total": 448,
+  "first_seen": "2022-04-26",
+  "last_seen": "2025-01-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "8base",
+  "total": 411,
+  "first_seen": "2023-05-23",
+  "last_seen": "2024-10-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "cactus",
+  "total": 374,
+  "first_seen": "2023-07-20",
+  "last_seen": "2025-03-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "akira",
+  "total": 357,
+  "first_seen": "2023-04-26",
+  "last_seen": "2026-12-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "conti",
+  "total": 333,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-06-07",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "hunters",
+  "total": 308,
+  "first_seen": "2023-11-30",
+  "last_seen": "2025-05-27",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "pysa",
+  "total": 307,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-12-06",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "incransom",
+  "total": 257,
+  "first_seen": "2023-08-11",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "Belgium",
+    1
+   ],
+   [
+    "Germany",
+    1
+   ],
+   [
+    "BE",
+    1
+   ],
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Education",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "bavacai",
+  "total": 246,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-19",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "lynx",
+  "total": 244,
+  "first_seen": "2024-08-19",
+  "last_seen": "2025-05-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "qilin",
+  "total": 242,
+  "first_seen": "2022-10-08",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    4
+   ],
+   [
+    "FR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Transportation",
+    1
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Energy & Utilities",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "everest",
+  "total": 238,
+  "first_seen": "2021-09-09",
+  "last_seen": "2025-04-02",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "rhysida",
+  "total": 221,
+  "first_seen": "2023-06-17",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "Brazil",
+    1
+   ],
+   [
+    "USA",
+    1
+   ],
+   [
+    "Canada",
+    1
+   ],
+   [
+    "Macedonia",
+    1
+   ],
+   [
+    "AT",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Government & Defense",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "hiveleak",
+  "total": 206,
+  "first_seen": "2021-12-18",
+  "last_seen": "2023-01-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "medusa",
+  "total": 199,
+  "first_seen": "2023-02-27",
+  "last_seen": "2024-03-26",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "royal",
+  "total": 192,
+  "first_seen": "2022-11-04",
+  "last_seen": "2023-07-19",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "blacksuit",
+  "total": 176,
+  "first_seen": "2023-05-23",
+  "last_seen": "2025-06-02",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "vicesociety",
+  "total": 174,
+  "first_seen": "2022-01-01",
+  "last_seen": "2023-06-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomhouse",
+  "total": 158,
+  "first_seen": "2022-05-09",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "Germany",
+    1
+   ],
+   [
+    "China",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "killsecurity",
+  "total": 156,
+  "first_seen": "2024-03-22",
+  "last_seen": "2025-03-24",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "snatch",
+  "total": 146,
+  "first_seen": "2021-11-29",
+  "last_seen": "2024-05-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ragroup",
+  "total": 146,
+  "first_seen": "2023-05-11",
+  "last_seen": "2024-12-28",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "avaddon",
+  "total": 142,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-09-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "blackbyte",
+  "total": 139,
+  "first_seen": "2021-10-04",
+  "last_seen": "2024-09-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "FOG",
+  "total": 128,
+  "first_seen": "2024-07-25",
+  "last_seen": "2025-03-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ragnarlocker",
+  "total": 123,
+  "first_seen": "2020-06-10",
+  "last_seen": "2023-10-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "noescape",
+  "total": 123,
+  "first_seen": "2023-06-26",
+  "last_seen": "2023-12-04",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "bashe",
+  "total": 114,
+  "first_seen": "2024-11-18",
+  "last_seen": "2025-02-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "lockbit3_fs",
+  "total": 112,
+  "first_seen": "2024-01-01",
+  "last_seen": "2024-02-24",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "monti",
+  "total": 111,
+  "first_seen": "2022-12-22",
+  "last_seen": "2025-05-10",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "cuba",
+  "total": 104,
+  "first_seen": "2021-09-09",
+  "last_seen": "2024-02-02",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "dragonforce",
+  "total": 103,
+  "first_seen": "2023-12-18",
+  "last_seen": "2025-05-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "stormous",
+  "total": 97,
+  "first_seen": "2022-03-22",
+  "last_seen": "2024-10-06",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "medusalocker",
+  "total": 89,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "Non Disponibile",
+    41
+   ],
+   [
+    "Brazil",
+    8
+   ],
+   [
+    "India",
+    4
+   ],
+   [
+    "USA",
+    4
+   ],
+   [
+    "BR",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    5
+   ],
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Agriculture and Food Production",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "arcusmedia",
+  "total": 87,
+  "first_seen": "2024-05-24",
+  "last_seen": "2025-05-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "2027 dataleaks",
+  "total": 87,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "abyss",
+  "total": 80,
+  "first_seen": "2023-03-25",
+  "last_seen": "2025-04-02",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "handala",
+  "total": 80,
+  "first_seen": "2024-07-25",
+  "last_seen": "2025-06-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "lorenz",
+  "total": 77,
+  "first_seen": "2020-01-12",
+  "last_seen": "2023-12-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomedvc",
+  "total": 75,
+  "first_seen": "2023-09-08",
+  "last_seen": "2024-02-01",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "karakurt",
+  "total": 74,
+  "first_seen": "2022-12-11",
+  "last_seen": "2023-09-22",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "spacebears",
+  "total": 73,
+  "first_seen": "2024-05-04",
+  "last_seen": "2025-06-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "eldorado",
+  "total": 73,
+  "first_seen": "2024-07-25",
+  "last_seen": "2025-01-23",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "quantum",
+  "total": 67,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-12-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "lv",
+  "total": 63,
+  "first_seen": "2021-11-22",
+  "last_seen": "2022-11-27",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomexx",
+  "total": 61,
+  "first_seen": "2021-09-09",
+  "last_seen": "2024-09-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "trigona",
+  "total": 55,
+  "first_seen": "2023-04-18",
+  "last_seen": "2024-03-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "threeam",
+  "total": 55,
+  "first_seen": "2023-09-15",
+  "last_seen": "2025-02-13",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "darkvault",
+  "total": 55,
+  "first_seen": "2024-04-11",
+  "last_seen": "2025-01-06",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "flocker",
+  "total": 55,
+  "first_seen": "2024-05-04",
+  "last_seen": "2025-06-12",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "mallox",
+  "total": 53,
+  "first_seen": "2022-11-04",
+  "last_seen": "2024-07-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "losttrust",
+  "total": 53,
+  "first_seen": "2023-09-26",
+  "last_seen": "2023-09-26",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "n0n",
+  "total": 49,
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "meow",
+  "total": 48,
+  "first_seen": "2023-11-30",
+  "last_seen": "2024-11-19",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomblog_noname",
+  "total": 47,
+  "first_seen": "2022-11-15",
+  "last_seen": "2025-05-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "cicada3301",
+  "total": 45,
+  "first_seen": "2024-06-20",
+  "last_seen": "2024-10-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "midas",
+  "total": 44,
+  "first_seen": "2021-11-29",
+  "last_seen": "2022-04-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "donutleaks",
+  "total": 44,
+  "first_seen": "2022-08-24",
+  "last_seen": "2024-10-29",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "revil",
+  "total": 41,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-11-28",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "arvinclub",
+  "total": 39,
+  "first_seen": "2021-09-09",
+  "last_seen": "2023-10-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "darkleakmarket",
+  "total": 39,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-05-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "cloak",
+  "total": 38,
+  "first_seen": "2023-08-28",
+  "last_seen": "2024-03-26",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "kairos",
+  "total": 38,
+  "first_seen": "2024-11-18",
+  "last_seen": "2025-06-03",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "knight",
+  "total": 37,
+  "first_seen": "2023-07-09",
+  "last_seen": "2023-11-01",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "nokoyawa",
+  "total": 36,
+  "first_seen": "2023-01-05",
+  "last_seen": "2023-08-04",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "metaencryptor",
+  "total": 36,
+  "first_seen": "2023-08-17",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "MX",
+    1
+   ],
+   [
+    "GB",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Education",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Agriculture and Food Production",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "spook",
+  "total": 35,
+  "first_seen": "2021-10-04",
+  "last_seen": "2021-10-19",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "nitrogen",
+  "total": 35,
+  "first_seen": "2024-10-25",
+  "last_seen": "2025-05-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "helldown",
+  "total": 33,
+  "first_seen": "2024-08-19",
+  "last_seen": "2024-11-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "marketo",
+  "total": 32,
+  "first_seen": "2021-12-07",
+  "last_seen": "2022-02-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "dAn0n",
+  "total": 32,
+  "first_seen": "2024-05-04",
+  "last_seen": "2024-08-23",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "braincipher",
+  "total": 32,
+  "first_seen": "2024-11-18",
+  "last_seen": "2025-05-04",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "blackmatter",
+  "total": 31,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-11-04",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "suncrypt",
+  "total": 30,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-06-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "payloadbin",
+  "total": 29,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-01-06",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "onyx",
+  "total": 28,
+  "first_seen": "2022-04-29",
+  "last_seen": "2022-11-21",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ciphbit",
+  "total": 28,
+  "first_seen": "2023-09-15",
+  "last_seen": "2025-05-27",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "dispossessor",
+  "total": 28,
+  "first_seen": "2024-07-25",
+  "last_seen": "2024-08-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "kelvinsecurity",
+  "total": 26,
+  "first_seen": "2022-04-01",
+  "last_seen": "2022-05-24",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "embargo",
+  "total": 26,
+  "first_seen": "2024-05-04",
+  "last_seen": "2025-05-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "sarcoma",
+  "total": 25,
+  "first_seen": "2024-10-25",
+  "last_seen": "2024-10-31",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "termite",
+  "total": 24,
+  "first_seen": "2024-11-18",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "lockbit3_cronos",
+  "total": 23,
+  "first_seen": "2024-02-20",
+  "last_seen": "2024-02-21",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "underground",
+  "total": 23,
+  "first_seen": "2024-05-04",
+  "last_seen": "2025-04-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "moneymessage",
+  "total": 22,
+  "first_seen": "2023-03-30",
+  "last_seen": "2025-04-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "trinity",
+  "total": 22,
+  "first_seen": "2024-06-18",
+  "last_seen": "2024-11-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "brain cipher",
+  "total": 22,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "xinglocker",
+  "total": 21,
+  "first_seen": "2021-04-29",
+  "last_seen": "2021-10-26",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "avoslocker",
+  "total": 20,
+  "first_seen": "2021-01-01",
+  "last_seen": "2021-09-26",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "leaktheanalyst",
+  "total": 20,
+  "first_seen": "2022-01-01",
+  "last_seen": "2022-03-29",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "daixin",
+  "total": 20,
+  "first_seen": "2022-08-03",
+  "last_seen": "2025-04-02",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "werewolves",
+  "total": 20,
+  "first_seen": "2023-12-21",
+  "last_seen": "2024-03-07",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "memory hole",
+  "total": 20,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "siegedsec",
+  "total": 19,
+  "first_seen": "2023-12-12",
+  "last_seen": "2023-12-12",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "mountlocker",
+  "total": 18,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-02-08",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "sabbath",
+  "total": 16,
+  "first_seen": "2021-11-22",
+  "last_seen": "2022-01-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "mosesstaff",
+  "total": 16,
+  "first_seen": "2021-12-18",
+  "last_seen": "2021-12-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "sparta",
+  "total": 16,
+  "first_seen": "2022-09-13",
+  "last_seen": "2022-09-22",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "redransomware",
+  "total": 16,
+  "first_seen": "2024-03-05",
+  "last_seen": "2024-06-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "azroteam",
+  "total": 15,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-09-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "cheers",
+  "total": 15,
+  "first_seen": "2022-05-29",
+  "last_seen": "2022-09-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "dunghill_leak",
+  "total": 15,
+  "first_seen": "2023-04-10",
+  "last_seen": "2024-07-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "apt73",
+  "total": 15,
+  "first_seen": "2024-04-25",
+  "last_seen": "2024-08-22",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "sanguis",
+  "total": 15,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "freecivilian",
+  "total": 14,
+  "first_seen": "2023-01-21",
+  "last_seen": "2023-01-21",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "gorgona",
+  "total": 14,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "groove",
+  "total": 13,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-10-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "mindware",
+  "total": 13,
+  "first_seen": "2022-05-05",
+  "last_seen": "2022-05-05",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ven0m",
+  "total": 13,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "CH",
+    7
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Transportation",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "alphalocker",
+  "total": 12,
+  "first_seen": "2024-02-13",
+  "last_seen": "2024-08-10",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "tempest",
+  "total": 12,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "Philippines",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "cryp70n1c0d3",
+  "total": 11,
+  "first_seen": "2021-12-18",
+  "last_seen": "2021-12-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "icefire",
+  "total": 11,
+  "first_seen": "2022-08-20",
+  "last_seen": "2022-08-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "emperador",
+  "total": 11,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    2
+   ],
+   [
+    "SG",
+    1
+   ],
+   [
+    "CY",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Transportation",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "nefilim",
+  "total": 10,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-09-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "unsafeleak",
+  "total": 10,
+  "first_seen": "2022-12-26",
+  "last_seen": "2023-06-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "blackout",
+  "total": 10,
+  "first_seen": "2024-02-27",
+  "last_seen": "2025-03-20",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "genesis",
+  "total": 10,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "rook",
+  "total": 9,
+  "first_seen": "2021-12-07",
+  "last_seen": "2022-01-08",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "darkrace",
+  "total": 9,
+  "first_seen": "2023-06-17",
+  "last_seen": "2023-06-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "hellcat",
+  "total": 9,
+  "first_seen": "2024-11-18",
+  "last_seen": "2025-05-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "nightspire",
+  "total": 9,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "US",
+    5
+   ],
+   [
+    "TR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    2
+   ],
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Energy & Utilities",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "cryptbb",
+  "total": 8,
+  "first_seen": "2023-09-15",
+  "last_seen": "2023-09-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "malekteam",
+  "total": 8,
+  "first_seen": "2023-12-24",
+  "last_seen": "2024-04-05",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "mogilevich",
+  "total": 8,
+  "first_seen": "2024-02-20",
+  "last_seen": "2024-03-01",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "qiulong",
+  "total": 8,
+  "first_seen": "2024-04-25",
+  "last_seen": "2024-06-24",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "madliberator",
+  "total": 8,
+  "first_seen": "2024-07-25",
+  "last_seen": "2024-07-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "nullbulge",
+  "total": 8,
+  "first_seen": "2024-07-25",
+  "last_seen": "2024-08-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "inc ransom",
+  "total": 8,
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "karma",
+  "total": 7,
+  "first_seen": "2021-10-04",
+  "last_seen": "2021-10-04",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "0mega",
+  "total": 7,
+  "first_seen": "2022-07-14",
+  "last_seen": "2024-01-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "vortex",
+  "total": 7,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "babuk",
+  "total": 6,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-09-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "pay2key",
+  "total": 6,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-09-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "yanluowang",
+  "total": 6,
+  "first_seen": "2022-07-02",
+  "last_seen": "2022-08-10",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "redalert",
+  "total": 6,
+  "first_seen": "2022-07-14",
+  "last_seen": "2022-09-21",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "dataleak",
+  "total": 6,
+  "first_seen": "2022-12-11",
+  "last_seen": "2022-12-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "rancoz",
+  "total": 6,
+  "first_seen": "2023-05-23",
+  "last_seen": "2023-09-03",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "lockbit5",
+  "total": 6,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "GB",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "endzone",
+  "total": 6,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "Australia",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "lockdata",
+  "total": 5,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-09-09",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "blacktor",
+  "total": 5,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-12-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "pandora",
+  "total": 5,
+  "first_seen": "2022-03-17",
+  "last_seen": "2022-03-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "projectrelic",
+  "total": 5,
+  "first_seen": "2022-11-12",
+  "last_seen": "2022-11-12",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "donex",
+  "total": 5,
+  "first_seen": "2024-03-07",
+  "last_seen": "2024-03-07",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "orca",
+  "total": 5,
+  "first_seen": "2024-10-25",
+  "last_seen": "2025-05-07",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "atomsilo",
+  "total": 4,
+  "first_seen": "2021-12-21",
+  "last_seen": "2021-12-21",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "shaoleaks",
+  "total": 4,
+  "first_seen": "2022-10-31",
+  "last_seen": "2022-10-31",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "malas",
+  "total": 4,
+  "first_seen": "2023-05-23",
+  "last_seen": "2023-05-23",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomblog_noname2",
+  "total": 4,
+  "first_seen": "2024-01-18",
+  "last_seen": "2024-01-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomcortex",
+  "total": 4,
+  "first_seen": "2024-07-25",
+  "last_seen": "2024-07-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "interlock",
+  "total": 4,
+  "first_seen": "2024-10-25",
+  "last_seen": "2024-10-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "syntax",
+  "total": 4,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "barracuda",
+  "total": 4,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "anubis",
+  "total": 4,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "Barracuda",
+  "total": 4,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "CA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Education",
+    1
+   ],
+   [
+    "Government & Defense",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "bonacigroup",
+  "total": 3,
+  "first_seen": "2021-10-04",
+  "last_seen": "2021-12-06",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "blackshadow",
+  "total": 3,
+  "first_seen": "2021-12-18",
+  "last_seen": "2021-12-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "vendetta",
+  "total": 3,
+  "first_seen": "2023-02-27",
+  "last_seen": "2023-02-27",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "hellogookie",
+  "total": 3,
+  "first_seen": "2024-04-21",
+  "last_seen": "2024-04-21",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "pryx",
+  "total": 3,
+  "first_seen": "2024-07-04",
+  "last_seen": "2024-07-11",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "vanirgroup",
+  "total": 3,
+  "first_seen": "2024-07-25",
+  "last_seen": "2024-07-25",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "whitearmor",
+  "total": 3,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "Non Disponibile",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "shiba",
+  "total": 3,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "booba team",
+  "total": 3,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "osiris2026",
+  "total": 3,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "shard",
+  "total": 3,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "aurora",
+  "total": 3,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "pear",
+  "total": 3,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Sub-Rosa",
+  "total": 3,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    3
+   ]
+  ]
+ },
+ {
+  "name": "2027 Dataleaks",
+  "total": 3,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "GB",
+    1
+   ],
+   [
+    "US",
+    1
+   ],
+   [
+    "IT",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Sanguis",
+  "total": 3,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "ES",
+    1
+   ],
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "ragnarok",
+  "total": 2,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-12-30",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "nightsky",
+  "total": 2,
+  "first_seen": "2022-01-04",
+  "last_seen": "2022-01-04",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "cryptnet",
+  "total": 2,
+  "first_seen": "2023-04-26",
+  "last_seen": "2023-04-26",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "sensayq",
+  "total": 2,
+  "first_seen": "2024-06-18",
+  "last_seen": "2024-06-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "alduin",
+  "total": 2,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "Poland",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "hyflock",
+  "total": 2,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "azur group",
+  "total": 2,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "iah647",
+  "total": 2,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "takahashi",
+  "total": 2,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "aoqin leaks",
+  "total": 2,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "wallstreet",
+  "total": 2,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "Canada",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Other",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "payoutsking",
+  "total": 2,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "Non Disponibile",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "ailock",
+  "total": 2,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "climax",
+  "total": 2,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "Philippines",
+    1
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "Vortex",
+  "total": 2,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Climax Inc",
+  "total": 2,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "US",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Alduin",
+  "total": 2,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "PL",
+    1
+   ],
+   [
+    "FR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "blacknevas",
+  "total": 2,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "GB",
+    1
+   ],
+   [
+    "JP",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Energy & Utilities",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Wallstreet",
+  "total": 2,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "TW",
+    1
+   ],
+   [
+    "PL",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Energy & Utilities",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "robinhood",
+  "total": 1,
+  "first_seen": "2021-12-06",
+  "last_seen": "2021-12-06",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "crosslock",
+  "total": 1,
+  "first_seen": "2023-04-18",
+  "last_seen": "2023-04-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "ransomwatch",
+  "total": 1,
+  "first_seen": "2024-01-12",
+  "last_seen": "2024-01-12",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "insane",
+  "total": 1,
+  "first_seen": "2024-01-18",
+  "last_seen": "2024-01-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "slug",
+  "total": 1,
+  "first_seen": "2024-01-18",
+  "last_seen": "2024-01-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "space bears",
+  "total": 1,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "sub-rosa",
+  "total": 1,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "payload",
+  "total": 1,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "scarlettgroup",
+  "total": 1,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "spirals",
+  "total": 1,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "everstake",
+  "total": 1,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "run some wares",
+  "total": 1,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "leakeddata",
+  "total": 1,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "m3rx",
+  "total": 1,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "morpheus",
+  "total": 1,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "netrunner",
+  "total": 1,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "top_countries": [
+   [
+    "IN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "takeover",
+  "total": 1,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "SoulGroup",
+  "total": 1,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "PH",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "HYFLOCK",
+  "total": 1,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "ES",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "soul",
+  "total": 1,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "Handsome Boy Hacking Club",
+  "total": 1,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "IL",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "redwire",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "the cabal",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "falcon",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Energy & Utilities",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "EndZone",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "PH",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "TheCabal",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Falcon",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "CH",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Energy & Utilities",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "black nevas",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "Shiba",
+  "total": 1,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Panzer",
+  "total": 1,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "top_countries": [],
+  "top_sectors": [
+   [
+    "Other",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Syntax",
+  "total": 1,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "SG",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "kazu",
+  "total": 1,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "ES",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Eclipse",
+  "total": 1,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ }
+]
