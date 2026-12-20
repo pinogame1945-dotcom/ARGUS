@@ -33,7 +33,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 let data=[];
-fetch("search.json").then(r=>r.json()).then(d=>{data=d;render();renderWatch();});
+fetch("search.json?v="+Date.now()).then(r=>r.json()).then(d=>{data=d;render();renderWatch();});
 function render(){
   const q=document.getElementById("q").value.toLowerCase();
   const jp=document.getElementById("jp").checked;
