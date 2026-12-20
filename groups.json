@@ -151,7 +151,7 @@
  },
  {
   "name": "thegentlemen",
-  "total": 1284,
+  "total": 1283,
   "first_seen": "2025-09-09",
   "last_seen": "2026-12-17",
   "top_countries": [
@@ -195,7 +195,7 @@
    ],
    [
     "Retail & E-Commerce",
-    94
+    93
    ]
   ]
  },
@@ -469,7 +469,7 @@
  },
  {
   "name": "bianlian",
-  "total": 603,
+  "total": 597,
   "first_seen": "2022-07-14",
   "last_seen": "2025-03-31",
   "top_countries": [
@@ -4305,52 +4305,6 @@
   ]
  },
  {
-  "name": "nitrogen",
-  "total": 56,
-  "first_seen": "2024-10-25",
-  "last_seen": "2026-10-19",
-  "top_countries": [
-   [
-    "US",
-    18
-   ],
-   [
-    "CA",
-    3
-   ],
-   [
-    "FR",
-    1
-   ],
-   [
-    "TW",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    12
-   ],
-   [
-    "Professional Services",
-    4
-   ],
-   [
-    "Retail & E-Commerce",
-    3
-   ],
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Hospitality",
-    2
-   ]
-  ]
- },
- {
   "name": "termite",
   "total": 56,
   "first_seen": "2024-11-18",
@@ -4485,6 +4439,52 @@
    [
     "Education",
     1
+   ]
+  ]
+ },
+ {
+  "name": "nitrogen",
+  "total": 55,
+  "first_seen": "2024-10-25",
+  "last_seen": "2026-10-19",
+  "top_countries": [
+   [
+    "US",
+    18
+   ],
+   [
+    "CA",
+    3
+   ],
+   [
+    "FR",
+    1
+   ],
+   [
+    "TW",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    12
+   ],
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Retail & E-Commerce",
+    3
+   ],
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Hospitality",
+    2
    ]
   ]
  },
@@ -8936,14 +8936,6 @@
   ]
  },
  {
-  "name": "groove",
-  "total": 10,
-  "first_seen": "2021-09-09",
-  "last_seen": "2021-10-30",
-  "top_countries": [],
-  "top_sectors": []
- },
- {
   "name": "unsafeleak",
   "total": 10,
   "first_seen": "2022-12-26",
@@ -9135,6 +9127,14 @@
     1
    ]
   ]
+ },
+ {
+  "name": "groove",
+  "total": 9,
+  "first_seen": "2021-09-09",
+  "last_seen": "2021-10-23",
+  "top_countries": [],
+  "top_sectors": []
  },
  {
   "name": "rook",
