@@ -1351,19 +1351,19 @@
     5
    ],
    [
-    "SE",
-    1
-   ],
-   [
     "GB",
     1
    ],
    [
-    "ES",
+    "SE",
     1
    ],
    [
     "BR",
+    1
+   ],
+   [
+    "ES",
     1
    ]
   ],
@@ -1405,11 +1405,11 @@
     3
    ],
    [
-    "NZ",
+    "AU",
     1
    ],
    [
-    "AU",
+    "DE",
     1
    ]
   ],
@@ -1739,11 +1739,11 @@
     21
    ],
    [
-    "Healthcare",
+    "Technology",
     19
    ],
    [
-    "Technology",
+    "Healthcare",
     19
    ],
    [
@@ -2169,7 +2169,7 @@
     5
    ],
    [
-    "AT",
+    "MA",
     4
    ],
    [
@@ -2177,7 +2177,7 @@
     4
    ],
    [
-    "BR",
+    "AT",
     4
    ]
   ],
@@ -2319,11 +2319,11 @@
     4
    ],
    [
-    "AR",
+    "MX",
     3
    ],
    [
-    "MX",
+    "AR",
     3
    ],
    [
@@ -3011,11 +3011,11 @@
     17
    ],
    [
-    "Professional Services",
+    "Technology",
     2
    ],
    [
-    "Technology",
+    "Professional Services",
     2
    ],
    [
@@ -3039,11 +3039,11 @@
     1
    ],
    [
-    "US",
+    "TW",
     1
    ],
    [
-    "TW",
+    "US",
     1
    ]
   ],
@@ -3061,11 +3061,11 @@
     1
    ],
    [
-    "Technology",
+    "Education",
     1
    ],
    [
-    "Education",
+    "Technology",
     1
    ]
   ]
@@ -3093,7 +3093,7 @@
     3
    ],
    [
-    "FR",
+    "DK",
     2
    ]
   ],
@@ -3135,15 +3135,15 @@
     4
    ],
    [
-    "CA",
-    2
-   ],
-   [
     "BR",
     2
    ],
    [
-    "FI",
+    "CA",
+    2
+   ],
+   [
+    "ES",
     1
    ]
   ],
@@ -3293,11 +3293,11 @@
     52
    ],
    [
-    "SG",
+    "BR",
     1
    ],
    [
-    "BR",
+    "SG",
     1
    ],
    [
@@ -3369,7 +3369,7 @@
     1
    ],
    [
-    "Retail & E-Commerce",
+    "Technology",
     1
    ]
   ]
@@ -3609,11 +3609,11 @@
     3
    ],
    [
-    "CN",
+    "HK",
     2
    ],
    [
-    "HK",
+    "CN",
     2
    ]
   ],
@@ -3663,7 +3663,7 @@
     4
    ],
    [
-    "IT",
+    "ES",
     3
    ]
   ],
@@ -3835,11 +3835,11 @@
     8
    ],
    [
-    "Not Found",
+    "Professional Services",
     4
    ],
    [
-    "Professional Services",
+    "Not Found",
     4
    ],
    [
@@ -4167,7 +4167,7 @@
     2
    ],
    [
-    "Retail & E-Commerce",
+    "Transportation",
     1
    ]
   ]
@@ -4257,11 +4257,11 @@
     1
    ],
    [
-    "GB",
+    "FR",
     1
    ],
    [
-    "FR",
+    "GB",
     1
    ]
   ],
@@ -4441,7 +4441,7 @@
     4
    ],
    [
-    "Transportation",
+    "Manufacturing",
     2
    ]
   ]
@@ -4481,11 +4481,11 @@
     3
    ],
    [
-    "FR",
+    "CO",
     2
    ],
    [
-    "IN",
+    "DE",
     2
    ]
   ],
@@ -4495,11 +4495,11 @@
     12
    ],
    [
-    "Retail & E-Commerce",
+    "Other",
     5
    ],
    [
-    "Other",
+    "Retail & E-Commerce",
     5
    ],
    [
@@ -4593,7 +4593,7 @@
     3
    ],
    [
-    "IE",
+    "EG",
     2
    ]
   ],
@@ -4635,11 +4635,11 @@
     4
    ],
    [
-    "AR",
+    "CN",
     1
    ],
    [
-    "CN",
+    "AR",
     1
    ],
    [
@@ -4759,11 +4759,11 @@
     2
    ],
    [
-    "AU",
+    "CO",
     1
    ],
    [
-    "MX",
+    "DE",
     1
    ]
   ],
@@ -4785,7 +4785,7 @@
     3
    ],
    [
-    "Financial Services",
+    "Other",
     2
    ]
   ]
@@ -4855,7 +4855,7 @@
     2
    ],
    [
-    "PA",
+    "CA",
     1
    ],
    [
@@ -4863,7 +4863,7 @@
     1
    ],
    [
-    "CA",
+    "EG",
     1
    ]
   ],
@@ -4909,11 +4909,11 @@
     3
    ],
    [
-    "IN",
+    "TR",
     2
    ],
    [
-    "TR",
+    "IN",
     2
    ],
    [
@@ -4931,11 +4931,11 @@
     5
    ],
    [
-    "Not Found",
+    "Government & Defense",
     4
    ],
    [
-    "Government & Defense",
+    "Not Found",
     4
    ],
    [
@@ -4975,7 +4975,7 @@
     9
    ],
    [
-    "BR",
+    "AR",
     2
    ],
    [
@@ -4983,11 +4983,11 @@
     2
    ],
    [
-    "AR",
+    "DE",
     2
    ],
    [
-    "DE",
+    "BR",
     2
    ]
   ],
@@ -5001,11 +5001,11 @@
     6
    ],
    [
-    "Not Found",
+    "Technology",
     3
    ],
    [
-    "Technology",
+    "Not Found",
     3
    ],
    [
@@ -5087,11 +5087,11 @@
     2
    ],
    [
-    "CL",
+    "PL",
     1
    ],
    [
-    "PL",
+    "CL",
     1
    ],
    [
@@ -5141,11 +5141,11 @@
     3
    ],
    [
-    "MX",
+    "TN",
     1
    ],
    [
-    "TN",
+    "FR",
     1
    ]
   ],
@@ -5189,7 +5189,7 @@
     2
    ],
    [
-    "Professional Services",
+    "Retail & E-Commerce",
     1
    ],
    [
@@ -5197,7 +5197,7 @@
     1
    ],
    [
-    "Retail & E-Commerce",
+    "Professional Services",
     1
    ]
   ]
@@ -5239,11 +5239,11 @@
     4
    ],
    [
-    "Financial Services",
+    "Healthcare",
     4
    ],
    [
-    "Healthcare",
+    "Financial Services",
     4
    ],
    [
@@ -5271,29 +5271,29 @@
     2
    ],
    [
-    "CN",
+    "CA",
     1
    ],
    [
-    "CZ",
+    "CN",
     1
    ]
   ],
   "top_sectors": [
    [
-    "Technology",
-    5
-   ],
-   [
     "Professional Services",
     5
    ],
    [
-    "Other",
-    4
+    "Technology",
+    5
    ],
    [
     "Manufacturing",
+    4
+   ],
+   [
+    "Other",
     4
    ],
    [
@@ -5457,15 +5457,15 @@
     4
    ],
    [
-    "Agriculture and Food Production",
-    3
-   ],
-   [
     "Other",
     3
    ],
    [
-    "Retail & E-Commerce",
+    "Agriculture and Food Production",
+    3
+   ],
+   [
+    "Technology",
     2
    ]
   ]
@@ -5601,17 +5601,17 @@
     2
    ],
    [
-    "NP",
+    "CN",
     1
    ]
   ],
   "top_sectors": [
    [
-    "Retail & E-Commerce",
+    "Manufacturing",
     4
    ],
    [
-    "Manufacturing",
+    "Retail & E-Commerce",
     4
    ],
    [
@@ -5713,7 +5713,7 @@
     2
    ],
    [
-    "CA",
+    "IT",
     1
    ],
    [
@@ -5759,11 +5759,11 @@
     3
    ],
    [
-    "DE",
+    "PH",
     2
    ],
    [
-    "PH",
+    "DE",
     2
    ],
    [
@@ -5839,11 +5839,11 @@
     7
    ],
    [
-    "Transportation",
+    "Not Found",
     2
    ],
    [
-    "Not Found",
+    "Transportation",
     2
    ],
    [
@@ -5867,7 +5867,7 @@
     12
    ],
    [
-    "SI",
+    "CN",
     1
    ],
    [
@@ -5875,7 +5875,7 @@
     1
    ],
    [
-    "CN",
+    "SI",
     1
    ],
    [
@@ -6017,7 +6017,7 @@
     2
    ],
    [
-    "Professional Services",
+    "Other",
     1
    ]
   ]
@@ -6103,7 +6103,7 @@
     2
    ],
    [
-    "IT",
+    "FR",
     1
    ]
   ],
@@ -6153,7 +6153,7 @@
     2
    ],
    [
-    "ZA",
+    "GB",
     1
    ]
   ],
@@ -6163,11 +6163,11 @@
     7
    ],
    [
-    "Government & Defense",
+    "Technology",
     2
    ],
    [
-    "Technology",
+    "Government & Defense",
     2
    ],
    [
@@ -6175,7 +6175,7 @@
     2
    ],
    [
-    "Transportation",
+    "Energy & Utilities",
     1
    ]
   ]
@@ -6191,19 +6191,19 @@
     7
    ],
    [
-    "CA",
-    1
-   ],
-   [
-    "IE",
-    1
-   ],
-   [
     "GB",
     1
    ],
    [
+    "CA",
+    1
+   ],
+   [
     "SA",
+    1
+   ],
+   [
+    "IE",
     1
    ]
   ],
@@ -6299,11 +6299,11 @@
     2
    ],
    [
-    "IQ",
+    "KR",
     1
    ],
    [
-    "KR",
+    "IQ",
     1
    ]
   ],
@@ -6313,11 +6313,11 @@
     5
    ],
    [
-    "Not Found",
+    "Professional Services",
     3
    ],
    [
-    "Professional Services",
+    "Not Found",
     3
    ],
    [
@@ -6519,7 +6519,7 @@
     2
    ],
    [
-    "JO",
+    "IT",
     1
    ]
   ],
@@ -6533,11 +6533,11 @@
     3
    ],
    [
-    "Retail & E-Commerce",
+    "Technology",
     2
    ],
    [
-    "Technology",
+    "Retail & E-Commerce",
     2
    ],
    [
@@ -6581,11 +6581,11 @@
     2
    ],
    [
-    "US",
+    "GB",
     1
    ],
    [
-    "GB",
+    "US",
     1
    ],
    [
@@ -6645,15 +6645,15 @@
     3
    ],
    [
+    "Financial Services",
+    2
+   ],
+   [
     "Manufacturing",
     2
    ],
    [
     "Education",
-    2
-   ],
-   [
-    "Financial Services",
     2
    ]
   ]
@@ -6757,7 +6757,7 @@
     5
    ],
    [
-    "GB",
+    "IN",
     2
    ],
    [
@@ -6765,7 +6765,7 @@
     2
    ],
    [
-    "IN",
+    "GB",
     2
    ]
   ],
@@ -6787,7 +6787,7 @@
     2
    ],
    [
-    "Other",
+    "Financial Services",
     1
    ]
   ]
@@ -6813,7 +6813,7 @@
     3
    ],
    [
-    "Financial Services",
+    "Technology",
     2
    ],
    [
@@ -6821,7 +6821,7 @@
     2
    ],
    [
-    "Technology",
+    "Financial Services",
     2
    ],
    [
@@ -6963,11 +6963,11 @@
     1
    ],
    [
-    "Professional Services",
+    "Technology",
     1
    ],
    [
-    "Technology",
+    "Transportation",
     1
    ]
   ]
@@ -7135,11 +7135,11 @@
     2
    ],
    [
-    "Healthcare",
+    "Government & Defense",
     1
    ],
    [
-    "Government & Defense",
+    "Healthcare",
     1
    ]
   ]
@@ -7159,11 +7159,11 @@
     2
    ],
    [
-    "IN",
+    "ID",
     1
    ],
    [
-    "ID",
+    "IN",
     1
    ],
    [
@@ -7227,11 +7227,11 @@
     2
    ],
    [
-    "Technology",
+    "Hospitality",
     1
    ],
    [
-    "Hospitality",
+    "Technology",
     1
    ]
   ]
@@ -7481,15 +7481,15 @@
     2
    ],
    [
-    "Professional Services",
-    1
-   ],
-   [
     "Healthcare",
     1
    ],
    [
     "Financial Services",
+    1
+   ],
+   [
+    "Transportation",
     1
    ]
   ]
@@ -7575,11 +7575,11 @@
     2
    ],
    [
-    "Transportation",
+    "Manufacturing",
     1
    ],
    [
-    "Manufacturing",
+    "Transportation",
     1
    ],
    [
@@ -7825,11 +7825,11 @@
     3
    ],
    [
-    "CA",
+    "CO",
     1
    ],
    [
-    "CO",
+    "CA",
     1
    ],
    [
@@ -7847,11 +7847,11 @@
     2
    ],
    [
-    "Retail & E-Commerce",
+    "Energy & Utilities",
     1
    ],
    [
-    "Energy & Utilities",
+    "Retail & E-Commerce",
     1
    ],
    [
@@ -7877,11 +7877,11 @@
   ],
   "top_sectors": [
    [
-    "Healthcare",
+    "Manufacturing",
     2
    ],
    [
-    "Manufacturing",
+    "Healthcare",
     2
    ],
    [
@@ -7889,11 +7889,11 @@
     1
    ],
    [
-    "Other",
+    "Education",
     1
    ],
    [
-    "Education",
+    "Other",
     1
    ]
   ]
@@ -7975,7 +7975,7 @@
     2
    ],
    [
-    "AE",
+    "CN",
     1
    ],
    [
@@ -7983,11 +7983,11 @@
     1
    ],
    [
-    "IN",
+    "AE",
     1
    ],
    [
-    "CN",
+    "IN",
     1
    ]
   ],
@@ -8039,11 +8039,11 @@
     2
    ],
    [
-    "Healthcare",
+    "Technology",
     1
    ],
    [
-    "Technology",
+    "Healthcare",
     1
    ],
    [
@@ -8202,11 +8202,11 @@
   "last_seen": "2025-11-06",
   "top_countries": [
    [
-    "US",
+    "AU",
     1
    ],
    [
-    "AU",
+    "US",
     1
    ],
    [
@@ -8224,11 +8224,11 @@
   ],
   "top_sectors": [
    [
-    "Other",
+    "Professional Services",
     1
    ],
    [
-    "Professional Services",
+    "Other",
     1
    ],
    [
@@ -8266,7 +8266,7 @@
     2
    ],
    [
-    "Transportation",
+    "Financial Services",
     1
    ],
    [
@@ -8274,7 +8274,7 @@
     1
    ],
    [
-    "Financial Services",
+    "Transportation",
     1
    ]
   ]
@@ -8412,11 +8412,11 @@
   "last_seen": "2026-05-29",
   "top_countries": [
    [
-    "US",
+    "BR",
     1
    ],
    [
-    "BR",
+    "US",
     1
    ],
    [
@@ -8654,11 +8654,11 @@
     1
    ],
    [
-    "Healthcare",
+    "Manufacturing",
     1
    ],
    [
-    "Manufacturing",
+    "Healthcare",
     1
    ],
    [
@@ -8790,21 +8790,21 @@
   "last_seen": "2025-07-09",
   "top_countries": [
    [
-    "BR",
+    "US",
     1
    ],
    [
-    "US",
+    "BR",
     1
    ]
   ],
   "top_sectors": [
    [
-    "Education",
+    "Technology",
     1
    ],
    [
-    "Technology",
+    "Education",
     1
    ],
    [
@@ -8906,7 +8906,7 @@
   "last_seen": "2026-04-09",
   "top_countries": [
    [
-    "GB",
+    "AR",
     1
    ],
    [
@@ -8914,13 +8914,13 @@
     1
    ],
    [
-    "AR",
+    "GB",
     1
    ]
   ],
   "top_sectors": [
    [
-    "Healthcare",
+    "Manufacturing",
     1
    ],
    [
@@ -8928,7 +8928,7 @@
     1
    ],
    [
-    "Manufacturing",
+    "Healthcare",
     1
    ]
   ]
@@ -8970,11 +8970,11 @@
   "last_seen": "2026-07-13",
   "top_countries": [
    [
-    "DE",
+    "GB",
     1
    ],
    [
-    "GB",
+    "DE",
     1
    ],
    [
@@ -9234,11 +9234,11 @@
   ],
   "top_sectors": [
    [
-    "Government & Defense",
+    "Manufacturing",
     1
    ],
    [
-    "Manufacturing",
+    "Government & Defense",
     1
    ]
   ]
@@ -9377,21 +9377,21 @@
   "last_seen": "2026-09-24",
   "top_countries": [
    [
-    "GB",
+    "IT",
     1
    ],
    [
-    "IT",
+    "GB",
     1
    ]
   ],
   "top_sectors": [
    [
-    "Financial Services",
+    "Government & Defense",
     1
    ],
    [
-    "Government & Defense",
+    "Financial Services",
     1
    ]
   ]
@@ -9403,21 +9403,21 @@
   "last_seen": "2026-10-20",
   "top_countries": [
    [
-    "CA",
+    "GB",
     1
    ],
    [
-    "GB",
+    "CA",
     1
    ]
   ],
   "top_sectors": [
    [
-    "Technology",
+    "Manufacturing",
     1
    ],
    [
-    "Manufacturing",
+    "Technology",
     1
    ]
   ]
