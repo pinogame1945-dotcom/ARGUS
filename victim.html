@@ -60,7 +60,7 @@ Promise.all([fetch("search.json?v="+Date.now()).then(r=>r.json()),fetch("aliases
   `<div class="row"><div>${esc(t.date)} ${esc(t.title)}</div><div class="meta">${/^https:\/\//.test(t.url||"")?`<a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">出典</a>`:""}</div></div>`).join("");
  const st=rows.find(x=>x.status)?.status; if(st)document.getElementById("status").textContent=st;
  document.getElementById("out").innerHTML=rows.map(x=>
-  `<div class="row"><b>${esc(x.date)}</b><span class="badge">${esc(x.status||"未確認")}</span> <span class="sub"><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> / ${esc(x.country)} / ${esc(x.sector)} / ${esc(x.grade||"")}${x.japan?" / 日本関連（推定）":x.japan_candidate?" / 日本関連候補（調査中）":""}</span></div>`).join("")
+  `<div class="row"><b>${esc(x.date)}</b><span class="badge">${esc(x.status||"未確認")}</span> <span class="sub"><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> / ${esc(x.country)} / ${esc(x.sector)}${x.grade==="複数ソース一致"?" / "+esc(x.grade):""}${x.japan?" / 日本関連（推定）":x.japan_candidate?" / 日本関連候補（調査中）":""}</span></div>`).join("")
   ||'<p class="sub">該当なし</p>';});
 window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#d64533;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
 </script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script><!-- End Cloudflare Web Analytics --></body></html>
