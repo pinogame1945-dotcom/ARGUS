@@ -26,13 +26,17 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 <h1 id="title"></h1><p class="sub" id="meta"></p><div id="out"></div>
 <p><a href="search.html">← 企業名検索</a></p></main>
 <script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
 const name=new URLSearchParams(location.search).get("name")||"";
 document.getElementById("title").textContent=name;
 fetch("search.json").then(r=>r.json()).then(data=>{
- const rows=data.filter(x=>x.victim===name);
+ const norm=v=>(v||'').toLowerCase().replace(/株式会社|有限会社|合同会社|\b(inc|ltd|llc|corp)\b\.?/g,'').replace(/[^0-9a-z\u3040-\u30ff\u4e00-\u9fff]/g,'');
+ const rows=data.filter(x=>x.victim===name||(x.norm&&x.norm===norm(name)));
  document.getElementById("meta").textContent=
   `掲載 ${rows.length}件。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
  document.getElementById("out").innerHTML=rows.map(x=>
-  `<div class="row"><b>${x.date}</b> <span class="sub"><a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> / ${x.country} / ${x.sector} / ${x.grade||""}${x.japan?" / 日本関連（推定）":""}</span></div>`).join("")
+  `<div class="row"><b>${esc(x.date)}</b> <span class="sub"><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> / ${esc(x.country)} / ${esc(x.sector)} / ${esc(x.grade||"")}${x.japan?" / 日本関連（推定）":""}</span></div>`).join("")
   ||'<p class="sub">該当なし</p>';});
+window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#ff8a8a;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
 </script></body></html>
