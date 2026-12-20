@@ -36,6 +36,7 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const name=new URLSearchParams(location.search).get("name")||"";
+if(name){document.title=name+" | ARGUS";const m=document.querySelector('meta[property="og:title"]');if(m)m.content=name+"（攻撃グループ） | ARGUS";const d=document.querySelector('meta[name="description"]');if(d)d.content=name+"のランサムウェア掲載動向・履歴。掲載は攻撃グループの主張であり、侵害の確認ではありません。";}
 document.getElementById("title").textContent=name;
 Promise.all([fetch("groups.json?v="+Date.now()).then(r=>r.json()),fetch("search.json?v="+Date.now()).then(r=>r.json())]).then(([gs,data])=>{
  const g=gs.find(x=>x.name===name);
