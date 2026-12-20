@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:38:53.380912+00:00",
+ "generated_at": "2026-12-20T19:40:31.515287+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31031,
@@ -68,117 +68,121 @@
   ],
   "by_country_30d": [
    {
-    "name": "US",
-    "count": 150
+    "name": "不明",
+    "count": 710
    },
    {
-    "name": "Non Disponibile",
-    "count": 43
+    "name": "アメリカ",
+    "count": 160
    },
    {
-    "name": "GB",
-    "count": 19
+    "name": "イギリス",
+    "count": 20
    },
    {
-    "name": "DE",
+    "name": "ドイツ",
+    "count": 20
+   },
+   {
+    "name": "カナダ",
+    "count": 18
+   },
+   {
+    "name": "インド",
     "count": 17
    },
    {
-    "name": "CA",
+    "name": "ブラジル",
+    "count": 17
+   },
+   {
+    "name": "イタリア",
     "count": 15
    },
    {
-    "name": "IN",
-    "count": 13
-   },
-   {
-    "name": "IT",
+    "name": "スペイン",
     "count": 12
    },
    {
-    "name": "ES",
+    "name": "スイス",
     "count": 11
    },
    {
-    "name": "CH",
-    "count": 11
-   },
-   {
-    "name": "USA",
-    "count": 10
-   },
-   {
-    "name": "MX",
+    "name": "フィリピン",
     "count": 9
    },
    {
-    "name": "Brazil",
+    "name": "メキシコ",
     "count": 9
    },
    {
-    "name": "BR",
-    "count": 8
-   },
-   {
-    "name": "TW",
+    "name": "台湾",
     "count": 7
+   },
+   {
+    "name": "フランス",
+    "count": 7
+   },
+   {
+    "name": "シンガポール",
+    "count": 6
    }
   ],
   "by_sector_30d": [
    {
-    "name": "Manufacturing",
+    "name": "不明",
+    "count": 747
+   },
+   {
+    "name": "製造業",
     "count": 64
    },
    {
-    "name": "Professional Services",
+    "name": "専門サービス",
     "count": 58
    },
    {
-    "name": "Not Found",
-    "count": 53
-   },
-   {
-    "name": "Technology",
+    "name": "テクノロジー",
     "count": 46
    },
    {
-    "name": "Other",
+    "name": "その他",
     "count": 35
    },
    {
-    "name": "Healthcare",
+    "name": "医療",
     "count": 32
    },
    {
-    "name": "Financial Services",
+    "name": "金融",
     "count": 28
    },
    {
-    "name": "Retail & E-Commerce",
+    "name": "小売・EC",
     "count": 26
    },
    {
-    "name": "Education",
+    "name": "教育",
     "count": 24
    },
    {
-    "name": "Government & Defense",
+    "name": "政府・防衛",
     "count": 19
    },
    {
-    "name": "Hospitality",
+    "name": "宿泊・観光",
     "count": 17
    },
    {
-    "name": "Energy & Utilities",
+    "name": "エネルギー・公益",
     "count": 16
    },
    {
-    "name": "Agriculture and Food Production",
+    "name": "農業・食品",
     "count": 11
    },
    {
-    "name": "Transportation",
+    "name": "運輸",
     "count": 11
    }
   ],
@@ -567,43 +571,39 @@
   ],
   "by_country_30d": [
    {
-    "name": "US",
-    "count": 15
+    "name": "不明",
+    "count": 615
    },
    {
-    "name": "USA",
-    "count": 6
+    "name": "アメリカ",
+    "count": 21
    },
    {
-    "name": "GB",
+    "name": "イギリス",
     "count": 3
    },
    {
-    "name": "Philippines",
+    "name": "フィリピン",
+    "count": 3
+   },
+   {
+    "name": "ドイツ",
     "count": 2
    },
    {
-    "name": "Canada",
+    "name": "カナダ",
     "count": 2
    },
    {
-    "name": "Non Disponibile",
+    "name": "スイス",
     "count": 2
    },
    {
-    "name": "CH",
-    "count": 2
-   },
-   {
-    "name": "IN",
+    "name": "インド",
     "count": 1
    },
    {
-    "name": "DE",
-    "count": 1
-   },
-   {
-    "name": "SG",
+    "name": "シンガポール",
     "count": 1
    },
    {
@@ -611,69 +611,77 @@
     "count": 1
    },
    {
-    "name": "Brazil",
+    "name": "ブラジル",
     "count": 1
    },
    {
-    "name": "Germany",
+    "name": "中国",
     "count": 1
    },
    {
-    "name": "China",
+    "name": "ポーランド",
+    "count": 1
+   },
+   {
+    "name": "Macedonia",
+    "count": 1
+   },
+   {
+    "name": "トルコ",
     "count": 1
    }
   ],
   "by_sector_30d": [
    {
-    "name": "Not Found",
-    "count": 7
+    "name": "不明",
+    "count": 626
    },
    {
-    "name": "Professional Services",
+    "name": "専門サービス",
     "count": 6
    },
    {
-    "name": "Financial Services",
+    "name": "金融",
     "count": 5
    },
    {
-    "name": "Manufacturing",
+    "name": "製造業",
     "count": 5
    },
    {
-    "name": "Technology",
+    "name": "テクノロジー",
     "count": 4
    },
    {
-    "name": "Government & Defense",
+    "name": "政府・防衛",
     "count": 3
    },
    {
-    "name": "Energy & Utilities",
+    "name": "エネルギー・公益",
     "count": 3
    },
    {
-    "name": "Transportation",
+    "name": "運輸",
     "count": 1
    },
    {
-    "name": "Other",
+    "name": "その他",
     "count": 1
    },
    {
-    "name": "Healthcare",
+    "name": "医療",
     "count": 1
    },
    {
-    "name": "Retail & E-Commerce",
+    "name": "小売・EC",
     "count": 1
    },
    {
-    "name": "Education",
+    "name": "教育",
     "count": 1
    },
    {
-    "name": "Agriculture and Food Production",
+    "name": "農業・食品",
     "count": 1
    }
   ],
