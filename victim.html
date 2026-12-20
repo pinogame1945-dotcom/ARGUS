@@ -36,11 +36,13 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const name=new URLSearchParams(location.search).get("name")||"";
-if(name){document.title=name+" | ARGUS";const m=document.querySelector('meta[property="og:title"]');if(m)m.content=name+"（掲載組織） | ARGUS";const d=document.querySelector('meta[name="description"]');if(d)d.content=name+"のランサムウェア掲載動向・履歴。掲載は攻撃グループの主張であり、侵害の確認ではありません。";}
-document.getElementById("title").textContent=name;
+function noindex(){const m=document.createElement("meta");m.name="robots";m.content="noindex";document.head.appendChild(m);}
 Promise.all([fetch("search.json?v="+Date.now()).then(r=>r.json()),fetch("aliases.json?v="+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([data,aliases])=>{
  const norm=v=>(v||'').toLowerCase().replace(/株式会社|有限会社|合同会社|\b(inc|ltd|llc|corp|gmbh|s\.?a\.?|b\.?v\.?)\b\.?/g,'').replace(/[^0-9a-z\u3040-\u30ff\u4e00-\u9fff]/g,'');
  const rows=data.filter(x=>x.victim===name||(x.norm&&x.norm===norm(name)));
+ if(!rows.length){noindex();document.title="該当なし | ARGUS";document.getElementById("title").textContent="該当する掲載がありません";document.getElementById("meta").textContent="この組織名の掲載は確認できませんでした。";document.getElementById("out").innerHTML='<p class="sub">該当なし</p>';return;}
+ document.title=name+" | ARGUS";const m=document.querySelector('meta[property="og:title"]');if(m)m.content=name+"（掲載組織） | ARGUS";const d=document.querySelector('meta[name="description"]');if(d)d.content=name+"のランサムウェア掲載動向・履歴。掲載は攻撃グループの主張であり、侵害の確認ではありません。";
+ document.getElementById("title").textContent=name;
  document.getElementById("meta").textContent=
   `掲載 ${rows.length}件。日付はリークサイトへの掲載日で、事案の発生日ではありません。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
  const al=(aliases.orgs||{})[norm(name)]||(aliases.orgs||{})[rows[0]?.norm];
@@ -51,7 +53,7 @@ Promise.all([fetch("search.json?v="+Date.now()).then(r=>r.json()),fetch("aliases
   `<div class="row"><div>${esc(t.date)} ${esc(t.title)}</div><div class="meta">${/^https:\/\//.test(t.url||"")?`<a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">出典</a>`:""}</div></div>`).join("");
  const st=rows.find(x=>x.status)?.status; if(st)document.getElementById("status").textContent=st;
  document.getElementById("out").innerHTML=rows.map(x=>
-  `<div class="row"><b>${esc(x.date)}</b> <span class="sub"><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> / ${esc(x.country)} / ${esc(x.sector)} / ${esc(x.grade||"")}${x.japan?" / 日本関連（推定）":""}</span></div>`).join("")
+  `<div class="row"><b>${esc(x.date)}</b><span class="badge">${esc(x.status||"未確認")}</span> <span class="sub"><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> / ${esc(x.country)} / ${esc(x.sector)} / ${esc(x.grade||"")}${x.japan?" / 日本関連（推定）":x.japan_candidate?" / 日本関連候補（調査中）":""}</span></div>`).join("")
   ||'<p class="sub">該当なし</p>';});
 window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#ff8a8a;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
 </script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script><!-- End Cloudflare Web Analytics --></body></html>
