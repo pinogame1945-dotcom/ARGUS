@@ -60,7 +60,7 @@
    "diff": 13
   },
   {
-   "name": "tempest",
+   "name": "rhysida",
    "current": 12,
    "previous": 0,
    "diff": 12
@@ -72,7 +72,7 @@
    "diff": 12
   },
   {
-   "name": "rhysida",
+   "name": "tempest",
    "current": 12,
    "previous": 0,
    "diff": 12
@@ -152,7 +152,7 @@
    "diff": 3
   },
   {
-   "name": "Germany",
+   "name": "China",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -172,13 +172,13 @@
    "diff": 15
   },
   {
-   "name": "Financial Services",
+   "name": "Professional Services",
    "current": 11,
    "previous": 0,
    "diff": 11
   },
   {
-   "name": "Professional Services",
+   "name": "Financial Services",
    "current": 11,
    "previous": 0,
    "diff": 11
@@ -202,13 +202,13 @@
    "diff": 9
   },
   {
-   "name": "Hospitality",
+   "name": "Energy & Utilities",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Energy & Utilities",
+   "name": "Hospitality",
    "current": 6,
    "previous": 0,
    "diff": 6
