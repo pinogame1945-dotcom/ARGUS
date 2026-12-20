@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ARGUSセキュリティニュース。IPA・NCO・CISAなどの一次情報をもとに、日本の実務者の判断に効く論点を絞って解説します。">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="セキュリティニュース | ARGUS"><meta property="og:description" content="一次情報をもとに、実務の判断に効く論点を絞って解説します。">
+<meta property="og:url" content="https://argus-jp.com/news.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>セキュリティニュース | ARGUS</title><style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+.nav a:hover{color:var(--text);border-bottom-color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:18px 0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.card{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;margin:0}
+section{margin:34px 0}
+.num{font-size:32px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.sub{color:var(--muted);font-size:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 48px;gap:10px;align-items:center;font-size:13px;margin:5px 0}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{background:#2a2825;height:8px;overflow:hidden}
+.fill{background:#b8b2a6;height:8px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:none}.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+input{width:100%;padding:11px 12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:15px;margin:8px 0;border-radius:0}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:640px){.bar{grid-template-columns:100px 1fr 40px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}h1{font-size:23px}.tabs a{font-size:15px}}
+</style><style>.article p{margin:14px 0}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}</style></head><body><main>
+<h1>ARGUS — セキュリティニュース</h1><div class="tabs"><a href="index.html" class="">ランサムウェア動向</a><a href="vuln.html" class="">脆弱性情報</a><a href="news.html" class="active">セキュリティニュース</a></div>
+<div class="sub">IPA・国家サイバー統括室・CISAなどの一次情報をもとに、論点を1つに絞って解説します。各記事に「ARGUSの見方」を付けています。</div>
+<nav class="nav"><a href="about.html">このサイトについて</a></nav>
+<section><h2>最新記事</h2><div id="list">読み込み中…</div></section>
+<footer>記事は一次情報の公表内容に基づきます。詳細は各記事の参考情報を確認してください。</footer>
+</main><script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch("news.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+ if(!d.articles.length){document.getElementById("list").textContent="公開中の記事はありません。";return;}
+ document.getElementById("list").innerHTML=d.articles.map(a=>
+  `<div class="row"><div><a href="article.html?id=${encodeURIComponent(a.id)}">${esc(a.title)}</a><div class="sub">${esc(a.summary||"")}</div></div>`+
+  `<div class="meta">${esc((a.published_at||a.created_at||"").slice(0,10))}<br>${esc(a.author||"")}</div></div>`).join("");
+}).catch(e=>{document.getElementById("list").textContent="データ取得に失敗しました";});
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

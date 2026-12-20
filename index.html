@@ -43,12 +43,13 @@ footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid va
 .spark{width:100%;height:32px;margin-top:8px}
 </style><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ARGUS","url":"https://argus-jp.com/","description":"ランサムウェア攻撃グループの掲載動向を毎時更新する日本語脅威インテリジェンスサイト","inLanguage":"ja"}</script>
 </head><body><main>
-<h1>ARGUS — ランサムウェア動向</h1><div class="tabs"><a href="index.html" class="active">ランサムウェア動向</a><a href="vuln.html" class="">脆弱性情報</a></div>
+<h1>ARGUS — ランサムウェア動向</h1><div class="tabs"><a href="index.html" class="active">ランサムウェア動向</a><a href="vuln.html" class="">脆弱性情報</a><a href="news.html" class="">セキュリティニュース</a></div>
 <div class="sub" id="updated"></div>
 <nav class="nav"><a href="search.html">企業名検索</a><a href="japan.html">日本関連</a><a href="report.html">週間レポート</a><a href="about.html">このサイトについて</a></nav>
 <div class="kpi" id="kpi"></div><div class="cards" id="cards"></div>
 <section><h2>最新掲載</h2><div id="latest"></div></section>
 <section><h2>脆弱性情報（KEV新規追加）</h2><div id="vuln">読み込み中…</div></section>
+<section><h2>セキュリティニュース</h2><div id="news">読み込み中…</div></section>
 <section><h2>月別推移</h2><div id="months"></div></section>
 <section><h2>直近30日 グループ別</h2><div id="groups"></div></section>
 <section><h2>直近30日 国別</h2><div id="countries"></div></section>
@@ -96,4 +97,12 @@ Promise.all(["dashboard.json","japan.json","search-recent.json"].map(u=>fetch(u+
  bars(document.getElementById("countries"),a.by_country_30d);
  bars(document.getElementById("sectors"),a.by_sector_30d);});
 window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#d64533;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
+</script><script>
+fetch("news.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+ const el=document.getElementById("news");
+ if(!d.articles.length){el.textContent="公開中の記事はありません。";return;}
+ el.innerHTML=d.articles.slice(0,3).map(a=>
+  `<div class="row"><div><a href="article.html?id=${encodeURIComponent(a.id)}">${esc(a.title)}</a><div class="sub">${esc(a.summary||"")}</div></div>`+
+  `<div class="meta">${esc((a.published_at||a.created_at||"").slice(0,10))}</div></div>`).join("");
+}).catch(e=>{document.getElementById("news").textContent="データ取得に失敗しました";});
 </script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script><!-- End Cloudflare Web Analytics --></body></html>
