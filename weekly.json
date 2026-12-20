@@ -4,6 +4,69 @@
  "current_total": 815,
  "previous_total": 432,
  "change_pct": 88.7,
+ "change_note": null,
+ "group_ranking": [
+  {
+   "name": "bavacai",
+   "count": 246
+  },
+  {
+   "name": "medusalocker",
+   "count": 90
+  },
+  {
+   "name": "2027 dataleaks",
+   "count": 87
+  },
+  {
+   "name": "n0n",
+   "count": 48
+  },
+  {
+   "name": "thegentlemen",
+   "count": 31
+  },
+  {
+   "name": "braincipher",
+   "count": 22
+  },
+  {
+   "name": "memory hole",
+   "count": 20
+  },
+  {
+   "name": "sanguis",
+   "count": 15
+  },
+  {
+   "name": "qilin",
+   "count": 14
+  },
+  {
+   "name": "rhysida",
+   "count": 13
+  },
+  {
+   "name": "ven0m",
+   "count": 12
+  },
+  {
+   "name": "metaencryptor",
+   "count": 12
+  },
+  {
+   "name": "tempest",
+   "count": 12
+  },
+  {
+   "name": "emperador",
+   "count": 10
+  },
+  {
+   "name": "genesis",
+   "count": 10
+  }
+ ],
  "group_contribution": [
   {
    "name": "bavacai",
@@ -19,9 +82,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 84,
+   "current": 87,
    "previous": 22,
-   "diff": 62
+   "diff": 65
   },
   {
    "name": "memory hole",
@@ -31,9 +94,9 @@
   },
   {
    "name": "sanguis",
-   "current": 12,
+   "current": 15,
    "previous": 0,
-   "diff": 12
+   "diff": 15
   },
   {
    "name": "tempest",
@@ -48,16 +111,22 @@
    "diff": 9
   },
   {
+   "name": "genesis",
+   "current": 10,
+   "previous": 2,
+   "diff": 8
+  },
+  {
    "name": "metaencryptor",
    "current": 12,
    "previous": 4,
    "diff": 8
   },
   {
-   "name": "genesis",
-   "current": 10,
-   "previous": 2,
-   "diff": 8
+   "name": "endzone",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
   },
   {
    "name": "emperador",
@@ -66,28 +135,22 @@
    "diff": 6
   },
   {
-   "name": "endzone",
-   "current": 6,
+   "name": "sub-rosa",
+   "current": 5,
    "previous": 0,
-   "diff": 6
+   "diff": 5
   },
   {
    "name": "handsome boy hacking club",
-   "current": 4,
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   },
   {
-   "name": "Barracuda",
-   "current": 4,
-   "previous": 0,
+   "name": "barracuda",
+   "current": 6,
+   "previous": 2,
    "diff": 4
-  },
-  {
-   "name": "Sanguis",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
   },
   {
    "name": "booba team",
@@ -152,9 +215,9 @@
    "diff": 4
   },
   {
-   "name": "Israel",
-   "current": 4,
-   "previous": 0,
+   "name": "BR",
+   "current": 11,
+   "previous": 7,
    "diff": 4
   }
  ],
@@ -184,15 +247,15 @@
    "diff": 5
   },
   {
-   "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 8,
-   "diff": 4
-  },
-  {
    "name": "Construction",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 12,
+   "previous": 8,
    "diff": 4
   },
   {
@@ -221,23 +284,6 @@
   }
  ],
  "new_groups": [
-  "2027 Dataleaks",
-  "Alduin",
-  "Barracuda",
-  "Climax Inc",
-  "Eclipse",
-  "EndZone",
-  "Falcon",
-  "HYFLOCK",
-  "Handsome Boy Hacking Club",
-  "Panzer",
-  "Sanguis",
-  "Shiba",
-  "SoulGroup",
-  "Sub-Rosa",
-  "Syntax",
-  "Vortex",
-  "Wallstreet",
   "aoqin leaks",
   "azur group",
   "bavacai",

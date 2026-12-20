@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:59:12.978542+00:00",
+ "generated_at": "2026-12-20T22:11:04.045015+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-07",
@@ -69,7 +69,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 84
+   "count": 87
   },
   {
    "name": "n0n",
@@ -88,6 +88,10 @@
    "count": 20
   },
   {
+   "name": "sanguis",
+   "count": 15
+  },
+  {
    "name": "qilin",
    "count": 14
   },
@@ -101,10 +105,6 @@
   },
   {
    "name": "metaencryptor",
-   "count": 12
-  },
-  {
-   "name": "sanguis",
    "count": 12
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:59:12.610084+00:00",
+ "generated_at": "2026-12-20T22:11:03.769090+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31755,
@@ -19,7 +19,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 114
+    "count": 117
    },
    {
     "name": "medusalocker",
@@ -43,7 +43,7 @@
    },
    {
     "name": "alduin",
-    "count": 36
+    "count": 38
    },
    {
     "name": "m3rx",
@@ -51,7 +51,7 @@
    },
    {
     "name": "vortex",
-    "count": 30
+    "count": 32
    },
    {
     "name": "safepay",
@@ -518,7 +518,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 84
+    "count": 87
    },
    {
     "name": "n0n",
@@ -537,15 +537,15 @@
     "count": 17
    },
    {
+    "name": "sanguis",
+    "count": 15
+   },
+   {
     "name": "gorgona",
     "count": 14
    },
    {
     "name": "metaencryptor",
-    "count": 12
-   },
-   {
-    "name": "sanguis",
     "count": 12
    },
    {

@@ -4,6 +4,69 @@
  "current_total": 1972,
  "previous_total": 1270,
  "change_pct": 55.3,
+ "change_note": null,
+ "group_ranking": [
+  {
+   "name": "bavacai",
+   "count": 246
+  },
+  {
+   "name": "n0n",
+   "count": 203
+  },
+  {
+   "name": "thegentlemen",
+   "count": 163
+  },
+  {
+   "name": "2027 dataleaks",
+   "count": 117
+  },
+  {
+   "name": "medusalocker",
+   "count": 100
+  },
+  {
+   "name": "qilin",
+   "count": 98
+  },
+  {
+   "name": "incransom",
+   "count": 50
+  },
+  {
+   "name": "braincipher",
+   "count": 46
+  },
+  {
+   "name": "rhysida",
+   "count": 42
+  },
+  {
+   "name": "alduin",
+   "count": 38
+  },
+  {
+   "name": "m3rx",
+   "count": 35
+  },
+  {
+   "name": "vortex",
+   "count": 32
+  },
+  {
+   "name": "safepay",
+   "count": 29
+  },
+  {
+   "name": "play",
+   "count": 29
+  },
+  {
+   "name": "silentransomgroup",
+   "count": 28
+  }
+ ],
  "group_contribution": [
   {
    "name": "bavacai",
@@ -13,9 +76,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 114,
+   "current": 117,
    "previous": 0,
-   "diff": 114
+   "diff": 117
   },
   {
    "name": "medusalocker",
@@ -37,9 +100,9 @@
   },
   {
    "name": "alduin",
-   "current": 36,
+   "current": 38,
    "previous": 0,
-   "diff": 36
+   "diff": 38
   },
   {
    "name": "m3rx",
@@ -66,16 +129,22 @@
    "diff": 20
   },
   {
+   "name": "inception",
+   "current": 22,
+   "previous": 6,
+   "diff": 16
+  },
+  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "inception",
-   "current": 22,
-   "previous": 6,
-   "diff": 16
+   "name": "sanguis",
+   "current": 15,
+   "previous": 0,
+   "diff": 15
   },
   {
    "name": "rhysida",
@@ -87,12 +156,6 @@
    "name": "shard",
    "current": 13,
    "previous": 0,
-   "diff": 13
-  },
-  {
-   "name": "iah6477",
-   "current": 14,
-   "previous": 1,
    "diff": 13
   }
  ],
@@ -122,15 +185,15 @@
    "diff": 33
   },
   {
-   "name": "US",
-   "current": 517,
-   "previous": 491,
-   "diff": 26
-  },
-  {
    "name": "FR",
    "current": 46,
    "previous": 20,
+   "diff": 26
+  },
+  {
+   "name": "US",
+   "current": 517,
+   "previous": 491,
    "diff": 26
   },
   {
@@ -221,24 +284,7 @@
   }
  ],
  "new_groups": [
-  "2027 Dataleaks",
   "2027 dataleaks",
-  "Alduin",
-  "Barracuda",
-  "Climax Inc",
-  "Eclipse",
-  "EndZone",
-  "Falcon",
-  "HYFLOCK",
-  "Handsome Boy Hacking Club",
-  "Panzer",
-  "Sanguis",
-  "Shiba",
-  "SoulGroup",
-  "Sub-Rosa",
-  "Syntax",
-  "Vortex",
-  "Wallstreet",
   "alduin",
   "aoqin leaks",
   "azur",

@@ -2382,7 +2382,7 @@
   ]
  },
  {
-  "name": "FOG",
+  "name": "fog",
   "total": 127,
   "first_seen": "2024-07-25",
   "last_seen": "2025-03-20",
@@ -2679,6 +2679,56 @@
   ]
  },
  {
+  "name": "2027 dataleaks",
+  "total": 117,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "AU",
+    11
+   ],
+   [
+    "US",
+    10
+   ],
+   [
+    "GB",
+    6
+   ],
+   [
+    "CA",
+    1
+   ],
+   [
+    "FR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    20
+   ],
+   [
+    "Professional Services",
+    12
+   ],
+   [
+    "Financial Services",
+    5
+   ],
+   [
+    "Technology",
+    2
+   ],
+   [
+    "Legal",
+    2
+   ]
+  ]
+ },
+ {
   "name": "deadlock",
   "total": 116,
   "first_seen": "2026-06-15",
@@ -2829,57 +2879,7 @@
   ]
  },
  {
-  "name": "2027 dataleaks",
-  "total": 114,
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-16",
-  "top_countries": [
-   [
-    "AU",
-    11
-   ],
-   [
-    "US",
-    9
-   ],
-   [
-    "GB",
-    5
-   ],
-   [
-    "CA",
-    1
-   ],
-   [
-    "FR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    19
-   ],
-   [
-    "Professional Services",
-    11
-   ],
-   [
-    "Financial Services",
-    4
-   ],
-   [
-    "Technology",
-    2
-   ],
-   [
-    "Legal",
-    2
-   ]
-  ]
- },
- {
-  "name": "lockbit3_fs",
+  "name": "lockbit3fs",
   "total": 112,
   "first_seen": "2024-01-01",
   "last_seen": "2024-02-24",
@@ -3946,6 +3946,52 @@
   ]
  },
  {
+  "name": "vortex",
+  "total": 65,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "US",
+    45
+   ],
+   [
+    "DE",
+    4
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "IE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    34
+   ],
+   [
+    "Manufacturing",
+    7
+   ],
+   [
+    "Professional Services",
+    5
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ]
+  ]
+ },
+ {
   "name": "ransomexx",
   "total": 64,
   "first_seen": "2021-09-09",
@@ -4063,52 +4109,6 @@
    [
     "Financial Services",
     1
-   ]
-  ]
- },
- {
-  "name": "vortex",
-  "total": 63,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    45
-   ],
-   [
-    "DE",
-    4
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "IE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    34
-   ],
-   [
-    "Manufacturing",
-    7
-   ],
-   [
-    "Professional Services",
-    5
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Energy & Utilities",
-    2
    ]
   ]
  },
@@ -4256,9 +4256,9 @@
  },
  {
   "name": "wallstreet",
-  "total": 57,
+  "total": 59,
   "first_seen": "2026-06-26",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
   "top_countries": [
    [
     "US",
@@ -4589,6 +4589,56 @@
   ]
  },
  {
+  "name": "panzer",
+  "total": 54,
+  "first_seen": "2026-08-05",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "DE",
+    6
+   ],
+   [
+    "ID",
+    5
+   ],
+   [
+    "IT",
+    4
+   ],
+   [
+    "FR",
+    4
+   ],
+   [
+    "ES",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    9
+   ],
+   [
+    "Other",
+    8
+   ],
+   [
+    "Technology",
+    7
+   ],
+   [
+    "Manufacturing",
+    7
+   ],
+   [
+    "Government & Defense",
+    6
+   ]
+  ]
+ },
+ {
   "name": "mallox",
   "total": 53,
   "first_seen": "2022-11-04",
@@ -4689,56 +4739,6 @@
    [
     "Retail & E-Commerce",
     4
-   ]
-  ]
- },
- {
-  "name": "panzer",
-  "total": 53,
-  "first_seen": "2026-08-05",
-  "last_seen": "2026-11-30",
-  "top_countries": [
-   [
-    "DE",
-    6
-   ],
-   [
-    "ID",
-    5
-   ],
-   [
-    "IT",
-    4
-   ],
-   [
-    "FR",
-    4
-   ],
-   [
-    "ES",
-    3
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    9
-   ],
-   [
-    "Other",
-    7
-   ],
-   [
-    "Technology",
-    7
-   ],
-   [
-    "Manufacturing",
-    7
-   ],
-   [
-    "Government & Defense",
-    6
    ]
   ]
  },
@@ -4968,7 +4968,7 @@
   ]
  },
  {
-  "name": "ransomblog_noname",
+  "name": "ransomblognoname",
   "total": 47,
   "first_seen": "2022-11-15",
   "last_seen": "2025-05-30",
@@ -5561,6 +5561,48 @@
   ]
  },
  {
+  "name": "alduin",
+  "total": 38,
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "FR",
+    33
+   ],
+   [
+    "Poland",
+    1
+   ],
+   [
+    "PL",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Not Found",
+    5
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "knight",
   "total": 37,
   "first_seen": "2023-07-09",
@@ -5769,36 +5811,48 @@
   ]
  },
  {
-  "name": "alduin",
+  "name": "soulgroup",
   "total": 36,
-  "first_seen": "2026-12-04",
+  "first_seen": "2026-11-19",
   "last_seen": "2026-12-18",
   "top_countries": [
    [
-    "FR",
-    32
+    "US",
+    24
    ],
    [
-    "Poland",
+    "ES",
+    2
+   ],
+   [
+    "TR",
+    2
+   ],
+   [
+    "PH",
+    2
+   ],
+   [
+    "CA",
     1
    ]
   ],
   "top_sectors": [
    [
+    "Healthcare",
+    9
+   ],
+   [
+    "Manufacturing",
+    7
+   ],
+   [
+    "Professional Services",
+    5
+   ],
+   [
     "Technology",
-    6
-   ],
-   [
-    "Not Found",
-    5
-   ],
-   [
-    "Other",
-    5
-   ],
-   [
-    "Financial Services",
-    3
+    4
    ],
    [
     "Government & Defense",
@@ -5836,60 +5890,10 @@
   ]
  },
  {
-  "name": "soulgroup",
-  "total": 35,
-  "first_seen": "2026-11-19",
-  "last_seen": "2026-12-13",
-  "top_countries": [
-   [
-    "US",
-    24
-   ],
-   [
-    "ES",
-    2
-   ],
-   [
-    "TR",
-    2
-   ],
-   [
-    "CA",
-    1
-   ],
-   [
-    "AR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    9
-   ],
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Professional Services",
-    5
-   ],
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Government & Defense",
-    3
-   ]
-  ]
- },
- {
   "name": "hyflock",
-  "total": 34,
+  "total": 35,
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-18",
   "top_countries": [
    [
     "US",
@@ -5918,12 +5922,12 @@
     6
    ],
    [
-    "Not Found",
+    "Government & Defense",
     6
    ],
    [
-    "Government & Defense",
-    5
+    "Not Found",
+    6
    ],
    [
     "Manufacturing",
@@ -5932,6 +5936,56 @@
    [
     "Financial Services",
     2
+   ]
+  ]
+ },
+ {
+  "name": "eclipse",
+  "total": 34,
+  "first_seen": "2026-08-16",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    7
+   ],
+   [
+    "SG",
+    6
+   ],
+   [
+    "IN",
+    4
+   ],
+   [
+    "IT",
+    2
+   ],
+   [
+    "JP",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Transportation",
+    5
+   ],
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Other",
+    4
+   ],
+   [
+    "Professional Services",
+    3
    ]
   ]
  },
@@ -6004,56 +6058,6 @@
   ]
  },
  {
-  "name": "eclipse",
-  "total": 33,
-  "first_seen": "2026-08-16",
-  "last_seen": "2026-12-11",
-  "top_countries": [
-   [
-    "SG",
-    6
-   ],
-   [
-    "US",
-    6
-   ],
-   [
-    "IN",
-    4
-   ],
-   [
-    "IT",
-    2
-   ],
-   [
-    "JP",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Transportation",
-    5
-   ],
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Other",
-    4
-   ],
-   [
-    "Not Found",
-    2
-   ]
-  ]
- },
- {
   "name": "marketo",
   "total": 32,
   "first_seen": "2021-12-07",
@@ -6118,7 +6122,7 @@
   ]
  },
  {
-  "name": "dAn0n",
+  "name": "dan0n",
   "total": 32,
   "first_seen": "2024-05-04",
   "last_seen": "2024-08-23",
@@ -6156,6 +6160,56 @@
    [
     "Construction",
     1
+   ]
+  ]
+ },
+ {
+  "name": "barracuda",
+  "total": 31,
+  "first_seen": "2026-08-06",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    11
+   ],
+   [
+    "KR",
+    2
+   ],
+   [
+    "TR",
+    2
+   ],
+   [
+    "CN",
+    1
+   ],
+   [
+    "BR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Education",
+    3
    ]
   ]
  },
@@ -6493,56 +6547,6 @@
    ],
    [
     "Financial Services",
-    2
-   ]
-  ]
- },
- {
-  "name": "barracuda",
-  "total": 27,
-  "first_seen": "2026-08-06",
-  "last_seen": "2026-12-15",
-  "top_countries": [
-   [
-    "US",
-    8
-   ],
-   [
-    "KR",
-    2
-   ],
-   [
-    "TR",
-    2
-   ],
-   [
-    "CN",
-    1
-   ],
-   [
-    "BR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Other",
     2
    ]
   ]
@@ -7022,7 +7026,7 @@
   ]
  },
  {
-  "name": "shadowbyt3$",
+  "name": "shadowbyt3",
   "total": 24,
   "first_seen": "2026-02-25",
   "last_seen": "2026-11-16",
@@ -7072,7 +7076,57 @@
   ]
  },
  {
-  "name": "lockbit3_cronos",
+  "name": "climax inc",
+  "total": 24,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-18",
+  "top_countries": [
+   [
+    "US",
+    6
+   ],
+   [
+    "IN",
+    3
+   ],
+   [
+    "KR",
+    2
+   ],
+   [
+    "JP",
+    2
+   ],
+   [
+    "CN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Retail & E-Commerce",
+    4
+   ],
+   [
+    "Other",
+    3
+   ],
+   [
+    "Hospitality",
+    3
+   ],
+   [
+    "Not Found",
+    2
+   ]
+  ]
+ },
+ {
+  "name": "lockbit3cronos",
   "total": 23,
   "first_seen": "2024-02-20",
   "last_seen": "2024-02-21",
@@ -7280,56 +7334,6 @@
   ]
  },
  {
-  "name": "climax inc",
-  "total": 22,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-25",
-  "top_countries": [
-   [
-    "US",
-    4
-   ],
-   [
-    "IN",
-    3
-   ],
-   [
-    "KR",
-    2
-   ],
-   [
-    "JP",
-    2
-   ],
-   [
-    "CN",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Retail & E-Commerce",
-    4
-   ],
-   [
-    "Other",
-    3
-   ],
-   [
-    "Not Found",
-    2
-   ],
-   [
-    "Healthcare",
-    2
-   ]
-  ]
- },
- {
   "name": "xinglocker",
   "total": 21,
   "first_seen": "2021-04-29",
@@ -7419,7 +7423,7 @@
   ]
  },
  {
-  "name": "lapsus$",
+  "name": "lapsus",
   "total": 21,
   "first_seen": "2026-03-01",
   "last_seen": "2026-06-23",
@@ -7885,6 +7889,48 @@
   ]
  },
  {
+  "name": "endzone",
+  "total": 18,
+  "first_seen": "2026-09-18",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "US",
+    7
+   ],
+   [
+    "PH",
+    2
+   ],
+   [
+    "Australia",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Government & Defense",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "curious worm",
   "total": 18,
   "first_seen": "2026-11-11",
@@ -8022,48 +8068,6 @@
    ],
    [
     "Professional Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "endzone",
-  "total": 17,
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "US",
-    7
-   ],
-   [
-    "PH",
-    1
-   ],
-   [
-    "Australia",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Professional Services",
-    2
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Government & Defense",
-    1
-   ],
-   [
-    "Not Found",
     1
    ]
   ]
@@ -8245,7 +8249,7 @@
   ]
  },
  {
-  "name": "dunghill_leak",
+  "name": "dunghillleak",
   "total": 15,
   "first_seen": "2023-04-10",
   "last_seen": "2024-07-15",
@@ -8443,6 +8447,48 @@
   ]
  },
  {
+  "name": "sanguis",
+  "total": 15,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "JO",
+    2
+   ],
+   [
+    "ES",
+    1
+   ],
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "sparta",
   "total": 14,
   "first_seen": "2022-09-13",
@@ -8569,21 +8615,8 @@
   ]
  },
  {
-  "name": "mindware",
-  "total": 13,
-  "first_seen": "2022-05-05",
-  "last_seen": "2022-05-05",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
   "name": "falcon",
-  "total": 13,
+  "total": 14,
   "first_seen": "2026-08-30",
   "last_seen": "2026-12-19",
   "top_countries": [
@@ -8602,6 +8635,10 @@
    [
     "USA",
     1
+   ],
+   [
+    "CH",
+    1
    ]
   ],
   "top_sectors": [
@@ -8618,11 +8655,24 @@
     3
    ],
    [
-    "Hospitality",
-    1
+    "Energy & Utilities",
+    2
    ],
    [
-    "Technology",
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "mindware",
+  "total": 13,
+  "first_seen": "2022-05-05",
+  "last_seen": "2022-05-05",
+  "top_countries": [],
+  "top_sectors": [
+   [
+    "Agriculture and Food Production",
     1
    ]
   ]
@@ -8711,28 +8761,6 @@
    ],
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "sanguis",
-  "total": 12,
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "JO",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    2
-   ],
-   [
-    "Financial Services",
     1
    ]
   ]
@@ -9079,6 +9107,56 @@
   ]
  },
  {
+  "name": "shiba",
+  "total": 10,
+  "first_seen": "2026-10-29",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "GB",
+    2
+   ],
+   [
+    "TH",
+    1
+   ],
+   [
+    "DE",
+    1
+   ],
+   [
+    "IT",
+    1
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    2
+   ],
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Agriculture and Food Production",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "h4x0r laab",
   "total": 10,
   "first_seen": "2026-12-04",
@@ -9276,51 +9354,47 @@
   ]
  },
  {
-  "name": "shiba",
+  "name": "handsome boy hacking club",
   "total": 9,
-  "first_seen": "2026-10-29",
+  "first_seen": "2026-11-19",
   "last_seen": "2026-12-18",
   "top_countries": [
    [
-    "GB",
-    2
+    "US",
+    5
    ],
    [
-    "TH",
+    "CH",
     1
    ],
    [
-    "DE",
+    "BR",
     1
    ],
    [
-    "IT",
-    1
-   ],
-   [
-    "USA",
+    "IL",
     1
    ]
   ],
   "top_sectors": [
    [
-    "Healthcare",
+    "Technology",
+    3
+   ],
+   [
+    "Other",
     2
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Healthcare",
+    1
    ],
    [
     "Government & Defense",
-    2
-   ],
-   [
-    "Agriculture and Food Production",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Not Found",
     1
    ]
   ]
@@ -9748,48 +9822,6 @@
   ]
  },
  {
-  "name": "handsome boy hacking club",
-  "total": 8,
-  "first_seen": "2026-11-19",
-  "last_seen": "2026-12-15",
-  "top_countries": [
-   [
-    "US",
-    5
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "BR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    2
-   ],
-   [
-    "Other",
-    2
-   ],
-   [
-    "Manufacturing",
-    1
-   ],
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Government & Defense",
-    1
-   ]
-  ]
- },
- {
   "name": "karma",
   "total": 7,
   "first_seen": "2021-10-04",
@@ -10082,6 +10114,36 @@
    ],
    [
     "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "syntax",
+  "total": 6,
+  "first_seen": "2026-10-29",
+  "last_seen": "2026-12-20",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "SG",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Financial Services",
     1
    ]
   ]
@@ -10509,28 +10571,6 @@
   ]
  },
  {
-  "name": "syntax",
-  "total": 5,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    4
-   ]
-  ]
- },
- {
   "name": "thecabal",
   "total": 5,
   "first_seen": "2026-12-07",
@@ -10611,6 +10651,32 @@
   ]
  },
  {
+  "name": "sub-rosa",
+  "total": 5,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-19",
+  "top_countries": [
+   [
+    "US",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "shaoleaks",
   "total": 4,
   "first_seen": "2022-10-31",
@@ -10627,7 +10693,7 @@
   "top_sectors": []
  },
  {
-  "name": "ransomblog_noname2",
+  "name": "ransomblognoname2",
   "total": 4,
   "first_seen": "2024-01-18",
   "last_seen": "2024-01-18",
@@ -10755,40 +10821,6 @@
    [
     "Professional Services",
     2
-   ]
-  ]
- },
- {
-  "name": "Barracuda",
-  "total": 4,
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-20",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "CA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    1
-   ],
-   [
-    "Not Found",
-    1
-   ],
-   [
-    "Education",
-    1
-   ],
-   [
-    "Government & Defense",
-    1
    ]
   ]
  },
@@ -11276,88 +11308,6 @@
   ]
  },
  {
-  "name": "Sub-Rosa",
-  "total": 3,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "US",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    3
-   ]
-  ]
- },
- {
-  "name": "2027 Dataleaks",
-  "total": 3,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "GB",
-    1
-   ],
-   [
-    "US",
-    1
-   ],
-   [
-    "IT",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "Sanguis",
-  "total": 3,
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "ES",
-    1
-   ],
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Other",
-    1
-   ],
-   [
-    "Not Found",
-    1
-   ]
-  ]
- },
- {
   "name": "ragnarok",
   "total": 2,
   "first_seen": "2021-09-09",
@@ -11599,28 +11549,6 @@
   ]
  },
  {
-  "name": "sub-rosa",
-  "total": 2,
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-16",
-  "top_countries": [
-   [
-    "US",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Not Found",
-    1
-   ]
-  ]
- },
- {
   "name": "azur group",
   "total": 2,
   "first_seen": "2026-12-14",
@@ -11712,97 +11640,6 @@
   "top_sectors": [
    [
     "Technology",
-    1
-   ],
-   [
-    "Hospitality",
-    1
-   ]
-  ]
- },
- {
-  "name": "Vortex",
-  "total": 2,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    1
-   ],
-   [
-    "Not Found",
-    1
-   ]
-  ]
- },
- {
-  "name": "Climax Inc",
-  "total": 2,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "US",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Hospitality",
-    1
-   ]
-  ]
- },
- {
-  "name": "Alduin",
-  "total": 2,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-20",
-  "top_countries": [
-   [
-    "PL",
-    1
-   ],
-   [
-    "FR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "Wallstreet",
-  "total": 2,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "top_countries": [
-   [
-    "TW",
-    1
-   ],
-   [
-    "PL",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Energy & Utilities",
     1
    ],
    [
@@ -12104,42 +11941,6 @@
   ]
  },
  {
-  "name": "SoulGroup",
-  "total": 1,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "PH",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "HYFLOCK",
-  "total": 1,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "ES",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    1
-   ]
-  ]
- },
- {
   "name": "soul",
   "total": 1,
   "first_seen": "2026-12-18",
@@ -12153,24 +11954,6 @@
   "top_sectors": [
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "Handsome Boy Hacking Club",
-  "total": 1,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "IL",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
     1
    ]
   ]
@@ -12194,114 +11977,11 @@
   ]
  },
  {
-  "name": "EndZone",
-  "total": 1,
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "PH",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Financial Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "Falcon",
-  "total": 1,
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "CH",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Energy & Utilities",
-    1
-   ]
-  ]
- },
- {
   "name": "black nevas",
   "total": 1,
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-19",
   "top_countries": [],
   "top_sectors": []
- },
- {
-  "name": "Shiba",
-  "total": 1,
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "US",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "Panzer",
-  "total": 1,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Other",
-    1
-   ]
-  ]
- },
- {
-  "name": "Syntax",
-  "total": 1,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "top_countries": [
-   [
-    "SG",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Financial Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "Eclipse",
-  "total": 1,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "top_countries": [
-   [
-    "US",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    1
-   ]
-  ]
  }
 ]

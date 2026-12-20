@@ -1,23 +1,24 @@
 {
  "note": "日本関連は推定分類であり、確定ではない。根拠スコア3以上を集計",
  "total_incidents": 31755,
- "japan_related": 268,
- "group_count": 83,
+ "japan_related": 218,
+ "japan_candidates": 50,
+ "group_count": 62,
  "by_group": [
   {
    "name": "qilin",
-   "count": 37
+   "count": 36
   },
   {
    "name": "thegentlemen",
    "count": 27
   },
   {
-   "name": "everest",
-   "count": 14
+   "name": "safepay",
+   "count": 12
   },
   {
-   "name": "safepay",
+   "name": "everest",
    "count": 12
   },
   {
@@ -25,24 +26,20 @@
    "count": 10
   },
   {
-   "name": "clop",
-   "count": 8
-  },
-  {
-   "name": "akira",
-   "count": 7
-  },
-  {
    "name": "ransomhouse",
    "count": 7
   },
   {
-   "name": "alphv",
+   "name": "nightspire",
    "count": 6
   },
   {
-   "name": "nightspire",
+   "name": "clop",
    "count": 6
+  },
+  {
+   "name": "akira",
+   "count": 5
   },
   {
    "name": "worldleaks",
@@ -53,30 +50,34 @@
    "count": 5
   },
   {
-   "name": "lorenz",
+   "name": "coinbasecartel",
    "count": 4
   },
   {
-   "name": "dragonforce",
+   "name": "lockbit5",
    "count": 4
   },
   {
-   "name": "rhysida",
+   "name": "metaencryptor",
    "count": 4
+  },
+  {
+   "name": "blackout",
+   "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "製造業",
-   "count": 69
-  },
-  {
-   "name": "不明",
-   "count": 64
+   "count": 68
   },
   {
    "name": "テクノロジー",
-   "count": 46
+   "count": 45
+  },
+  {
+   "name": "不明",
+   "count": 18
   },
   {
    "name": "その他",
@@ -95,12 +96,12 @@
    "count": 11
   },
   {
-   "name": "金融",
+   "name": "医療",
    "count": 10
   },
   {
-   "name": "医療",
-   "count": 10
+   "name": "金融",
+   "count": 8
   },
   {
    "name": "教育",
@@ -121,108 +122,12 @@
  ],
  "by_month": [
   {
-   "month": "2020-10",
-   "count": 1
-  },
-  {
-   "month": "2020-11",
-   "count": 1
-  },
-  {
-   "month": "2021-09",
-   "count": 2
-  },
-  {
    "month": "2021-12",
-   "count": 4
-  },
-  {
-   "month": "2022-04",
-   "count": 3
-  },
-  {
-   "month": "2022-05",
-   "count": 2
-  },
-  {
-   "month": "2022-06",
-   "count": 2
-  },
-  {
-   "month": "2022-07",
-   "count": 2
-  },
-  {
-   "month": "2022-08",
-   "count": 1
-  },
-  {
-   "month": "2022-10",
-   "count": 1
-  },
-  {
-   "month": "2022-11",
-   "count": 1
-  },
-  {
-   "month": "2022-12",
-   "count": 3
-  },
-  {
-   "month": "2023-05",
-   "count": 2
-  },
-  {
-   "month": "2023-08",
-   "count": 3
-  },
-  {
-   "month": "2023-09",
-   "count": 3
-  },
-  {
-   "month": "2023-11",
-   "count": 1
-  },
-  {
-   "month": "2023-12",
-   "count": 2
-  },
-  {
-   "month": "2024-01",
-   "count": 1
-  },
-  {
-   "month": "2024-03",
-   "count": 1
-  },
-  {
-   "month": "2024-04",
-   "count": 1
-  },
-  {
-   "month": "2024-06",
-   "count": 3
-  },
-  {
-   "month": "2024-08",
-   "count": 4
-  },
-  {
-   "month": "2024-09",
-   "count": 2
-  },
-  {
-   "month": "2024-11",
-   "count": 2
-  },
-  {
-   "month": "2025-02",
    "count": 1
   },
   {
    "month": "2025-03",
-   "count": 2
+   "count": 1
   },
   {
    "month": "2025-07",
@@ -270,7 +175,7 @@
   },
   {
    "month": "2026-06",
-   "count": 11
+   "count": 10
   },
   {
    "month": "2026-07",
@@ -298,11 +203,11 @@
   }
  ],
  "reason_breakdown": {
-  "既知の日本企業名": 76,
-  "日本語ローマ字パターン": 9,
   "country=JP": 214,
+  "既知の日本企業名": 31,
   "domain=.jp": 102,
   "漢字名（中国等と区別不可）": 1,
+  "日本語ローマ字パターン": 4,
   "台帳登録": 12
  }
 }
