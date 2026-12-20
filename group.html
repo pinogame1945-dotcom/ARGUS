@@ -14,5 +14,5 @@ Promise.all([fetch("groups.json").then(r=>r.json()),fetch("search.json").then(r=
  const g=gs.find(x=>x.name===name);
  if(g)document.getElementById("meta").textContent=`掲載 ${g.total}件 / 初出 ${g.first_seen} / 最終確認 ${g.last_seen}。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
  document.getElementById("out").innerHTML=data.filter(x=>x.group===name).slice(0,100).map(x=>
-  `<div class="row"><b>${x.victim}</b> <span class="sub">${x.date} / ${x.country} / ${x.sector}</span></div>`).join("");});
+  `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${x.victim}</a></b> <span class="sub">${x.date} / ${x.country} / ${x.sector}</span></div>`).join("");});
 </script></body></html>
