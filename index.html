@@ -81,8 +81,7 @@ Promise.all(["dashboard.json","japan.json","search.json"].map(u=>fetch(u+"?v="+D
   [a.country_known_pct+"%","国 判明率（30日）"],
   [a.sector_known_pct+"%","業種 判明率（30日）"]
  ].map(([n,l])=>`<div class="card"><div class="num">${typeof n==="number"?n.toLocaleString():n}</div><div class="sub">${l}</div></div>`).join("");
- document.getElementById("latest").innerHTML=search.slice(0,15).map(x=>
-  `<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a><span class="badge">${esc(x.grade||"")}</span></div><div class="meta">${esc(x.date)}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> · ${esc(x.country)} · ${esc(x.sector)}</div></div>`).join("");
+ document.getElementById("latest").innerHTML=search.slice(0,15).map(x=>`<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a>${x.country&&x.country!=="不明"?`<span class="badge">${esc(x.country)}</span>`:""}${x.sector&&x.sector!=="不明"?`<span class="badge">${esc(x.sector)}${x.sector_inferred?"（推定）":""}</span>`:""}<span class="badge">${esc(x.grade||"")}</span></div><div class="meta">${esc(x.date)}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a></div></div>`).join("");
  bars(document.getElementById("months"),a.by_month.slice(-24));
  bars(document.getElementById("groups"),a.by_group_30d);
  bars(document.getElementById("countries"),a.by_country_30d);
