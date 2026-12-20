@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1971,
+ "current_total": 1972,
  "previous_total": 1270,
- "change_pct": 55.2,
+ "change_pct": 55.3,
  "group_contribution": [
   {
    "name": "bavacai",
@@ -78,10 +78,10 @@
    "diff": 16
   },
   {
-   "name": "iah6477",
-   "current": 14,
-   "previous": 1,
-   "diff": 13
+   "name": "rhysida",
+   "current": 42,
+   "previous": 28,
+   "diff": 14
   },
   {
    "name": "shard",
@@ -90,9 +90,9 @@
    "diff": 13
   },
   {
-   "name": "rhysida",
-   "current": 41,
-   "previous": 28,
+   "name": "iah6477",
+   "current": 14,
+   "previous": 1,
    "diff": 13
   }
  ],
@@ -122,16 +122,16 @@
    "diff": 33
   },
   {
+   "name": "US",
+   "current": 517,
+   "previous": 491,
+   "diff": 26
+  },
+  {
    "name": "FR",
    "current": 46,
    "previous": 20,
    "diff": 26
-  },
-  {
-   "name": "US",
-   "current": 516,
-   "previous": 491,
-   "diff": 25
   },
   {
    "name": "BR",
