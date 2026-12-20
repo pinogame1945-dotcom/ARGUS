@@ -34,19 +34,21 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 <div class="sub" id="updated"></div>
 <nav class="nav"><a href="index.html">トップ</a><a href="japan.html">日本関連</a><a href="about.html">このサイトについて</a></nav>
 <section><h2>今週の概況</h2><div id="summary"></div></section>
-<section><h2>グループ別の動き（直近7日）</h2><div id="groups"></div></section>
+<section><h2>掲載件数ランキング（直近7日）</h2><div id="ranking"></div></section>
+<section><h2>増加寄与ランキング（前週比）</h2><div id="groups"></div></section>
 <section><h2>日本関連</h2><div id="japan"></div></section>
 <section><h2>読み方と注意</h2>
 <p>件数はリークサイトへの掲載数であり、侵害の確認数ではありません。掲載は攻撃グループの主張に基づきます。収集開始直後の期間は前週比が大きく歪むため、推移の解釈には注意してください。</p></section>
 <footer>掲載は攻撃グループの主張であり、侵害の確認ではありません。出典: RansomLook (CC BY 4.0) / ransomwatch (Unlicense) / Ransomware.live / RansomFeed / MISP galaxy (CC0)</footer>
 </main><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-Promise.all(["dashboard.json","weekly.json","japan.json","search.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.json())))
+Promise.all(["dashboard.json","weekly.json","japan.json","search-recent.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.json())))
 .then(([d,w,jp,search])=>{
  document.getElementById("updated").textContent="最終更新: "+new Date(d.generated_at).toLocaleString("ja-JP",{timeZone:"Asia/Tokyo"});
  const top=w.group_contribution.slice(0,3).map(g=>esc(g.name)+"（"+g.current+"件）").join("、");
- document.getElementById("summary").innerHTML="<p>直近7日の新規掲載は <b>"+w.current_total.toLocaleString()+"件</b> でした。前週からの増加寄与が大きかったのは "+top+" です。統合事案の総数は "+d.all_sources.total.toLocaleString()+"件、直近30日では "+d.all_sources.recent_30d.toLocaleString()+"件です。</p>";
- document.getElementById("groups").innerHTML=w.group_contribution.slice(0,10).map(g=>'<div class="row"><div><a href="group.html?name='+encodeURIComponent(g.name)+'">'+esc(g.name)+'</a></div><div class="meta">'+g.current+'件</div></div>').join("");
+ document.getElementById("summary").innerHTML="<p>直近7日の新規掲載は <b>"+w.current_total.toLocaleString()+"件</b> でした。"+(w.change_pct!=null?"前週比は"+(w.change_pct>=0?"+":"")+w.change_pct+"%です。":"増減率は比較条件が不十分なため参考値とし表示しません。")+"前週からの増加寄与が大きかったのは "+top+" です。統合事案の総数は "+d.all_sources.total.toLocaleString()+"件、直近30日では "+d.all_sources.recent_30d.toLocaleString()+"件です。</p>";
+ document.getElementById("ranking").innerHTML=(w.group_ranking||[]).slice(0,10).map(g=>'<div class="row"><div><a href="group.html?name='+encodeURIComponent(g.name)+'">'+esc(g.name)+'</a></div><div class="meta">'+g.count+'件</div></div>').join("");
+ document.getElementById("groups").innerHTML=w.group_contribution.slice(0,10).map(g=>'<div class="row"><div><a href="group.html?name='+encodeURIComponent(g.name)+'">'+esc(g.name)+'</a></div><div class="meta">今週'+g.current+'件 / 前週'+g.previous+'件（'+(g.diff>=0?"+":"")+g.diff+'）</div></div>').join("");
  const recent=search.filter(x=>x.japan).slice(0,10);
  document.getElementById("japan").innerHTML="<p>日本関連（推定）は累計 "+jp.japan_related.toLocaleString()+"件です。直近の掲載は次のとおりです。裏取り状況は各組織のページで確認できます。</p>"+
   recent.map(x=>'<div class="row"><div><a href="victim.html?name='+encodeURIComponent(x.victim)+'">'+esc(x.victim_ja||x.victim)+'</a><span class="badge">'+esc(x.status||"未確認")+'</span></div><div class="meta">'+esc(x.date)+'<br>'+esc(x.group)+'</div></div>').join("");
