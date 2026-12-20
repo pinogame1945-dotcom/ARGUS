@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T21:38:55.005940+00:00",
+ "generated_at": "2026-12-20T21:59:12.610084+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31754,
-  "recent_30d": 1971,
+  "total": 31755,
+  "recent_30d": 1972,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 41
+    "count": 42
    },
    {
     "name": "alduin",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 529
+    "count": 530
    },
    {
     "name": "イギリス",
@@ -167,7 +167,7 @@
    },
    {
     "name": "教育",
-    "count": 50
+    "count": 51
    },
    {
     "name": "運輸",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1631
+    "count": 1632
    }
   ],
   "jp_total": 214,
