@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-20T19:16:26.675670+00:00",
+ "generated_at": "2026-12-20T19:26:53.593284+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 740,
-  "recent_30d": 740,
+  "total": 16860,
+  "recent_30d": 794,
   "by_group_30d": [
    {
     "name": "bavacai",
     "count": 246
    },
    {
-    "name": "2027 dataleaks",
-    "count": 87
+    "name": "medusalocker",
+    "count": 89
    },
    {
-    "name": "medusalocker",
-    "count": 80
+    "name": "2027 dataleaks",
+    "count": 87
    },
    {
     "name": "n0n",
@@ -31,7 +31,7 @@
    },
    {
     "name": "qilin",
-    "count": 17
+    "count": 19
    },
    {
     "name": "sanguis",
@@ -42,7 +42,15 @@
     "count": 14
    },
    {
+    "name": "ven0m",
+    "count": 13
+   },
+   {
     "name": "metaencryptor",
+    "count": 12
+   },
+   {
+    "name": "rhysida",
     "count": 12
    },
    {
@@ -51,25 +59,21 @@
    },
    {
     "name": "emperador",
-    "count": 10
+    "count": 11
    },
    {
     "name": "genesis",
     "count": 10
-   },
-   {
-    "name": "nightspire",
-    "count": 9
-   },
-   {
-    "name": "rhysida",
-    "count": 9
    }
   ],
   "by_country_30d": [
    {
     "name": "Non Disponibile",
     "count": 43
+   },
+   {
+    "name": "US",
+    "count": 28
    },
    {
     "name": "USA",
@@ -80,8 +84,20 @@
     "count": 9
    },
    {
+    "name": "CH",
+    "count": 8
+   },
+   {
+    "name": "GB",
+    "count": 5
+   },
+   {
     "name": "India",
     "count": 4
+   },
+   {
+    "name": "BR",
+    "count": 3
    },
    {
     "name": "China",
@@ -100,41 +116,322 @@
     "count": 3
    },
    {
-    "name": "Philippines",
+    "name": "ES",
+    "count": 3
+   },
+   {
+    "name": "IN",
     "count": 2
-   },
-   {
-    "name": "Israel",
-    "count": 2
-   },
-   {
-    "name": "Spain",
-    "count": 1
-   },
-   {
-    "name": "Argentina",
-    "count": 1
-   },
-   {
-    "name": "France",
-    "count": 1
-   },
-   {
-    "name": "Belgium",
-    "count": 1
    }
   ],
-  "by_sector_30d": [],
+  "by_sector_30d": [
+   {
+    "name": "Not Found",
+    "count": 15
+   },
+   {
+    "name": "Professional Services",
+    "count": 11
+   },
+   {
+    "name": "Financial Services",
+    "count": 11
+   },
+   {
+    "name": "Technology",
+    "count": 10
+   },
+   {
+    "name": "Manufacturing",
+    "count": 10
+   },
+   {
+    "name": "Government & Defense",
+    "count": 9
+   },
+   {
+    "name": "Other",
+    "count": 6
+   },
+   {
+    "name": "Energy & Utilities",
+    "count": 6
+   },
+   {
+    "name": "Hospitality",
+    "count": 6
+   },
+   {
+    "name": "Education",
+    "count": 5
+   },
+   {
+    "name": "Transportation",
+    "count": 4
+   },
+   {
+    "name": "Healthcare",
+    "count": 3
+   },
+   {
+    "name": "Agriculture and Food Production",
+    "count": 2
+   },
+   {
+    "name": "Retail & E-Commerce",
+    "count": 2
+   }
+  ],
   "by_month": [
    {
+    "month": "2020-01",
+    "count": 1
+   },
+   {
+    "month": "2020-06",
+    "count": 10
+   },
+   {
+    "month": "2020-07",
+    "count": 1
+   },
+   {
+    "month": "2020-09",
+    "count": 1
+   },
+   {
+    "month": "2020-10",
+    "count": 3
+   },
+   {
+    "month": "2020-11",
+    "count": 5
+   },
+   {
+    "month": "2020-12",
+    "count": 12
+   },
+   {
+    "month": "2021-01",
+    "count": 3
+   },
+   {
+    "month": "2021-02",
+    "count": 2
+   },
+   {
+    "month": "2021-04",
+    "count": 8
+   },
+   {
+    "month": "2021-05",
+    "count": 15
+   },
+   {
+    "month": "2021-06",
+    "count": 11
+   },
+   {
+    "month": "2021-07",
+    "count": 4
+   },
+   {
+    "month": "2021-08",
+    "count": 10
+   },
+   {
+    "month": "2021-09",
+    "count": 860
+   },
+   {
+    "month": "2021-10",
+    "count": 285
+   },
+   {
+    "month": "2021-11",
+    "count": 301
+   },
+   {
+    "month": "2021-12",
+    "count": 285
+   },
+   {
+    "month": "2022-01",
+    "count": 198
+   },
+   {
+    "month": "2022-02",
+    "count": 227
+   },
+   {
+    "month": "2022-03",
+    "count": 329
+   },
+   {
+    "month": "2022-04",
+    "count": 320
+   },
+   {
+    "month": "2022-05",
+    "count": 253
+   },
+   {
+    "month": "2022-06",
+    "count": 149
+   },
+   {
+    "month": "2022-07",
+    "count": 207
+   },
+   {
+    "month": "2022-08",
+    "count": 179
+   },
+   {
+    "month": "2022-09",
+    "count": 221
+   },
+   {
+    "month": "2022-10",
+    "count": 208
+   },
+   {
+    "month": "2022-11",
+    "count": 269
+   },
+   {
+    "month": "2022-12",
+    "count": 309
+   },
+   {
+    "month": "2023-01",
+    "count": 179
+   },
+   {
+    "month": "2023-02",
+    "count": 241
+   },
+   {
+    "month": "2023-03",
+    "count": 465
+   },
+   {
+    "month": "2023-04",
+    "count": 364
+   },
+   {
+    "month": "2023-05",
+    "count": 457
+   },
+   {
+    "month": "2023-06",
+    "count": 349
+   },
+   {
+    "month": "2023-07",
+    "count": 337
+   },
+   {
+    "month": "2023-08",
+    "count": 631
+   },
+   {
+    "month": "2023-09",
+    "count": 527
+   },
+   {
+    "month": "2023-10",
+    "count": 369
+   },
+   {
+    "month": "2023-11",
+    "count": 447
+   },
+   {
+    "month": "2023-12",
+    "count": 400
+   },
+   {
+    "month": "2024-01",
+    "count": 399
+   },
+   {
+    "month": "2024-02",
+    "count": 445
+   },
+   {
+    "month": "2024-03",
+    "count": 439
+   },
+   {
+    "month": "2024-04",
+    "count": 365
+   },
+   {
+    "month": "2024-05",
+    "count": 494
+   },
+   {
+    "month": "2024-06",
+    "count": 435
+   },
+   {
+    "month": "2024-07",
+    "count": 445
+   },
+   {
+    "month": "2024-08",
+    "count": 385
+   },
+   {
+    "month": "2024-09",
+    "count": 311
+   },
+   {
+    "month": "2024-10",
+    "count": 549
+   },
+   {
+    "month": "2024-11",
+    "count": 573
+   },
+   {
+    "month": "2024-12",
+    "count": 332
+   },
+   {
+    "month": "2025-01",
+    "count": 311
+   },
+   {
+    "month": "2025-02",
+    "count": 401
+   },
+   {
+    "month": "2025-03",
+    "count": 326
+   },
+   {
+    "month": "2025-04",
+    "count": 186
+   },
+   {
+    "month": "2025-05",
+    "count": 173
+   },
+   {
+    "month": "2025-06",
+    "count": 45
+   },
+   {
     "month": "2026-12",
-    "count": 740
+    "count": 794
    }
   ],
-  "jp_total": 1
+  "jp_total": 2
  },
  "commercial_ok_only": {
-  "total": 658,
+  "total": 16724,
   "recent_30d": 658,
   "by_group_30d": [
    {
@@ -200,8 +497,16 @@
   ],
   "by_country_30d": [
    {
+    "name": "US",
+    "count": 15
+   },
+   {
     "name": "USA",
     "count": 6
+   },
+   {
+    "name": "GB",
+    "count": 3
    },
    {
     "name": "Philippines",
@@ -216,6 +521,26 @@
     "count": 2
    },
    {
+    "name": "CH",
+    "count": 2
+   },
+   {
+    "name": "IN",
+    "count": 1
+   },
+   {
+    "name": "DE",
+    "count": 1
+   },
+   {
+    "name": "SG",
+    "count": 1
+   },
+   {
+    "name": "CY",
+    "count": 1
+   },
+   {
     "name": "Brazil",
     "count": 1
    },
@@ -226,22 +551,303 @@
    {
     "name": "China",
     "count": 1
+   }
+  ],
+  "by_sector_30d": [
+   {
+    "name": "Not Found",
+    "count": 7
    },
    {
-    "name": "Poland",
+    "name": "Professional Services",
+    "count": 6
+   },
+   {
+    "name": "Financial Services",
+    "count": 5
+   },
+   {
+    "name": "Manufacturing",
+    "count": 5
+   },
+   {
+    "name": "Technology",
+    "count": 4
+   },
+   {
+    "name": "Government & Defense",
+    "count": 3
+   },
+   {
+    "name": "Energy & Utilities",
+    "count": 3
+   },
+   {
+    "name": "Transportation",
     "count": 1
    },
    {
-    "name": "Macedonia",
+    "name": "Other",
     "count": 1
    },
    {
-    "name": "Australia",
+    "name": "Healthcare",
+    "count": 1
+   },
+   {
+    "name": "Retail & E-Commerce",
+    "count": 1
+   },
+   {
+    "name": "Education",
+    "count": 1
+   },
+   {
+    "name": "Agriculture and Food Production",
     "count": 1
    }
   ],
-  "by_sector_30d": [],
   "by_month": [
+   {
+    "month": "2020-01",
+    "count": 1
+   },
+   {
+    "month": "2020-06",
+    "count": 10
+   },
+   {
+    "month": "2020-07",
+    "count": 1
+   },
+   {
+    "month": "2020-09",
+    "count": 1
+   },
+   {
+    "month": "2020-10",
+    "count": 3
+   },
+   {
+    "month": "2020-11",
+    "count": 5
+   },
+   {
+    "month": "2020-12",
+    "count": 12
+   },
+   {
+    "month": "2021-01",
+    "count": 3
+   },
+   {
+    "month": "2021-02",
+    "count": 2
+   },
+   {
+    "month": "2021-04",
+    "count": 8
+   },
+   {
+    "month": "2021-05",
+    "count": 15
+   },
+   {
+    "month": "2021-06",
+    "count": 11
+   },
+   {
+    "month": "2021-07",
+    "count": 4
+   },
+   {
+    "month": "2021-08",
+    "count": 10
+   },
+   {
+    "month": "2021-09",
+    "count": 860
+   },
+   {
+    "month": "2021-10",
+    "count": 285
+   },
+   {
+    "month": "2021-11",
+    "count": 301
+   },
+   {
+    "month": "2021-12",
+    "count": 285
+   },
+   {
+    "month": "2022-01",
+    "count": 198
+   },
+   {
+    "month": "2022-02",
+    "count": 227
+   },
+   {
+    "month": "2022-03",
+    "count": 329
+   },
+   {
+    "month": "2022-04",
+    "count": 320
+   },
+   {
+    "month": "2022-05",
+    "count": 253
+   },
+   {
+    "month": "2022-06",
+    "count": 149
+   },
+   {
+    "month": "2022-07",
+    "count": 207
+   },
+   {
+    "month": "2022-08",
+    "count": 179
+   },
+   {
+    "month": "2022-09",
+    "count": 221
+   },
+   {
+    "month": "2022-10",
+    "count": 208
+   },
+   {
+    "month": "2022-11",
+    "count": 269
+   },
+   {
+    "month": "2022-12",
+    "count": 309
+   },
+   {
+    "month": "2023-01",
+    "count": 179
+   },
+   {
+    "month": "2023-02",
+    "count": 241
+   },
+   {
+    "month": "2023-03",
+    "count": 465
+   },
+   {
+    "month": "2023-04",
+    "count": 364
+   },
+   {
+    "month": "2023-05",
+    "count": 457
+   },
+   {
+    "month": "2023-06",
+    "count": 349
+   },
+   {
+    "month": "2023-07",
+    "count": 337
+   },
+   {
+    "month": "2023-08",
+    "count": 631
+   },
+   {
+    "month": "2023-09",
+    "count": 527
+   },
+   {
+    "month": "2023-10",
+    "count": 369
+   },
+   {
+    "month": "2023-11",
+    "count": 447
+   },
+   {
+    "month": "2023-12",
+    "count": 400
+   },
+   {
+    "month": "2024-01",
+    "count": 399
+   },
+   {
+    "month": "2024-02",
+    "count": 445
+   },
+   {
+    "month": "2024-03",
+    "count": 439
+   },
+   {
+    "month": "2024-04",
+    "count": 365
+   },
+   {
+    "month": "2024-05",
+    "count": 494
+   },
+   {
+    "month": "2024-06",
+    "count": 435
+   },
+   {
+    "month": "2024-07",
+    "count": 445
+   },
+   {
+    "month": "2024-08",
+    "count": 385
+   },
+   {
+    "month": "2024-09",
+    "count": 311
+   },
+   {
+    "month": "2024-10",
+    "count": 549
+   },
+   {
+    "month": "2024-11",
+    "count": 573
+   },
+   {
+    "month": "2024-12",
+    "count": 332
+   },
+   {
+    "month": "2025-01",
+    "count": 311
+   },
+   {
+    "month": "2025-02",
+    "count": 401
+   },
+   {
+    "month": "2025-03",
+    "count": 326
+   },
+   {
+    "month": "2025-04",
+    "count": 186
+   },
+   {
+    "month": "2025-05",
+    "count": 173
+   },
+   {
+    "month": "2025-06",
+    "count": 45
+   },
    {
     "month": "2026-12",
     "count": 658
