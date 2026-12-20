@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 794,
- "previous_total": 0,
- "change_pct": null,
+ "current_total": 788,
+ "previous_total": 6,
+ "change_pct": 13033.3,
  "group_contribution": [
   {
    "name": "bavacai",
@@ -25,9 +25,9 @@
   },
   {
    "name": "n0n",
-   "current": 49,
-   "previous": 0,
-   "diff": 49
+   "current": 48,
+   "previous": 1,
+   "diff": 47
   },
   {
    "name": "brain cipher",
@@ -40,12 +40,6 @@
    "current": 20,
    "previous": 0,
    "diff": 20
-  },
-  {
-   "name": "qilin",
-   "current": 19,
-   "previous": 0,
-   "diff": 19
   },
   {
    "name": "sanguis",
@@ -66,13 +60,13 @@
    "diff": 13
   },
   {
-   "name": "metaencryptor",
+   "name": "rhysida",
    "current": 12,
    "previous": 0,
    "diff": 12
   },
   {
-   "name": "rhysida",
+   "name": "metaencryptor",
    "current": 12,
    "previous": 0,
    "diff": 12
@@ -82,6 +76,12 @@
    "current": 12,
    "previous": 0,
    "diff": 12
+  },
+  {
+   "name": "qilin",
+   "current": 15,
+   "previous": 4,
+   "diff": 11
   },
   {
    "name": "emperador",
@@ -99,9 +99,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 625,
-   "previous": 0,
-   "diff": 625
+   "current": 619,
+   "previous": 6,
+   "diff": 613
   },
   {
    "name": "Non Disponibile",
@@ -146,13 +146,13 @@
    "diff": 4
   },
   {
-   "name": "ES",
+   "name": "BR",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "China",
+   "name": "Canada",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -161,9 +161,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 694,
-   "previous": 0,
-   "diff": 694
+   "current": 688,
+   "previous": 6,
+   "diff": 682
   },
   {
    "name": "Not Found",
@@ -202,13 +202,13 @@
    "diff": 9
   },
   {
-   "name": "Energy & Utilities",
+   "name": "Hospitality",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Hospitality",
+   "name": "Energy & Utilities",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -240,61 +240,31 @@
   "TheCabal",
   "Vortex",
   "Wallstreet",
-  "ailock",
   "alduin",
-  "anubis",
   "aoqin leaks",
-  "aurora",
   "azur group",
-  "barracuda",
   "bavacai",
   "black nevas",
-  "blacknevas",
   "booba team",
   "brain cipher",
   "climax",
-  "emperador",
-  "endzone",
-  "everstake",
-  "falcon",
-  "genesis",
   "gorgona",
-  "hyflock",
   "iah647",
-  "inc ransom",
-  "kazu",
   "leakeddata",
-  "lockbit5",
-  "m3rx",
-  "medusalocker",
   "memory hole",
-  "morpheus",
-  "n0n",
-  "netrunner",
-  "nightspire",
   "osiris2026",
-  "payload",
-  "payoutsking",
-  "pear",
   "redwire",
   "run some wares",
   "sanguis",
-  "scarlettgroup",
   "shard",
-  "shiba",
   "soul",
   "space bears",
-  "spirals",
   "sub-rosa",
-  "syntax",
   "takahashi",
   "takeover",
   "tempest",
   "the cabal",
-  "ven0m",
-  "vortex",
-  "wallstreet",
-  "whitearmor"
+  "ven0m"
  ],
  "jp_current": 2
 }
