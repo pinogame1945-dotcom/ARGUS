@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T19:26:53.593284+00:00",
+ "generated_at": "2026-12-20T19:36:18.001255+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 16860,
-  "recent_30d": 794,
+  "total": 31031,
+  "recent_30d": 1181,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "medusalocker",
-    "count": 89
+    "count": 98
    },
    {
     "name": "2027 dataleaks",
@@ -19,7 +19,23 @@
    },
    {
     "name": "n0n",
-    "count": 49
+    "count": 79
+   },
+   {
+    "name": "qilin",
+    "count": 47
+   },
+   {
+    "name": "thegentlemen",
+    "count": 44
+   },
+   {
+    "name": "rhysida",
+    "count": 31
+   },
+   {
+    "name": "incransom",
+    "count": 25
    },
    {
     "name": "brain cipher",
@@ -30,156 +46,140 @@
     "count": 20
    },
    {
-    "name": "qilin",
+    "name": "safepay",
     "count": 19
+   },
+   {
+    "name": "aurora",
+    "count": 18
+   },
+   {
+    "name": "pixelleaks",
+    "count": 17
    },
    {
     "name": "sanguis",
     "count": 15
    },
    {
-    "name": "gorgona",
+    "name": "silentransomgroup",
     "count": 14
-   },
-   {
-    "name": "ven0m",
-    "count": 13
-   },
-   {
-    "name": "metaencryptor",
-    "count": 12
-   },
-   {
-    "name": "rhysida",
-    "count": 12
-   },
-   {
-    "name": "tempest",
-    "count": 12
-   },
-   {
-    "name": "emperador",
-    "count": 11
-   },
-   {
-    "name": "genesis",
-    "count": 10
    }
   ],
   "by_country_30d": [
+   {
+    "name": "US",
+    "count": 165
+   },
    {
     "name": "Non Disponibile",
     "count": 43
    },
    {
-    "name": "US",
-    "count": 28
+    "name": "GB",
+    "count": 22
+   },
+   {
+    "name": "DE",
+    "count": 18
+   },
+   {
+    "name": "CA",
+    "count": 16
+   },
+   {
+    "name": "IT",
+    "count": 15
+   },
+   {
+    "name": "IN",
+    "count": 14
+   },
+   {
+    "name": "CH",
+    "count": 12
+   },
+   {
+    "name": "ES",
+    "count": 11
    },
    {
     "name": "USA",
     "count": 10
    },
    {
+    "name": "MX",
+    "count": 9
+   },
+   {
     "name": "Brazil",
     "count": 9
    },
    {
-    "name": "CH",
+    "name": "BR",
     "count": 8
    },
    {
-    "name": "GB",
-    "count": 5
-   },
-   {
-    "name": "India",
-    "count": 4
-   },
-   {
-    "name": "BR",
-    "count": 3
-   },
-   {
-    "name": "China",
-    "count": 3
-   },
-   {
-    "name": "Italy",
-    "count": 3
-   },
-   {
-    "name": "Germany",
-    "count": 3
-   },
-   {
-    "name": "Canada",
-    "count": 3
-   },
-   {
-    "name": "ES",
-    "count": 3
-   },
-   {
-    "name": "IN",
-    "count": 2
+    "name": "JP",
+    "count": 7
    }
   ],
   "by_sector_30d": [
    {
-    "name": "Not Found",
-    "count": 15
+    "name": "Manufacturing",
+    "count": 66
    },
    {
     "name": "Professional Services",
-    "count": 11
+    "count": 64
    },
    {
-    "name": "Financial Services",
-    "count": 11
+    "name": "Not Found",
+    "count": 54
    },
    {
     "name": "Technology",
-    "count": 10
-   },
-   {
-    "name": "Manufacturing",
-    "count": 10
-   },
-   {
-    "name": "Government & Defense",
-    "count": 9
+    "count": 53
    },
    {
     "name": "Other",
-    "count": 6
-   },
-   {
-    "name": "Energy & Utilities",
-    "count": 6
-   },
-   {
-    "name": "Hospitality",
-    "count": 6
-   },
-   {
-    "name": "Education",
-    "count": 5
-   },
-   {
-    "name": "Transportation",
-    "count": 4
+    "count": 43
    },
    {
     "name": "Healthcare",
-    "count": 3
-   },
-   {
-    "name": "Agriculture and Food Production",
-    "count": 2
+    "count": 39
    },
    {
     "name": "Retail & E-Commerce",
-    "count": 2
+    "count": 31
+   },
+   {
+    "name": "Financial Services",
+    "count": 30
+   },
+   {
+    "name": "Education",
+    "count": 25
+   },
+   {
+    "name": "Government & Defense",
+    "count": 21
+   },
+   {
+    "name": "Energy & Utilities",
+    "count": 18
+   },
+   {
+    "name": "Hospitality",
+    "count": 18
+   },
+   {
+    "name": "Transportation",
+    "count": 14
+   },
+   {
+    "name": "Agriculture and Food Production",
+    "count": 11
    }
   ],
   "by_month": [
@@ -424,11 +424,81 @@
     "count": 45
    },
    {
+    "month": "2025-07",
+    "count": 550
+   },
+   {
+    "month": "2025-08",
+    "count": 540
+   },
+   {
+    "month": "2025-09",
+    "count": 614
+   },
+   {
+    "month": "2025-10",
+    "count": 843
+   },
+   {
+    "month": "2025-11",
+    "count": 740
+   },
+   {
+    "month": "2025-12",
+    "count": 895
+   },
+   {
+    "month": "2026-01",
+    "count": 704
+   },
+   {
+    "month": "2026-02",
+    "count": 799
+   },
+   {
+    "month": "2026-03",
+    "count": 848
+   },
+   {
+    "month": "2026-04",
+    "count": 865
+   },
+   {
+    "month": "2026-05",
+    "count": 787
+   },
+   {
+    "month": "2026-06",
+    "count": 710
+   },
+   {
+    "month": "2026-07",
+    "count": 951
+   },
+   {
+    "month": "2026-08",
+    "count": 1157
+   },
+   {
+    "month": "2026-09",
+    "count": 845
+   },
+   {
+    "month": "2026-10",
+    "count": 1085
+   },
+   {
+    "month": "2026-11",
+    "count": 1238
+   },
+   {
     "month": "2026-12",
     "count": 794
    }
   ],
-  "jp_total": 2
+  "jp_total": 204,
+  "country_known_pct": 42.8,
+  "sector_known_pct": 41.2
  },
  "commercial_ok_only": {
   "total": 16724,
@@ -853,6 +923,8 @@
     "count": 658
    }
   ],
-  "jp_total": 0
+  "jp_total": 0,
+  "country_known_pct": 6.8,
+  "sector_known_pct": 5.9
  }
 }
