@@ -78,21 +78,21 @@
    "diff": 5
   },
   {
-   "name": "Barracuda",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "eclipse",
    "current": 7,
    "previous": 3,
    "diff": 4
   },
   {
-   "name": "anubis",
-   "current": 8,
-   "previous": 4,
+   "name": "spacebears",
+   "current": 9,
+   "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "Barracuda",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -128,7 +128,7 @@
    "diff": 4
   },
   {
-   "name": "Germany",
+   "name": "China",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -140,13 +140,13 @@
    "diff": 3
   },
   {
-   "name": "Canada",
+   "name": "Germany",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "China",
+   "name": "Canada",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -214,9 +214,9 @@
    "diff": -8
   },
   {
-   "name": "Education",
-   "current": 28,
-   "previous": 47,
+   "name": "Energy & Utilities",
+   "current": 17,
+   "previous": 36,
    "diff": -19
   }
  ],
