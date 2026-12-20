@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 814,
+ "current_total": 815,
  "previous_total": 432,
- "change_pct": 88.4,
+ "change_pct": 88.7,
  "group_contribution": [
   {
    "name": "bavacai",
@@ -30,13 +30,13 @@
    "diff": 20
   },
   {
-   "name": "tempest",
+   "name": "sanguis",
    "current": 12,
    "previous": 0,
    "diff": 12
   },
   {
-   "name": "sanguis",
+   "name": "tempest",
    "current": 12,
    "previous": 0,
    "diff": 12
@@ -60,22 +60,16 @@
    "diff": 8
   },
   {
-   "name": "endzone",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "emperador",
    "current": 10,
    "previous": 4,
    "diff": 6
   },
   {
-   "name": "Barracuda",
-   "current": 4,
+   "name": "endzone",
+   "current": 6,
    "previous": 0,
-   "diff": 4
+   "diff": 6
   },
   {
    "name": "handsome boy hacking club",
@@ -84,7 +78,13 @@
    "diff": 4
   },
   {
-   "name": "Sub-Rosa",
+   "name": "Barracuda",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "Sanguis",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -146,13 +146,13 @@
    "diff": 5
   },
   {
-   "name": "BR",
-   "current": 11,
-   "previous": 7,
+   "name": "Germany",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
-   "name": "Germany",
+   "name": "Israel",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -184,27 +184,27 @@
    "diff": 5
   },
   {
-   "name": "Construction",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "Energy & Utilities",
    "current": 12,
    "previous": 8,
    "diff": 4
   },
   {
-   "name": "Government & Defense",
-   "current": 18,
-   "previous": 16,
-   "diff": 2
+   "name": "Construction",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "Legal",
    "current": 2,
    "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Government & Defense",
+   "current": 18,
+   "previous": 16,
    "diff": 2
   },
   {
