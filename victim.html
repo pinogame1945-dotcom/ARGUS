@@ -34,7 +34,7 @@ Promise.all([fetch("search.json?v="+Date.now()).then(r=>r.json()),fetch("aliases
  const norm=v=>(v||'').toLowerCase().replace(/株式会社|有限会社|合同会社|\b(inc|ltd|llc|corp)\b\.?/g,'').replace(/[^0-9a-z\u3040-\u30ff\u4e00-\u9fff]/g,'');
  const rows=data.filter(x=>x.victim===name||(x.norm&&x.norm===norm(name)));
  document.getElementById("meta").textContent=
-  `掲載 ${rows.length}件。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
+  `掲載 ${rows.length}件。日付はリークサイトへの掲載日で、事案の発生日ではありません。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
  const al=aliases[norm(name)]||aliases[rows[0]?.norm];
  if(al?.ja)document.getElementById("title").textContent=al.ja+"（"+name+"）";
  if(al?.timeline?.length)document.getElementById("timeline").innerHTML=al.timeline.map(t=>
