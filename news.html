@@ -45,7 +45,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 fetch("news.json?v="+Date.now()).then(r=>r.json()).then(d=>{
  if(!d.articles.length){document.getElementById("list").textContent="公開中の記事はありません。";return;}
  document.getElementById("list").innerHTML=d.articles.map(a=>
-  `<div class="row"><div><a href="article.html?id=${encodeURIComponent(a.id)}">${esc(a.title)}${a.type==="DEEP_DIVE"?'<span class="badge">深堀り</span>':""}</a><div class="sub">${esc(a.summary||"")}</div></div>`+
+  `<div class="row"><div><a href="articles/${encodeURIComponent(a.id)}.html">${esc(a.title)}${a.type==="DEEP_DIVE"?'<span class="badge">深堀り</span>':""}</a><div class="sub">${esc(a.summary||"")}</div></div>`+
   `<div class="meta">${esc((a.published_at||a.created_at||"").slice(0,10))}<br>${esc(a.author||"")}</div></div>`).join("");
 }).catch(e=>{document.getElementById("list").textContent="データ取得に失敗しました";});
 </script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
