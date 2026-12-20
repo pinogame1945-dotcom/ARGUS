@@ -78,9 +78,9 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 41,
-   "previous": 28,
+   "name": "shard",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   },
   {
@@ -90,9 +90,9 @@
    "diff": 13
   },
   {
-   "name": "shard",
-   "current": 13,
-   "previous": 0,
+   "name": "rhysida",
+   "current": 41,
+   "previous": 28,
    "diff": 13
   }
  ],
