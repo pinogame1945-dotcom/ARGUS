@@ -36,4 +36,4 @@ Promise.all([fetch("groups.json?v="+Date.now()).then(r=>r.json()),fetch("search.
  document.getElementById("out").innerHTML=data.filter(x=>x.group===name).slice(0,100).map(x=>
   `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a></b> <span class="sub">${esc(x.date)} / ${esc(x.country)} / ${esc(x.sector)}</span></div>`).join("");});
 window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#ff8a8a;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script><!-- End Cloudflare Web Analytics --></body></html>
