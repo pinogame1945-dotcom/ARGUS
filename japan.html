@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARGUS — 日本関連</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0f141a;color:#e6edf3}
+main{padding:20px;max-width:960px;margin:auto}h1{font-size:20px}h2{font-size:16px}
+section{background:#161d26;border:1px solid #26313f;border-radius:10px;padding:16px;margin:12px 0}
+.bar{display:flex;gap:8px;font-size:13px;margin:4px 0}.name{width:180px}
+.track{flex:1;background:#26313f;border-radius:4px;height:14px}.fill{background:#4da3ff;height:14px;border-radius:4px}
+.sub{color:#9fb0c0;font-size:12px}a{color:#4da3ff}</style></head><body><main>
+<h1>日本関連事案</h1>
+<p class="sub" id="note"></p><div id="cards"></div>
+<section><h2>月別推移</h2><div id="months"></div></section>
+<section><h2>グループ別</h2><div id="groups"></div></section>
+<section><h2>業種別</h2><div id="sectors"></div></section>
+<p><a href="search.html">企業名検索（日本関連のみ）</a> / <a href="index.html">ダッシュボード</a></p></main>
+<script>
+function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
+ el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${i.name??i.month}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
+fetch("japan.json").then(r=>r.json()).then(d=>{
+ document.getElementById("note").textContent=d.note+"。全"+d.total_incidents.toLocaleString()+"件中、日本関連（推定）"+d.japan_related.toLocaleString()+"件。";
+ bars(document.getElementById("months"),d.by_month.slice(-24));
+ bars(document.getElementById("groups"),d.by_group);
+ bars(document.getElementById("sectors"),d.by_sector);});
+</script></body></html>
