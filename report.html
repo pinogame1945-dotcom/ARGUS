@@ -45,7 +45,7 @@ Promise.all(["dashboard.json","weekly.json","japan.json","search.json"].map(u=>f
 .then(([d,w,jp,search])=>{
  document.getElementById("updated").textContent="最終更新: "+new Date(d.generated_at).toLocaleString("ja-JP",{timeZone:"Asia/Tokyo"});
  const top=w.group_contribution.slice(0,3).map(g=>esc(g.name)+"（"+g.current+"件）").join("、");
- document.getElementById("summary").innerHTML="<p>直近7日の新規掲載は <b>"+w.current_total.toLocaleString()+"件</b> でした。掲載の中心は "+top+" です。統合事案の総数は "+d.all_sources.total.toLocaleString()+"件、直近30日では "+d.all_sources.recent_30d.toLocaleString()+"件です。</p>";
+ document.getElementById("summary").innerHTML="<p>直近7日の新規掲載は <b>"+w.current_total.toLocaleString()+"件</b> でした。前週からの増加寄与が大きかったのは "+top+" です。統合事案の総数は "+d.all_sources.total.toLocaleString()+"件、直近30日では "+d.all_sources.recent_30d.toLocaleString()+"件です。</p>";
  document.getElementById("groups").innerHTML=w.group_contribution.slice(0,10).map(g=>'<div class="row"><div><a href="group.html?name='+encodeURIComponent(g.name)+'">'+esc(g.name)+'</a></div><div class="meta">'+g.current+'件</div></div>').join("");
  const recent=search.filter(x=>x.japan).slice(0,10);
  document.getElementById("japan").innerHTML="<p>日本関連（推定）は累計 "+jp.japan_related.toLocaleString()+"件です。直近の掲載は次のとおりです。裏取り状況は各組織のページで確認できます。</p>"+
