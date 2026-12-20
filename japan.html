@@ -1,12 +1,28 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARGUS — 日本関連</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#0f141a;color:#e6edf3}
-main{padding:20px;max-width:960px;margin:auto}h1{font-size:20px}h2{font-size:16px}
-section{background:#161d26;border:1px solid #26313f;border-radius:10px;padding:16px;margin:12px 0}
-.bar{display:flex;gap:8px;font-size:13px;margin:4px 0}.name{width:180px}
-.track{flex:1;background:#26313f;border-radius:4px;height:14px}.fill{background:#4da3ff;height:14px;border-radius:4px}
-.sub{color:#9fb0c0;font-size:12px}a{color:#4da3ff}</style></head><body><main>
+<style>
+:root{--bg:#0b0f14;--panel:#131a22;--line:#22303f;--text:#e8eef4;--muted:#93a5b5;--accent:#5aa9ff;--accent2:#7ee2b8}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.6}
+main{padding:24px 16px 48px;max-width:980px;margin:auto}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:.02em}h2{font-size:15px;margin:0 0 12px;color:var(--muted);letter-spacing:.08em}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.nav a{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;background:var(--panel)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.card,section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.card{margin:0}.num{font-size:28px;font-weight:700}.sub{color:var(--muted);font-size:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 48px;gap:10px;align-items:center;font-size:13px;margin:6px 0}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{background:#1d2835;border-radius:6px;height:12px;overflow:hidden}
+.fill{background:linear-gradient(90deg,var(--accent),var(--accent2));height:12px;border-radius:6px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:none}.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:11px;color:var(--muted);margin-left:6px}
+input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:15px;margin:8px 0}
+footer{color:var(--muted);font-size:12px;margin-top:24px}
+@media(max-width:640px){.bar{grid-template-columns:100px 1fr 40px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+</style></head><body><main>
 <h1>日本関連事案</h1>
 <p class="sub" id="note"></p><div id="cards"></div>
 <section><h2>月別推移</h2><div id="months"></div></section>
