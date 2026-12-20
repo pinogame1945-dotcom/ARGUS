@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARGUS — ランサムウェア動向</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#0f141a;color:#e6edf3}
+header{padding:24px 20px 8px}h1{margin:0;font-size:22px}
+.sub{color:#9fb0c0;font-size:13px;margin-top:6px}
+main{padding:16px 20px 40px;display:grid;gap:16px;max-width:960px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:#161d26;border:1px solid #26313f;border-radius:10px;padding:14px}
+.num{font-size:28px;font-weight:700}.lbl{color:#9fb0c0;font-size:12px}
+section{background:#161d26;border:1px solid #26313f;border-radius:10px;padding:16px}
+h2{font-size:16px;margin:0 0 10px}
+.bar{display:flex;align-items:center;gap:8px;font-size:13px;margin:4px 0}
+.bar .name{width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .track{flex:1;background:#26313f;border-radius:4px;height:14px}
+.bar .fill{background:#4da3ff;height:14px;border-radius:4px}
+footer{color:#9fb0c0;font-size:12px;padding:0 20px 30px;max-width:960px;margin:auto}
+</style>
+</head>
+<body>
+<header>
+<h1>ARGUS</h1>
+<div class="sub">ランサムウェア攻撃グループの動向を、日本語で継続観測・解析するメディア（Phase 1 試作）</div>
+<div class="sub" id="updated"></div>
+</header>
+<main>
+<div class="cards" id="cards"></div>
+<section><h2>直近30日 グループ別掲載件数</h2><div id="groups"></div></section>
+<section><h2>直近30日 国別</h2><div id="countries"></div></section>
+<section><h2>直近30日 業種別</h2><div id="sectors"></div></section>
+<section><h2>月別推移</h2><div id="months"></div></section>
+</main>
+<footer>
+掲載は攻撃グループの主張であり、侵害の確認ではありません。事実・主張・推測を区別し、出典を明示します。<br>
+出典: RansomLook (CC BY 4.0) / ransomwatch (Unlicense) / Ransomware.live / RansomFeed / MISP galaxy (CC0)
+</footer>
+<script>
+function bars(el, items){
+  const max = Math.max(...items.map(i=>i.count), 1);
+  el.innerHTML = items.map(i =>
+    `<div class="bar"><span class="name">${i.name ?? i.month}</span>` +
+    `<span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span>` +
+    `<span>${i.count}</span></div>`).join("");
+}
+fetch("dashboard.json").then(r=>r.json()).then(d=>{
+  const a = d.all_sources;
+  document.getElementById("updated").textContent =
+    "最終更新: " + new Date(d.generated_at).toLocaleString("ja-JP");
+  document.getElementById("cards").innerHTML = [
+    ["統合事案 総数", a.total], ["直近30日", a.recent_30d], ["日本（国コード）", a.jp_total]
+  ].map(([l,n])=>`<div class="card"><div class="num">${n.toLocaleString()}</div><div class="lbl">${l}</div></div>`).join("");
+  bars(document.getElementById("groups"), a.by_group_30d);
+  bars(document.getElementById("countries"), a.by_country_30d);
+  bars(document.getElementById("sectors"), a.by_sector_30d);
+  bars(document.getElementById("months"), a.by_month.slice(-24));
+});
+</script>
+</body>
+</html>
