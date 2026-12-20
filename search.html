@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARGUS — 企業名検索</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#0f141a;color:#e6edf3}
+main{padding:20px;max-width:960px;margin:auto}h1{font-size:20px}
+input{width:100%;box-sizing:border-box;padding:12px;border-radius:8px;border:1px solid #26313f;background:#161d26;color:#e6edf3;font-size:16px}
+.row{background:#161d26;border:1px solid #26313f;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:14px}
+.sub{color:#9fb0c0;font-size:12px}a{color:#4da3ff}</style></head><body><main>
+<h1>企業名検索</h1>
+<p class="sub">掲載は攻撃グループの主張であり、侵害の確認ではありません。</p>
+<input id="q" placeholder="企業名・グループ名で検索">
+<label class="sub"><input type="checkbox" id="jp" style="width:auto"> 日本関連のみ</label>
+<div id="out"></div>
+<p><a href="index.html">← ダッシュボード</a></p></main>
+<script>
+let data=[];
+fetch("search.json").then(r=>r.json()).then(d=>{data=d;render();});
+function render(){
+  const q=document.getElementById("q").value.toLowerCase();
+  const jp=document.getElementById("jp").checked;
+  const hits=data.filter(x=>(!jp||x.japan)&&(!q||(x.victim||"").toLowerCase().includes(q)||x.group.includes(q))).slice(0,100);
+  document.getElementById("out").innerHTML=hits.map(x=>
+    `<div class="row"><b>${x.victim}</b> <span class="sub">${x.date} / <a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> / ${x.country} / ${x.sector}${x.japan?" / 日本関連（推定）":""}</span></div>`).join("")
+    || '<p class="sub">該当なし</p>';
+}
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("jp").addEventListener("change",render);
+</script></body></html>
