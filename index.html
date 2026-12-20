@@ -34,23 +34,24 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 <section><h2>直近30日 業種別</h2><div id="sectors"></div></section>
 <footer>掲載は攻撃グループの主張であり、侵害の確認ではありません。出典: RansomLook (CC BY 4.0) / ransomwatch (Unlicense) / Ransomware.live / RansomFeed / MISP galaxy (CC0)</footer>
 </main><script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
 function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
- el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${i.name??i.month}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
+ el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${esc(i.name??i.month)}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
 Promise.all(["dashboard.json","japan.json","search.json"].map(u=>fetch(u).then(r=>r.json())))
 .then(([d,jp,search])=>{
  const a=d.all_sources;
  document.getElementById("updated").textContent="更新: "+d.generated_at;
- const unkC=(a.by_country_30d.find(x=>x.name==="不明")||{}).count||0;
- const unkS=(a.by_sector_30d.find(x=>x.name==="不明")||{}).count||0;
  document.getElementById("cards").innerHTML=[
   [a.total,"統合事案"],[a.recent_30d,"直近30日"],[jp.japan_related,"日本関連（推定）"],
-  [Math.round((1-unkC/a.recent_30d)*100)+"%","国 判明率（30日）"],
-  [Math.round((1-unkS/a.recent_30d)*100)+"%","業種 判明率（30日）"]
+  [a.country_known_pct+"%","国 判明率（30日）"],
+  [a.sector_known_pct+"%","業種 判明率（30日）"]
  ].map(([n,l])=>`<div class="card"><div class="num">${typeof n==="number"?n.toLocaleString():n}</div><div class="sub">${l}</div></div>`).join("");
  document.getElementById("latest").innerHTML=search.slice(0,15).map(x=>
-  `<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${x.victim}</a><span class="badge">${x.grade||""}</span></div><div class="meta">${x.date}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> · ${x.country} · ${x.sector}</div></div>`).join("");
+  `<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim)}</a><span class="badge">${esc(x.grade||"")}</span></div><div class="meta">${esc(x.date)}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> · ${esc(x.country)} · ${esc(x.sector)}</div></div>`).join("");
  bars(document.getElementById("months"),a.by_month.slice(-24));
  bars(document.getElementById("groups"),a.by_group_30d);
  bars(document.getElementById("countries"),a.by_country_30d);
  bars(document.getElementById("sectors"),a.by_sector_30d);});
+window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#ff8a8a;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
 </script></body></html>
