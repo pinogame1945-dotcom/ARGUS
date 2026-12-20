@@ -66,21 +66,21 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "inception",
    "current": 22,
    "previous": 6,
    "diff": 16
   },
   {
-   "name": "shard",
-   "current": 13,
+   "name": "gorgona",
+   "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "rhysida",
+   "current": 41,
+   "previous": 28,
    "diff": 13
   },
   {
@@ -90,9 +90,9 @@
    "diff": 13
   },
   {
-   "name": "rhysida",
-   "current": 41,
-   "previous": 28,
+   "name": "shard",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],
