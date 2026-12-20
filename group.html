@@ -30,7 +30,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 
 const name=new URLSearchParams(location.search).get("name")||"";
 document.getElementById("title").textContent=name;
-Promise.all([fetch("groups.json").then(r=>r.json()),fetch("search.json").then(r=>r.json())]).then(([gs,data])=>{
+Promise.all([fetch("groups.json?v="+Date.now()).then(r=>r.json()),fetch("search.json?v="+Date.now()).then(r=>r.json())]).then(([gs,data])=>{
  const g=gs.find(x=>x.name===name);
  if(g)document.getElementById("meta").textContent=`掲載 ${g.total}件 / 初出 ${g.first_seen} / 最終確認 ${g.last_seen}。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
  document.getElementById("out").innerHTML=data.filter(x=>x.group===name).slice(0,100).map(x=>
