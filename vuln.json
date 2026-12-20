@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:11:18.560881+00:00",
+ "generated_at": "2026-12-20T22:21:52.670897+00:00",
  "total": 1861,
  "recent_7d": 37,
  "items": [
@@ -14,7 +14,7 @@
    "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
    "ransomware": "Unknown",
    "epss": 0.00801,
-   "summary_ja": null
+   "summary_ja": "cPanel & WHM向けAcronis Backupプラグインのシステムログ収集における不適切な認可により、ローカルでの権限昇格が可能になる脆弱性。"
   },
   {
    "cve": "CVE-2026-152079",
@@ -27,7 +27,7 @@
    "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
    "ransomware": "Unknown",
    "epss": 0.03502,
-   "summary_ja": null
+   "summary_ja": "cPanel & WHM向けAcronis BackupプラグインのOSコマンドインジェクションにより、ローカルでの権限昇格が可能になる脆弱性。"
   },
   {
    "cve": "CVE-2026-146888",
@@ -40,7 +40,7 @@
    "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
    "ransomware": "Unknown",
    "epss": 0.03068,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabのOSコマンドインジェクションにより、認証なしのリモート攻撃者が任意のコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-146879",
@@ -53,7 +53,7 @@
    "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
    "ransomware": "Unknown",
    "epss": 0.01572,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）にハードコードされた認証情報があり、認証なしのリモート攻撃者が会議機能へ不正アクセスできる脆弱性。"
   },
   {
    "cve": "CVE-2026-146868",
@@ -66,7 +66,7 @@
    "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
    "ransomware": "Unknown",
    "epss": 0.02095,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollab／MiVoiceのクライアントサービスにおける危険なファイルの無制限アップロードにより、認証済み攻撃者が不正なファイルを配置できる脆弱性。"
   },
   {
    "cve": "CVE-2026-146859",
@@ -79,7 +79,7 @@
    "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
    "epss": 0.03403,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のOSコマンドインジェクションにより、管理者権限を持つ認証済み攻撃者が任意のコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-146857",
@@ -92,7 +92,7 @@
    "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
    "epss": 0.01649,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のSQLインジェクションにより、管理者権限を持つ認証済み攻撃者がデータベースへ不正な操作を行える脆弱性。"
   },
   {
    "cve": "CVE-2026-155117",
@@ -105,7 +105,7 @@
    "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
    "ransomware": "Unknown",
    "epss": 0.00601,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabのNuPoint Unified Messagingにおける信頼できない検索パスの問題により、認証済みローカル攻撃者が昇格した権限で任意のコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-155111",
@@ -118,7 +118,7 @@
    "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
    "ransomware": "Unknown",
    "epss": 0.01642,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）における安全でないデフォルト値での初期化により、認証なしの攻撃者が事前に配置された不正な処理を実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-155112",
@@ -131,7 +131,7 @@
    "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
    "epss": 0.03215,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のOSコマンドインジェクションにより、認証済み攻撃者がシステムの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-151754",
@@ -144,7 +144,7 @@
    "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
    "ransomware": "Unknown",
    "epss": 0.02784,
-   "summary_ja": null
+   "summary_ja": "Barracuda Email Security Gateway（ESG）のOSコマンドインジェクションにより、Webインターフェースへアクセスできる認証なしのリモート攻撃者が任意のOSコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-154269",
@@ -157,7 +157,7 @@
    "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
    "ransomware": "Unknown",
    "epss": 0.01687,
-   "summary_ja": null
+   "summary_ja": "Drupal CoreのJSON:APIにおける認可不足により、認証なしのリモート攻撃者がアクセス制限のあるデータへ到達できる脆弱性。"
   },
   {
    "cve": "CVE-2026-133146",
@@ -170,7 +170,7 @@
    "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
    "ransomware": "Unknown",
    "epss": 0.02714,
-   "summary_ja": null
+   "summary_ja": "Ping Identity PingAMにおける入力制限の不備により、予約済みIDと一致するユーザー名を登録して一時的に昇格したアクセスを得られる脆弱性。"
   },
   {
    "cve": "CVE-2022-32793",
@@ -183,7 +183,7 @@
    "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
    "ransomware": "Unknown",
    "epss": 0.02247,
-   "summary_ja": null
+   "summary_ja": "AppleのiOS／iPadOS／macOS／tvOS／watchOSのGPUドライバにおける境界外書き込みにより、アプリケーションがカーネルメモリを開示できる脆弱性。"
   },
   {
    "cve": "CVE-2022-26771",
@@ -196,7 +196,7 @@
    "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
    "ransomware": "Unknown",
    "epss": 0.028,
-   "summary_ja": null
+   "summary_ja": "AppleのiOS／iPadOS／watchOS／tvOSにおけるメモリ破壊により、悪意のあるアプリケーションがカーネル権限で任意のコードを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2024-3157",
@@ -209,7 +209,7 @@
    "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
    "ransomware": "Unknown",
    "epss": 0.01891,
-   "summary_ja": null
+   "summary_ja": "Google ChromiumのCompositingにおける境界外書き込みにより、GPUプロセスを侵害したリモート攻撃者がサンドボックスを脱出できる脆弱性。"
   },
   {
    "cve": "CVE-2026-120017",
@@ -222,7 +222,7 @@
    "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
    "ransomware": "Unknown",
    "epss": 0.01303,
-   "summary_ja": null
+   "summary_ja": "SAP NetWeaver AS ABAP／ABAP Platformにおける暗号署名の検証不備により、特定の構成では認証なしの攻撃者が認証を回避できる脆弱性。"
   },
   {
    "cve": "CVE-2025-29927",
@@ -235,7 +235,7 @@
    "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
    "ransomware": "Unknown",
    "epss": 0.99705,
-   "summary_ja": null
+   "summary_ja": "Vercel Next.jsの不適切な認可により、ミドルウェアで認可を強制しているアプリケーションで認可チェックを回避できる脆弱性。"
   },
   {
    "cve": "CVE-2026-86934",
@@ -248,7 +248,7 @@
    "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
    "ransomware": "Unknown",
    "epss": 0.10487,
-   "summary_ja": null
+   "summary_ja": "Claris FileMaker Serverの認可回避により、拡張権限ヘッダを含むリクエストで無効化されたXML公開設定を迂回し、XML Web公開へアクセスできる脆弱性。"
   },
   {
    "cve": "CVE-2026-58072",
@@ -261,7 +261,7 @@
    "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
    "ransomware": "Unknown",
    "epss": 0.01444,
-   "summary_ja": null
+   "summary_ja": "Veeam Service Provider Consoleのパストラバーサルにより、攻撃者が管理サーバーへ任意のファイルを書き込み、リモートコード実行につながる脆弱性。"
   },
   {
    "cve": "CVE-2026-58073",
@@ -274,7 +274,7 @@
    "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
    "ransomware": "Unknown",
    "epss": 0.0163,
-   "summary_ja": null
+   "summary_ja": "Veeam Service Provider Consoleの代替経路による認証回避により、認証なしの攻撃者が管理対象エージェントになりすまし、その認証情報を取得できる脆弱性。"
   },
   {
    "cve": "CVE-2026-41225",
@@ -287,7 +287,7 @@
    "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
    "ransomware": "Unknown",
    "epss": 0.0086,
-   "summary_ja": null
+   "summary_ja": "F5 BIG-IPのiControl RESTにおける特権APIの不適切な使用により、Manager以上の権限を持つ認証済み攻撃者が不正な設定オブジェクトを作成できる脆弱性。"
   },
   {
    "cve": "CVE-2025-54249",
@@ -300,7 +300,7 @@
    "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
    "ransomware": "Unknown",
    "epss": 0.25785,
-   "summary_ja": null
+   "summary_ja": "Adobe Experience Managerのサーバーサイドリクエストフォージェリ（SSRF）により、低権限の攻撃者がサーバー側リクエストを操作し、セキュリティ制御を回避して不正な読み取りができる脆弱性。"
   },
   {
    "cve": "CVE-2025-4576",
@@ -313,7 +313,7 @@
    "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
    "ransomware": "Unknown",
    "epss": 0.03507,
-   "summary_ja": null
+   "summary_ja": "Liferay Portal／DXPのブログにおける反射型クロスサイトスクリプティング（XSS）により、認証なしのリモート攻撃者がブログ記事へJavaScriptを注入できる脆弱性。"
   },
   {
    "cve": "CVE-2025-4123",
@@ -326,7 +326,7 @@
    "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
    "ransomware": "Unknown",
    "epss": 0.9881,
-   "summary_ja": null
+   "summary_ja": "Grafanaのクライアント側パストラバーサルとオープンリダイレクトを伴うXSSにより、攻撃者がユーザーを悪意のあるプラグインを配布するサイトへ誘導できる脆弱性。"
   },
   {
    "cve": "CVE-2025-4388",
