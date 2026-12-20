@@ -66,60 +66,56 @@
  ],
  "by_sector": [
   {
-   "name": "Manufacturing",
+   "name": "製造業",
    "count": 64
   },
   {
-   "name": "Technology",
+   "name": "テクノロジー",
    "count": 42
   },
   {
-   "name": "Not Found",
-   "count": 15
+   "name": "不明",
+   "count": 16
   },
   {
-   "name": "Other",
+   "name": "その他",
    "count": 14
   },
   {
-   "name": "Retail & E-Commerce",
+   "name": "小売・EC",
    "count": 14
   },
   {
-   "name": "Agriculture and Food Production",
+   "name": "農業・食品",
    "count": 11
   },
   {
-   "name": "Professional Services",
+   "name": "専門サービス",
    "count": 11
   },
   {
-   "name": "Healthcare",
+   "name": "医療",
    "count": 10
   },
   {
-   "name": "Financial Services",
+   "name": "金融",
    "count": 7
   },
   {
-   "name": "Education",
+   "name": "教育",
    "count": 6
   },
   {
-   "name": "Energy & Utilities",
+   "name": "エネルギー・公益",
    "count": 5
   },
   {
-   "name": "Transportation",
+   "name": "運輸",
    "count": 5
   },
   {
-   "name": "Hospitality",
+   "name": "宿泊・観光",
    "count": 2
-  },
-  {
-   "name": "不明",
-   "count": 1
   }
  ],
  "by_month": [
