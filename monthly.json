@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2045,
+ "current_total": 1134,
  "previous_total": 1272,
- "change_pct": 60.8,
+ "change_pct": -10.8,
  "group_contribution": [
   {
    "name": "bavacai",
@@ -13,57 +13,15 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 117,
+   "current": 87,
    "previous": 0,
-   "diff": 117
+   "diff": 87
   },
   {
    "name": "medusalocker",
-   "current": 100,
+   "current": 97,
    "previous": 22,
-   "diff": 78
-  },
-  {
-   "name": "n0n",
-   "current": 203,
-   "previous": 129,
-   "diff": 74
-  },
-  {
-   "name": "thegentlemen",
-   "current": 163,
-   "previous": 120,
-   "diff": 43
-  },
-  {
-   "name": "alduin",
-   "current": 36,
-   "previous": 0,
-   "diff": 36
-  },
-  {
-   "name": "m3rx",
-   "current": 35,
-   "previous": 0,
-   "diff": 35
-  },
-  {
-   "name": "ven0m",
-   "current": 31,
-   "previous": 0,
-   "diff": 31
-  },
-  {
-   "name": "braincipher",
-   "current": 46,
-   "previous": 16,
-   "diff": 30
-  },
-  {
-   "name": "gorgona",
-   "current": 26,
-   "previous": 0,
-   "diff": 26
+   "diff": 75
   },
   {
    "name": "brain cipher",
@@ -79,35 +37,71 @@
   },
   {
    "name": "sanguis",
-   "current": 17,
+   "current": 15,
    "previous": 0,
-   "diff": 17
+   "diff": 15
   },
   {
-   "name": "shard",
-   "current": 16,
+   "name": "gorgona",
+   "current": 14,
    "previous": 0,
-   "diff": 16
+   "diff": 14
   },
   {
-   "name": "inception",
-   "current": 22,
-   "previous": 6,
-   "diff": 16
+   "name": "ven0m",
+   "current": 13,
+   "previous": 0,
+   "diff": 13
+  },
+  {
+   "name": "tempest",
+   "current": 12,
+   "previous": 0,
+   "diff": 12
+  },
+  {
+   "name": "inc ransom",
+   "current": 8,
+   "previous": 0,
+   "diff": 8
+  },
+  {
+   "name": "nightspire",
+   "current": 11,
+   "previous": 5,
+   "diff": 6
+  },
+  {
+   "name": "iah6477",
+   "current": 6,
+   "previous": 1,
+   "diff": 5
+  },
+  {
+   "name": "eclipse",
+   "current": 7,
+   "previous": 3,
+   "diff": 4
+  },
+  {
+   "name": "Barracuda",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "anubis",
+   "current": 8,
+   "previous": 4,
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 738,
+   "current": 667,
    "previous": 185,
-   "diff": 553
-  },
-  {
-   "name": "GB",
-   "current": 111,
-   "previous": 41,
-   "diff": 70
+   "diff": 482
   },
   {
    "name": "Non Disponibile",
@@ -116,108 +110,114 @@
    "diff": 43
   },
   {
-   "name": "CH",
-   "current": 45,
-   "previous": 12,
-   "diff": 33
-  },
-  {
-   "name": "FR",
-   "current": 45,
-   "previous": 20,
-   "diff": 25
-  },
-  {
-   "name": "BR",
-   "current": 31,
-   "previous": 13,
-   "diff": 18
-  },
-  {
-   "name": "US",
-   "current": 504,
-   "previous": 493,
-   "diff": 11
-  },
-  {
    "name": "USA",
    "current": 10,
    "previous": 0,
    "diff": 10
   },
   {
-   "name": "RU",
-   "current": 11,
-   "previous": 2,
-   "diff": 9
-  },
-  {
    "name": "Brazil",
    "current": 9,
    "previous": 0,
    "diff": 9
+  },
+  {
+   "name": "India",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "Italy",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "Germany",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "Canada",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "China",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "PS",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 475,
+   "current": 528,
    "previous": 1,
-   "diff": 474
+   "diff": 527
   },
   {
-   "name": "Not Found",
-   "current": 204,
-   "previous": 148,
-   "diff": 56
+   "name": "Construction",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 155,
-   "previous": 113,
-   "diff": 42
+   "name": "Insurance",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
   },
   {
-   "name": "Professional Services",
-   "current": 186,
-   "previous": 152,
-   "diff": 34
+   "name": "Legal",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
   },
   {
-   "name": "Healthcare",
-   "current": 188,
-   "previous": 157,
-   "diff": 31
+   "name": "Automotive",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
-   "name": "Government & Defense",
-   "current": 57,
-   "previous": 35,
-   "diff": 22
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 38,
+   "current": 14,
    "previous": 18,
-   "diff": 20
+   "diff": -4
   },
   {
-   "name": "Technology",
-   "current": 163,
-   "previous": 143,
-   "diff": 20
+   "name": "Hospitality",
+   "current": 24,
+   "previous": 30,
+   "diff": -6
   },
   {
-   "name": "Other",
-   "current": 112,
-   "previous": 94,
-   "diff": 18
+   "name": "Government & Defense",
+   "current": 27,
+   "previous": 35,
+   "diff": -8
   },
   {
-   "name": "Financial Services",
-   "current": 89,
-   "previous": 75,
-   "diff": 14
+   "name": "Energy & Utilities",
+   "current": 17,
+   "previous": 36,
+   "diff": -19
   }
  ],
  "new_groups": [
@@ -242,7 +242,6 @@
   "Wallstreet",
   "alduin",
   "aoqin leaks",
-  "azur",
   "azur group",
   "bavacai",
   "black nevas",
@@ -251,13 +250,10 @@
   "brain cipher",
   "climax",
   "gorgona",
-  "h4x0r laab",
   "iah647",
   "inc ransom",
-  "kotik",
   "leakeddata",
   "memory hole",
-  "onslaught",
   "osiris2026",
   "puppeteer",
   "redwire",
@@ -271,8 +267,7 @@
   "takeover",
   "tempest",
   "the cabal",
-  "thecabal",
   "ven0m"
  ],
- "jp_current": 13
+ "jp_current": 6
 }
