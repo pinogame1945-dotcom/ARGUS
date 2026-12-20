@@ -1,49 +1,49 @@
 {
- "generated_at": "2026-12-20T20:42:18.079857+00:00",
+ "generated_at": "2026-12-20T21:13:00.148378+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-07",
-   "count": 0
+   "count": 68
   },
   {
    "date": "2026-12-08",
-   "count": 0
+   "count": 43
   },
   {
    "date": "2026-12-09",
-   "count": 0
+   "count": 99
   },
   {
    "date": "2026-12-10",
-   "count": 0
+   "count": 78
   },
   {
    "date": "2026-12-11",
-   "count": 0
+   "count": 55
   },
   {
    "date": "2026-12-12",
-   "count": 0
+   "count": 52
   },
   {
    "date": "2026-12-13",
-   "count": 6
+   "count": 38
   },
   {
    "date": "2026-12-14",
-   "count": 44
+   "count": 68
   },
   {
    "date": "2026-12-15",
-   "count": 80
+   "count": 112
   },
   {
    "date": "2026-12-16",
-   "count": 166
+   "count": 173
   },
   {
    "date": "2026-12-17",
-   "count": 146
+   "count": 182
   },
   {
    "date": "2026-12-18",
@@ -65,7 +65,7 @@
   },
   {
    "name": "medusalocker",
-   "count": 89
+   "count": 90
   },
   {
    "name": "2027 dataleaks",
@@ -76,6 +76,14 @@
    "count": 48
   },
   {
+   "name": "thegentlemen",
+   "count": 31
+  },
+  {
+   "name": "braincipher",
+   "count": 22
+  },
+  {
    "name": "brain cipher",
    "count": 22
   },
@@ -84,20 +92,20 @@
    "count": 20
   },
   {
-   "name": "qilin",
-   "count": 15
-  },
-  {
-   "name": "sanguis",
-   "count": 15
-  },
-  {
    "name": "gorgona",
-   "count": 14
+   "count": 18
   },
   {
    "name": "ven0m",
-   "count": 13
+   "count": 18
+  },
+  {
+   "name": "sanguis",
+   "count": 17
+  },
+  {
+   "name": "qilin",
+   "count": 15
   },
   {
    "name": "metaencryptor",
@@ -110,14 +118,6 @@
   {
    "name": "tempest",
    "count": 12
-  },
-  {
-   "name": "emperador",
-   "count": 11
-  },
-  {
-   "name": "genesis",
-   "count": 10
   }
  ]
 }
