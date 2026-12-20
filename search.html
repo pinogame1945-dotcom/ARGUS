@@ -8,7 +8,7 @@ input{width:100%;box-sizing:border-box;padding:12px;border-radius:8px;border:1px
 .sub{color:#9fb0c0;font-size:12px}a{color:#4da3ff}</style></head><body><main>
 <h1>企業名検索</h1>
 <p class="sub">掲載は攻撃グループの主張であり、侵害の確認ではありません。</p>
-<input id="q" placeholder="企業名・グループ名で検索">
+<input id="q" placeholder="企業名検索（例: group:qilin country:日本 sector:医療 japan）">
 <label class="sub"><input type="checkbox" id="jp" style="width:auto"> 日本関連のみ</label>
 <div id="out"></div>
 <p><a href="index.html">← ダッシュボード</a></p></main>
@@ -18,9 +18,15 @@ fetch("search.json").then(r=>r.json()).then(d=>{data=d;render();});
 function render(){
   const q=document.getElementById("q").value.toLowerCase();
   const jp=document.getElementById("jp").checked;
-  const hits=data.filter(x=>(!jp||x.japan)&&(!q||(x.victim||"").toLowerCase().includes(q)||x.group.includes(q))).slice(0,100);
+  const terms=q.split(/\s+/).filter(Boolean);
+  const match=x=>terms.every(t=>{
+    if(t==="japan")return x.japan;
+    const m=t.match(/^(group|country|sector):(.+)$/);
+    if(m)return (x[m[1]]||"").toLowerCase().includes(m[2]);
+    return (x.victim||"").toLowerCase().includes(t)||x.group.includes(t);});
+  const hits=data.filter(x=>(!jp||x.japan)&&match(x)).slice(0,100);
   document.getElementById("out").innerHTML=hits.map(x=>
-    `<div class="row"><b>${x.victim}</b> <span class="sub">${x.date} / <a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> / ${x.country} / ${x.sector}${x.japan?" / 日本関連（推定）":""}</span></div>`).join("")
+    `<div class="row"><b>${x.victim}</b> <span class="sub">${x.date} / <a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> / ${x.country} / ${x.sector}${x.japan?" / 日本関連（推定）":""} / ${x.grade||""}</span></div>`).join("")
     || '<p class="sub">該当なし</p>';
 }
 document.getElementById("q").addEventListener("input",render);
