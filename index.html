@@ -98,6 +98,18 @@ Promise.all(["dashboard.json","japan.json","search-recent.json"].map(u=>fetch(u+
  bars(document.getElementById("sectors"),a.by_sector_30d);});
 window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#d64533;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
 </script><script>
+fetch("vuln.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+ const el=document.getElementById("vuln");
+ const head=`<div class="sub">直近7日 ${d.recent_7d.toLocaleString()}件 ／ 累計 ${d.total.toLocaleString()}件</div>`;
+ if(!d.items.length){el.innerHTML=head+"<div>新規追加はありません。</div>";return;}
+ el.innerHTML=head+d.items.slice(0,5).map(x=>
+  `<div class="row"><div><a href="cve.html?id=${encodeURIComponent(x.cve)}">${esc(x.cve)}</a>`+
+  `<span class="badge">${esc(x.vendor)}</span><span class="badge">${esc(x.product)}</span>`+
+  (x.ransomware==="Known"?`<span class="badge">ランサムウェア悪用あり</span>`:"")+
+  `</div><div class="meta">追加 ${esc(x.date_added)}<br>期限 ${esc(x.due)}</div></div>`).join("")+
+  `<div class="sub"><a href="vuln.html">脆弱性情報の一覧へ</a></div>`;
+}).catch(e=>{document.getElementById("vuln").textContent="データ取得に失敗しました";});
+</script><script>
 fetch("news.json?v="+Date.now()).then(r=>r.json()).then(d=>{
  const el=document.getElementById("news");
  if(!d.articles.length){el.textContent="公開中の記事はありません。";return;}
