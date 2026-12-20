@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="description" content="ARGUSは、ランサムウェア攻撃グループのリークサイト掲載を毎時収集・統合し、日本語で動向を追う脅威インテリジェンスサイトです。掲載は攻撃グループの主張であり、侵害の確認ではありません。">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="ARGUS — ランサムウェア動向"><meta property="og:description" content="ランサムウェア攻撃グループの掲載動向を毎時更新。日本関連事案の裏取りと経緯も追跡します。">
+<meta property="og:url" content="https://argus-jp.com/"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>週間レポート — ARGUS</title>
+<style>
+:root{--bg:#0b0f14;--panel:#131a22;--line:#22303f;--text:#e8eef4;--muted:#93a5b5;--accent:#5aa9ff;--accent2:#7ee2b8}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.6}
+main{padding:24px 16px 48px;max-width:980px;margin:auto}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:.02em}h2{font-size:15px;margin:0 0 12px;color:var(--muted);letter-spacing:.08em}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.nav a{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;background:var(--panel)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.card,section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.card{margin:0}.num{font-size:28px;font-weight:700}.sub{color:var(--muted);font-size:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 48px;gap:10px;align-items:center;font-size:13px;margin:6px 0}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{background:#1d2835;border-radius:6px;height:12px;overflow:hidden}
+.fill{background:linear-gradient(90deg,var(--accent),var(--accent2));height:12px;border-radius:6px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:none}.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:11px;color:var(--muted);margin-left:6px}
+input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:15px;margin:8px 0}
+footer{color:var(--muted);font-size:12px;margin-top:24px}
+@media(max-width:640px){.bar{grid-template-columns:100px 1fr 40px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+</style></head><body><main>
+<h1>週間レポート</h1>
+<div class="sub" id="updated"></div>
+<div class="sub"><a href="index.html">トップ</a> / <a href="japan.html">日本関連</a> / <a href="about.html">このサイトについて</a></div>
+<section><h2>今週の概況</h2><div id="summary"></div></section>
+<section><h2>グループ別の動き（直近7日）</h2><div id="groups"></div></section>
+<section><h2>日本関連</h2><div id="japan"></div></section>
+<section><h2>読み方と注意</h2>
+<p>件数はリークサイトへの掲載数であり、侵害の確認数ではありません。掲載は攻撃グループの主張に基づきます。収集開始直後の期間は前週比が大きく歪むため、推移の解釈には注意してください。</p></section>
+<footer>掲載は攻撃グループの主張であり、侵害の確認ではありません。出典: RansomLook (CC BY 4.0) / ransomwatch (Unlicense) / Ransomware.live / RansomFeed / MISP galaxy (CC0)</footer>
+</main><script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+Promise.all(["dashboard.json","weekly.json","japan.json","search.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.json())))
+.then(([d,w,jp,search])=>{
+ document.getElementById("updated").textContent="最終更新: "+new Date(d.generated_at).toLocaleString("ja-JP",{timeZone:"Asia/Tokyo"});
+ const top=w.group_contribution.slice(0,3).map(g=>esc(g.name)+"（"+g.current+"件）").join("、");
+ document.getElementById("summary").innerHTML="<p>直近7日の新規掲載は <b>"+w.current_total.toLocaleString()+"件</b> でした。掲載の中心は "+top+" です。統合事案の総数は "+d.all_sources.total.toLocaleString()+"件、直近30日では "+d.all_sources.recent_30d.toLocaleString()+"件です。</p>";
+ document.getElementById("groups").innerHTML=w.group_contribution.slice(0,10).map(g=>'<div class="row"><div><a href="group.html?name='+encodeURIComponent(g.name)+'">'+esc(g.name)+'</a></div><div class="meta">'+g.current+'件</div></div>').join("");
+ const recent=search.filter(x=>x.japan).slice(0,10);
+ document.getElementById("japan").innerHTML="<p>日本関連（推定）は累計 "+jp.japan_related.toLocaleString()+"件です。直近の掲載は次のとおりです。裏取り状況は各組織のページで確認できます。</p>"+
+  recent.map(x=>'<div class="row"><div><a href="victim.html?name='+encodeURIComponent(x.victim)+'">'+esc(x.victim_ja||x.victim)+'</a><span class="badge">'+esc(x.status||"未確認")+'</span></div><div class="meta">'+esc(x.date)+'<br>'+esc(x.group)+'</div></div>').join("");
+});
+window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#ff8a8a;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script><!-- End Cloudflare Web Analytics --></body></html>
