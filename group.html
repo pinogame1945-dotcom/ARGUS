@@ -36,10 +36,12 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const name=new URLSearchParams(location.search).get("name")||"";
-if(name){document.title=name+" | ARGUS";const m=document.querySelector('meta[property="og:title"]');if(m)m.content=name+"（攻撃グループ） | ARGUS";const d=document.querySelector('meta[name="description"]');if(d)d.content=name+"のランサムウェア掲載動向・履歴。掲載は攻撃グループの主張であり、侵害の確認ではありません。";}
-document.getElementById("title").textContent=name;
+function noindex(){const m=document.createElement("meta");m.name="robots";m.content="noindex";document.head.appendChild(m);}
 Promise.all([fetch("groups.json?v="+Date.now()).then(r=>r.json()),fetch("search.json?v="+Date.now()).then(r=>r.json())]).then(([gs,data])=>{
  const g=gs.find(x=>x.name===name);
+ if(!g){noindex();document.title="該当なし | ARGUS";document.getElementById("title").textContent="該当する掲載がありません";document.getElementById("meta").textContent="このグループ名の掲載は確認できませんでした。";return;}
+ document.title=name+" | ARGUS";const m=document.querySelector('meta[property="og:title"]');if(m)m.content=name+"（攻撃グループ） | ARGUS";const d=document.querySelector('meta[name="description"]');if(d)d.content=name+"のランサムウェア掲載動向・履歴。掲載は攻撃グループの主張であり、侵害の確認ではありません。";
+ document.getElementById("title").textContent=name;
  if(g)document.getElementById("meta").textContent=`掲載 ${g.total}件 / 初出 ${g.first_seen} / 最終確認 ${g.last_seen}。掲載は攻撃グループの主張であり、侵害の確認ではありません。`;
  document.getElementById("out").innerHTML=data.filter(x=>x.group===name).slice(0,100).map(x=>
   `<div class="row"><b><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a></b> <span class="sub">${esc(x.date)} / ${esc(x.country)} / ${esc(x.sector)}</span></div>`).join("");});
