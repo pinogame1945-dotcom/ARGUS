@@ -32,8 +32,10 @@ footer{color:var(--muted);font-size:12px;margin-top:24px}
 <section><h2>業種別</h2><div id="sectors"></div></section>
 <footer>日本関連は国・ドメイン・組織名からの推定分類です。掲載は攻撃グループの主張であり、侵害の確認ではありません。</footer>
 </main><script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
 function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
- el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${i.name??i.month}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
+ el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${esc(i.name??i.month)}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
 Promise.all([fetch("japan.json").then(r=>r.json()),fetch("search.json").then(r=>r.json())])
 .then(([d,search])=>{
  const jp=search.filter(x=>x.japan);
@@ -42,12 +44,13 @@ Promise.all([fetch("japan.json").then(r=>r.json()),fetch("search.json").then(r=>
  document.getElementById("cards").innerHTML=[
   [d.japan_related,"日本関連（推定）"],
   [jp.filter(x=>x.date>=cut).length,"直近30日"],
-  [d.by_group.length,"関与グループ"],
+  [d.group_count??d.by_group.length,"関与グループ"],
   [Math.round(d.japan_related/d.total_incidents*1000)/10+"%","全体に占める割合"]
  ].map(([n,l])=>`<div class="card"><div class="num">${typeof n==="number"?n.toLocaleString():n}</div><div class="sub">${l}</div></div>`).join("");
  document.getElementById("latest").innerHTML=jp.slice(0,15).map(x=>
-  `<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${x.victim}</a><span class="badge">${x.grade||""}</span></div><div class="meta">${x.date}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${x.group}</a> · ${x.sector}</div></div>`).join("");
+  `<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim)}</a><span class="badge">${esc(x.grade||"")}</span></div><div class="meta">${esc(x.date)}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a> · ${esc(x.sector)}</div></div>`).join("");
  bars(document.getElementById("months"),d.by_month.slice(-24));
  bars(document.getElementById("groups"),d.by_group);
  bars(document.getElementById("sectors"),d.by_sector);});
+window.addEventListener('unhandledrejection',()=>{document.body.insertAdjacentHTML('beforeend','<p style="color:#ff8a8a;padding:16px">データの取得に失敗しました。時間をおいて再読み込みしてください。</p>');});
 </script></body></html>
