@@ -60,12 +60,6 @@
    "diff": 13
   },
   {
-   "name": "metaencryptor",
-   "current": 12,
-   "previous": 0,
-   "diff": 12
-  },
-  {
    "name": "tempest",
    "current": 12,
    "previous": 0,
@@ -73,6 +67,12 @@
   },
   {
    "name": "rhysida",
+   "current": 12,
+   "previous": 0,
+   "diff": 12
+  },
+  {
+   "name": "metaencryptor",
    "current": 12,
    "previous": 0,
    "diff": 12
@@ -146,13 +146,13 @@
    "diff": 4
   },
   {
-   "name": "ES",
+   "name": "Italy",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "Canada",
+   "name": "BR",
    "current": 3,
    "previous": 0,
    "diff": 3
