@@ -38,7 +38,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 
 function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
  el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${esc(i.name??i.month)}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
-Promise.all(["dashboard.json","japan.json","search.json"].map(u=>fetch(u).then(r=>r.json())))
+Promise.all(["dashboard.json","japan.json","search.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.json())))
 .then(([d,jp,search])=>{
  const a=d.all_sources;
  document.getElementById("updated").textContent="更新: "+d.generated_at;
