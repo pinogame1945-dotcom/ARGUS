@@ -43,10 +43,10 @@ fetch("vuln.json?v="+Date.now()).then(r=>r.json()).then(d=>{
   `<div class="card"><div class="num">${d.total.toLocaleString()}</div><div class="sub">KEV累計</div></div>`+
   `<div class="card"><div class="num">${d.items.filter(x=>x.ransomware==="Known").length}</div><div class="sub">ランサムウェア悪用あり（最新100件中）</div></div>`;
  document.getElementById("list").innerHTML=d.items.map(x=>
-  `<div class="row"><span><a href="https://app.opencve.io/cve/${esc(x.cve)}" target="_blank" rel="noopener">${esc(x.cve)}</a> ${esc(x.vendor)} ${esc(x.product)}`+
+  `<div class="row"><span><a href="cve.html?id=${esc(x.cve)}">${esc(x.cve)}</a> ${esc(x.vendor)} ${esc(x.product)}`+
   (x.ransomware==="Known"?'<span class="badge">ランサムウェア悪用</span>':"")+
   (x.epss!=null?`<span class="badge">EPSS ${(x.epss*100).toFixed(1)}%</span>`:"")+
-  `<div class="sub">${esc(x.name)}</div></span>`+
+  `</span>`+
   `<span class="meta">追加 ${esc(x.date_added)}<br>期限 ${esc(x.due)}</span></div>`).join("");
 }).catch(e=>{document.getElementById("list").textContent="データ取得に失敗しました";});
 </script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
