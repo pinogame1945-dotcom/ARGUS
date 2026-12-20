@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T19:36:18.001255+00:00",
+ "generated_at": "2026-12-20T19:38:53.380912+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31031,
-  "recent_30d": 1181,
+  "recent_30d": 1134,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "medusalocker",
-    "count": 98
+    "count": 97
    },
    {
     "name": "2027 dataleaks",
@@ -19,7 +19,7 @@
    },
    {
     "name": "n0n",
-    "count": 79
+    "count": 76
    },
    {
     "name": "qilin",
@@ -31,11 +31,11 @@
    },
    {
     "name": "rhysida",
-    "count": 31
+    "count": 29
    },
    {
     "name": "incransom",
-    "count": 25
+    "count": 23
    },
    {
     "name": "brain cipher",
@@ -51,25 +51,25 @@
    },
    {
     "name": "aurora",
-    "count": 18
-   },
-   {
-    "name": "pixelleaks",
-    "count": 17
+    "count": 15
    },
    {
     "name": "sanguis",
     "count": 15
    },
    {
-    "name": "silentransomgroup",
+    "name": "play",
+    "count": 14
+   },
+   {
+    "name": "gorgona",
     "count": 14
    }
   ],
   "by_country_30d": [
    {
     "name": "US",
-    "count": 165
+    "count": 150
    },
    {
     "name": "Non Disponibile",
@@ -77,30 +77,30 @@
    },
    {
     "name": "GB",
-    "count": 22
+    "count": 19
    },
    {
     "name": "DE",
-    "count": 18
+    "count": 17
    },
    {
     "name": "CA",
-    "count": 16
-   },
-   {
-    "name": "IT",
     "count": 15
    },
    {
     "name": "IN",
-    "count": 14
+    "count": 13
    },
    {
-    "name": "CH",
+    "name": "IT",
     "count": 12
    },
    {
     "name": "ES",
+    "count": 11
+   },
+   {
+    "name": "CH",
     "count": 11
    },
    {
@@ -120,65 +120,65 @@
     "count": 8
    },
    {
-    "name": "JP",
+    "name": "TW",
     "count": 7
    }
   ],
   "by_sector_30d": [
    {
     "name": "Manufacturing",
-    "count": 66
-   },
-   {
-    "name": "Professional Services",
     "count": 64
    },
    {
-    "name": "Not Found",
-    "count": 54
+    "name": "Professional Services",
+    "count": 58
    },
    {
-    "name": "Technology",
+    "name": "Not Found",
     "count": 53
    },
    {
+    "name": "Technology",
+    "count": 46
+   },
+   {
     "name": "Other",
-    "count": 43
+    "count": 35
    },
    {
     "name": "Healthcare",
-    "count": 39
-   },
-   {
-    "name": "Retail & E-Commerce",
-    "count": 31
+    "count": 32
    },
    {
     "name": "Financial Services",
-    "count": 30
+    "count": 28
+   },
+   {
+    "name": "Retail & E-Commerce",
+    "count": 26
    },
    {
     "name": "Education",
-    "count": 25
+    "count": 24
    },
    {
     "name": "Government & Defense",
-    "count": 21
-   },
-   {
-    "name": "Energy & Utilities",
-    "count": 18
+    "count": 19
    },
    {
     "name": "Hospitality",
-    "count": 18
+    "count": 17
    },
    {
-    "name": "Transportation",
-    "count": 14
+    "name": "Energy & Utilities",
+    "count": 16
    },
    {
     "name": "Agriculture and Food Production",
+    "count": 11
+   },
+   {
+    "name": "Transportation",
     "count": 11
    }
   ],
@@ -497,8 +497,8 @@
    }
   ],
   "jp_total": 204,
-  "country_known_pct": 42.8,
-  "sector_known_pct": 41.2
+  "country_known_pct": 41.2,
+  "sector_known_pct": 38.8
  },
  "commercial_ok_only": {
   "total": 16724,
