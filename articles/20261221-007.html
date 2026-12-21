@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ホスティングのバックアップ復元と賃貸管理サービス停止時の代替窓口を比較し、提供元の再開、利用企業の受入れ、停止中のデータ照合を分けて判断する方法を示す。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261221-007.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="サービスは戻った。業務は戻ったか　ホスティングと賃貸管理の停止から考える復旧の判定 | ARGUS">
+<meta property="og:description" content="ホスティングのバックアップ復元と賃貸管理サービス停止時の代替窓口を比較し、提供元の再開、利用企業の受入れ、停止中のデータ照合を分けて判断する方法を示す。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261221-007.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>サービスは戻った。業務は戻ったか　ホスティングと賃貸管理の停止から考える復旧の判定 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "サービスは戻った。業務は戻ったか　ホスティングと賃貸管理の停止から考える復旧の判定", "description": "ホスティングのバックアップ復元と賃貸管理サービス停止時の代替窓口を比較し、提供元の再開、利用企業の受入れ、停止中のデータ照合を分けて判断する方法を示す。", "datePublished": "2026-12-21T14:45:15+09:00", "dateModified": "2026-12-21T11:52:40+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261221-007.html", "url": "https://argus-jp.com/articles/20261221-007.html", "keywords": ["業務継続", "インシデント対応", "データ復元", "委託先管理"], "citation": ["https://www.conoha.jp/wing/news/?ap=2015055114&btn_id=top--news_wing-news", "https://www.onamae.com/news/article/11718/", "https://interrock.co.jp/support/information/22/", "https://support-qc.n-create.co.jp/information/info_20261219.php", "https://www.vigor-corp.co.jp/news/detail/453405", "https://csrc.nist.gov/pubs/sp/800/184/final"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+</style></head><body><main>
+<h1>サービスは戻った。業務は戻ったか　ホスティングと賃貸管理の停止から考える復旧の判定<span class="badge">深堀り</span></h1>
+<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
+<div class="sub">2026-12-21　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#バックアップから戻したサーバーで-何が戻ったのか">バックアップから戻したサーバーで、何が戻ったのか</a></li><li><a href="#アプリが止まっている間に-業務をどこへ移すのか">アプリが止まっている間に、業務をどこへ移すのか</a></li><li><a href="#復旧済み-を一つの欄にしない">「復旧済み」を一つの欄にしない</a></li><li><a href="#次の訓練では-戻す-より先に-戻ったと判断できるか-を試す">次の訓練では「戻す」より先に「戻ったと判断できるか」を試す</a></li><li><a href="#ARGUSの見方">ARGUSの見方</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>サイトが見えるようになっても、障害前に受け付けた問い合わせが戻ったとは限らない。連絡用アプリが止まっても、別の窓口で業務を続けられる場合がある。12月に公表されたレンタルサーバーと賃貸管理サービスの不正アクセス事案を比べると、提供元の「再開」と利用企業が判断する「業務復旧」は別の出来事だと分かる。再開の受入れ、停止中の記録の照合、代替手段を閉じる判断を、誰がどの証拠で行うべきか。</p>
+<h2 id="バックアップから戻したサーバーで-何が戻ったのか">バックアップから戻したサーバーで、何が戻ったのか</h2>
+<p>GMOインターネットは2026年12月13日、不正アクセスを確認して「お名前.com レンタルサーバー」と「ConoHa WING」を停止した。メールの送受信は14日までに再開。Web表示は17日朝から順次再開し、20日15時30分ごろに全サーバーで再開したと両サービスの案内で報告した。単に停止を解除したのではなく、対象環境を作り直し、不正アクセスの影響を受けていないバックアップからデータを復元したという。[1][2]</p>
+<p>ここには三つの時刻がある。サービスを止めた時刻、実際に戻したデータの時点、サイトを再開した時刻である。告知によれば、Webデータの復元に使われたのは12日午前6時より前に取得された最新のバックアップだ。この午前6時はバックアップを選ぶ境目で、各サイトが午前6時ちょうどに戻ったという意味ではない。サイトごとの実際のバックアップ時刻が分からなければ、午前6時より前の更新も、別の記録に基づいて確認が必要な場合がある。反対に、境目の後の更新がすべて失われたと一律には言えない。別の台帳や配信先に残ったものもあり得る。[1][2]</p>
+<p>利用企業が確かめるべき差分は、停止していた期間と一致しない。停止の直前に受け付けた取引は利用者には成功と見えていても、復元先にはないかもしれない。逆に、停止中にも別経路で処理が継続され、復旧時にすでに完了した案件もあり得る。バックアップの間隔から計算する「失ってよいデータの時間幅」と、実際に失われた業務記録の件数は別の数字である。復旧見込みの説明で前者だけを聞いても、後者を確定できない。</p>
+<p>再開を受け取る側も一枚岩ではない。ConoHa WINGを利用するインターロックは19日、多くの顧客サイトで閲覧が戻った一方、正常に動作するか引き続き確認が必要と説明した。20日には同社の対象保守プランのサービス復旧を確認したと告知し、表示や動作の不具合があれば相談するよう案内した。これは下流の事業者が自らのサービス範囲で行った確認であり、個々のサイトの問い合わせや注文が失われず復旧したことまで示すものではない。基盤事業者、サイトの保守事業者、サイトを使って顧客対応する企業は、それぞれ違う範囲の結果を見ている。[3]</p>
+<h2 id="アプリが止まっている間に-業務をどこへ移すのか">アプリが止まっている間に、業務をどこへ移すのか</h2>
+<p>日本情報クリエイトは12月19日、不動産管理サービス「くらさぽコネクト」で不正アクセスを確認し、同日19時ごろから入居者・オーナー向けアプリ、不動産会社向け管理ページ、「賃貸革命」との連携機能を止めた。19日の公表では、情報漏えいの詳細と影響範囲は調査中で、再開時期を示していない。ここで確認できる19時は停止開始の目安で、侵害が始まった時刻ではない。[4]</p>
+<p>同サービスを顧客連絡に使うヴィガーコーポレーションは、停止中の連絡先として電話、メールと自社サイトのフォームを示し、設備トラブルなどには別の24時間受付を案内した。代替経路が用意されていたことと、実際に何件受け付け、何件解決したかは区別すべきである。同社の告知から分かるのは前者で、後者やアプリへの記録の戻し方までは確認できない。重要なのは、利用者がアプリに入れなくても緊急の連絡先を見つけられるようにしていた点である。[5]</p>
+<p>この方法を自社に置き換えるなら、電話に出るだけでは足りない。想定例として、入居者が漏水を24時間窓口へ連絡し、翌朝、状況を知らない同居人がフォームから同じ件を送ったとする。担当者同士が同じ案件だと分からなければ、同じ設備業者に二重に手配する可能性がある。逆に、フォームで受付通知を送っただけで担当者が割り当てられなければ、顧客には処理が始まったように見えても漏水への対応は始まらない。代替経路の記録には、受付時刻、案件番号、引き継ぎ先、最終状態が必要である。氏名や連絡先などの詳細は閲覧者を絞り、照合に足りる情報だけを持つ。</p>
+<h2 id="復旧済み-を一つの欄にしない">「復旧済み」を一つの欄にしない</h2>
+<p>NISTの復旧ガイドSP 800-184は、重要な業務と資源の優先順位を確かめ、復旧手順を準備し、現実に近い条件で試して改善する考え方を示す。以下はその考え方を踏まえたARGUSの判定案であり、今回の事業者が実際に採用した手順ではない。ポイントは、提供元の発表を受け取った人、業務を試した人、停止中の記録を照合した人が、同じ「復旧済み」の欄を上書きしないことである。[6]</p>
+<h3 id="判定1-提供元は何を再開したか">判定1　提供元は何を再開したか</h3>
+<p>契約窓口とシステム管理者が、利用中のサービスと契約単位を特定する。提供元の案内から、再開した機能、まだ止まっている機能、復元時点、利用者側に求める作業を分けて記録する。以前のセッションや連携が有効か、再開前に必要な手続きがあるかも、公式のサポート経路で確かめる。全社向け告知でWebだけが戻っていれば、管理画面や外部連携まで戻ったことにはしない。</p>
+<p>通過の証拠は、当該契約・機能に対応する復旧案内と、自社側で許可されたアクセスの確認である。適用範囲やセキュリティ上の利用条件が不明な機能は保留する。障害の周知に便乗した連絡との区別が付くよう、管理者は普段から把握している公式窓口を使う。提供元が復元時点を明示していない場合は、機能の利用可否と復元時点の不明を別々に記録し、後段の記録照合を省略しない。</p>
+<h3 id="判定2-自社の業務を最後まで通せるか">判定2　自社の業務を最後まで通せるか</h3>
+<p>業務責任者が、復旧していなければ困る処理を挙げ、技術担当と一緒に入口から完了まで追う。問い合わせなら、入力画面の表示、受付、担当への通知、対応履歴の記録は別の工程である。通常の利用者権限で確かめる点も重要だ。管理者だけがアクセスできても、顧客や現場担当が同じ画面・機能を使える証明にはならない。試験は検証環境や許可された方法で行い、本番に不要な申込や顧客への通知を発生させない。</p>
+<p>通過の証拠は、対象の業務と役割ごとに残した結果、時刻、完了先である。確認項目を増やすより、止まってはいけない処理を優先する。たとえば緊急連絡は復旧確認を先に行い、急がない案内の更新は別扱いにできる。基幹側に連携されない、一部の顧客にだけ通知されない、エラー時に代替窓口へ誘導できないなど、行き止まりがあれば該当機能は保留する。「閲覧のみ可」「受付は電話を継続」といった部分再開の判断も、ここで業務責任者が明示する。</p>
+<h3 id="判定3-空白期間の記録を-再処理する前に照合したか">判定3　空白期間の記録を、再処理する前に照合したか</h3>
+<p>現場の受付担当が記録を集め、業務責任者が通常運用へ戻す可否を決める。見るべき範囲は、実際に戻った状態と、障害直前・障害中・再開直後の処理とのズレである。問い合わせなら送信先メール、受付番号、顧客管理システムの履歴。修繕なら緊急窓口の台帳、業者への依頼、作業完了の報告。できるだけ停止したシステムに依存しない記録と突き合わせる。同じシステムから作った二つの一覧だけでは、共通して消えた記録を見つけられないことがある。</p>
+<p>照合結果は「復元済み」「代替経路で処理済み」「未処理」「重複候補」「不明」に分ける。たとえば、復元先に受付がなくても修繕業者の完了記録があれば、再依頼するのではなく元の案件への記録追記を検討できる。一方、顧客の控えと受付記録が食い違い、業者への連絡結果も分からなければ、自動で再実行せず担当者が保留する。件数の合計がたまたま一致しても、欠落と重複が相殺される場合があるため、重要な案件は契約や受付の識別子で突き合わせる。</p>
+<p>通過の証拠は、分類した件数と、未解決案件の担当者・期限を記録した一覧である。重大案件の所在が分からない、支払いや外部手配の重複を否定できない場合は一括での再処理を止める。未解決案件が残っても、代替運用を続ける範囲と責任者が明確なら、それ以外の業務は段階的に戻せる。代替窓口を閉じる時刻も別に定め、利用者にはどの窓口に連絡すればよいかを案内する。切り替え後も、すでに受け付けた分をどう扱うかは台帳に残す。</p>
+<h2 id="次の訓練では-戻す-より先に-戻ったと判断できるか-を試す">次の訓練では「戻す」より先に「戻ったと判断できるか」を試す</h2>
+<p>委託先の復旧訓練に参加できなくても、利用企業側で練習できる。たとえば、事業者から「閲覧は復旧、送信機能は未確認。復元時点は12日朝より前」とだけ連絡が来たと置く。手元には復元された受付、電話台帳、外部委託先の作業報告を、重複と空欄がある状態で用意する。担当者に、何を通常運用へ戻してよいか、一括で戻してはいけない処理は何か、未確認分を誰に割り当てるかを決めてもらう。バックアップを実際に復元しなくても、復旧判定と引き継ぎの抜けは見つかる。</p>
+<p>測るのは、事業者の再開通知から自社の重要業務を受け入れるまでの時間、停止中の案件を照合するまでの時間、残った不明件数である。月末や連休に代替窓口が何件まで対応できるかも別に確認する。各時間を一つの「停止時間」にまとめると、提供元の復旧は速いのに自社で受付を再開できない原因や、受付は再開したのに照合に時間を要した原因が見えなくなる。訓練で出た差は、次の契約更新で入手したい情報や、社内の記録保管先を決める材料になる。</p>
+<h2 id="ARGUSの見方">ARGUSの見方</h2>
+<p>提供元の「再開」は、利用企業が確認を始める合図であって、自社の復旧宣言ではない。今回の二事案は一方が環境を作り直してデータを復元し、他方では利用企業がアプリを使えない間の窓口を案内した。発表から言えるのはここまでで、個別の未処理件数や復旧の成否を推測する必要はない。実務に持ち帰るべきなのは、正常に動くこと、必要な仕事が通ること、空白期間の記録が説明できることを分ける考え方だ。次に「復旧済み」と書くときは、どの判定が済み、残りは誰が見ているかを併記したい。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://www.conoha.jp/wing/news/?ap=2015055114&amp;btn_id=top--news_wing-news" rel="noopener">1. ConoHa WING：12月20日時点の再開報告</a></li><li><a href="https://www.onamae.com/news/article/11718/" rel="noopener">2. お名前.com レンタルサーバー：12月20日時点の再開報告</a></li><li><a href="https://interrock.co.jp/support/information/22/" rel="noopener">3. インターロック：12月19・20日の復旧状況</a></li><li><a href="https://support-qc.n-create.co.jp/information/info_20261219.php" rel="noopener">4. 日本情報クリエイト：くらさぽコネクトの一時停止</a></li><li><a href="https://www.vigor-corp.co.jp/news/detail/453405" rel="noopener">5. ヴィガーコーポレーション：停止中の連絡案内</a></li><li><a href="https://csrc.nist.gov/pubs/sp/800/184/final" rel="noopener">6. NIST SP 800-184：サイバーインシデントからの復旧ガイド</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://www.conoha.jp/wing/news/?ap=2015055114&amp;btn_id=top--news_wing-news" rel="noopener">ConoHa WING：12月20日時点の再開報告</a></li><li><a href="https://www.onamae.com/news/article/11718/" rel="noopener">お名前.com レンタルサーバー：12月20日時点の再開報告</a></li><li><a href="https://interrock.co.jp/support/information/22/" rel="noopener">インターロック：12月19・20日の復旧状況</a></li><li><a href="https://support-qc.n-create.co.jp/information/info_20261219.php" rel="noopener">日本情報クリエイト：くらさぽコネクトの一時停止</a></li><li><a href="https://www.vigor-corp.co.jp/news/detail/453405" rel="noopener">ヴィガーコーポレーション：停止中の連絡案内</a></li><li><a href="https://csrc.nist.gov/pubs/sp/800/184/final" rel="noopener">NIST SP 800-184：サイバーインシデントからの復旧ガイド</a></li></ul></section>
+<section><h2>他の記事</h2><div class="row"><div><a href="20261221-008.html">ZIPAIR、外部チャットから約9万7千件の情報流出　氏名や予約番号が対象</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-010.html">LiteLLM Proxyに管理者権限奪取と認証情報漏えいの脆弱性　部分修正で止めず更新を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-004.html">お名前.comとConoHa WING、全サーバーのWeb表示を再開　復元後の更新差分に注意</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-006.html">Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="INS-20261221-001.html">AI利用規程は何を守るために存在するのか――禁止事項の羅列から脱却する</a></div><div class="meta">2026-12-21</div></div></section>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
