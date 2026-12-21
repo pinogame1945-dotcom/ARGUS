@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 785,
+ "current_total": 789,
  "previous_total": 429,
- "change_pct": 83.0,
+ "change_pct": 83.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,9 +135,15 @@
    "diff": 5
   },
   {
-   "name": "osiris2026",
-   "current": 4,
-   "previous": 0,
+   "name": "barracuda",
+   "current": 6,
+   "previous": 2,
+   "diff": 4
+  },
+  {
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   },
   {
@@ -147,24 +153,18 @@
    "diff": 4
   },
   {
-   "name": "payoutsking",
+   "name": "osiris2026",
    "current": 4,
    "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "barracuda",
-   "current": 6,
-   "previous": 2,
    "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 378,
+   "current": 379,
    "previous": 69,
-   "diff": 309
+   "diff": 310
   },
   {
    "name": "Non Disponibile",
@@ -197,12 +197,6 @@
    "diff": 7
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "Canada",
    "current": 6,
    "previous": 0,
@@ -215,6 +209,12 @@
    "diff": 6
   },
   {
+   "name": "Italy",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
    "name": "NZ",
    "current": 5,
    "previous": 0,
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 416,
+   "current": 417,
    "previous": 37,
-   "diff": 379
+   "diff": 380
   },
   {
    "name": "Not Found",
@@ -242,9 +242,15 @@
   },
   {
    "name": "Hospitality",
-   "current": 13,
+   "current": 14,
    "previous": 7,
-   "diff": 6
+   "diff": 7
+  },
+  {
+   "name": "Healthcare",
+   "current": 46,
+   "previous": 42,
+   "diff": 4
   },
   {
    "name": "Energy & Utilities",
@@ -259,12 +265,6 @@
    "diff": 3
   },
   {
-   "name": "Healthcare",
-   "current": 44,
-   "previous": 42,
-   "diff": 2
-  },
-  {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
@@ -277,9 +277,9 @@
    "diff": 2
   },
   {
-   "name": "Education",
-   "current": 12,
-   "previous": 11,
+   "name": "Insurance",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   }
  ],
@@ -293,6 +293,7 @@
   "osiris2026",
   "sanguis",
   "soul",
+  "space bears",
   "takeover",
   "tempest",
   "the cabal"

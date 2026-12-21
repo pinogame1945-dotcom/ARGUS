@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T20:45:55.979094+00:00",
+ "generated_at": "2026-12-21T21:21:50.189367+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31728,
-  "recent_30d": 1958,
+  "total": 31732,
+  "recent_30d": 1962,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 610
+    "count": 611
    },
    {
     "name": "アメリカ",
-    "count": 538
+    "count": 540
    },
    {
     "name": "イギリス",
@@ -81,7 +81,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 70
+    "count": 71
    },
    {
     "name": "ブラジル",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 628
+    "count": 629
    },
    {
     "name": "専門サービス",
@@ -139,7 +139,7 @@
    },
    {
     "name": "医療",
-    "count": 182
+    "count": 184
    },
    {
     "name": "製造業",
@@ -178,11 +178,11 @@
     "count": 39
    },
    {
-    "name": "農業・食品",
-    "count": 38
+    "name": "宿泊・観光",
+    "count": 39
    },
    {
-    "name": "宿泊・観光",
+    "name": "農業・食品",
     "count": 38
    },
    {
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1652
+    "count": 1656
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 76.9
  },
  "commercial_ok_only": {
-  "total": 16655,
-  "recent_30d": 697,
+  "total": 16659,
+  "recent_30d": 701,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 453
+    "count": 454
    },
    {
     "name": "アメリカ",
-    "count": 92
+    "count": 94
    },
    {
     "name": "ブラジル",
@@ -588,7 +588,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 11
+    "count": 12
    },
    {
     "name": "ロシア",
@@ -638,11 +638,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 451
+    "count": 452
    },
    {
     "name": "医療",
-    "count": 40
+    "count": 42
    },
    {
     "name": "専門サービス",
@@ -669,15 +669,15 @@
     "count": 16
    },
    {
+    "name": "宿泊・観光",
+    "count": 11
+   },
+   {
     "name": "小売・EC",
     "count": 11
    },
    {
     "name": "運輸",
-    "count": 10
-   },
-   {
-    "name": "宿泊・観光",
     "count": 10
    },
    {
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 697
+    "count": 701
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 41.2,
-  "sector_known_pct": 39.3
+  "country_known_pct": 41.4,
+  "sector_known_pct": 39.5
  }
 }
