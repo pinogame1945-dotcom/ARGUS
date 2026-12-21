@@ -153,9 +153,9 @@
    "diff": 4
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "ransomhouse",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -197,27 +197,27 @@
    "diff": 6
   },
   {
-   "name": "ES",
-   "current": 6,
-   "previous": 1,
-   "diff": 5
-  },
-  {
    "name": "China",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "Israel",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
+   "name": "ES",
+   "current": 6,
+   "previous": 1,
+   "diff": 5
   },
   {
    "name": "BR",
    "current": 11,
    "previous": 7,
+   "diff": 4
+  },
+  {
+   "name": "Canada",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
