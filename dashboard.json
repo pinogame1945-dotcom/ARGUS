@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T13:22:18.673118+00:00",
+ "generated_at": "2026-12-21T14:28:52.336773+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31683,
-  "recent_30d": 1913,
+  "total": 31686,
+  "recent_30d": 1916,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 601
+    "count": 602
    },
    {
     "name": "アメリカ",
-    "count": 524
+    "count": 525
    },
    {
     "name": "イギリス",
@@ -101,7 +101,7 @@
    },
    {
     "name": "インド",
-    "count": 36
+    "count": 37
    },
    {
     "name": "イタリア",
@@ -134,11 +134,11 @@
     "count": 622
    },
    {
-    "name": "医療",
-    "count": 176
+    "name": "専門サービス",
+    "count": 178
    },
    {
-    "name": "専門サービス",
+    "name": "医療",
     "count": 176
    },
    {
@@ -174,12 +174,12 @@
     "count": 49
    },
    {
-    "name": "エネルギー・公益",
+    "name": "農業・食品",
     "count": 38
    },
    {
-    "name": "農業・食品",
-    "count": 37
+    "name": "エネルギー・公益",
+    "count": 38
    },
    {
     "name": "宿泊・観光",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1607
+    "count": 1610
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 76.5
  },
  "commercial_ok_only": {
-  "total": 16615,
-  "recent_30d": 657,
+  "total": 16618,
+  "recent_30d": 660,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 444
+    "count": 445
    },
    {
     "name": "アメリカ",
-    "count": 83
+    "count": 84
    },
    {
     "name": "ブラジル",
@@ -599,12 +599,12 @@
     "count": 8
    },
    {
-    "name": "スイス",
+    "name": "インド",
     "count": 8
    },
    {
-    "name": "インド",
-    "count": 7
+    "name": "スイス",
+    "count": 8
    },
    {
     "name": "スペイン",
@@ -650,7 +650,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 21
+    "count": 23
    },
    {
     "name": "製造業",
@@ -690,7 +690,7 @@
    },
    {
     "name": "農業・食品",
-    "count": 5
+    "count": 6
    },
    {
     "name": "建設",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 657
+    "count": 660
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 39.0,
-  "sector_known_pct": 36.1
+  "country_known_pct": 39.1,
+  "sector_known_pct": 36.4
  }
 }

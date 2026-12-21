@@ -4305,6 +4305,52 @@
   ]
  },
  {
+  "name": "insomnia",
+  "total": 57,
+  "first_seen": "2026-02-07",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    54
+   ],
+   [
+    "BR",
+    1
+   ],
+   [
+    "SG",
+    1
+   ],
+   [
+    "PA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    22
+   ],
+   [
+    "Professional Services",
+    14
+   ],
+   [
+    "Technology",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Not Found",
+    4
+   ]
+  ]
+ },
+ {
   "name": "termite",
   "total": 56,
   "first_seen": "2024-11-18",
@@ -4351,52 +4397,6 @@
    [
     "Agriculture and Food Production",
     3
-   ]
-  ]
- },
- {
-  "name": "insomnia",
-  "total": 56,
-  "first_seen": "2026-02-07",
-  "last_seen": "2026-12-09",
-  "top_countries": [
-   [
-    "US",
-    53
-   ],
-   [
-    "BR",
-    1
-   ],
-   [
-    "SG",
-    1
-   ],
-   [
-    "PA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    22
-   ],
-   [
-    "Professional Services",
-    13
-   ],
-   [
-    "Technology",
-    5
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Not Found",
-    4
    ]
   ]
  },
@@ -5940,6 +5940,48 @@
   ]
  },
  {
+  "name": "moneymessage",
+  "total": 34,
+  "first_seen": "2023-03-30",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    7
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "IN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    6
+   ],
+   [
+    "Energy & Utilities",
+    3
+   ],
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Transportation",
+    2
+   ],
+   [
+    "Manufacturing",
+    2
+   ]
+  ]
+ },
+ {
   "name": "vexy ransomware",
   "total": 34,
   "first_seen": "2026-09-03",
@@ -6080,44 +6122,6 @@
    [
     "Technology",
     1
-   ]
-  ]
- },
- {
-  "name": "moneymessage",
-  "total": 32,
-  "first_seen": "2023-03-30",
-  "last_seen": "2026-09-21",
-  "top_countries": [
-   [
-    "US",
-    7
-   ],
-   [
-    "GB",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    6
-   ],
-   [
-    "Energy & Utilities",
-    3
-   ],
-   [
-    "Transportation",
-    2
-   ],
-   [
-    "Manufacturing",
-    2
-   ],
-   [
-    "Professional Services",
-    2
    ]
   ]
  },

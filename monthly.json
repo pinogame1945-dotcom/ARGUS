@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1913,
+ "current_total": 1916,
  "previous_total": 1253,
- "change_pct": 52.7,
+ "change_pct": 52.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "thegentlemen",
-   "current": 159,
-   "previous": 124,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "thegentlemen",
+   "current": 159,
+   "previous": 124,
    "diff": 35
   },
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 517,
+   "current": 518,
    "previous": 178,
-   "diff": 339
+   "diff": 340
   },
   {
    "name": "Non Disponibile",
@@ -204,9 +204,9 @@
   },
   {
    "name": "US",
-   "current": 505,
+   "current": 506,
    "previous": 487,
-   "diff": 18
+   "diff": 19
   },
   {
    "name": "Brazil",
@@ -242,15 +242,15 @@
   },
   {
    "name": "Professional Services",
-   "current": 176,
+   "current": 178,
    "previous": 150,
-   "diff": 26
+   "diff": 28
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 37,
+   "current": 38,
    "previous": 17,
-   "diff": 20
+   "diff": 21
   },
   {
    "name": "Government & Defense",

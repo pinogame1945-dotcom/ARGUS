@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 740,
+ "current_total": 743,
  "previous_total": 429,
- "change_pct": 72.5,
+ "change_pct": 73.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,15 +135,15 @@
    "diff": 5
   },
   {
-   "name": "barracuda",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
-  },
-  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "barracuda",
+   "current": 6,
+   "previous": 2,
    "diff": 4
   },
   {
@@ -153,18 +153,18 @@
    "diff": 4
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "osiris2026",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 369,
+   "current": 370,
    "previous": 69,
-   "diff": 300
+   "diff": 301
   },
   {
    "name": "Non Disponibile",
@@ -197,12 +197,6 @@
    "diff": 7
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "BR",
    "current": 13,
    "previous": 7,
@@ -210,6 +204,12 @@
   },
   {
    "name": "Canada",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -247,27 +247,27 @@
    "diff": 4
   },
   {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 8,
-   "diff": 3
-  },
-  {
    "name": "Government & Defense",
    "current": 19,
    "previous": 16,
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 8,
+   "diff": 3
   },
   {
    "name": "Construction",
    "current": 3,
    "previous": 1,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
