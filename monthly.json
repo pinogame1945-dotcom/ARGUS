@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1970,
+ "current_total": 1971,
  "previous_total": 1270,
- "change_pct": 55.1,
+ "change_pct": 55.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,15 +135,15 @@
    "diff": 16
   },
   {
-   "name": "sanguis",
-   "current": 15,
-   "previous": 0,
-   "diff": 15
-  },
-  {
    "name": "rhysida",
    "current": 42,
    "previous": 27,
+   "diff": 15
+  },
+  {
+   "name": "sanguis",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   },
   {
@@ -198,9 +198,9 @@
   },
   {
    "name": "BR",
-   "current": 37,
+   "current": 38,
    "previous": 14,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "Brazil",
@@ -260,9 +260,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 174,
+   "current": 175,
    "previous": 161,
-   "diff": 13
+   "diff": 14
   },
   {
    "name": "Transportation",

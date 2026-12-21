@@ -5561,6 +5561,56 @@
   ]
  },
  {
+  "name": "whitearmor",
+  "total": 38,
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "CO",
+    4
+   ],
+   [
+    "BR",
+    3
+   ],
+   [
+    "CN",
+    2
+   ],
+   [
+    "AR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    8
+   ],
+   [
+    "Healthcare",
+    7
+   ],
+   [
+    "Transportation",
+    5
+   ],
+   [
+    "Manufacturing",
+    5
+   ],
+   [
+    "Other",
+    4
+   ]
+  ]
+ },
+ {
   "name": "alduin",
   "total": 38,
   "first_seen": "2026-12-04",
@@ -5678,56 +5728,6 @@
    [
     "Manufacturing",
     2
-   ]
-  ]
- },
- {
-  "name": "whitearmor",
-  "total": 37,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "CO",
-    4
-   ],
-   [
-    "CN",
-    2
-   ],
-   [
-    "BR",
-    2
-   ],
-   [
-    "AR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    8
-   ],
-   [
-    "Healthcare",
-    6
-   ],
-   [
-    "Transportation",
-    5
-   ],
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Other",
-    4
    ]
   ]
  },
