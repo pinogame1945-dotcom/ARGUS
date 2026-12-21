@@ -1268,13 +1268,13 @@
  },
  {
   "name": "ransomhouse",
-  "total": 244,
+  "total": 245,
   "first_seen": "2022-05-09",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-21",
   "top_countries": [
    [
     "US",
-    28
+    29
    ],
    [
     "JP",
@@ -1296,7 +1296,7 @@
   "top_sectors": [
    [
     "Manufacturing",
-    23
+    24
    ],
    [
     "Healthcare",
@@ -5761,6 +5761,56 @@
   ]
  },
  {
+  "name": "eclipse",
+  "total": 36,
+  "first_seen": "2026-08-16",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    7
+   ],
+   [
+    "SG",
+    6
+   ],
+   [
+    "IN",
+    4
+   ],
+   [
+    "IT",
+    2
+   ],
+   [
+    "JP",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Transportation",
+    5
+   ],
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Professional Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "soulgroup",
   "total": 36,
   "first_seen": "2026-11-19",
@@ -5886,56 +5936,6 @@
    [
     "Financial Services",
     2
-   ]
-  ]
- },
- {
-  "name": "eclipse",
-  "total": 34,
-  "first_seen": "2026-08-16",
-  "last_seen": "2026-12-20",
-  "top_countries": [
-   [
-    "US",
-    7
-   ],
-   [
-    "SG",
-    6
-   ],
-   [
-    "IN",
-    4
-   ],
-   [
-    "IT",
-    2
-   ],
-   [
-    "JP",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Transportation",
-    5
-   ],
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Other",
-    4
-   ],
-   [
-    "Professional Services",
-    3
    ]
   ]
  },

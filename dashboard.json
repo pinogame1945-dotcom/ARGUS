@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T12:27:13.417329+00:00",
+ "generated_at": "2026-12-21T13:22:18.673118+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31680,
-  "recent_30d": 1910,
+  "total": 31683,
+  "recent_30d": 1913,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 523
+    "count": 524
    },
    {
     "name": "イギリス",
@@ -109,7 +109,7 @@
    },
    {
     "name": "スペイン",
-    "count": 22
+    "count": 23
    },
    {
     "name": "オーストラリア",
@@ -143,7 +143,7 @@
    },
    {
     "name": "製造業",
-    "count": 175
+    "count": 176
    },
    {
     "name": "テクノロジー",
@@ -155,7 +155,7 @@
    },
    {
     "name": "その他",
-    "count": 102
+    "count": 103
    },
    {
     "name": "金融",
@@ -163,7 +163,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 52
+    "count": 53
    },
    {
     "name": "教育",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1604
+    "count": 1607
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.9,
-  "sector_known_pct": 76.4
+  "country_known_pct": 73.0,
+  "sector_known_pct": 76.5
  },
  "commercial_ok_only": {
-  "total": 16611,
-  "recent_30d": 653,
+  "total": 16615,
+  "recent_30d": 657,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -534,7 +534,7 @@
    },
    {
     "name": "qilin",
-    "count": 17
+    "count": 18
    },
    {
     "name": "sanguis",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 81
+    "count": 83
    },
    {
     "name": "ブラジル",
@@ -608,7 +608,7 @@
    },
    {
     "name": "スペイン",
-    "count": 5
+    "count": 6
    },
    {
     "name": "フィリピン",
@@ -653,20 +653,20 @@
     "count": 21
    },
    {
+    "name": "製造業",
+    "count": 20
+   },
+   {
     "name": "金融",
     "count": 20
    },
    {
-    "name": "製造業",
-    "count": 19
-   },
-   {
     "name": "政府・防衛",
-    "count": 15
+    "count": 16
    },
    {
     "name": "その他",
-    "count": 13
+    "count": 14
    },
    {
     "name": "小売・EC",
@@ -686,7 +686,7 @@
    },
    {
     "name": "エネルギー・公益",
-    "count": 6
+    "count": 7
    },
    {
     "name": "農業・食品",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 653
+    "count": 657
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 38.6,
-  "sector_known_pct": 35.7
+  "country_known_pct": 39.0,
+  "sector_known_pct": 36.1
  }
 }
