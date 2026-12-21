@@ -135,15 +135,15 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 42,
-   "previous": 27,
-   "diff": 15
-  },
-  {
    "name": "sanguis",
    "current": 15,
    "previous": 0,
+   "diff": 15
+  },
+  {
+   "name": "rhysida",
+   "current": 42,
+   "previous": 27,
    "diff": 15
   },
   {
