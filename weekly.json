@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 751,
+ "current_total": 760,
  "previous_total": 429,
- "change_pct": 75.1,
+ "change_pct": 77.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 78
+   "count": 85
   },
   {
    "name": "thegentlemen",
@@ -43,12 +43,12 @@
    "count": 14
   },
   {
-   "name": "tempest",
+   "name": "qilin",
    "count": 12
   },
   {
-   "name": "qilin",
-   "count": 11
+   "name": "tempest",
+   "count": 12
   },
   {
    "name": "emperador",
@@ -82,9 +82,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 78,
+   "current": 85,
    "previous": 27,
-   "diff": 51
+   "diff": 58
   },
   {
    "name": "memory hole",
@@ -111,15 +111,15 @@
    "diff": 8
   },
   {
-   "name": "emperador",
-   "current": 10,
-   "previous": 3,
-   "diff": 7
-  },
-  {
    "name": "endzone",
    "current": 7,
    "previous": 0,
+   "diff": 7
+  },
+  {
+   "name": "emperador",
+   "current": 10,
+   "previous": 3,
    "diff": 7
   },
   {
@@ -135,12 +135,6 @@
    "diff": 5
   },
   {
-   "name": "barracuda",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
-  },
-  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
@@ -153,18 +147,24 @@
    "diff": 4
   },
   {
+   "name": "barracuda",
+   "current": 6,
+   "previous": 2,
+   "diff": 4
+  },
+  {
    "name": "osiris2026",
-   "current": 3,
+   "current": 4,
    "previous": 0,
-   "diff": 3
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 371,
+   "current": 380,
    "previous": 69,
-   "diff": 302
+   "diff": 311
   },
   {
    "name": "Non Disponibile",
@@ -203,15 +203,15 @@
    "diff": 6
   },
   {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
-   "diff": 6
-  },
-  {
    "name": "Italy",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
    "diff": 6
   },
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 413,
+   "current": 422,
    "previous": 37,
-   "diff": 376
+   "diff": 385
   },
   {
    "name": "Not Found",
@@ -247,15 +247,15 @@
    "diff": 4
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 16,
-   "diff": 3
-  },
-  {
    "name": "Energy & Utilities",
    "current": 11,
    "previous": 8,
+   "diff": 3
+  },
+  {
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 16,
    "diff": 3
   },
   {

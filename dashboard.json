@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T16:22:09.608497+00:00",
+ "generated_at": "2026-12-21T17:22:02.936746+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31694,
-  "recent_30d": 1924,
+  "total": 31703,
+  "recent_30d": 1933,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -19,7 +19,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 123
+    "count": 130
    },
    {
     "name": "medusalocker",
@@ -27,7 +27,7 @@
    },
    {
     "name": "qilin",
-    "count": 97
+    "count": 98
    },
    {
     "name": "incransom",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 603
+    "count": 612
    },
    {
     "name": "アメリカ",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 622
+    "count": 631
    },
    {
     "name": "専門サービス",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1618
+    "count": 1627
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 73.0,
-  "sector_known_pct": 76.6
+  "country_known_pct": 72.7,
+  "sector_known_pct": 76.3
  },
  "commercial_ok_only": {
-  "total": 16621,
-  "recent_30d": 663,
+  "total": 16634,
+  "recent_30d": 676,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -518,7 +518,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 90
+    "count": 100
    },
    {
     "name": "n0n",
@@ -534,7 +534,7 @@
    },
    {
     "name": "qilin",
-    "count": 18
+    "count": 19
    },
    {
     "name": "sanguis",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 445
+    "count": 455
    },
    {
     "name": "アメリカ",
-    "count": 85
+    "count": 87
    },
    {
     "name": "ブラジル",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 445
+    "count": 454
    },
    {
     "name": "医療",
@@ -646,11 +646,11 @@
    },
    {
     "name": "テクノロジー",
-    "count": 25
+    "count": 27
    },
    {
     "name": "専門サービス",
-    "count": 25
+    "count": 27
    },
    {
     "name": "製造業",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 663
+    "count": 676
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 39.4,
-  "sector_known_pct": 36.7
+  "country_known_pct": 39.1,
+  "sector_known_pct": 36.5
  }
 }
