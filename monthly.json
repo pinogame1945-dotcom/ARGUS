@@ -135,15 +135,15 @@
    "diff": 16
   },
   {
-   "name": "sanguis",
-   "current": 15,
-   "previous": 0,
-   "diff": 15
-  },
-  {
    "name": "rhysida",
    "current": 42,
    "previous": 27,
+   "diff": 15
+  },
+  {
+   "name": "sanguis",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   },
   {
@@ -191,15 +191,15 @@
    "diff": 27
   },
   {
-   "name": "BR",
-   "current": 37,
-   "previous": 14,
-   "diff": 23
-  },
-  {
    "name": "US",
    "current": 510,
    "previous": 487,
+   "diff": 23
+  },
+  {
+   "name": "BR",
+   "current": 37,
+   "previous": 14,
    "diff": 23
   },
   {
