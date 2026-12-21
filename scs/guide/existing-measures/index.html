@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="これまでのセキュリティ対策は無駄にならない｜既存の取り組みをSCS評価制度に活かす方法について、SCS評価制度の原典に基づいて解説します。">
+<link rel="canonical" href="https://argus-jp.com/scs/guide/existing-measures/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="これまでのセキュリティ対策は無駄にならない｜既存の取り組みをSCS評価制度に活かす方法 | ARGUS">
+<meta property="og:description" content="これまでのセキュリティ対策は無駄にならない｜既存の取り組みをSCS評価制度に活かす方法について、SCS評価制度の原典に基づいて解説します。">
+<meta property="og:url" content="https://argus-jp.com/scs/guide/existing-measures/"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>これまでのセキュリティ対策は無駄にならない｜既存の取り組みをSCS評価制度に活かす方法 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "これまでのセキュリティ対策は無駄にならない｜既存の取り組みをSCS評価制度に活かす方法", "description": "これまでのセキュリティ対策は無駄にならない｜既存の取り組みをSCS評価制度に活かす方法について、SCS評価制度の原典に基づいて解説します。", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/scs/guide/existing-measures/", "url": "https://argus-jp.com/scs/guide/existing-measures/", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ARGUS", "item": "https://argus-jp.com/"}, {"@type": "ListItem", "position": 2, "name": "SCS CENTER", "item": "https://argus-jp.com/scs/"}, {"@type": "ListItem", "position": 3, "name": "制度解説", "item": "https://argus-jp.com/scs/guide/existing-measures/"}]}}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+.nav a:hover{color:var(--text);border-bottom-color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:18px 0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.card{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;margin:0}
+section{margin:34px 0}
+.num{font-size:32px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.sub{color:var(--muted);font-size:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 48px;gap:10px;align-items:center;font-size:13px;margin:5px 0}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{background:#2a2825;height:8px;overflow:hidden}
+.fill{background:#b8b2a6;height:8px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:none}.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+input{width:100%;padding:11px 12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:15px;margin:8px 0;border-radius:0}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:640px){.bar{grid-template-columns:100px 1fr 40px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}h1{font-size:23px}.tabs a{font-size:15px}}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0;margin:18px 0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.kpi .card{padding:14px 16px}.kpi .label{color:var(--muted);font-size:12px}
+.kpi .num{font-size:34px}
+.delta{font-size:12px;margin-left:8px;vertical-align:middle;font-weight:700}
+.up{color:#d64533}.down{color:var(--muted)}.flat{color:var(--muted);font-weight:400}
+.spark{width:100%;height:32px;margin-top:8px}
+</style><style>.article p{margin:14px 0}.article h2{margin-top:30px}.article h3{font-size:15px;margin:24px 0 8px}.article ul,.article ol{margin:10px 0;padding-left:22px}.article li{margin:4px 0}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}</style></head><body><main>
+<h1>これまでのセキュリティ対策は無駄にならない｜既存の取り組みをSCS評価制度に活かす方法</h1>
+<div class="tabs"><a href="../../../index.html">ランサムウェア動向</a><a href="../../../vuln.html">脆弱性情報</a><a href="../../../news.html">セキュリティニュース</a><a href="../../../feature.html">特集</a></div>
+<div class="sub">最終更新: 2026-12-21　参照原典: SCS-100・SCS-620 ほか（本文末尾の参考資料）</div>
+<nav class="nav"><a href="../../">SCS CENTER</a><a href="../../../index.html">ARGUSトップ</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#1-SCSは全く新しいセキュリティ基準ではない">1. SCSは全く新しいセキュリティ基準ではない</a></li><li><a href="#2-これまでセキュリティ対策に取り組んできた企業は有利">2. これまでセキュリティ対策に取り組んできた企業は有利</a></li><li><a href="#3-既存の対策をSCSの評価基準に読み替える">3. 既存の対策をSCSの評価基準に読み替える</a></li><li><a href="#4-過去の自己評価や監査結果も活用する">4. 過去の自己評価や監査結果も活用する</a></li><li><a href="#5-制度間のマッピングを活用する">5. 制度間のマッピングを活用する</a></li><li><a href="#6-不足している対策だけを補う">6. 不足している対策だけを補う</a></li><li><a href="#7-既存の取り組みを活用したSCSへの対応手順">7. 既存の取り組みを活用したSCSへの対応手順</a></li><li><a href="#8-ARGUSの見方">8. ARGUSの見方</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav>
+<section class="article"><p>SCS評価制度の導入に伴い、新たなセキュリティ対策や管理体制の整備が必要になると考えている企業もあるのではないでしょうか。</p>
+<p>しかし、SCS評価制度で求められる対策の多くは、これまで企業に求められてきたセキュリティ対策と共通しています。</p>
+<p>既にISMSを運用している企業や、業界固有のセキュリティ基準に対応してきた企業は、その取り組みをSCSへの対応にも活用できます。</p>
+<p>重要なのは、新たな制度に対応するためにすべてを一から整備することではなく、既存の対策をSCSの評価基準に照らして確認し、不足している部分を補うことです。</p>
+<p>本記事では、SCS評価制度の要求事項が策定された背景を踏まえ、これまでのセキュリティ対策をどのように活用すべきかを解説します。</p>
+<p>※本記事は2026年12月時点の制度関連資料に基づいています。</p>
+<h2 id="1-SCSは全く新しいセキュリティ基準ではない">1. SCSは全く新しいセキュリティ基準ではない</h2>
+<p>SCS評価制度の要求事項・評価基準は、既存のセキュリティ基準やフレームワークを参考に策定されています。</p>
+<p>代表的なものとして、以下が挙げられます。</p>
+<ul><li>自工会・部工会サイバーセキュリティガイドライン</li><li>英国のCyber Essentials</li><li>NIST Cybersecurity Framework（NIST CSF）</li></ul>
+<p>特に、自工会・部工会サイバーセキュリティガイドラインについては、制度構築の段階から整合性が考慮されています。</p>
+<p>経済産業省が2025年4月に公表した中間取りまとめでは、既存の業界ガイドラインとの整合性や、既存の自己評価結果の活用についても検討されています。</p>
+<p>また、制度構築に関するパブリックコメントへの回答では、自工会・部工会サイバーセキュリティガイドラインや英国のCyber Essentials等から必要な事項を抽出して、要求事項・評価基準を策定したことが示されています。</p>
+<p>つまり、SCS評価制度は、これまで存在しなかったセキュリティ対策を新たに定義するものではなく、既存の基準等を参考に、サプライチェーンにおいて求められる対策水準を整理し、評価する仕組みとして構築されています。</p>
+<p>既存のセキュリティ基準に対応してきた企業にとって、これまでの取り組みはSCSへの対応の土台となります。</p>
+<h2 id="2-これまでセキュリティ対策に取り組んできた企業は有利">2. これまでセキュリティ対策に取り組んできた企業は有利</h2>
+<p>セキュリティに関する制度やフレームワークは数多く存在しますが、企業に求められる対策には共通する部分が多くあります。</p>
+<p>例えば、以下のような対策です。</p>
+<div class="table-wrap"><table><thead><tr><th>対策領域</th><th>主な取り組み</th></tr></thead><tbody><tr><td>ガバナンス</td><td>セキュリティ方針の策定、責任者の設置</td></tr><tr><td>資産管理</td><td>IT資産の把握、管理台帳の整備</td></tr><tr><td>アクセス管理</td><td>権限の付与・変更・削除、定期的な確認</td></tr><tr><td>脆弱性管理</td><td>脆弱性情報の収集、アップデートの実施</td></tr><tr><td>セキュリティ教育</td><td>従業員への教育、実施記録の管理</td></tr><tr><td>取引先管理</td><td>委託先等のセキュリティ対策状況の確認</td></tr><tr><td>インシデント対応</td><td>報告経路や対応手順の整備</td></tr><tr><td>復旧対策</td><td>バックアップの取得、復旧手順の整備</td></tr></tbody></table></div>
+<p>これらは、SCS評価制度が導入される以前から、さまざまなセキュリティ基準やガイドラインで求められてきた対策です。</p>
+<p>例えば、ISMSを継続的に運用している企業であれば、既にセキュリティ方針や管理体制、リスク評価の仕組みが整備されていることが考えられます。</p>
+<p>自工会・部工会サイバーセキュリティガイドラインに対応している企業であれば、SCSと共通する対策について、既に自己評価や改善活動を実施している可能性があります。</p>
+<p>PCI DSSに対応している企業であれば、アクセス制御、脆弱性管理、ログ管理などの技術的な対策が整備されていることも考えられます。</p>
+<p>こうした企業は、対策そのものに加え、規程、管理台帳、運用記録、過去の評価結果などを保有しています。</p>
+<p>これらを活用できることは、一からセキュリティ対策を整備する企業と比較して、大きな利点となります。</p>
+<h2 id="3-既存の対策をSCSの評価基準に読み替える">3. 既存の対策をSCSの評価基準に読み替える</h2>
+<p>既にセキュリティ対策を実施している企業では、まず、その対策がSCSのどの評価基準に対応するのかを整理します。</p>
+<p>既存の規程や管理台帳の名称が、SCSの要求事項・評価基準に記載されている名称と一致している必要はありません。</p>
+<p>重要なのは、実施している対策の内容です。</p>
+<h3 id="例-IT資産管理">例：IT資産管理</h3>
+<p>企業がISMSへの対応や社内のIT管理業務として、既にIT資産台帳を整備しているケースを考えてみます。</p>
+<p>SCSへの対応に当たり、新たなIT資産台帳を作成する必要はありません。</p>
+<p>既存の台帳について、以下のような事項を確認します。</p>
+<ul><li>SCSが求める種類の機器が管理対象となっているか</li><li>必要な管理項目が記録されているか</li><li>実際の機器の状況が反映されているか</li></ul>
+<p>既存の台帳が評価基準を満たしていれば、その台帳を自己評価の根拠として活用できます。</p>
+<p>不足している管理項目があれば、既存の台帳に追加することで対応できます。</p>
+<h3 id="例-アクセス権限管理">例：アクセス権限管理</h3>
+<p>既にアクセス権限の申請・承認手続や定期的な棚卸しを実施している企業では、その運用をSCSの評価基準に照らして確認します。</p>
+<p>既存の申請記録、承認記録、棚卸し結果などは、自己評価の根拠となる可能性があります。</p>
+<p>評価基準を満たしているのであれば、SCS専用のアクセス権限管理手続や棚卸し業務を新たに設ける必要はありません。</p>
+<h3 id="例-インシデント対応">例：インシデント対応</h3>
+<p>企業が既にインシデント対応手順や緊急連絡体制を整備している場合、その内容をSCSの評価基準に照らして確認します。</p>
+<p>既存の手順で不足している事項が発見された場合には、手順を改訂します。</p>
+<p>SCSへの対応を理由として、既存のインシデント対応体制とは別の体制を構築する必要はありません。</p>
+<p>このように、既存の対策をSCSの評価基準に読み替えることで、新たに整備すべき対策を絞り込むことができます。</p>
+<h2 id="4-過去の自己評価や監査結果も活用する">4. 過去の自己評価や監査結果も活用する</h2>
+<p>企業がこれまで実施してきたセキュリティアセスメントや監査の結果も、SCSへの対応に活用できます。</p>
+<p>例えば、以下のような資料です。</p>
+<div class="table-wrap"><table><thead><tr><th>既存の評価・調査</th><th>SCSへの活用方法</th></tr></thead><tbody><tr><td>自工会・部工会ガイドラインの自己評価</td><td>共通する対策の実施状況を把握する</td></tr><tr><td>ISMSの内部監査</td><td>管理体制や運用上の問題を把握する</td></tr><tr><td>NIST CSFに基づくアセスメント</td><td>対策領域ごとの現状を把握する</td></tr><tr><td>PCI DSSの評価結果</td><td>技術的・組織的対策の実施状況を把握する</td></tr><tr><td>取引先からのセキュリティ調査</td><td>過去の回答内容や関連する証跡を確認する</td></tr><tr><td>脆弱性診断・設定診断</td><td>技術的な改善課題を把握する</td></tr></tbody></table></div>
+<p>過去の評価結果には、対策の実施状況だけでなく、関連する規程や証跡、担当部署、改善課題などが整理されている場合があります。</p>
+<p>これらの情報を活用することで、自己評価に必要な情報の収集や関係部署へのヒアリングを効率化できます。</p>
+<p>ただし、過去の評価結果をそのままSCSの評価結果として扱うのではなく、評価時点からの変更や、評価基準・対象範囲の違いを確認する必要があります。</p>
+<h2 id="5-制度間のマッピングを活用する">5. 制度間のマッピングを活用する</h2>
+<p>既存のセキュリティ基準とSCSの評価基準を対応付ける際には、制度間のマッピング資料が参考になります。</p>
+<p>NIST CSF、ISO/IEC 27001、CIS Controlsなどについては、異なる基準やフレームワークの要求事項・管理策を対応付けた資料が公開されています。</p>
+<p>また、SCSの要求事項は、NIST CSF 2.0の六つの機能に対応する形で整理されています。</p>
+<div class="table-wrap"><table><thead><tr><th>NIST CSF 2.0</th><th>SCS評価制度の大分類</th></tr></thead><tbody><tr><td>GOVERN（統治）</td><td>ガバナンスの整備・取引先管理</td></tr><tr><td>IDENTIFY（特定）</td><td>リスクの特定</td></tr><tr><td>PROTECT（防御）</td><td>攻撃等の防御</td></tr><tr><td>DETECT（検知）</td><td>攻撃等の検知</td></tr><tr><td>RESPOND（対応）</td><td>インシデントへの対応</td></tr><tr><td>RECOVER（復旧）</td><td>インシデントからの復旧</td></tr></tbody></table></div>
+<p>こうした対応関係を活用することで、既存の対策がSCSのどの領域に関連するのかを把握しやすくなります。</p>
+<p>例えば、既にNIST CSFに基づいてセキュリティ対策を整理している企業では、その整理結果を出発点として、SCSの具体的な評価基準との対応付けを進めることができます。</p>
+<p>ただし、マッピングによって関連性が示されていることは、要求内容が完全に一致していることを意味しません。</p>
+<p>マッピングは、関連する対策や評価基準を効率的に特定するための手段として活用し、最終的な適合状況は個々の評価基準に基づいて判断します。</p>
+<h2 id="6-不足している対策だけを補う">6. 不足している対策だけを補う</h2>
+<p>既存の対策とSCSの評価基準を対応付けた後は、具体的な差分を確認します。</p>
+<p>同じ対策領域であっても、制度によって求められる対象範囲、実施頻度、対応期限などが異なる場合があるためです。</p>
+<div class="table-wrap"><table><thead><tr><th>対策領域</th><th>既存の対策</th><th>差分が発見された場合の対応例</th></tr></thead><tbody><tr><td>IT資産管理</td><td>資産台帳を整備済み</td><td>不足している管理項目を追加する</td></tr><tr><td>アクセス権限管理</td><td>定期的な棚卸しを実施</td><td>棚卸しの対象や頻度を見直す</td></tr><tr><td>脆弱性管理</td><td>リスクに応じて更新を実施</td><td>対応期限や例外時の手続を見直す</td></tr><tr><td>セキュリティ教育</td><td>従業員への教育を実施</td><td>教育対象者や記録の管理方法を見直す</td></tr><tr><td>取引先管理</td><td>一部の委託先を評価</td><td>評価対象となる取引先を拡大する</td></tr><tr><td>インシデント対応</td><td>対応手順を整備済み</td><td>不足している報告・連絡手続を追加する</td></tr></tbody></table></div>
+<p>既存の対策が評価基準の一部を満たしているのであれば、不足している部分を改善します。</p>
+<p>例えば、脆弱性管理の仕組みが既に存在する企業では、SCSへの対応のために新たな脆弱性管理業務を構築するのではなく、既存の対応期限や例外時の手続を見直すことで対応できる場合があります。</p>
+<h3 id="適用範囲の違いにも注意する">適用範囲の違いにも注意する</h3>
+<p>既存の対策を活用する際には、SCSの適用範囲全体でその対策が実施されているかを確認する必要があります。</p>
+<p>例えば、PCI DSSへの対応としてカード決済システムのアクセス権限管理を実施していても、一般業務システムについて同様の管理が行われているとは限りません。</p>
+<p>この場合、既存の管理方法を活用しながら、必要に応じて対象範囲を拡大することが考えられます。</p>
+<p>対策の内容を一から検討するのではなく、既に確立されている管理方法を他の対象にも展開するという考え方です。</p>
+<h2 id="7-既存の取り組みを活用したSCSへの対応手順">7. 既存の取り組みを活用したSCSへの対応手順</h2>
+<p>既にセキュリティ対策を実施している企業では、以下のような手順でSCSへの対応を進めることが考えられます。</p>
+<div class="table-wrap"><table><thead><tr><th>手順</th><th>実施内容</th></tr></thead><tbody><tr><td>1. 適用範囲の決定</td><td>SCSの取得単位と対象となるIT基盤を整理する</td></tr><tr><td>2. 既存対策の整理</td><td>規程、管理台帳、運用記録、過去の評価結果を確認する</td></tr><tr><td>3. 評価基準への読み替え</td><td>既存の対策とSCSの評価基準を対応付ける</td></tr><tr><td>4. 差分分析</td><td>対象範囲、実施内容、頻度、証跡等の不足を確認する</td></tr><tr><td>5. 改善</td><td>不足している対策を既存の管理体制に組み込む</td></tr><tr><td>6. 自己評価</td><td>改善後の対策が評価基準を満たしているか確認する</td></tr></tbody></table></div>
+<p>この手順では、既存の対策を活用することを前提としています。</p>
+<p>既に十分な対策が実施されている領域については、その実施状況を確認し、評価の根拠を整理します。</p>
+<p>新たな対策の検討や整備に時間を費やすべきなのは、既存の対策では評価基準を満たせない領域です。</p>
+<h2 id="8-ARGUSの見方">8. ARGUSの見方</h2>
+<h3 id="新しい制度への対応と-新しい対策の実施は同義ではない">新しい制度への対応と、新しい対策の実施は同義ではない</h3>
+<p>SCS評価制度が新たに導入されるからといって、求められるセキュリティ対策のすべてが新しいわけではありません。</p>
+<p>これまで企業が実施してきた資産管理、アクセス権限管理、脆弱性管理、セキュリティ教育などは、引き続き有効な取り組みです。</p>
+<p>既存のセキュリティ基準に継続的に対応してきた企業ほど、SCSへの対応に活用できる対策や資料を多く保有していると考えられます。</p>
+<p>まずは、自社がこれまで実施してきた取り組みを正しく把握することが重要です。</p>
+<h3 id="制度ごとにセキュリティ管理体制を構築しない">制度ごとにセキュリティ管理体制を構築しない</h3>
+<p>複数のセキュリティ基準に対応している企業では、制度ごとに規程や管理台帳を整備し、個別に運用している場合があります。</p>
+<p>しかし、アクセス権限管理は、ISMSのために実施するものでも、SCSのために実施するものでもありません。</p>
+<p>不要なアクセス権限による情報漏えいや不正操作を防ぐために実施するものです。</p>
+<p>同じシステムに対して、制度ごとに異なる管理台帳を作成し、同じ内容の確認を繰り返すことは、管理工数の増加や情報の不整合につながります。</p>
+<p>企業として必要な対策を一元的に管理し、その成果を複数の制度への対応に活用する方が合理的です。</p>
+<h3 id="SCSを既存のセキュリティ対策の棚卸しに活用する">SCSを既存のセキュリティ対策の棚卸しに活用する</h3>
+<p>SCSへの対応を通じて、これまで実施してきた対策の不足や、管理業務の重複が発見されることも考えられます。</p>
+<p>その場合には、SCS専用の管理業務を追加するのではなく、既存の管理体制を改善する機会として活用すべきです。</p>
+<p>これまでの取り組みを土台とし、不足している対策を補い、その成果を継続的に維持する。</p>
+<p>それは、SCS評価制度への対応にとどまらず、企業全体のセキュリティ対策の改善にもつながります。</p>
+<p>制度が新しくなっても、企業が守るべき情報やシステムが変わるわけではありません。</p>
+<p>これまで積み重ねてきたセキュリティ対策を活かすことが、SCSへの合理的な対応の第一歩であると考えます。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li>経済産業省・国家サイバー統括室「サプライチェーン強化に向けたセキュリティ対策評価制度に関する中間取りまとめ」（2025年4月）</li><li>経済産業省「サプライチェーン強化に向けたセキュリティ対策評価制度」に関するパブリックコメント結果</li><li>SCS-400「★3・★4要求事項・評価基準」</li><li>SCS-620「★3・★4要求事項・評価基準 解説書」</li><li>自工会・部工会サイバーセキュリティガイドライン</li><li>NIST Cybersecurity Framework 2.0</li></ul></section>
+<section><h2>公式資料</h2><ul>
+<li><a href="https://www.ipa.go.jp/security/scs/details.html" rel="noopener">IPA「SCS評価制度の詳細情報」</a></li>
+<li><a href="https://www.meti.go.jp/policy/netsecurity/scs.html" rel="noopener">経済産業省「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」</a></li>
+</ul></section>
+<footer>ARGUSはSCS評価制度の公式機関ではありません。制度の正式な内容は公式資料を確認してください。　<a href="../../../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
