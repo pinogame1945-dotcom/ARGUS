@@ -135,27 +135,27 @@
    "diff": 5
   },
   {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
    "name": "barracuda",
    "current": 6,
    "previous": 2,
    "diff": 4
   },
   {
-   "name": "sub-rosa",
-   "current": 4,
-   "previous": 1,
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "ransomhouse",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "osiris2026",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -191,18 +191,6 @@
    "diff": 10
   },
   {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
-   "diff": 6
-  },
-  {
-   "name": "Canada",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "ES",
    "current": 7,
    "previous": 1,
@@ -212,6 +200,18 @@
    "name": "Italy",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "Canada",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
    "diff": 6
   },
   {
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Education",
-   "current": 11,
-   "previous": 11,
+   "name": "Legal",
+   "current": 1,
+   "previous": 1,
    "diff": 0
   }
  ],
