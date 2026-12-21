@@ -3896,6 +3896,52 @@
   ]
  },
  {
+  "name": "vortex",
+  "total": 67,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    46
+   ],
+   [
+    "DE",
+    4
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "IE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    35
+   ],
+   [
+    "Manufacturing",
+    7
+   ],
+   [
+    "Professional Services",
+    5
+   ],
+   [
+    "Not Found",
+    3
+   ],
+   [
+    "Financial Services",
+    2
+   ]
+  ]
+ },
+ {
   "name": "lamashtu",
   "total": 65,
   "first_seen": "2026-04-13",
@@ -3942,52 +3988,6 @@
    [
     "Transportation",
     5
-   ]
-  ]
- },
- {
-  "name": "vortex",
-  "total": 65,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "US",
-    45
-   ],
-   [
-    "DE",
-    4
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "IE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    34
-   ],
-   [
-    "Manufacturing",
-    7
-   ],
-   [
-    "Professional Services",
-    5
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Energy & Utilities",
-    2
    ]
   ]
  },
@@ -4305,6 +4305,56 @@
   ]
  },
  {
+  "name": "dark project",
+  "total": 58,
+  "first_seen": "2026-08-05",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    51
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "MX",
+    1
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    15
+   ],
+   [
+    "Healthcare",
+    12
+   ],
+   [
+    "Not Found",
+    5
+   ],
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Education",
+    4
+   ]
+  ]
+ },
+ {
   "name": "insomnia",
   "total": 57,
   "first_seen": "2026-02-07",
@@ -4346,56 +4396,6 @@
    ],
    [
     "Not Found",
-    4
-   ]
-  ]
- },
- {
-  "name": "dark project",
-  "total": 57,
-  "first_seen": "2026-08-05",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    50
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "MX",
-    1
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    15
-   ],
-   [
-    "Healthcare",
-    12
-   ],
-   [
-    "Not Found",
-    5
-   ],
-   [
-    "Professional Services",
-    4
-   ],
-   [
-    "Education",
     4
    ]
   ]

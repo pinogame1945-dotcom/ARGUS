@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:22:26.417220+00:00",
+ "generated_at": "2026-12-21T23:22:13.393369+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-08",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-21",
-   "count": 64
+   "count": 67
   }
  ],
  "active_groups_7d": [
@@ -104,6 +104,10 @@
    "count": 12
   },
   {
+   "name": "vortex",
+   "count": 11
+  },
+  {
    "name": "emperador",
    "count": 10
   },
@@ -113,10 +117,6 @@
   },
   {
    "name": "incransom",
-   "count": 9
-  },
-  {
-   "name": "play",
    "count": 9
   }
  ]

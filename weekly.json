@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 795,
+ "current_total": 798,
  "previous_total": 429,
- "change_pct": 85.3,
+ "change_pct": 86.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -51,6 +51,10 @@
    "count": 12
   },
   {
+   "name": "vortex",
+   "count": 11
+  },
+  {
    "name": "emperador",
    "count": 10
   },
@@ -60,10 +64,6 @@
   },
   {
    "name": "incransom",
-   "count": 9
-  },
-  {
-   "name": "play",
    "count": 9
   }
  ],
@@ -105,16 +105,16 @@
    "diff": 12
   },
   {
+   "name": "vortex",
+   "current": 11,
+   "previous": 3,
+   "diff": 8
+  },
+  {
    "name": "genesis",
    "current": 10,
    "previous": 2,
    "diff": 8
-  },
-  {
-   "name": "emperador",
-   "current": 10,
-   "previous": 3,
-   "diff": 7
   },
   {
    "name": "endzone",
@@ -123,10 +123,10 @@
    "diff": 7
   },
   {
-   "name": "vortex",
-   "current": 9,
+   "name": "emperador",
+   "current": 10,
    "previous": 3,
-   "diff": 6
+   "diff": 7
   },
   {
    "name": "handsome boy hacking club",
@@ -135,7 +135,7 @@
    "diff": 5
   },
   {
-   "name": "aoqin leaks",
+   "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -147,24 +147,24 @@
    "diff": 4
   },
   {
-   "name": "payoutsking",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "barracuda",
    "current": 6,
    "previous": 2,
+   "diff": 4
+  },
+  {
+   "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 378,
+   "current": 379,
    "previous": 69,
-   "diff": 309
+   "diff": 310
   },
   {
    "name": "Non Disponibile",
@@ -197,15 +197,15 @@
    "diff": 7
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "BR",
    "current": 13,
    "previous": 7,
+   "diff": 6
+  },
+  {
+   "name": "Italy",
+   "current": 6,
+   "previous": 0,
    "diff": 6
   },
   {
@@ -230,9 +230,9 @@
   },
   {
    "name": "Not Found",
-   "current": 73,
+   "current": 74,
    "previous": 37,
-   "diff": 36
+   "diff": 37
   },
   {
    "name": "Hospitality",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 47,
+   "current": 48,
    "previous": 42,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "Energy & Utilities",
@@ -265,15 +265,15 @@
    "diff": 3
   },
   {
-   "name": "Construction",
-   "current": 3,
-   "previous": 1,
-   "diff": 2
-  },
-  {
    "name": "Education",
    "current": 13,
    "previous": 11,
+   "diff": 2
+  },
+  {
+   "name": "Construction",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
