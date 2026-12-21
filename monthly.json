@@ -271,15 +271,15 @@
    "diff": 10
   },
   {
-   "name": "Technology",
-   "current": 155,
-   "previous": 147,
-   "diff": 8
-  },
-  {
    "name": "Financial Services",
    "current": 84,
    "previous": 76,
+   "diff": 8
+  },
+  {
+   "name": "Technology",
+   "current": 155,
+   "previous": 147,
    "diff": 8
   }
  ],

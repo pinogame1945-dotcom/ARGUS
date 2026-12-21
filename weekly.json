@@ -135,15 +135,15 @@
    "diff": 5
   },
   {
-   "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "incransom",
    "current": 9,
    "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -197,6 +197,12 @@
    "diff": 7
   },
   {
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
+   "diff": 6
+  },
+  {
    "name": "Canada",
    "current": 6,
    "previous": 0,
@@ -206,12 +212,6 @@
    "name": "Italy",
    "current": 6,
    "previous": 0,
-   "diff": 6
-  },
-  {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
    "diff": 6
   },
   {
@@ -247,27 +247,27 @@
    "diff": 4
   },
   {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 8,
-   "diff": 3
-  },
-  {
    "name": "Government & Defense",
    "current": 19,
    "previous": 16,
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 8,
+   "diff": 3
   },
   {
    "name": "Construction",
    "current": 3,
    "previous": 1,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {

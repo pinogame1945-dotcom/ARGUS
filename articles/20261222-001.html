@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ベーシックは12月21日、マーケティング基盤「ferret One」で顧客が登録した外部サービスとの連携用認証情報が第三者に取得されたと発表した。対象は21日13時時点で106サイト。取得した認証情報を使い、一部顧客の外部環境とベーシック自身のSalesforce環境に不正アクセスが行われた。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261222-001.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="ferret Oneで106サイト分の連携用認証情報が流出　接続先にも不正アクセス | ARGUS">
+<meta property="og:description" content="ベーシックは12月21日、マーケティング基盤「ferret One」で顧客が登録した外部サービスとの連携用認証情報が第三者に取得されたと発表した。対象は21日13時時点で106サイト。取得した認証情報を使い、一部顧客の外部環境とベーシック自身のSalesforce環境に不正アクセスが行われた。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261222-001.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>ferret Oneで106サイト分の連携用認証情報が流出　接続先にも不正アクセス | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "ferret Oneで106サイト分の連携用認証情報が流出　接続先にも不正アクセス", "description": "ベーシックは12月21日、マーケティング基盤「ferret One」で顧客が登録した外部サービスとの連携用認証情報が第三者に取得されたと発表した。対象は21日13時時点で106サイト。取得した認証情報を使い、一部顧客の外部環境とベーシック自身のSalesforce環境に不正アクセスが行われた。", "datePublished": "2026-12-22T02:43:37+09:00", "dateModified": "2026-12-22T00:01:35+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261222-001.html", "url": "https://argus-jp.com/articles/20261222-001.html", "keywords": ["ferret One", "SaaS連携", "不正アクセス"], "citation": ["https://www.release.tdnet.info/inbs/140120261221500200.pdf"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+</style></head><body><main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ferret Oneで106サイト分の連携用認証情報が流出　接続先にも不正アクセス</h1>
+<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
+<div class="sub">2026-12-22　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#106は認証情報を取得されたサイト数">106は認証情報を取得されたサイト数</a></li><li><a href="#連携先で旧認証情報を無効化し-利用履歴を確認">連携先で旧認証情報を無効化し、利用履歴を確認</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>ベーシックは12月21日、マーケティング基盤「ferret One」で顧客が登録した外部サービスとの連携用認証情報が第三者に取得されたと発表した。対象は21日13時時点で106サイト。取得した認証情報を使い、一部顧客の外部環境とベーシック自身のSalesforce環境に不正アクセスが行われた。</p>
+<h2 id="106は認証情報を取得されたサイト数">106は認証情報を取得されたサイト数</h2>
+<p>認証情報の取得は11月27日から12月17日にかけて行われた。106は連携用認証情報が取得されたサイト数であり、接続先まで侵害されたサイト数や、情報が漏えいした人数ではない。ベーシック自身のSalesforce環境では顧客・見込み客・従業員に関するメールや問い合わせ履歴などの読み出しが確認された。変更や削除は確認されていない。ferret One自体に保存された顧客の見込み客情報などの漏えいも、発表時点では確認されていない。</p>
+<h2 id="連携先で旧認証情報を無効化し-利用履歴を確認">連携先で旧認証情報を無効化し、利用履歴を確認</h2>
+<p>ベーシックは12月18日に問題の経路を遮断し、修正版を公開した。Salesforceは17日に予防措置として連携アプリを停止し、ferret OneのSalesforce連携機能は発表時点で利用できない。</p>
+<p>対象企業は、どの接続先にどの権限を与えていたかを洗い出し、通知された連携用認証情報を接続先の管理画面で無効化する。ferret One側での修正と、すでに取得された認証情報の失効は別の作業である。接続先では認証情報の利用とデータ参照の履歴を保全し、通常の連携で説明できない操作がなかったかを確認する。連携を戻す際は、必要な権限だけで新たに設定する。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://www.release.tdnet.info/inbs/140120261221500200.pdf" rel="noopener">ベーシック：ferret Oneへの不正アクセスに関する第1報（適時開示）</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://www.release.tdnet.info/inbs/140120261221500200.pdf" rel="noopener">ベーシック：ferret Oneへの不正アクセスに関する第1報（適時開示）</a></li></ul></section>
+<section><h2>他の記事</h2><div class="row"><div><a href="20261222-002.html">ミルボンの出荷データ連携サーバーに不正アクセス　通販の納品先氏名などが漏えいのおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-003.html">カインズ、会員情報最大175万8036件に漏えいのおそれ　退会者と通販の非会員にも拡大</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-015.html">損保ジャパン、委託先の不正アクセスで契約者情報などが漏えいのおそれ　対象者を照合中</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-016.html">AOKI・ORIHICAの通販基盤で不正アクセス2件　流出したのは店頭注文と従業員の管理情報</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-017.html">JRE MALLの会員・注文情報が流出　対象範囲は最大15万268人、JRE IDも423件</a></div><div class="meta">2026-12-21</div></div></section>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
