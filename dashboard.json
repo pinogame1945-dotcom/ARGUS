@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T05:53:36.242671+00:00",
+ "generated_at": "2026-12-21T06:11:29.934941+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31778,
-  "recent_30d": 1971,
+  "total": 31671,
+  "recent_30d": 1901,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "n0n",
-    "count": 223
+    "count": 162
    },
    {
     "name": "thegentlemen",
@@ -69,27 +69,27 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 624
+    "count": 600
    },
    {
     "name": "アメリカ",
-    "count": 543
+    "count": 523
    },
    {
     "name": "イギリス",
-    "count": 114
+    "count": 104
    },
    {
     "name": "ドイツ",
-    "count": 66
+    "count": 64
    },
    {
     "name": "ブラジル",
-    "count": 55
+    "count": 54
    },
    {
     "name": "カナダ",
-    "count": 55
+    "count": 52
    },
    {
     "name": "フランス",
@@ -101,18 +101,18 @@
    },
    {
     "name": "イタリア",
-    "count": 37
+    "count": 36
    },
    {
     "name": "インド",
     "count": 34
    },
    {
-    "name": "スペイン",
-    "count": 22
+    "name": "オーストラリア",
+    "count": 21
    },
    {
-    "name": "オーストラリア",
+    "name": "スペイン",
     "count": 21
    },
    {
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 688
+    "count": 618
    },
    {
     "name": "専門サービス",
@@ -265,7 +265,7 @@
    },
    {
     "month": "2022-01",
-    "count": 198
+    "count": 197
    },
    {
     "month": "2022-02",
@@ -273,7 +273,7 @@
    },
    {
     "month": "2022-03",
-    "count": 328
+    "count": 327
    },
    {
     "month": "2022-04",
@@ -333,11 +333,11 @@
    },
    {
     "month": "2023-06",
-    "count": 349
+    "count": 347
    },
    {
     "month": "2023-07",
-    "count": 335
+    "count": 333
    },
    {
     "month": "2023-08",
@@ -385,7 +385,7 @@
    },
    {
     "month": "2024-07",
-    "count": 427
+    "count": 426
    },
    {
     "month": "2024-08",
@@ -493,24 +493,24 @@
    },
    {
     "month": "2026-10",
-    "count": 1083
+    "count": 1070
    },
    {
     "month": "2026-11",
-    "count": 1237
+    "count": 1210
    },
    {
     "month": "2026-12",
-    "count": 1655
+    "count": 1595
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.6,
-  "sector_known_pct": 76.2
+  "country_known_pct": 72.9,
+  "sector_known_pct": 76.5
  },
  "commercial_ok_only": {
-  "total": 16622,
-  "recent_30d": 657,
+  "total": 16591,
+  "recent_30d": 633,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -522,7 +522,7 @@
    },
    {
     "name": "n0n",
-    "count": 49
+    "count": 25
    },
    {
     "name": "braincipher",
@@ -576,7 +576,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 467
+    "count": 443
    },
    {
     "name": "アメリカ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 467
+    "count": 443
    },
    {
     "name": "医療",
@@ -772,7 +772,7 @@
    },
    {
     "month": "2022-01",
-    "count": 198
+    "count": 197
    },
    {
     "month": "2022-02",
@@ -780,7 +780,7 @@
    },
    {
     "month": "2022-03",
-    "count": 328
+    "count": 327
    },
    {
     "month": "2022-04",
@@ -840,11 +840,11 @@
    },
    {
     "month": "2023-06",
-    "count": 349
+    "count": 347
    },
    {
     "month": "2023-07",
-    "count": 335
+    "count": 333
    },
    {
     "month": "2023-08",
@@ -892,7 +892,7 @@
    },
    {
     "month": "2024-07",
-    "count": 427
+    "count": 426
    },
    {
     "month": "2024-08",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 657
+    "count": 633
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 35.5,
-  "sector_known_pct": 32.4
+  "country_known_pct": 36.8,
+  "sector_known_pct": 33.6
  }
 }
