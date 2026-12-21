@@ -129,15 +129,15 @@
    "diff": 20
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 27,
-   "diff": 16
-  },
-  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "rhysida",
+   "current": 43,
+   "previous": 27,
    "diff": 16
   },
   {
@@ -153,9 +153,9 @@
    "diff": 14
   },
   {
-   "name": "iah6477",
-   "current": 14,
-   "previous": 1,
+   "name": "shard",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],
@@ -203,15 +203,15 @@
    "diff": 19
   },
   {
-   "name": "US",
-   "current": 504,
-   "previous": 487,
-   "diff": 17
-  },
-  {
    "name": "Brazil",
    "current": 17,
    "previous": 0,
+   "diff": 17
+  },
+  {
+   "name": "US",
+   "current": 504,
+   "previous": 487,
    "diff": 17
   },
   {

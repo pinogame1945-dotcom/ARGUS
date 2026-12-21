@@ -111,15 +111,15 @@
    "diff": 8
   },
   {
-   "name": "endzone",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "emperador",
    "current": 10,
    "previous": 3,
+   "diff": 7
+  },
+  {
+   "name": "endzone",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -153,9 +153,9 @@
    "diff": 3
   },
   {
-   "name": "osiris2026",
-   "current": 3,
-   "previous": 0,
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   }
  ],
@@ -191,9 +191,9 @@
    "diff": 10
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
    "diff": 6
   },
   {
@@ -203,15 +203,15 @@
    "diff": 6
   },
   {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
-   "diff": 6
-  },
-  {
    "name": "ES",
    "current": 7,
    "previous": 1,
+   "diff": 6
+  },
+  {
+   "name": "Italy",
+   "current": 6,
+   "previous": 0,
    "diff": 6
   },
   {
@@ -253,9 +253,9 @@
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
+   "name": "Construction",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
@@ -265,9 +265,9 @@
    "diff": 2
   },
   {
-   "name": "Construction",
-   "current": 3,
-   "previous": 1,
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Legal",
-   "current": 1,
-   "previous": 1,
+   "name": "Education",
+   "current": 11,
+   "previous": 11,
    "diff": 0
   }
  ],
