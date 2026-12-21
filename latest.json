@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:24:04.084489+00:00",
+ "generated_at": "2026-12-21T19:22:15.990072+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-08",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-21",
-   "count": 39
+   "count": 50
   }
  ],
  "active_groups_7d": [
@@ -64,12 +64,12 @@
    "count": 246
   },
   {
-   "name": "medusalocker",
-   "count": 96
+   "name": "2027 dataleaks",
+   "count": 102
   },
   {
-   "name": "2027 dataleaks",
-   "count": 91
+   "name": "medusalocker",
+   "count": 96
   },
   {
    "name": "thegentlemen",

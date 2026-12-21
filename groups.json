@@ -2022,6 +2022,56 @@
   ]
  },
  {
+  "name": "2027 dataleaks",
+  "total": 147,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "AU",
+    16
+   ],
+   [
+    "US",
+    16
+   ],
+   [
+    "GB",
+    7
+   ],
+   [
+    "DE",
+    6
+   ],
+   [
+    "NZ",
+    5
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    25
+   ],
+   [
+    "Professional Services",
+    21
+   ],
+   [
+    "Financial Services",
+    8
+   ],
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Not Found",
+    3
+   ]
+  ]
+ },
+ {
   "name": "genesis",
   "total": 145,
   "first_seen": "2025-10-21",
@@ -2277,56 +2327,6 @@
    ],
    [
     "Insurance",
-    2
-   ]
-  ]
- },
- {
-  "name": "2027 dataleaks",
-  "total": 136,
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    15
-   ],
-   [
-    "AU",
-    12
-   ],
-   [
-    "GB",
-    6
-   ],
-   [
-    "DE",
-    5
-   ],
-   [
-    "NZ",
-    4
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    23
-   ],
-   [
-    "Professional Services",
-    19
-   ],
-   [
-    "Financial Services",
-    7
-   ],
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Legal",
     2
    ]
   ]

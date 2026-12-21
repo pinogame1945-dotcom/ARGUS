@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 770,
+ "current_total": 781,
  "previous_total": 429,
- "change_pct": 79.5,
+ "change_pct": 82.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -11,12 +11,12 @@
    "count": 246
   },
   {
-   "name": "medusalocker",
-   "count": 96
+   "name": "2027 dataleaks",
+   "count": 102
   },
   {
-   "name": "2027 dataleaks",
-   "count": 91
+   "name": "medusalocker",
+   "count": 96
   },
   {
    "name": "thegentlemen",
@@ -82,9 +82,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 91,
+   "current": 102,
    "previous": 27,
-   "diff": 64
+   "diff": 75
   },
   {
    "name": "memory hole",
@@ -135,13 +135,13 @@
    "diff": 5
   },
   {
-   "name": "osiris2026",
-   "current": 4,
-   "previous": 0,
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   },
   {
-   "name": "ransomhouse",
+   "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -153,18 +153,18 @@
    "diff": 4
   },
   {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
+   "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 376,
+   "current": 377,
    "previous": 69,
-   "diff": 307
+   "diff": 308
   },
   {
    "name": "Non Disponibile",
@@ -197,9 +197,9 @@
    "diff": 7
   },
   {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
+   "name": "Italy",
+   "current": 6,
+   "previous": 0,
    "diff": 6
   },
   {
@@ -209,13 +209,13 @@
    "diff": 6
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
    "diff": 6
   },
   {
-   "name": "China",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -230,15 +230,15 @@
   },
   {
    "name": "Not Found",
-   "current": 71,
+   "current": 72,
    "previous": 37,
-   "diff": 34
+   "diff": 35
   },
   {
    "name": "Financial Services",
-   "current": 28,
+   "current": 29,
    "previous": 22,
-   "diff": 6
+   "diff": 7
   },
   {
    "name": "Hospitality",
@@ -277,10 +277,10 @@
    "diff": 1
   },
   {
-   "name": "Legal",
-   "current": 1,
-   "previous": 1,
-   "diff": 0
+   "name": "Education",
+   "current": 12,
+   "previous": 11,
+   "diff": 1
   }
  ],
  "new_groups": [

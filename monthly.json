@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1943,
+ "current_total": 1954,
  "previous_total": 1253,
- "change_pct": 55.1,
+ "change_pct": 55.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 136
+   "count": 147
   },
   {
    "name": "medusalocker",
@@ -76,9 +76,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 136,
+   "current": 147,
    "previous": 0,
-   "diff": 136
+   "diff": 147
   },
   {
    "name": "medusalocker",
@@ -129,15 +129,15 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "rhysida",
    "current": 43,
    "previous": 27,
+   "diff": 16
+  },
+  {
+   "name": "gorgona",
+   "current": 16,
+   "previous": 0,
    "diff": 16
   },
   {
@@ -153,18 +153,18 @@
    "diff": 14
   },
   {
-   "name": "iah6477",
-   "current": 14,
-   "previous": 1,
+   "name": "shard",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 524,
+   "current": 525,
    "previous": 178,
-   "diff": 346
+   "diff": 347
   },
   {
    "name": "Non Disponibile",
@@ -174,21 +174,21 @@
   },
   {
    "name": "GB",
-   "current": 101,
+   "current": 102,
    "previous": 41,
-   "diff": 60
+   "diff": 61
   },
   {
    "name": "CH",
-   "current": 44,
+   "current": 45,
    "previous": 12,
-   "diff": 32
+   "diff": 33
   },
   {
    "name": "US",
-   "current": 515,
+   "current": 516,
    "previous": 487,
-   "diff": 28
+   "diff": 29
   },
   {
    "name": "FR",
@@ -215,10 +215,10 @@
    "diff": 17
   },
   {
-   "name": "India",
-   "current": 10,
-   "previous": 0,
-   "diff": 10
+   "name": "AU",
+   "current": 25,
+   "previous": 12,
+   "diff": 13
   }
  ],
  "sector_bias": [
@@ -230,9 +230,9 @@
   },
   {
    "name": "Not Found",
-   "current": 174,
+   "current": 175,
    "previous": 124,
-   "diff": 50
+   "diff": 51
   },
   {
    "name": "Retail & E-Commerce",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 186,
+   "current": 188,
    "previous": 150,
-   "diff": 36
+   "diff": 38
   },
   {
    "name": "Agriculture and Food Production",
@@ -254,9 +254,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 179,
+   "current": 181,
    "previous": 161,
-   "diff": 18
+   "diff": 20
   },
   {
    "name": "Government & Defense",
@@ -265,22 +265,22 @@
    "diff": 17
   },
   {
-   "name": "Financial Services",
-   "current": 86,
-   "previous": 76,
-   "diff": 10
+   "name": "Technology",
+   "current": 158,
+   "previous": 147,
+   "diff": 11
   },
   {
-   "name": "Transportation",
-   "current": 49,
-   "previous": 39,
-   "diff": 10
+   "name": "Financial Services",
+   "current": 87,
+   "previous": 76,
+   "diff": 11
   },
   {
    "name": "Other",
-   "current": 106,
+   "current": 107,
    "previous": 97,
-   "diff": 9
+   "diff": 10
   }
  ],
  "new_groups": [
