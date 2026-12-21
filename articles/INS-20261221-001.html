@@ -27,25 +27,25 @@ section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
 .row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
 .badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
 footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
-.article p{margin:14px 0}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
 @media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
 </style></head><body><main>
 <h1>AI利用規程は何を守るために存在するのか――禁止事項の羅列から脱却する<span class="badge">INSIGHT</span></h1>
 <div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a></div>
 <div class="sub">2026-12-21　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<section class="article"><p>生成AIの普及に伴い、企業ではAI利用規程やガイドラインの整備が進められている。</p>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#AIの利用そのものがリスクなのではない">AIの利用そのものがリスクなのではない</a></li><li><a href="#機密情報の入力禁止-は何を防いでいるのか">「機密情報の入力禁止」は何を防いでいるのか</a></li><li><a href="#AIだけを特別扱いすることの弊害">AIだけを特別扱いすることの弊害</a></li><li><a href="#AIの利用形態を区別する">AIの利用形態を区別する</a></li><li><a href="#禁止事項ではなく判断基準を定める">禁止事項ではなく判断基準を定める</a></li><li><a href="#ARGUSの見方">ARGUSの見方</a></li></ul></nav><section class="article"><p>生成AIの普及に伴い、企業ではAI利用規程やガイドラインの整備が進められている。</p>
 <p>機密情報を入力してはならない。個人情報を入力してはならない。生成された情報は人間が確認しなければならない。会社が承認したサービス以外は利用してはならない。</p>
 <p>いずれも合理性のある要求である。しかし、これらの禁止事項を並べるだけで、企業はAIの利用を適切に統制できるのだろうか。</p>
 <p>そもそも、AI利用規程は何を守るために存在するのか。</p>
-<h2>AIの利用そのものがリスクなのではない</h2>
+<h2 id="AIの利用そのものがリスクなのではない">AIの利用そのものがリスクなのではない</h2>
 <p>AI利用規程を策定する際、まず整理すべきなのは、AIの利用によってどのような望ましくない事象が発生するのかという点である。</p>
 <p>機密情報の外部流出、誤った情報に基づく意思決定、知的財産権の侵害、意図しないシステム操作など、想定される事象は多岐にわたる。</p>
 <p>しかし、その多くはAIの登場によって初めて生まれたリスクではない。</p>
 <p>情報漏えいは電子メールやクラウドサービスでも発生する。誤った情報に基づく意思決定は、人間が作成した資料でも起こり得る。意図しないシステム操作は、従来の自動化ツールでも発生する。</p>
 <p>AIは既存のリスクを増幅させたり、新たな発生経路を生み出したりする技術でもある。一方、プロンプトインジェクションなど、AIの仕組みに特有の攻撃手法も存在する。</p>
 <p>重要なのは、AIという技術を一律に危険視することではなく、利用形態ごとにリスクの変化を把握することである。</p>
-<h2>「機密情報の入力禁止」は何を防いでいるのか</h2>
+<h2 id="機密情報の入力禁止-は何を防いでいるのか">「機密情報の入力禁止」は何を防いでいるのか</h2>
 <p>AI利用規程で代表的な要求事項の一つが、機密情報の入力禁止である。</p>
 <p>では、機密情報を入力することによって、具体的にどのような問題が生じるのか。</p>
 <p>サービス提供者による学習利用、外部事業者への情報提供、契約上認められていない情報処理、アクセス権限を持たない者への情報開示などが考えられる。</p>
@@ -54,7 +54,7 @@ footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid va
 <p>にもかかわらず、すべての環境に対して同一の禁止事項を適用すれば、必要以上に業務を制限する可能性がある。</p>
 <p>反対に、会社が承認したサービスであることだけを理由に、あらゆる情報の入力を認めることも適切ではない。</p>
 <p>サービスの承認と、個別の情報を処理することの承認は、別の判断である。</p>
-<h2>AIだけを特別扱いすることの弊害</h2>
+<h2 id="AIだけを特別扱いすることの弊害">AIだけを特別扱いすることの弊害</h2>
 <p>企業には通常、情報セキュリティ規程、情報資産管理規程、外部委託管理規程、クラウドサービス利用基準など、既存の管理体系が存在する。</p>
 <p>AI利用規程を策定するのであれば、まずこれらの規程によって管理できる範囲を整理すべきである。</p>
 <p>外部サービスへの情報提供に関する基準が既に存在するのであれば、生成AIへの情報入力についても、その基準を適用できる可能性がある。</p>
@@ -62,7 +62,7 @@ footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid va
 <p>既存の管理体系で対応できる事項を、AI専用の規程として重複して定義する必要性は低い。</p>
 <p>むしろ、規程間で要求事項が重複したり、判断基準が矛盾したりすることで、利用者や管理者の負担が増大するおそれがある。</p>
 <p>AI固有のリスクについては追加の管理策を設ける必要がある。しかし、既存の統制を無視して新たな管理体系を構築することが、常に合理的とは限らない。</p>
-<h2>AIの利用形態を区別する</h2>
+<h2 id="AIの利用形態を区別する">AIの利用形態を区別する</h2>
 <p>一口にAIの利用といっても、その形態は大きく異なる。</p>
 <ul><li>一般的な情報の検索や文章の推敲</li><li>社内文書の要約や分析</li><li>顧客向け資料の作成</li><li>業務上の意思決定の支援</li><li>外部システムへのアクセスや操作</li><li>AIエージェントによる継続的な自律処理</li></ul>
 <p>これらを同一の管理基準で統制することには限界がある。</p>
@@ -70,14 +70,14 @@ footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid va
 <p>取り扱う情報の重要度だけでなく、AIに付与される権限、出力結果の利用目的、処理の自律性、誤った処理が発生した場合の影響も考慮する必要がある。</p>
 <p>特にAIエージェントについては、入力情報の管理だけでは不十分である。実行可能な操作、アクセス先、承認条件、操作記録、停止手段などを管理対象に含める必要がある。</p>
 <p>AIの利用を管理するという発想から、AIを含む業務プロセスを管理するという発想への転換が求められる。</p>
-<h2>禁止事項ではなく判断基準を定める</h2>
+<h2 id="禁止事項ではなく判断基準を定める">禁止事項ではなく判断基準を定める</h2>
 <p>AI利用規程に求められるのは、禁止事項だけではない。</p>
 <p>利用者が、ある業務にAIを利用してよいかを判断できる基準である。</p>
 <p>例えば、以下の事項を明確にすることが考えられる。</p>
 <ul><li>利用可能なAIサービスと、その利用条件</li><li>処理可能な情報の分類</li><li>AIに委ねることが可能な業務の範囲</li><li>人間による確認や承認が必要となる条件</li><li>AIに付与できるアクセス権限の範囲</li><li>例外的な利用を承認する責任者</li><li>問題発生時の報告先と対応手順</li></ul>
 <p>利用者が規程を読んでも判断できず、その都度管理部門への問い合わせが必要になるのであれば、規程の設計には改善の余地がある。</p>
 <p>管理部門の役割は、すべてのAI利用を個別に承認することではない。組織として許容できるリスクの範囲を明確にし、その範囲内で利用者が適切に判断できる仕組みを整備することである。</p>
-<h2>ARGUSの見方</h2>
+<h2 id="ARGUSの見方">ARGUSの見方</h2>
 <p>AI利用規程の策定自体が目的になってはならない。</p>
 <p>禁止事項を増やせば、管理部門は対策を実施したと説明しやすくなる。しかし、規程の存在と、リスクが実際に低減されていることは同義ではない。</p>
 <p>過度な制限は、業務効率化の機会を失わせるだけでなく、管理部門が把握できないAI利用を誘発する可能性もある。</p>
