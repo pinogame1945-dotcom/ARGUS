@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T00:59:32.282133+00:00",
+ "generated_at": "2026-12-21T01:26:22.759784+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31755,
-  "recent_30d": 1948,
+  "total": 31776,
+  "recent_30d": 1969,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "n0n",
-    "count": 203
+    "count": 223
    },
    {
     "name": "thegentlemen",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 645
+    "count": 646
    },
    {
     "name": "アメリカ",
-    "count": 523
+    "count": 537
    },
    {
     "name": "イギリス",
@@ -81,15 +81,15 @@
    },
    {
     "name": "ドイツ",
-    "count": 64
+    "count": 65
+   },
+   {
+    "name": "ブラジル",
+    "count": 53
    },
    {
     "name": "カナダ",
     "count": 53
-   },
-   {
-    "name": "ブラジル",
-    "count": 52
    },
    {
     "name": "フランス",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 668
+    "count": 688
    },
    {
     "name": "専門サービス",
@@ -143,7 +143,7 @@
    },
    {
     "name": "医療",
-    "count": 173
+    "count": 174
    },
    {
     "name": "テクノロジー",
@@ -501,12 +501,12 @@
    },
    {
     "month": "2026-12",
-    "count": 1632
+    "count": 1653
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 71.2,
-  "sector_known_pct": 75.9
+  "country_known_pct": 71.5,
+  "sector_known_pct": 76.1
  },
  "commercial_ok_only": {
   "total": 16622,

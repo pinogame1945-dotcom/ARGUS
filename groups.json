@@ -649,13 +649,13 @@
  },
  {
   "name": "n0n",
-  "total": 428,
+  "total": 448,
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-21",
   "top_countries": [
    [
     "US",
-    163
+    177
    ],
    [
     "GB",
@@ -670,8 +670,8 @@
     14
    ],
    [
-    "ID",
-    7
+    "DE",
+    8
    ]
   ],
   "top_sectors": [
@@ -681,7 +681,7 @@
    ],
    [
     "Not Found",
-    49
+    69
    ],
    [
     "Healthcare",
@@ -9061,6 +9061,56 @@
   ]
  },
  {
+  "name": "spirals",
+  "total": 10,
+  "first_seen": "2026-09-18",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    2
+   ],
+   [
+    "OM",
+    1
+   ],
+   [
+    "UG",
+    1
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "JP",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Healthcare",
+    2
+   ],
+   [
+    "Transportation",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "umbra",
   "total": 10,
   "first_seen": "2026-10-06",
@@ -9299,56 +9349,6 @@
    ],
    [
     "Transportation",
-    1
-   ]
-  ]
- },
- {
-  "name": "spirals",
-  "total": 9,
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-15",
-  "top_countries": [
-   [
-    "US",
-    2
-   ],
-   [
-    "OM",
-    1
-   ],
-   [
-    "UG",
-    1
-   ],
-   [
-    "AE",
-    1
-   ],
-   [
-    "JP",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Transportation",
-    2
-   ],
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Professional Services",
     1
    ]
   ]

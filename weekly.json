@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 749,
+ "current_total": 770,
  "previous_total": 430,
- "change_pct": 74.2,
+ "change_pct": 79.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "n0n",
-   "count": 48
+   "count": 68
   },
   {
    "name": "thegentlemen",
@@ -87,6 +87,12 @@
    "diff": 45
   },
   {
+   "name": "n0n",
+   "current": 68,
+   "previous": 44,
+   "diff": 24
+  },
+  {
    "name": "memory hole",
    "current": 20,
    "previous": 0,
@@ -135,12 +141,6 @@
    "diff": 5
   },
   {
-   "name": "n0n",
-   "current": 48,
-   "previous": 44,
-   "diff": 4
-  },
-  {
    "name": "barracuda",
    "current": 6,
    "previous": 2,
@@ -153,7 +153,7 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
+   "name": "osiris2026",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 413,
+   "current": 414,
    "previous": 69,
-   "diff": 344
+   "diff": 345
   },
   {
    "name": "Non Disponibile",
@@ -197,6 +197,12 @@
    "diff": 6
   },
   {
+   "name": "BR",
+   "current": 12,
+   "previous": 7,
+   "diff": 5
+  },
+  {
    "name": "China",
    "current": 5,
    "previous": 0,
@@ -207,12 +213,6 @@
    "current": 6,
    "previous": 1,
    "diff": 5
-  },
-  {
-   "name": "BR",
-   "current": 11,
-   "previous": 7,
-   "diff": 4
   },
   {
    "name": "Canada",
@@ -230,20 +230,20 @@
   },
   {
    "name": "Not Found",
-   "current": 69,
+   "current": 89,
    "previous": 38,
-   "diff": 31
-  },
-  {
-   "name": "Hospitality",
-   "current": 11,
-   "previous": 7,
-   "diff": 4
+   "diff": 51
   },
   {
    "name": "Financial Services",
    "current": 26,
    "previous": 22,
+   "diff": 4
+  },
+  {
+   "name": "Hospitality",
+   "current": 11,
+   "previous": 7,
    "diff": 4
   },
   {
@@ -259,9 +259,9 @@
    "diff": 2
   },
   {
-   "name": "Government & Defense",
-   "current": 17,
-   "previous": 16,
+   "name": "Insurance",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -271,15 +271,15 @@
    "diff": 1
   },
   {
-   "name": "Insurance",
-   "current": 1,
-   "previous": 0,
+   "name": "Government & Defense",
+   "current": 17,
+   "previous": 16,
    "diff": 1
   },
   {
-   "name": "Education",
-   "current": 11,
-   "previous": 11,
+   "name": "Legal",
+   "current": 1,
+   "previous": 1,
    "diff": 0
   }
  ],
