@@ -7,8 +7,8 @@
 | SCS-001 | SCS評価制度とは？サプライチェーンのセキュリティ対策を可視化する新制度を解説 | 100・620 | 公開済み | [本文](articles/SCS-001.md) | https://argus-jp.com/scs/guide/overview/ |
 | SCS-002 | なぜサプライチェーンのセキュリティ評価が必要なのか | 100・620・追加原典 | 公開済み | [本文](articles/SCS-002.md) | https://argus-jp.com/scs/guide/why-evaluation/ |
 | SCS-003 | ★3・★4・★5の違い | 100・400・410・420・430・620 | 公開済み | [本文](articles/SCS-003.md) | https://argus-jp.com/scs/guide/star-levels/ |
-| SCS-004 | 自社はどの評価レベルを目指すべきか | 400・410・420・620 | 原稿承認済み・公開待ち | [本文](articles/SCS-004.md) | — |
-| SCS-005 | ★3・★4の取得から維持・更新までの流れ | 100・410・420・430・620 | 原稿承認済み・公開待ち | [本文](articles/SCS-005.md) | — |
+| SCS-004 | 自社はどの評価レベルを目指すべきか | 400・410・420・620 | 公開済み | [本文](articles/SCS-004.md) | https://argus-jp.com/scs/guide/which-level/ |
+| SCS-005 | ★3・★4の取得から維持・更新までの流れ | 100・410・420・430・620 | 公開済み | [本文](articles/SCS-005.md) | https://argus-jp.com/scs/guide/star3-process/ |
 | SCS-006 | 取得単位と適用範囲の決め方 | 410・620 | 未着手 | — | — |
 | SCS-007 | 要求事項・評価基準の読み方と自己評価の進め方 | 400・410・620 | 未着手 | — | — |
 | SCS-008 | 第三者評価と技術検証の実務 | 420・430 | 未着手 | — | — |
