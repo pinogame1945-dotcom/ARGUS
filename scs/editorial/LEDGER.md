@@ -14,7 +14,7 @@
 | SCS-008 | 第三者評価と技術検証の実務 | 420・430 | 未着手 | — | — |
 | SCS-009 | 他の制度・フレームワークとの関係 | 400・620・追加原典 | 公開済み | [本文](articles/SCS-009.md) | https://argus-jp.com/scs/guide/existing-measures/ |
 | SCS-010 | 発注企業はSCSをどう活用するのか | 追加原典 | 公開済み | [本文](articles/SCS-010.md) | https://argus-jp.com/scs/guide/buyer-use/ |
-| SCS-011 | SCSセキュリティ専門家になるには | 100・追加原典 | 原稿承認済み・公開待ち | [本文](articles/SCS-011.md) | — |
+| SCS-011 | SCSセキュリティ専門家になるには | 100・追加原典 | 公開済み | [本文](articles/SCS-011.md) | https://argus-jp.com/scs/guide/expert/ |
 
 ## 編集方針
 
