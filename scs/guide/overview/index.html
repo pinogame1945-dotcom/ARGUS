@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SCS評価制度の目的や背景、★3・★4・★5の違い、要求事項、評価取得までの流れについて、制度の原典に基づいて解説します。">
+<link rel="canonical" href="https://argus-jp.com/scs/guide/overview/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="SCS評価制度とは？サプライチェーンのセキュリティ対策を可視化する新制度を解説 | ARGUS">
+<meta property="og:description" content="SCS評価制度の目的や背景、★3・★4・★5の違い、要求事項、評価取得までの流れについて、制度の原典に基づいて解説します。">
+<meta property="og:url" content="https://argus-jp.com/scs/guide/overview/"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>SCS評価制度とは？サプライチェーンのセキュリティ対策を可視化する新制度を解説 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SCS評価制度とは？サプライチェーンのセキュリティ対策を可視化する新制度を解説", "description": "SCS評価制度の目的や背景、★3・★4・★5の違い、要求事項、評価取得までの流れについて、制度の原典に基づいて解説します。", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/scs/guide/overview/", "url": "https://argus-jp.com/scs/guide/overview/", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ARGUS", "item": "https://argus-jp.com/"}, {"@type": "ListItem", "position": 2, "name": "SCS CENTER", "item": "https://argus-jp.com/scs/"}, {"@type": "ListItem", "position": 3, "name": "制度解説", "item": "https://argus-jp.com/scs/guide/overview/"}]}}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+.nav a:hover{color:var(--text);border-bottom-color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:18px 0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.card{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;margin:0}
+section{margin:34px 0}
+.num{font-size:32px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.sub{color:var(--muted);font-size:12px}
+.bar{display:grid;grid-template-columns:150px 1fr 48px;gap:10px;align-items:center;font-size:13px;margin:5px 0}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{background:#2a2825;height:8px;overflow:hidden}
+.fill{background:#b8b2a6;height:8px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:none}.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+input{width:100%;padding:11px 12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:15px;margin:8px 0;border-radius:0}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:640px){.bar{grid-template-columns:100px 1fr 40px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}h1{font-size:23px}.tabs a{font-size:15px}}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0;margin:18px 0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.kpi .card{padding:14px 16px}.kpi .label{color:var(--muted);font-size:12px}
+.kpi .num{font-size:34px}
+.delta{font-size:12px;margin-left:8px;vertical-align:middle;font-weight:700}
+.up{color:#d64533}.down{color:var(--muted)}.flat{color:var(--muted);font-weight:400}
+.spark{width:100%;height:32px;margin-top:8px}
+</style><style>.article p{margin:14px 0}.article h2{margin-top:30px}.article h3{font-size:15px;margin:24px 0 8px}.article ul,.article ol{margin:10px 0;padding-left:22px}.article li{margin:4px 0}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}</style></head><body><main>
+<h1>SCS評価制度とは？サプライチェーンのセキュリティ対策を可視化する新制度を解説</h1>
+<div class="tabs"><a href="../../../index.html">ランサムウェア動向</a><a href="../../../vuln.html">脆弱性情報</a><a href="../../../news.html">セキュリティニュース</a></div>
+<div class="sub">最終更新: 2026-12-21　参照原典: SCS-100・SCS-620 ほか（本文末尾の参考資料）</div>
+<nav class="nav"><a href="../../">SCS CENTER</a><a href="../../../index.html">ARGUSトップ</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#1-SCS評価制度とは">1. SCS評価制度とは</a></li><li><a href="#2-なぜSCS評価制度が必要なのか">2. なぜSCS評価制度が必要なのか</a></li><li><a href="#3-SCS評価制度の3つの評価レベル">3. SCS評価制度の3つの評価レベル</a></li><li><a href="#4-どのようなセキュリティ対策が評価されるのか">4. どのようなセキュリティ対策が評価されるのか</a></li><li><a href="#5-評価取得までの基本的な流れ">5. 評価取得までの基本的な流れ</a></li><li><a href="#6-SCS評価制度が企業にもたらすメリット">6. SCS評価制度が企業にもたらすメリット</a></li><li><a href="#7-企業は今から何を準備すべきか">7. 企業は今から何を準備すべきか</a></li><li><a href="#8-ARGUSの見方">8. ARGUSの見方</a></li><li><a href="#参考資料">参考資料</a></li></ul></nav>
+<section class="article"><h2 id="1-SCS評価制度とは">1. SCS評価制度とは</h2>
+<p>SCS評価制度（サプライチェーン強化に向けたセキュリティ対策評価制度）は、企業のサイバーセキュリティ対策状況を共通の基準で評価し、可視化するための制度です。</p>
+<p>企業が実施すべきセキュリティ対策を段階的に示すとともに、取引先のセキュリティ対策状況を把握するための共通の尺度を提供します。</p>
+<p>自社のセキュリティ対策を強化するだけでなく、取引関係を通じてつながるサプライチェーン全体のセキュリティ水準を底上げすることを目的としています。</p>
+<h2 id="2-なぜSCS評価制度が必要なのか">2. なぜSCS評価制度が必要なのか</h2>
+<p>企業活動は、原材料の調達、製造、物流、システム開発、クラウドサービスなど、さまざまな企業との取引によって成り立っています。</p>
+<p>そのため、自社のセキュリティ対策が十分であっても、取引先で発生したセキュリティインシデントによって被害を受ける可能性があります。</p>
+<p>例えば、次のようなケースが考えられます。</p>
+<ul><li>部品供給元がランサムウェアに感染し、製品の生産が停止する。</li><li>業務委託先から自社の機密情報や顧客情報が漏えいする。</li><li>保守事業者のアカウントが侵害され、自社のシステムに不正アクセスされる。</li><li>利用している外部サービスが停止し、業務を継続できなくなる。</li></ul>
+<p>このように、取引先のセキュリティリスクは、自社の事業継続や情報管理にも直接影響します。</p>
+<p>一方、取引先のセキュリティ対策状況を正確に把握することは容易ではありません。</p>
+<p>発注企業ごとに異なるセキュリティチェックシートが使用され、受注企業は複数の取引先から似たような質問への回答を求められることがあります。</p>
+<p>また、評価基準が統一されていない場合、企業間でセキュリティ対策水準を比較することも困難です。</p>
+<p>SCS評価制度は、こうした課題に対し、共通の評価基準を提供することで、サプライチェーン全体のセキュリティ対策を促進する仕組みです。</p>
+<h2 id="3-SCS評価制度の3つの評価レベル">3. SCS評価制度の3つの評価レベル</h2>
+<p>SCS評価制度では、★3、★4、★5という3つの評価レベルが設けられています。</p>
+<p>企業が一律に高度なセキュリティ対策を求められるのではなく、段階的に対策水準を高められる構造となっています。</p>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>★3</th><th>★4</th><th>★5</th></tr></thead><tbody><tr><td>対策水準</td><td>最低限の対策</td><td>標準的な対策</td><td>高度な対策</td></tr><tr><td>要求事項数</td><td>26件</td><td>43件</td><td>検討中</td></tr><tr><td>評価方式</td><td>専門家確認付き自己評価</td><td>第三者評価</td><td>第三者評価</td></tr><tr><td>有効期間</td><td>1年</td><td>3年</td><td>検討中</td></tr></tbody></table></div>
+<p>※SCS-620（2026年10月28日版）に基づく。★5については今後の具体化が予定されています。</p>
+<h3 id="3-最低限実施すべきセキュリティ対策">★3：最低限実施すべきセキュリティ対策</h3>
+<p>★3は、サプライチェーンを構成する企業が最低限実施すべきセキュリティ対策を対象としています。</p>
+<p>広く知られている脆弱性を悪用する攻撃など、一般的なサイバー攻撃への対処を想定しています。</p>
+<p>主な対策には、以下のようなものがあります。</p>
+<ul><li>セキュリティ対策に関する役割と責任の明確化</li><li>セキュリティ対応方針の策定</li><li>情報資産の管理</li><li>アクセス制御や認証に関する対策</li><li>インシデント発生時の報告体制の整備</li></ul>
+<p>★3では、企業が自ら対策状況を評価し、その結果についてSCSセキュリティ専門家による確認を受けます。</p>
+<p>企業による自己評価だけで完結する仕組みではない点に注意が必要です。</p>
+<h3 id="4-標準的に目指すべきセキュリティ対策">★4：標準的に目指すべきセキュリティ対策</h3>
+<p>★4は、サプライチェーン企業等が標準的に目指すべきセキュリティ対策を対象としています。</p>
+<p>事業停止によってサプライチェーン全体に大きな影響を及ぼす企業や、重要な機密情報を取り扱う企業への攻撃などを想定しています。</p>
+<p>★3で求められる対策に加え、経営層によるセキュリティ対策の管理、リスクアセスメント、監視・分析体制の整備など、より組織的な対策が求められます。</p>
+<p>評価においては、自己評価に加えて評価機関による文書確認、実地審査、技術検証が行われます。技術検証には、所定の条件に基づく脆弱性診断の実施免除の仕組みもあります。</p>
+<p>なお、★4の要求事項には★3の要求事項が含まれているため、★3を取得していない企業でも★4の登録を申請できます。</p>
+<h3 id="5-高度なセキュリティ対策">★5：高度なセキュリティ対策</h3>
+<p>★5は、未知の攻撃を含む高度なサイバー攻撃への対処を想定した評価レベルです。</p>
+<p>具体的な要求事項や評価方法については、今後の制度資料の公表を確認する必要があります。</p>
+<h3 id="なぜ-1・-2がないのか">なぜ★1・★2がないのか</h3>
+<p>SCS評価制度とは別に、独立行政法人情報処理推進機構（IPA）が運営する「SECURITY ACTION」という制度があります。</p>
+<p>SECURITY ACTIONは、中小企業が情報セキュリティ対策への取り組みを自己宣言する制度であり、一つ星と二つ星の段階が設けられています。</p>
+<p>これらの取り組みは、SCS評価制度における基礎的なセキュリティ対策の実践にもつながります。</p>
+<p>ただし、SECURITY ACTIONとSCS評価制度は別の制度であり、SECURITY ACTIONの宣言がSCSの登録申請における必須条件というわけではありません。</p>
+<h2 id="4-どのようなセキュリティ対策が評価されるのか">4. どのようなセキュリティ対策が評価されるのか</h2>
+<p>SCS評価制度の要求事項は、7つの大分類に整理されています。</p>
+<div class="table-wrap"><table><thead><tr><th>大分類</th><th>主な評価対象</th></tr></thead><tbody><tr><td>ガバナンスの整備</td><td>方針、役割、責任、経営層の関与</td></tr><tr><td>取引先管理</td><td>取引先との関係、機密情報の管理</td></tr><tr><td>リスクの特定</td><td>資産管理、リスクアセスメント</td></tr><tr><td>攻撃等の防御</td><td>認証、アクセス制御、教育、データ保護</td></tr><tr><td>攻撃等の検知</td><td>継続的な監視、事象の分析</td></tr><tr><td>インシデントへの対応</td><td>対応体制、報告、情報共有</td></tr><tr><td>インシデントからの復旧</td><td>復旧計画の実行</td></tr></tbody></table></div>
+<p>これらは、米国国立標準技術研究所（NIST）が公開するCybersecurity Framework（CSF）の機能とも対応しています。</p>
+<div class="table-wrap"><table><thead><tr><th>SCSの大分類</th><th>NIST CSF 2.0の機能</th></tr></thead><tbody><tr><td>ガバナンスの整備</td><td>統治（GOVERN）</td></tr><tr><td>取引先管理</td><td>統治（GOVERN）</td></tr><tr><td>リスクの特定</td><td>特定（IDENTIFY）</td></tr><tr><td>攻撃等の防御</td><td>防御（PROTECT）</td></tr><tr><td>攻撃等の検知</td><td>検知（DETECT）</td></tr><tr><td>インシデントへの対応</td><td>対応（RESPOND）</td></tr><tr><td>インシデントからの復旧</td><td>復旧（RECOVER）</td></tr></tbody></table></div>
+<p>SCS評価制度は、セキュリティ製品の導入状況だけを評価するものではありません。</p>
+<p>組織としての管理体制、対策の実施状況、インシデント発生後の対応などを含め、複数の観点からセキュリティ対策を評価します。</p>
+<h2 id="5-評価取得までの基本的な流れ">5. 評価取得までの基本的な流れ</h2>
+<p>★3または★4の取得を目指す企業は、概ね以下の流れで準備を進めます。</p>
+<ol><li>取得を目指す評価レベルを決定する。</li><li>取得単位と適用範囲を設定する。</li><li>要求事項・評価基準に基づき自己評価を実施する。</li><li>不足している対策を特定し、改善する。</li><li>専門家による確認、または評価機関による第三者評価を受ける。</li><li>必要な手続を経て登録を申請する。</li><li>登録後も対策を維持し、所定の確認や更新を行う。</li></ol>
+<p>特に重要なのは、評価対象となる組織やIT基盤の範囲を明確にすることです。</p>
+<p>また、正式な評価では、対象となる評価基準を満たすことが原則として求められます。一定の点数を獲得すれば合格できるという仕組みではありません。</p>
+<h3 id="3と-4の評価方法の違い">★3と★4の評価方法の違い</h3>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>★3</th><th>★4</th></tr></thead><tbody><tr><td>自己評価</td><td>必要</td><td>必要</td></tr><tr><td>専門家による自己評価結果の確認</td><td>必要</td><td>第三者評価により実施</td></tr><tr><td>評価機関による第三者評価</td><td>不要</td><td>必要</td></tr><tr><td>実地審査</td><td>第三者評価としては不要</td><td>必要</td></tr><tr><td>技術検証</td><td>不要</td><td>必要</td></tr><tr><td>有効期間</td><td>1年</td><td>3年</td></tr></tbody></table></div>
+<p>★4では、登録後の有効期間中も毎年、評価機関に自己評価結果を提出する必要があります。</p>
+<p>一度評価を取得すれば、その後の対策状況を確認する必要がなくなるわけではありません。</p>
+<h2 id="6-SCS評価制度が企業にもたらすメリット">6. SCS評価制度が企業にもたらすメリット</h2>
+<h3 id="受注企業にとってのメリット">受注企業にとってのメリット</h3>
+<p>自社が実施すべきセキュリティ対策を把握し、改善に向けた目標を設定しやすくなります。</p>
+<p>また、評価を取得することで、取引先に対して自社のセキュリティ対策状況を説明する際の共通の尺度として活用できる可能性があります。</p>
+<p>複数の取引先が共通の評価基準を活用するようになれば、個別のセキュリティチェックシートへの回答に伴う負担の軽減も期待できます。</p>
+<h3 id="発注企業にとってのメリット">発注企業にとってのメリット</h3>
+<p>取引先のセキュリティ対策状況を共通の基準で把握し、取引先管理やリスク評価に活用できる可能性があります。</p>
+<p>ただし、評価の取得だけで取引先に関するすべてのセキュリティリスクが解消されるわけではありません。</p>
+<p>取り扱う情報の重要性や事業への影響などに応じて、追加の確認が必要となる場合もあります。</p>
+<h2 id="7-企業は今から何を準備すべきか">7. 企業は今から何を準備すべきか</h2>
+<p>SCS評価制度への対応を検討する企業は、まず自社のセキュリティ対策状況を把握することから始めるとよいでしょう。</p>
+<p>具体的には、以下のような取り組みが考えられます。</p>
+<ul><li>自社のセキュリティ管理体制を確認する。</li><li>管理対象となる情報資産やシステムを整理する。</li><li>現在の対策状況を要求事項と比較する。</li><li>不足している対策を洗い出す。</li><li>改善に必要な費用、人員、期間を検討する。</li></ul>
+<p>最初からすべての対策を実施しようとするのではなく、現状を把握し、計画的に改善することが重要です。</p>
+<h2 id="8-ARGUSの見方">8. ARGUSの見方</h2>
+<p>SCS評価制度の重要な点は、企業のセキュリティ対策に共通の尺度を設けたことにあります。</p>
+<p>従来、企業がセキュリティ対策を進めようとしても、何をどこまで実施すればよいのか判断することは容易ではありませんでした。</p>
+<p>特に、セキュリティを専門とする人材が不足している企業にとっては、対策の必要性を理解していても、具体的な目標を設定すること自体が難しい場合があります。</p>
+<p>段階的な評価基準が示されることで、企業は自社の現在地を把握し、次に目指すべき対策水準を設定しやすくなります。</p>
+<p>一方で、評価の取得そのものが目的となり、実際のセキュリティ対策が形骸化することには注意が必要です。</p>
+<p>評価を取得することと、サイバー攻撃による被害を防ぐことは同義ではありません。</p>
+<p>SCS評価制度を単なる取引上の条件として捉えるのではなく、自社のセキュリティ対策を継続的に改善するための仕組みとして活用することが重要です。</p>
+<p>ARGUSでは、今後もSCS評価制度の動向を追跡するとともに、要求事項・評価基準の解説や、企業の対策実施を支援するコンテンツを提供していきます。</p>
+<h2 id="参考資料">参考資料</h2>
+<ol><li>SCS-100 基本規程（2026年12月1日）</li><li>SCS-400 ★3・★4 要求事項・評価基準（Ver.1.1、2026年10月28日）</li><li>SCS-410 ★3・★4 自己評価等ガイド（Ver.1.0.1）</li><li>SCS-420 ★4 第三者評価ガイド（Ver.1.0.1）</li><li>SCS-430 ★4 技術検証ガイド（Ver.1.0）</li><li>SCS-620 ★3・★4 要求事項・評価基準 解説書（2026年10月28日）</li></ol></section>
+<section><h2>公式資料</h2><ul>
+<li><a href="https://www.ipa.go.jp/security/scs/details.html" rel="noopener">IPA「SCS評価制度の詳細情報」</a></li>
+<li><a href="https://www.meti.go.jp/policy/netsecurity/scs.html" rel="noopener">経済産業省「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」</a></li>
+</ul></section>
+<footer>ARGUSはSCS評価制度の公式機関ではありません。制度の正式な内容は公式資料を確認してください。　<a href="../../../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
