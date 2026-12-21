@@ -1535,7 +1535,7 @@
  },
  {
   "name": "spacebears",
-  "total": 177,
+  "total": 178,
   "first_seen": "2024-05-04",
   "last_seen": "2026-12-21",
   "top_countries": [
@@ -4113,6 +4113,56 @@
   ]
  },
  {
+  "name": "global secret group",
+  "total": 63,
+  "first_seen": "2026-07-26",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    40
+   ],
+   [
+    "IN",
+    5
+   ],
+   [
+    "BR",
+    2
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "ES",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    12
+   ],
+   [
+    "Technology",
+    10
+   ],
+   [
+    "Retail & E-Commerce",
+    8
+   ],
+   [
+    "Professional Services",
+    6
+   ],
+   [
+    "Financial Services",
+    6
+   ]
+  ]
+ },
+ {
   "name": "flocker",
   "total": 62,
   "first_seen": "2024-05-04",
@@ -4151,56 +4201,6 @@
    [
     "Government & Defense",
     1
-   ]
-  ]
- },
- {
-  "name": "global secret group",
-  "total": 61,
-  "first_seen": "2026-07-26",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    38
-   ],
-   [
-    "IN",
-    5
-   ],
-   [
-    "BR",
-    2
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "ES",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    11
-   ],
-   [
-    "Technology",
-    10
-   ],
-   [
-    "Retail & E-Commerce",
-    8
-   ],
-   [
-    "Professional Services",
-    6
-   ],
-   [
-    "Financial Services",
-    6
    ]
   ]
  },
@@ -4346,6 +4346,56 @@
    ],
    [
     "Not Found",
+    4
+   ]
+  ]
+ },
+ {
+  "name": "dark project",
+  "total": 57,
+  "first_seen": "2026-08-05",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    50
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "MX",
+    1
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    15
+   ],
+   [
+    "Healthcare",
+    12
+   ],
+   [
+    "Not Found",
+    5
+   ],
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Education",
     4
    ]
   ]
@@ -4535,56 +4585,6 @@
    [
     "Government & Defense",
     2
-   ]
-  ]
- },
- {
-  "name": "dark project",
-  "total": 54,
-  "first_seen": "2026-08-05",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    47
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "MX",
-    1
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    15
-   ],
-   [
-    "Healthcare",
-    11
-   ],
-   [
-    "Not Found",
-    5
-   ],
-   [
-    "Professional Services",
-    4
-   ],
-   [
-    "Retail & E-Commerce",
-    4
    ]
   ]
  },
@@ -11997,7 +11997,17 @@
   "total": 1,
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-21",
-  "top_countries": [],
-  "top_sectors": []
+  "top_countries": [
+   [
+    "EC",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
  }
 ]

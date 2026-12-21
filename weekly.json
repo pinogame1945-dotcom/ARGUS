@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 789,
+ "current_total": 795,
  "previous_total": 429,
- "change_pct": 83.9,
+ "change_pct": 85.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,19 +135,7 @@
    "diff": 5
   },
   {
-   "name": "barracuda",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
-  },
-  {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
-   "name": "ransomhouse",
+   "name": "aoqin leaks",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -157,14 +145,26 @@
    "current": 4,
    "previous": 0,
    "diff": 4
+  },
+  {
+   "name": "payoutsking",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "barracuda",
+   "current": 6,
+   "previous": 2,
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 379,
+   "current": 378,
    "previous": 69,
-   "diff": 310
+   "diff": 309
   },
   {
    "name": "Non Disponibile",
@@ -197,7 +197,7 @@
    "diff": 7
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -209,7 +209,7 @@
    "diff": 6
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -224,15 +224,21 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 417,
+   "current": 416,
    "previous": 37,
-   "diff": 380
+   "diff": 379
   },
   {
    "name": "Not Found",
-   "current": 72,
+   "current": 73,
    "previous": 37,
-   "diff": 35
+   "diff": 36
+  },
+  {
+   "name": "Hospitality",
+   "current": 15,
+   "previous": 7,
+   "diff": 8
   },
   {
    "name": "Financial Services",
@@ -241,16 +247,10 @@
    "diff": 7
   },
   {
-   "name": "Hospitality",
-   "current": 14,
-   "previous": 7,
-   "diff": 7
-  },
-  {
    "name": "Healthcare",
-   "current": 46,
+   "current": 47,
    "previous": 42,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "Energy & Utilities",
@@ -265,22 +265,22 @@
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
    "name": "Construction",
    "current": 3,
    "previous": 1,
    "diff": 2
   },
   {
-   "name": "Insurance",
-   "current": 1,
+   "name": "Education",
+   "current": 13,
+   "previous": 11,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
    "previous": 0,
-   "diff": 1
+   "diff": 2
   }
  ],
  "new_groups": [

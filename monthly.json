@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1962,
+ "current_total": 1968,
  "previous_total": 1253,
- "change_pct": 56.6,
+ "change_pct": 57.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "m3rx",
-   "current": 35,
-   "previous": 0,
-   "diff": 35
-  },
-  {
    "name": "thegentlemen",
    "current": 159,
    "previous": 124,
+   "diff": 35
+  },
+  {
+   "name": "m3rx",
+   "current": 35,
+   "previous": 0,
    "diff": 35
   },
   {
@@ -153,18 +153,18 @@
    "diff": 14
   },
   {
-   "name": "shard",
-   "current": 13,
-   "previous": 0,
+   "name": "iah6477",
+   "current": 14,
+   "previous": 1,
    "diff": 13
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 527,
+   "current": 526,
    "previous": 178,
-   "diff": 349
+   "diff": 348
   },
   {
    "name": "Non Disponibile",
@@ -180,9 +180,9 @@
   },
   {
    "name": "US",
-   "current": 521,
+   "current": 526,
    "previous": 487,
-   "diff": 34
+   "diff": 39
   },
   {
    "name": "CH",
@@ -224,21 +224,15 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 454,
+   "current": 453,
    "previous": 1,
-   "diff": 453
+   "diff": 452
   },
   {
    "name": "Not Found",
-   "current": 175,
+   "current": 176,
    "previous": 124,
-   "diff": 51
-  },
-  {
-   "name": "Professional Services",
-   "current": 190,
-   "previous": 150,
-   "diff": 40
+   "diff": 52
   },
   {
    "name": "Retail & E-Commerce",
@@ -247,10 +241,16 @@
    "diff": 40
   },
   {
+   "name": "Professional Services",
+   "current": 190,
+   "previous": 150,
+   "diff": 40
+  },
+  {
    "name": "Healthcare",
-   "current": 184,
+   "current": 185,
    "previous": 161,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "Agriculture and Food Production",
@@ -271,16 +271,16 @@
    "diff": 11
   },
   {
+   "name": "Transportation",
+   "current": 50,
+   "previous": 39,
+   "diff": 11
+  },
+  {
    "name": "Technology",
    "current": 158,
    "previous": 147,
    "diff": 11
-  },
-  {
-   "name": "Transportation",
-   "current": 49,
-   "previous": 39,
-   "diff": 10
   }
  ],
  "new_groups": [
