@@ -135,15 +135,15 @@
    "diff": 16
   },
   {
-   "name": "sanguis",
-   "current": 15,
-   "previous": 0,
-   "diff": 15
-  },
-  {
    "name": "rhysida",
    "current": 42,
    "previous": 27,
+   "diff": 15
+  },
+  {
+   "name": "sanguis",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   },
   {
@@ -153,9 +153,9 @@
    "diff": 14
   },
   {
-   "name": "shard",
-   "current": 13,
-   "previous": 0,
+   "name": "iah6477",
+   "current": 14,
+   "previous": 1,
    "diff": 13
   }
  ],
