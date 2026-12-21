@@ -135,7 +135,19 @@
    "diff": 5
   },
   {
+   "name": "osiris2026",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
    "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -144,18 +156,6 @@
    "name": "barracuda",
    "current": 6,
    "previous": 2,
-   "diff": 4
-  },
-  {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
-   "name": "osiris2026",
-   "current": 4,
-   "previous": 0,
    "diff": 4
   }
  ],
@@ -197,13 +197,13 @@
    "diff": 7
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -259,9 +259,9 @@
    "diff": 3
   },
   {
-   "name": "Construction",
-   "current": 3,
-   "previous": 1,
+   "name": "Healthcare",
+   "current": 44,
+   "previous": 42,
    "diff": 2
   },
   {
@@ -271,15 +271,15 @@
    "diff": 2
   },
   {
-   "name": "Healthcare",
-   "current": 44,
-   "previous": 42,
+   "name": "Construction",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
-   "name": "Insurance",
-   "current": 1,
-   "previous": 0,
+   "name": "Education",
+   "current": 12,
+   "previous": 11,
    "diff": 1
   }
  ],
