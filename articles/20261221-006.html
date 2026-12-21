@@ -1,15 +1,15 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Mitelは会議・通話製品の脆弱性8件で悪用を確認した。米CISAはMiCollabの一部の脆弱性について12月21日を連邦政府機関向けの対応期限としている。">
+<meta name="description" content="Mitelが会議・通話製品の脆弱性8件で悪用を確認。MiCollabの会議機能ではログインなしにサーバー上で命令を実行されるおそれがある。修正版と侵害調査の確認点を整理する。">
 <link rel="canonical" href="https://argus-jp.com/articles/20261221-006.html">
 <meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
-<meta property="og:title" content="Mitelの会議・通話製品で8件の悪用を確認　更新と侵害調査を並行 | ARGUS">
-<meta property="og:description" content="Mitelは会議・通話製品の脆弱性8件で悪用を確認した。米CISAはMiCollabの一部の脆弱性について12月21日を連邦政府機関向けの対応期限としている。">
+<meta property="og:title" content="Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認 | ARGUS">
+<meta property="og:description" content="Mitelが会議・通話製品の脆弱性8件で悪用を確認。MiCollabの会議機能ではログインなしにサーバー上で命令を実行されるおそれがある。修正版と侵害調査の確認点を整理する。">
 <meta property="og:url" content="https://argus-jp.com/articles/20261221-006.html"><meta property="og:image" content="https://argus-jp.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<title>Mitelの会議・通話製品で8件の悪用を確認　更新と侵害調査を並行 | ARGUS</title>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Mitelの会議・通話製品で8件の悪用を確認　更新と侵害調査を並行", "description": "Mitelは会議・通話製品の脆弱性8件で悪用を確認した。米CISAはMiCollabの一部の脆弱性について12月21日を連邦政府機関向けの対応期限としている。", "datePublished": "2026-12-21T11:44:59+09:00", "dateModified": "2026-12-21T10:59:14+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261221-006.html", "url": "https://argus-jp.com/articles/20261221-006.html", "keywords": ["Mitel", "MiCollab", "KEV"], "citation": ["https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015", "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"]}</script>
+<title>Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認", "description": "Mitelが会議・通話製品の脆弱性8件で悪用を確認。MiCollabの会議機能ではログインなしにサーバー上で命令を実行されるおそれがある。修正版と侵害調査の確認点を整理する。", "datePublished": "2026-12-21T11:44:59+09:00", "dateModified": "2026-12-21T12:00:00+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261221-006.html", "url": "https://argus-jp.com/articles/20261221-006.html", "keywords": ["Mitel", "MiCollab", "KEV"], "citation": ["https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015", "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"]}</script>
 <style>
 :root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
 *{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
@@ -30,14 +30,16 @@ footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid va
 .article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
 @media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
 </style></head><body><main>
-<h1>Mitelの会議・通話製品で8件の悪用を確認　更新と侵害調査を並行</h1>
+<h1>Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認</h1>
 <div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a></div>
 <div class="sub">2026-12-21　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<section class="article"><p>会議・通話製品を提供するMitelは、MiCollabとMiVoice Business Solution Virtual Instance（MiVB SVI）に関する12月17日付の更新勧告で、掲載した脆弱性のうち8件について実際の悪用を確認したと明らかにした。米サイバーセキュリティ・インフラセキュリティ庁（CISA）は18日にMiCollabのCVE-2026-146888を悪用確認済みリスト（KEV）に加え、米連邦政府機関向けの対応期限を12月21日とした。この期限は日本企業に直接適用されるものではない。</p>
-<h2 id="修正版と外部公開の有無を確認">修正版と外部公開の有無を確認</h2>
-<p>修正済みの版は、MiCollabが10.3 HF1（10.3.0.105）、MiVB SVIがR2.1.0.9-06である。Mitelはこれら以降への更新を推奨する。速やかな更新が難しい場合は、同社が案内するアクセス制限を検討する。制限は一部の機能に影響するため、自社の外部接続や業務への影響を確認し、更新までの暫定措置として扱う。</p>
-<p>CISAはCVE-2026-146888について、侵害の痕跡を調べる初動調査も必要としている。外部に公開していた機器では、更新を急ぐ一方、管理操作や認証の記録を保全し、身に覚えのない変更や通信の有無を確認する。更新した事実と、更新前の侵害を調べた結果は別々に記録しておきたい。</p>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#MiCollabとMiVB-SVIで影響が異なる">MiCollabとMiVB SVIで影響が異なる</a></li><li><a href="#修正版への更新と-更新前の侵害調査を並行">修正版への更新と、更新前の侵害調査を並行</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>Mitelは12月17日、企業向けの会議・通話製品「MiCollab」と「MiVoice Business Solution Virtual Instance（MiVB SVI）」に関する勧告を更新し、8件の脆弱性で実際の悪用を確認したと明らかにした。うち <strong>CVE-2026-146888</strong> はMiCollabの会議機能にあり、一定の条件を満たした第三者がログインせず、ネットワーク越しにサーバー上で任意の命令を実行できるおそれがある。</p>
+<h2 id="MiCollabとMiVB-SVIで影響が異なる">MiCollabとMiVB SVIで影響が異なる</h2>
+<p>別の悪用確認済みの脆弱性 <strong>CVE-2026-146868</strong> は両製品に影響する。ログインできる第三者が不正なファイルをサーバーに置き、Webサーバーの権限でプログラムを実行できるおそれがある。MiCollabの会議機能だけでなく、MiVB SVIを使う環境も確認対象に含めたい。</p>
+<h2 id="修正版への更新と-更新前の侵害調査を並行">修正版への更新と、更新前の侵害調査を並行</h2>
+<p>修正版はMiCollab <strong>10.3 HF1（10.3.0.105）</strong>、MiVB SVI <strong>R2.1.0.9-06</strong>。外部公開している機器は優先して更新する。すぐに更新できなければ、Mitelが案内するアクセス制限を、会議や通話への影響を確認したうえで暫定的に適用する。</p>
+<p>米CISAはCVE-2026-146888を悪用確認済みリスト（KEV）に登録し、侵害の痕跡を確認する初動調査も求めている。修正を適用しても、過去の侵害がなかったことにはならない。更新と並行して認証・管理操作のログを保全し、身に覚えのない変更や不審な通信がないかを確認する。</p>
 <h2 id="参考情報">参考情報</h2>
 <ul><li><a href="https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015" rel="noopener">Mitel：製品セキュリティ勧告 MISA-2026-0015</a></li><li><a href="https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json" rel="noopener">CISA：悪用確認済み脆弱性カタログ（KEV）公式データ</a></li></ul></section>
 <section><h2>出典</h2><ul><li><a href="https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015" rel="noopener">Mitel：製品セキュリティ勧告 MISA-2026-0015</a></li><li><a href="https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json" rel="noopener">CISA：悪用確認済み脆弱性カタログ（KEV）公式データ</a></li></ul></section>
