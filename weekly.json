@@ -215,7 +215,7 @@
    "diff": 5
   },
   {
-   "name": "Canada",
+   "name": "Germany",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -235,15 +235,15 @@
    "diff": 51
   },
   {
-   "name": "Financial Services",
-   "current": 26,
-   "previous": 22,
-   "diff": 4
-  },
-  {
    "name": "Hospitality",
    "current": 11,
    "previous": 7,
+   "diff": 4
+  },
+  {
+   "name": "Financial Services",
+   "current": 26,
+   "previous": 22,
    "diff": 4
   },
   {
@@ -259,12 +259,6 @@
    "diff": 2
   },
   {
-   "name": "Automotive",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Government & Defense",
    "current": 17,
    "previous": 16,
@@ -277,9 +271,15 @@
    "diff": 1
   },
   {
-   "name": "Legal",
+   "name": "Automotive",
    "current": 1,
-   "previous": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Education",
+   "current": 11,
+   "previous": 11,
    "diff": 0
   }
  ],
