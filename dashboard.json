@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T17:44:01.747220+00:00",
+ "generated_at": "2026-12-21T18:24:03.751534+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31703,
-  "recent_30d": 1933,
+  "total": 31713,
+  "recent_30d": 1943,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -19,7 +19,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 130
+    "count": 136
    },
    {
     "name": "medusalocker",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 612
+    "count": 608
    },
    {
     "name": "アメリカ",
-    "count": 529
+    "count": 534
    },
    {
     "name": "イギリス",
@@ -81,7 +81,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 66
+    "count": 69
    },
    {
     "name": "ブラジル",
@@ -97,7 +97,7 @@
    },
    {
     "name": "スイス",
-    "count": 45
+    "count": 46
    },
    {
     "name": "インド",
@@ -113,7 +113,7 @@
    },
    {
     "name": "オーストラリア",
-    "count": 21
+    "count": 22
    },
    {
     "name": "メキシコ",
@@ -131,19 +131,19 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 631
+    "count": 627
    },
    {
     "name": "専門サービス",
-    "count": 182
-   },
-   {
-    "name": "製造業",
-    "count": 177
+    "count": 186
    },
    {
     "name": "医療",
-    "count": 176
+    "count": 179
+   },
+   {
+    "name": "製造業",
+    "count": 178
    },
    {
     "name": "テクノロジー",
@@ -155,11 +155,11 @@
    },
    {
     "name": "その他",
-    "count": 103
+    "count": 106
    },
    {
     "name": "金融",
-    "count": 84
+    "count": 86
    },
    {
     "name": "政府・防衛",
@@ -174,11 +174,11 @@
     "count": 49
    },
    {
-    "name": "農業・食品",
-    "count": 38
+    "name": "エネルギー・公益",
+    "count": 39
    },
    {
-    "name": "エネルギー・公益",
+    "name": "農業・食品",
     "count": 38
    },
    {
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1627
+    "count": 1637
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.7,
-  "sector_known_pct": 76.3
+  "country_known_pct": 73.0,
+  "sector_known_pct": 76.7
  },
  "commercial_ok_only": {
-  "total": 16634,
-  "recent_30d": 676,
+  "total": 16640,
+  "recent_30d": 682,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -518,7 +518,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 100
+    "count": 104
    },
    {
     "name": "n0n",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 455
+    "count": 451
    },
    {
     "name": "アメリカ",
-    "count": 87
+    "count": 89
    },
    {
     "name": "ブラジル",
@@ -589,6 +589,14 @@
    {
     "name": "ロシア",
     "count": 10
+   },
+   {
+    "name": "ドイツ",
+    "count": 9
+   },
+   {
+    "name": "スイス",
+    "count": 9
    },
    {
     "name": "カナダ",
@@ -601,14 +609,6 @@
    {
     "name": "インド",
     "count": 8
-   },
-   {
-    "name": "スイス",
-    "count": 8
-   },
-   {
-    "name": "ドイツ",
-    "count": 7
    },
    {
     "name": "スペイン",
@@ -631,42 +631,42 @@
     "count": 4
    },
    {
-    "name": "フランス",
-    "count": 3
+    "name": "ニュージーランド",
+    "count": 4
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 454
+    "count": 450
    },
    {
     "name": "医療",
-    "count": 35
+    "count": 37
+   },
+   {
+    "name": "専門サービス",
+    "count": 29
    },
    {
     "name": "テクノロジー",
     "count": 27
    },
    {
-    "name": "専門サービス",
-    "count": 27
-   },
-   {
     "name": "製造業",
-    "count": 21
+    "count": 22
    },
    {
     "name": "金融",
-    "count": 20
+    "count": 22
+   },
+   {
+    "name": "その他",
+    "count": 16
    },
    {
     "name": "政府・防衛",
     "count": 16
-   },
-   {
-    "name": "その他",
-    "count": 14
    },
    {
     "name": "小売・EC",
@@ -686,7 +686,7 @@
    },
    {
     "name": "エネルギー・公益",
-    "count": 7
+    "count": 8
    },
    {
     "name": "農業・食品",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 676
+    "count": 682
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 39.1,
-  "sector_known_pct": 36.5
+  "country_known_pct": 40.2,
+  "sector_known_pct": 38.0
  }
 }

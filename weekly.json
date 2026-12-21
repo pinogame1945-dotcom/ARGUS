@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 760,
+ "current_total": 770,
  "previous_total": 429,
- "change_pct": 77.2,
+ "change_pct": 79.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 85
+   "count": 91
   },
   {
    "name": "thegentlemen",
@@ -82,9 +82,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 85,
+   "current": 91,
    "previous": 27,
-   "diff": 58
+   "diff": 64
   },
   {
    "name": "memory hole",
@@ -111,15 +111,15 @@
    "diff": 8
   },
   {
-   "name": "endzone",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "emperador",
    "current": 10,
    "previous": 3,
+   "diff": 7
+  },
+  {
+   "name": "endzone",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -135,9 +135,9 @@
    "diff": 5
   },
   {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
+   "name": "osiris2026",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -153,18 +153,18 @@
    "diff": 4
   },
   {
-   "name": "osiris2026",
-   "current": 4,
-   "previous": 0,
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 380,
+   "current": 376,
    "previous": 69,
-   "diff": 311
+   "diff": 307
   },
   {
    "name": "Non Disponibile",
@@ -224,15 +224,21 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 422,
+   "current": 416,
    "previous": 37,
-   "diff": 385
+   "diff": 379
   },
   {
    "name": "Not Found",
-   "current": 69,
+   "current": 71,
    "previous": 37,
-   "diff": 32
+   "diff": 34
+  },
+  {
+   "name": "Financial Services",
+   "current": 28,
+   "previous": 22,
+   "diff": 6
   },
   {
    "name": "Hospitality",
@@ -241,21 +247,15 @@
    "diff": 5
   },
   {
-   "name": "Financial Services",
-   "current": 26,
-   "previous": 22,
+   "name": "Energy & Utilities",
+   "current": 12,
+   "previous": 8,
    "diff": 4
   },
   {
    "name": "Government & Defense",
    "current": 19,
    "previous": 16,
-   "diff": 3
-  },
-  {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 8,
    "diff": 3
   },
   {

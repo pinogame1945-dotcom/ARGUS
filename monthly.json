@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1933,
+ "current_total": 1943,
  "previous_total": 1253,
- "change_pct": 54.3,
+ "change_pct": 55.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 130
+   "count": 136
   },
   {
    "name": "medusalocker",
@@ -76,9 +76,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 130,
+   "current": 136,
    "previous": 0,
-   "diff": 130
+   "diff": 136
   },
   {
    "name": "medusalocker",
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "m3rx",
-   "current": 35,
-   "previous": 0,
-   "diff": 35
-  },
-  {
    "name": "thegentlemen",
    "current": 159,
    "previous": 124,
+   "diff": 35
+  },
+  {
+   "name": "m3rx",
+   "current": 35,
+   "previous": 0,
    "diff": 35
   },
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 528,
+   "current": 524,
    "previous": 178,
-   "diff": 350
+   "diff": 346
   },
   {
    "name": "Non Disponibile",
@@ -180,21 +180,21 @@
   },
   {
    "name": "CH",
-   "current": 43,
+   "current": 44,
    "previous": 12,
-   "diff": 31
+   "diff": 32
+  },
+  {
+   "name": "US",
+   "current": 515,
+   "previous": 487,
+   "diff": 28
   },
   {
    "name": "FR",
    "current": 46,
    "previous": 19,
    "diff": 27
-  },
-  {
-   "name": "US",
-   "current": 510,
-   "previous": 487,
-   "diff": 23
   },
   {
    "name": "BR",
@@ -224,15 +224,15 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 459,
+   "current": 453,
    "previous": 1,
-   "diff": 458
+   "diff": 452
   },
   {
    "name": "Not Found",
-   "current": 172,
+   "current": 174,
    "previous": 124,
-   "diff": 48
+   "diff": 50
   },
   {
    "name": "Retail & E-Commerce",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 182,
+   "current": 186,
    "previous": 150,
-   "diff": 32
+   "diff": 36
   },
   {
    "name": "Agriculture and Food Production",
@@ -253,16 +253,22 @@
    "diff": 21
   },
   {
+   "name": "Healthcare",
+   "current": 179,
+   "previous": 161,
+   "diff": 18
+  },
+  {
    "name": "Government & Defense",
    "current": 53,
    "previous": 36,
    "diff": 17
   },
   {
-   "name": "Healthcare",
-   "current": 176,
-   "previous": 161,
-   "diff": 15
+   "name": "Financial Services",
+   "current": 86,
+   "previous": 76,
+   "diff": 10
   },
   {
    "name": "Transportation",
@@ -271,16 +277,10 @@
    "diff": 10
   },
   {
-   "name": "Financial Services",
-   "current": 84,
-   "previous": 76,
-   "diff": 8
-  },
-  {
-   "name": "Technology",
-   "current": 155,
-   "previous": 147,
-   "diff": 8
+   "name": "Other",
+   "current": 106,
+   "previous": 97,
+   "diff": 9
   }
  ],
  "new_groups": [
