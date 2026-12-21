@@ -153,9 +153,9 @@
    "diff": 4
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "sub-rosa",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
@@ -197,12 +197,6 @@
    "diff": 6
   },
   {
-   "name": "China",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "BR",
    "current": 12,
    "previous": 7,
@@ -215,7 +209,13 @@
    "diff": 5
   },
   {
-   "name": "Israel",
+   "name": "China",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "Germany",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -259,6 +259,12 @@
    "diff": 2
   },
   {
+   "name": "Automotive",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
    "name": "Government & Defense",
    "current": 17,
    "previous": 16,
@@ -266,12 +272,6 @@
   },
   {
    "name": "Insurance",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Automotive",
    "current": 1,
    "previous": 0,
    "diff": 1
