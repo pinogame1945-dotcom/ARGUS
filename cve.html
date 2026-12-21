@@ -34,6 +34,19 @@ section{margin:34px 0}
 input{width:100%;padding:11px 12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:15px;margin:8px 0;border-radius:0}
 footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
 @media(max-width:640px){.bar{grid-template-columns:100px 1fr 40px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}h1{font-size:23px}.tabs a{font-size:15px}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
 </style></head><body><main>
 <h1 id="title">脆弱性詳細</h1><div class="tabs"><a href="index.html" class="">ランサムウェア動向</a><a href="vuln.html" class="active">脆弱性情報</a><a href="news.html" class="">セキュリティニュース</a><a href="feature.html">特集</a></div>
 <nav class="nav"></nav>
