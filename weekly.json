@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 743,
+ "current_total": 744,
  "previous_total": 429,
- "change_pct": 73.2,
+ "change_pct": 73.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,15 +135,15 @@
    "diff": 5
   },
   {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   },
   {
@@ -197,15 +197,15 @@
    "diff": 7
   },
   {
-   "name": "Canada",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "BR",
    "current": 13,
    "previous": 7,
+   "diff": 6
+  },
+  {
+   "name": "Canada",
+   "current": 6,
+   "previous": 0,
    "diff": 6
   },
   {

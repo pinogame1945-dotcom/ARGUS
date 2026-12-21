@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1916,
+ "current_total": 1917,
  "previous_total": 1253,
- "change_pct": 52.9,
+ "change_pct": 53.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "thegentlemen",
-   "current": 159,
-   "previous": 124,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "thegentlemen",
+   "current": 159,
+   "previous": 124,
    "diff": 35
   },
   {
@@ -153,9 +153,9 @@
    "diff": 14
   },
   {
-   "name": "shard",
-   "current": 13,
-   "previous": 0,
+   "name": "iah6477",
+   "current": 14,
+   "previous": 1,
    "diff": 13
   }
  ],
@@ -198,9 +198,9 @@
   },
   {
    "name": "US",
-   "current": 506,
+   "current": 507,
    "previous": 487,
-   "diff": 19
+   "diff": 20
   },
   {
    "name": "USA",
