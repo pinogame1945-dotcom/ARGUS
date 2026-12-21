@@ -7,7 +7,7 @@
   "top_countries": [
    [
     "US",
-    849
+    848
    ],
    [
     "GB",
@@ -862,9 +862,9 @@
  },
  {
   "name": "rhysida",
-  "total": 369,
+  "total": 370,
   "first_seen": "2023-06-17",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "top_countries": [
    [
     "US",
@@ -3461,7 +3461,7 @@
   "top_countries": [
    [
     "US",
-    28
+    27
    ],
    [
     "KR",
@@ -3472,11 +3472,11 @@
     4
    ],
    [
-    "CA",
-    2
+    "USA",
+    3
    ],
    [
-    "USA",
+    "CA",
     2
    ]
   ],
@@ -3511,7 +3511,7 @@
   "top_countries": [
    [
     "US",
-    16
+    15
    ],
    [
     "BR",
@@ -5411,6 +5411,48 @@
   ]
  },
  {
+  "name": "alduin",
+  "total": 39,
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "FR",
+    33
+   ],
+   [
+    "Poland",
+    1
+   ],
+   [
+    "PL",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Not Found",
+    5
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "ciphbit",
   "total": 38,
   "first_seen": "2023-09-15",
@@ -5557,48 +5599,6 @@
    [
     "Other",
     4
-   ]
-  ]
- },
- {
-  "name": "alduin",
-  "total": 38,
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-20",
-  "top_countries": [
-   [
-    "FR",
-    33
-   ],
-   [
-    "Poland",
-    1
-   ],
-   [
-    "PL",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    6
-   ],
-   [
-    "Not Found",
-    5
-   ],
-   [
-    "Other",
-    5
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Financial Services",
-    3
    ]
   ]
  },
@@ -6919,10 +6919,14 @@
   "top_countries": [
    [
     "CH",
-    24
+    23
    ],
    [
     "SG",
+    1
+   ],
+   [
+    "Switzerland",
     1
    ]
   ],
@@ -8465,7 +8469,7 @@
     1
    ],
    [
-    "SA",
+    "Saudi Arabia",
     1
    ]
   ],

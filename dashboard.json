@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T09:25:58.690063+00:00",
+ "generated_at": "2026-12-21T10:22:31.207704+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31678,
-  "recent_30d": 1908,
+  "total": 31680,
+  "recent_30d": 1910,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -39,11 +39,11 @@
    },
    {
     "name": "rhysida",
-    "count": 42
+    "count": 43
    },
    {
     "name": "alduin",
-    "count": 38
+    "count": 39
    },
    {
     "name": "m3rx",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 599
+    "count": 601
    },
    {
     "name": "アメリカ",
@@ -183,7 +183,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 36
+    "count": 37
    },
    {
     "name": "建設",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1602
+    "count": 1604
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 73.0,
+  "country_known_pct": 72.9,
   "sector_known_pct": 76.4
  },
  "commercial_ok_only": {
-  "total": 16591,
-  "recent_30d": 633,
+  "total": 16611,
+  "recent_30d": 653,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -545,6 +545,10 @@
     "count": 14
    },
    {
+    "name": "rhysida",
+    "count": 14
+   },
+   {
     "name": "metaencryptor",
     "count": 12
    },
@@ -561,30 +565,26 @@
     "count": 10
    },
    {
+    "name": "incransom",
+    "count": 9
+   },
+   {
     "name": "nightspire",
-    "count": 9
-   },
-   {
-    "name": "rhysida",
-    "count": 9
-   },
-   {
-    "name": "play",
     "count": 9
    }
   ],
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 442
+    "count": 444
    },
    {
     "name": "アメリカ",
-    "count": 71
+    "count": 81
    },
    {
     "name": "ブラジル",
-    "count": 15
+    "count": 16
    },
    {
     "name": "ロシア",
@@ -638,18 +638,22 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 443
+    "count": 445
    },
    {
     "name": "医療",
-    "count": 33
+    "count": 35
    },
    {
     "name": "テクノロジー",
-    "count": 23
+    "count": 25
    },
    {
     "name": "専門サービス",
+    "count": 21
+   },
+   {
+    "name": "金融",
     "count": 20
    },
    {
@@ -657,16 +661,12 @@
     "count": 19
    },
    {
-    "name": "金融",
-    "count": 18
-   },
-   {
     "name": "政府・防衛",
     "count": 15
    },
    {
     "name": "その他",
-    "count": 11
+    "count": 13
    },
    {
     "name": "小売・EC",
@@ -674,22 +674,22 @@
    },
    {
     "name": "運輸",
-    "count": 8
+    "count": 10
    },
    {
     "name": "宿泊・観光",
-    "count": 7
+    "count": 10
    },
    {
     "name": "教育",
+    "count": 8
+   },
+   {
+    "name": "エネルギー・公益",
     "count": 6
    },
    {
     "name": "農業・食品",
-    "count": 5
-   },
-   {
-    "name": "エネルギー・公益",
     "count": 5
    },
    {
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 633
+    "count": 653
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 37.0,
-  "sector_known_pct": 33.6
+  "country_known_pct": 38.6,
+  "sector_known_pct": 35.7
  }
 }

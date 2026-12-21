@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 735,
+ "current_total": 737,
  "previous_total": 429,
- "change_pct": 71.3,
+ "change_pct": 71.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 13
+   "count": 14
   },
   {
    "name": "tempest",
@@ -147,9 +147,9 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
-   "current": 3,
-   "previous": 0,
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   },
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 367,
+   "current": 369,
    "previous": 69,
-   "diff": 298
+   "diff": 300
   },
   {
    "name": "Non Disponibile",
@@ -173,34 +173,22 @@
    "diff": 84
   },
   {
+   "name": "USA",
+   "current": 19,
+   "previous": 0,
+   "diff": 19
+  },
+  {
    "name": "Brazil",
    "current": 17,
    "previous": 0,
    "diff": 17
   },
   {
-   "name": "USA",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "India",
    "current": 10,
    "previous": 0,
    "diff": 10
-  },
-  {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
-   "diff": 6
-  },
-  {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
   },
   {
    "name": "ES",
@@ -212,6 +200,18 @@
    "name": "Canada",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "Italy",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
    "diff": 6
   },
   {
@@ -235,15 +235,15 @@
    "diff": 32
   },
   {
+   "name": "Hospitality",
+   "current": 12,
+   "previous": 7,
+   "diff": 5
+  },
+  {
    "name": "Financial Services",
    "current": 26,
    "previous": 22,
-   "diff": 4
-  },
-  {
-   "name": "Hospitality",
-   "current": 11,
-   "previous": 7,
    "diff": 4
   },
   {
@@ -265,13 +265,13 @@
    "diff": 2
   },
   {
-   "name": "Insurance",
-   "current": 1,
+   "name": "Automotive",
+   "current": 2,
    "previous": 0,
-   "diff": 1
+   "diff": 2
   },
   {
-   "name": "Automotive",
+   "name": "Insurance",
    "current": 1,
    "previous": 0,
    "diff": 1
