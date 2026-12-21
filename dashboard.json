@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T19:22:15.631188+00:00",
+ "generated_at": "2026-12-21T20:23:04.565994+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31724,
-  "recent_30d": 1954,
+  "total": 31728,
+  "recent_30d": 1958,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 43
+    "count": 44
    },
    {
     "name": "alduin",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 609
+    "count": 610
    },
    {
     "name": "アメリカ",
-    "count": 535
+    "count": 538
    },
    {
     "name": "イギリス",
@@ -135,11 +135,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 188
+    "count": 190
    },
    {
     "name": "医療",
-    "count": 181
+    "count": 182
    },
    {
     "name": "製造業",
@@ -183,7 +183,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 37
+    "count": 38
    },
    {
     "name": "建設",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1648
+    "count": 1652
    }
   ],
   "jp_total": 214,
   "country_known_pct": 73.1,
-  "sector_known_pct": 76.8
+  "sector_known_pct": 76.9
  },
  "commercial_ok_only": {
-  "total": 16654,
-  "recent_30d": 696,
+  "total": 16655,
+  "recent_30d": 697,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -541,11 +541,11 @@
     "count": 15
    },
    {
-    "name": "gorgona",
-    "count": 14
+    "name": "rhysida",
+    "count": 15
    },
    {
-    "name": "rhysida",
+    "name": "gorgona",
     "count": 14
    },
    {
@@ -576,7 +576,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 452
+    "count": 453
    },
    {
     "name": "アメリカ",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 33
+    "count": 34
    },
    {
     "name": "テクノロジー",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 696
+    "count": 697
    }
   ],
   "jp_total": 3,
   "country_known_pct": 41.2,
-  "sector_known_pct": 39.2
+  "sector_known_pct": 39.3
  }
 }

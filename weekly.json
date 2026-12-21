@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 781,
+ "current_total": 785,
  "previous_total": 429,
- "change_pct": 82.1,
+ "change_pct": 83.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 14
+   "count": 15
   },
   {
    "name": "qilin",
@@ -135,13 +135,7 @@
    "diff": 5
   },
   {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
-   "name": "payoutsking",
+   "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -153,7 +147,13 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "osiris2026",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 377,
+   "current": 378,
    "previous": 69,
-   "diff": 308
+   "diff": 309
   },
   {
    "name": "Non Disponibile",
@@ -197,13 +197,13 @@
    "diff": 7
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -242,9 +242,9 @@
   },
   {
    "name": "Hospitality",
-   "current": 12,
+   "current": 13,
    "previous": 7,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "Energy & Utilities",
@@ -271,15 +271,15 @@
    "diff": 2
   },
   {
+   "name": "Healthcare",
+   "current": 44,
+   "previous": 42,
+   "diff": 2
+  },
+  {
    "name": "Insurance",
    "current": 1,
    "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Education",
-   "current": 12,
-   "previous": 11,
    "diff": 1
   }
  ],
