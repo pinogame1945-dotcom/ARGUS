@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 728,
+ "current_total": 735,
  "previous_total": 429,
- "change_pct": 69.7,
+ "change_pct": 71.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "medusalocker",
-   "count": 90
+   "count": 96
   },
   {
    "name": "2027 dataleaks",
@@ -76,9 +76,9 @@
   },
   {
    "name": "medusalocker",
-   "current": 90,
+   "current": 96,
    "previous": 0,
-   "diff": 90
+   "diff": 96
   },
   {
    "name": "2027 dataleaks",
@@ -111,15 +111,15 @@
    "diff": 8
   },
   {
-   "name": "endzone",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "emperador",
    "current": 10,
    "previous": 3,
+   "diff": 7
+  },
+  {
+   "name": "endzone",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -147,7 +147,7 @@
    "diff": 4
   },
   {
-   "name": "osiris2026",
+   "name": "ransomhouse",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 368,
+   "current": 367,
    "previous": 69,
-   "diff": 299
+   "diff": 298
   },
   {
    "name": "Non Disponibile",
@@ -180,26 +180,26 @@
   },
   {
    "name": "USA",
-   "current": 13,
+   "current": 16,
    "previous": 0,
-   "diff": 13
+   "diff": 16
   },
   {
    "name": "India",
-   "current": 8,
+   "current": 10,
    "previous": 0,
-   "diff": 8
-  },
-  {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
+   "diff": 10
   },
   {
    "name": "BR",
    "current": 13,
    "previous": 7,
+   "diff": 6
+  },
+  {
+   "name": "Italy",
+   "current": 6,
+   "previous": 0,
    "diff": 6
   },
   {
@@ -209,24 +209,24 @@
    "diff": 6
   },
   {
+   "name": "Canada",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
    "name": "China",
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "Canada",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 409,
+   "current": 413,
    "previous": 37,
-   "diff": 372
+   "diff": 376
   },
   {
    "name": "Not Found",
@@ -235,15 +235,15 @@
    "diff": 32
   },
   {
-   "name": "Hospitality",
-   "current": 11,
-   "previous": 7,
-   "diff": 4
-  },
-  {
    "name": "Financial Services",
    "current": 26,
    "previous": 22,
+   "diff": 4
+  },
+  {
+   "name": "Hospitality",
+   "current": 11,
+   "previous": 7,
    "diff": 4
   },
   {
@@ -253,16 +253,16 @@
    "diff": 3
   },
   {
+   "name": "Government & Defense",
+   "current": 18,
+   "previous": 16,
+   "diff": 2
+  },
+  {
    "name": "Construction",
    "current": 3,
    "previous": 1,
    "diff": 2
-  },
-  {
-   "name": "Government & Defense",
-   "current": 17,
-   "previous": 16,
-   "diff": 1
   },
   {
    "name": "Insurance",

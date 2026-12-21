@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1901,
+ "current_total": 1908,
  "previous_total": 1253,
- "change_pct": 51.7,
+ "change_pct": 52.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "medusalocker",
-   "count": 99
+   "count": 105
   },
   {
    "name": "qilin",
@@ -82,9 +82,9 @@
   },
   {
    "name": "medusalocker",
-   "current": 99,
+   "current": 105,
    "previous": 23,
-   "diff": 76
+   "diff": 82
   },
   {
    "name": "n0n",
@@ -135,15 +135,15 @@
    "diff": 16
   },
   {
-   "name": "sanguis",
-   "current": 15,
-   "previous": 0,
-   "diff": 15
-  },
-  {
    "name": "rhysida",
    "current": 42,
    "previous": 27,
+   "diff": 15
+  },
+  {
+   "name": "sanguis",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   },
   {
@@ -153,18 +153,18 @@
    "diff": 14
   },
   {
-   "name": "shard",
-   "current": 13,
-   "previous": 0,
+   "name": "iah6477",
+   "current": 14,
+   "previous": 1,
    "diff": 13
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 516,
+   "current": 515,
    "previous": 178,
-   "diff": 338
+   "diff": 337
   },
   {
    "name": "Non Disponibile",
@@ -180,9 +180,9 @@
   },
   {
    "name": "CH",
-   "current": 45,
+   "current": 44,
    "previous": 12,
-   "diff": 33
+   "diff": 32
   },
   {
    "name": "FR",
@@ -198,9 +198,9 @@
   },
   {
    "name": "US",
-   "current": 510,
+   "current": 507,
    "previous": 487,
-   "diff": 23
+   "diff": 20
   },
   {
    "name": "Brazil",
@@ -210,23 +210,23 @@
   },
   {
    "name": "USA",
-   "current": 13,
+   "current": 16,
    "previous": 0,
-   "diff": 13
+   "diff": 16
   },
   {
-   "name": "RU",
-   "current": 11,
-   "previous": 2,
-   "diff": 9
+   "name": "India",
+   "current": 10,
+   "previous": 0,
+   "diff": 10
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 446,
+   "current": 450,
    "previous": 1,
-   "diff": 445
+   "diff": 449
   },
   {
    "name": "Not Found",
@@ -254,21 +254,21 @@
   },
   {
    "name": "Government & Defense",
-   "current": 51,
+   "current": 52,
    "previous": 36,
-   "diff": 15
+   "diff": 16
   },
   {
    "name": "Healthcare",
-   "current": 175,
+   "current": 176,
    "previous": 161,
-   "diff": 14
+   "diff": 15
   },
   {
    "name": "Transportation",
-   "current": 48,
+   "current": 49,
    "previous": 39,
-   "diff": 9
+   "diff": 10
   },
   {
    "name": "Financial Services",
