@@ -12,7 +12,7 @@
 | SCS-006 | 取得単位と適用範囲の決め方 | 410・620 | 公開済み | [本文](articles/SCS-006.md) | https://argus-jp.com/scs/guide/scope/ |
 | SCS-007 | 要求事項・評価基準の読み方と自己評価の進め方 | 400・410・620 | 公開済み | [本文](articles/SCS-007.md) | https://argus-jp.com/scs/guide/requirements/ |
 | SCS-008 | 第三者評価と技術検証の実務 | 420・430 | 未着手 | — | — |
-| SCS-009 | 他の制度・フレームワークとの関係 | 400・620・追加原典 | 原稿承認済み・公開待ち | [本文](articles/SCS-009.md) | — |
+| SCS-009 | 他の制度・フレームワークとの関係 | 400・620・追加原典 | 公開済み | [本文](articles/SCS-009.md) | https://argus-jp.com/scs/guide/existing-measures/ |
 | SCS-010 | 発注企業はSCSをどう活用するのか | 追加原典 | 未着手 | — | — |
 | SCS-011 | SCSセキュリティ専門家になるには | 100・追加原典 | 未着手 | — | — |
 
