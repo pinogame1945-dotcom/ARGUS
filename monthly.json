@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1917,
+ "current_total": 1924,
  "previous_total": 1253,
- "change_pct": 53.0,
+ "change_pct": 53.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 117
+   "count": 123
   },
   {
    "name": "medusalocker",
@@ -76,9 +76,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 117,
+   "current": 123,
    "previous": 0,
-   "diff": 117
+   "diff": 123
   },
   {
    "name": "medusalocker",
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "m3rx",
-   "current": 35,
-   "previous": 0,
-   "diff": 35
-  },
-  {
    "name": "thegentlemen",
    "current": 159,
    "previous": 124,
+   "diff": 35
+  },
+  {
+   "name": "m3rx",
+   "current": 35,
+   "previous": 0,
    "diff": 35
   },
   {
@@ -153,18 +153,18 @@
    "diff": 14
   },
   {
-   "name": "iah6477",
-   "current": 14,
-   "previous": 1,
+   "name": "shard",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 518,
+   "current": 519,
    "previous": 178,
-   "diff": 340
+   "diff": 341
   },
   {
    "name": "Non Disponibile",
@@ -198,9 +198,9 @@
   },
   {
    "name": "US",
-   "current": 507,
+   "current": 510,
    "previous": 487,
-   "diff": 20
+   "diff": 23
   },
   {
    "name": "USA",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 178,
+   "current": 182,
    "previous": 150,
-   "diff": 28
+   "diff": 32
   },
   {
    "name": "Agriculture and Food Production",
@@ -277,10 +277,10 @@
    "diff": 8
   },
   {
-   "name": "Hospitality",
-   "current": 37,
-   "previous": 30,
-   "diff": 7
+   "name": "Technology",
+   "current": 155,
+   "previous": 147,
+   "diff": 8
   }
  ],
  "new_groups": [

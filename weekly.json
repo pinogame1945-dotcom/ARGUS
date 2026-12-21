@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 744,
+ "current_total": 751,
  "previous_total": 429,
- "change_pct": 73.4,
+ "change_pct": 75.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 72
+   "count": 78
   },
   {
    "name": "thegentlemen",
@@ -82,9 +82,9 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 72,
+   "current": 78,
    "previous": 27,
-   "diff": 45
+   "diff": 51
   },
   {
    "name": "memory hole",
@@ -111,15 +111,15 @@
    "diff": 8
   },
   {
-   "name": "endzone",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "emperador",
    "current": 10,
    "previous": 3,
+   "diff": 7
+  },
+  {
+   "name": "endzone",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -135,6 +135,12 @@
    "diff": 5
   },
   {
+   "name": "barracuda",
+   "current": 6,
+   "previous": 2,
+   "diff": 4
+  },
+  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
@@ -147,12 +153,6 @@
    "diff": 4
   },
   {
-   "name": "barracuda",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
-  },
-  {
    "name": "osiris2026",
    "current": 3,
    "previous": 0,
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 370,
+   "current": 371,
    "previous": 69,
-   "diff": 301
+   "diff": 302
   },
   {
    "name": "Non Disponibile",
@@ -197,15 +197,15 @@
    "diff": 7
   },
   {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
-   "diff": 6
-  },
-  {
    "name": "Canada",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
    "diff": 6
   },
   {
@@ -247,15 +247,15 @@
    "diff": 4
   },
   {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 8,
-   "diff": 3
-  },
-  {
    "name": "Government & Defense",
    "current": 19,
    "previous": 16,
+   "diff": 3
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 8,
    "diff": 3
   },
   {
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Education",
-   "current": 11,
-   "previous": 11,
+   "name": "Legal",
+   "current": 1,
+   "previous": 1,
    "diff": 0
   }
  ],

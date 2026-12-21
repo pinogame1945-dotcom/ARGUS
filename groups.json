@@ -2529,6 +2529,56 @@
   ]
  },
  {
+  "name": "2027 dataleaks",
+  "total": 123,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-21",
+  "top_countries": [
+   [
+    "US",
+    12
+   ],
+   [
+    "AU",
+    11
+   ],
+   [
+    "GB",
+    6
+   ],
+   [
+    "DE",
+    3
+   ],
+   [
+    "CA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    20
+   ],
+   [
+    "Professional Services",
+    16
+   ],
+   [
+    "Financial Services",
+    5
+   ],
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Legal",
+    2
+   ]
+  ]
+ },
+ {
   "name": "settra",
   "total": 122,
   "first_seen": "2026-06-28",
@@ -2675,56 +2725,6 @@
    [
     "Financial Services",
     8
-   ]
-  ]
- },
- {
-  "name": "2027 dataleaks",
-  "total": 117,
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "AU",
-    11
-   ],
-   [
-    "US",
-    10
-   ],
-   [
-    "GB",
-    6
-   ],
-   [
-    "CA",
-    1
-   ],
-   [
-    "FR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    20
-   ],
-   [
-    "Professional Services",
-    12
-   ],
-   [
-    "Financial Services",
-    5
-   ],
-   [
-    "Technology",
-    2
-   ],
-   [
-    "Legal",
-    2
    ]
   ]
  },
@@ -4156,13 +4156,13 @@
  },
  {
   "name": "global secret group",
-  "total": 60,
+  "total": 61,
   "first_seen": "2026-07-26",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-21",
   "top_countries": [
    [
     "US",
-    37
+    38
    ],
    [
     "IN",
@@ -4188,7 +4188,7 @@
    ],
    [
     "Technology",
-    9
+    10
    ],
    [
     "Retail & E-Commerce",
