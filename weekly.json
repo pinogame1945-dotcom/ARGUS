@@ -117,15 +117,15 @@
    "diff": 8
   },
   {
-   "name": "endzone",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "emperador",
    "current": 10,
    "previous": 3,
+   "diff": 7
+  },
+  {
+   "name": "endzone",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -141,21 +141,21 @@
    "diff": 5
   },
   {
-   "name": "barracuda",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
-  },
-  {
    "name": "incransom",
    "current": 9,
    "previous": 5,
    "diff": 4
   },
   {
-   "name": "sub-rosa",
-   "current": 4,
-   "previous": 1,
+   "name": "barracuda",
+   "current": 6,
+   "previous": 2,
+   "diff": 4
+  },
+  {
+   "name": "osiris2026",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -197,15 +197,15 @@
    "diff": 7
   },
   {
-   "name": "ES",
-   "current": 7,
-   "previous": 1,
-   "diff": 6
-  },
-  {
    "name": "Italy",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "ES",
+   "current": 7,
+   "previous": 1,
    "diff": 6
   },
   {
@@ -215,7 +215,7 @@
    "diff": 5
   },
   {
-   "name": "Canada",
+   "name": "Israel",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -259,13 +259,13 @@
    "diff": 2
   },
   {
-   "name": "Insurance",
+   "name": "Automotive",
    "current": 1,
    "previous": 0,
    "diff": 1
   },
   {
-   "name": "Automotive",
+   "name": "Insurance",
    "current": 1,
    "previous": 0,
    "diff": 1
