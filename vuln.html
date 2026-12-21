@@ -38,10 +38,10 @@ footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid va
 </head><body><main>
 <h1>脆弱性情報</h1><div class="tabs"><a href="index.html" class="">ランサムウェア動向</a><a href="vuln.html" class="active">脆弱性情報</a><a href="news.html" class="">セキュリティニュース</a></div>
 <div class="sub">CISA KEV（悪用確認済み脆弱性カタログ）の新規追加を毎時更新。EPSSは30日以内の悪用確率（FIRST）。</div>
-<nav class="nav"><a href="about.html">このサイトについて</a></nav>
+<nav class="nav"></nav>
 <div class="cards" id="cards"></div>
 <section><h2>KEV新規追加（最新100件）</h2><div id="list">読み込み中…</div></section>
-<footer>出典: CISA Known Exploited Vulnerabilities Catalog / FIRST EPSS。対応期限は米連邦機関向けの期限です。詳細はベンダーの公式情報を確認してください。</footer>
+<footer>出典: CISA Known Exploited Vulnerabilities Catalog / FIRST EPSS。対応期限は米連邦機関向けの期限です。詳細はベンダーの公式情報を確認してください。　<a href="about.html">このサイトについて</a></footer>
 </main><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 fetch("vuln.json?v="+Date.now()).then(r=>r.json()).then(d=>{
