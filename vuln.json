@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:47:26.796972+00:00",
+ "generated_at": "2026-12-21T01:49:39.622705+00:00",
  "total": 1861,
  "recent_7d": 37,
  "items": [
@@ -339,7 +339,7 @@
    "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
    "ransomware": "Unknown",
    "epss": 0.17143,
-   "summary_ja": null
+   "summary_ja": "Liferay Portal／DXPのMarketplace App Managerにおける反射型クロスサイトスクリプティングにより、認証なしのリモート攻撃者がユーザーのブラウザで実行されるJavaScriptを注入できる脆弱性。"
   },
   {
    "cve": "CVE-2025-46337",
@@ -352,7 +352,7 @@
    "desc": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
    "ransomware": "Unknown",
    "epss": 0.01602,
-   "summary_ja": null
+   "summary_ja": "ADOdbのSQLインジェクションにより、PostgreSQLへ接続しユーザー入力をpg_insert_id()メソッドへ渡すアプリケーションで、攻撃者が任意のSQL文を実行できる脆弱性。"
   },
   {
    "cve": "CVE-2024-38474",
@@ -365,7 +365,7 @@
    "desc": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
    "ransomware": "Unknown",
    "epss": 0.04449,
-   "summary_ja": null
+   "summary_ja": "Apache HTTP Serverのmod_rewriteにおける出力の不適切なエンコーディングにより、設定上許可されつつURLから直接到達できないディレクトリでスクリプトを実行したり、CGIとして実行されるスクリプトのソースを開示したりできる脆弱性。悪用可否は書き換えルールと構成に依存する。"
   },
   {
    "cve": "CVE-2024-25608",
@@ -378,7 +378,7 @@
    "desc": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
    "ransomware": "Unknown",
    "epss": 0.02058,
-   "summary_ja": null
+   "summary_ja": "Liferay Portal／DXPのオープンリダイレクトにより、リモート攻撃者がリダイレクト検証を回避してユーザーを任意の外部URLへ誘導できる脆弱性。"
   },
   {
    "cve": "CVE-2024-37152",
@@ -391,7 +391,7 @@
    "desc": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
    "ransomware": "Unknown",
    "epss": 0.20011,
-   "summary_ja": null
+   "summary_ja": "Argo CDの不適切な認証により、認証なしの攻撃者が/api/v1/settingsエンドポイントへアクセスし、passwordPattern設定を閲覧できる脆弱性。"
   },
   {
    "cve": "CVE-2023-45648",
@@ -404,7 +404,7 @@
    "desc": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
    "ransomware": "Unknown",
    "epss": 0.27812,
-   "summary_ja": null
+   "summary_ja": "Apache TomcatのHTTPトレーラーヘッダ解析における入力検証の不備により、認証なしのリモート攻撃者が細工した無効なトレーラーヘッダで1つのリクエストを複数と誤認させ、リバースプロキシ配下でHTTPリクエストスマグリングを可能にする脆弱性。"
   },
   {
    "cve": "CVE-2022-0342",
@@ -417,7 +417,7 @@
    "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
    "ransomware": "Unknown",
    "epss": 0.99844,
-   "summary_ja": null
+   "summary_ja": "Zyxel USG／ZyWALL、USG FLEX、ATP、VPN、NSGシリーズのCGIプログラムにおける不適切な認証により、認証なしのリモート攻撃者がWeb認証を回避して管理者アクセスを取得できる脆弱性。"
   },
   {
    "cve": "CVE-2026-142383",
@@ -430,7 +430,7 @@
    "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "ransomware": "Unknown",
    "epss": 0.75921,
-   "summary_ja": null
+   "summary_ja": "Fortinet FortiWebのGUIにおけるパストラバーサルにより、認証なしのリモート攻撃者が認証を回避して管理者としてリクエストを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-131524",
@@ -443,7 +443,7 @@
    "desc": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
    "ransomware": "Unknown",
    "epss": 0.09849,
-   "summary_ja": null
+   "summary_ja": "Cisco Secure Firewall ASA／FTDソフトウェアのヒープベースのバッファオーバーフローにより、認証なしのリモート攻撃者が対象機器で任意のコードを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-145705",
@@ -456,7 +456,7 @@
    "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
    "ransomware": "Unknown",
    "epss": 0.80786,
-   "summary_ja": null
+   "summary_ja": "Microsoft WindowsのHTTP.sysにおける境界外読み取りにより、認証なしのリモート攻撃者が細工したHTTPリクエストで機密性の高いメモリ内容を開示できる脆弱性。"
   },
   {
    "cve": "CVE-2026-142119",
@@ -469,7 +469,7 @@
    "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
    "ransomware": "Unknown",
    "epss": 0.32436,
-   "summary_ja": null
+   "summary_ja": "Mono上で動作するLinux版ONLYOFFICE WorkspaceにおいてViewStateデータの完全性を検証しないため、認証なしのリモート攻撃者がONLYOFFICEサービスアカウントの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-123903",
@@ -482,7 +482,7 @@
    "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
    "ransomware": "Unknown",
    "epss": 0.85561,
-   "summary_ja": null
+   "summary_ja": "Broadcom VMware vCenter ServerのVMware Directory Service（vmdir）における不適切な認証により、ネットワークアクセスを持つ認証なしのリモート攻撃者が認証を回避して特権的なディレクトリ操作を行い、管理者アカウントの作成やvCenter SSO情報へのアクセスが可能になる脆弱性。"
   },
   {
    "cve": "CVE-2026-140097",
@@ -495,7 +495,7 @@
    "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
    "ransomware": "Unknown",
    "epss": 0.59478,
-   "summary_ja": null
+   "summary_ja": "Viteの出力の不適切なエンコーディングにより、認証なしのリモート攻撃者が細工したモジュール識別子を通じてコードを注入し、任意のコード実行に至る脆弱性。"
   },
   {
    "cve": "CVE-2026-136858",
@@ -508,7 +508,7 @@
    "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
    "ransomware": "Unknown",
    "epss": 0.685,
-   "summary_ja": null
+   "summary_ja": "JetBrains TeamCity On-Premisesのビルドエージェント登録におけるユーザー制御キーによる認可回避により、認証なしのリモート攻撃者が認可済みビルドエージェントになりすまして乗っ取り、ビルドの傍受やビルドシークレットへのアクセス、ビルド結果・成果物の改ざんが可能になる脆弱性。"
   },
   {
    "cve": "CVE-2026-147577",
@@ -521,7 +521,7 @@
    "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
    "ransomware": "Unknown",
    "epss": 0.10608,
-   "summary_ja": null
+   "summary_ja": "Fortinet FortiAnalyzer／FortiManagerの不適切な認証により、認証なしの攻撃者が細工したHTTP／HTTPSリクエストで対象機器の管理コマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-0342",
@@ -534,7 +534,7 @@
    "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
    "ransomware": "Unknown",
    "epss": 0.04342,
-   "summary_ja": null
+   "summary_ja": "Palo Alto Networks PAN-OSのSAML認証における暗号署名検証の不備により、認証なしの攻撃者がサービス拒否を引き起こしたり、ファイアウォールに内部サービスへの不正なリクエストを送らせたりできる脆弱性。"
   },
   {
    "cve": "CVE-2026-105519",
@@ -547,7 +547,7 @@
    "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
    "ransomware": "Unknown",
    "epss": 0.9918,
-   "summary_ja": null
+   "summary_ja": "Microsoft Windows IISにおけるパス等価性の不適切な解決により、認証なしの攻撃者がネットワーク経由でコードを実行できる脆弱性。悪用にはASP.NET Forms認証と構成ベースのアクセス制限を使う対象アプリケーションが必要。"
   },
   {
    "cve": "CVE-2026-23871",
@@ -560,7 +560,7 @@
    "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
    "ransomware": "Unknown",
    "epss": 0.02656,
-   "summary_ja": null
+   "summary_ja": "Meta Platforms WhatsAppの入力検証の不備により、攻撃者が制御するURLのメディアを含む細工したClick to WhatsApp広告返信メッセージが表示された際に、対象端末のIP情報が攻撃者に漏れる可能性があった脆弱性。"
   },
   {
    "cve": "CVE-2026-52910",
@@ -573,7 +573,7 @@
    "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
    "ransomware": "Unknown",
    "epss": 0.00668,
-   "summary_ja": null
+   "summary_ja": "LinuxカーネルのBPF reuseport機構における競合状態により、cBPFプログラムの切り離し時に既存の読み取り側がアクセスし続けることで解放後使用とメモリ破壊が生じ、ローカルアクセスを持つ攻撃者が権限を昇格してrootレベルの実行を得られる脆弱性。"
   },
   {
    "cve": "CVE-2026-142748",
@@ -586,7 +586,7 @@
    "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
    "ransomware": "Known",
    "epss": 0.9984,
-   "summary_ja": null
+   "summary_ja": "Microsoft .NET FrameworkのASP.NET動的コンパイルパイプラインにおけるコードインジェクションにより、認証なしのリモート攻撃者が細工したHTTPリクエストパスを通じて任意のコードを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-145717",

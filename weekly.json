@@ -153,18 +153,18 @@
    "diff": 4
   },
   {
-   "name": "sub-rosa",
-   "current": 4,
-   "previous": 1,
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 414,
+   "current": 392,
    "previous": 69,
-   "diff": 345
+   "diff": 323
   },
   {
    "name": "Non Disponibile",
@@ -191,22 +191,22 @@
    "diff": 8
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
+   "name": "ES",
+   "current": 7,
+   "previous": 1,
    "diff": 6
   },
   {
    "name": "BR",
-   "current": 12,
+   "current": 13,
    "previous": 7,
-   "diff": 5
+   "diff": 6
   },
   {
-   "name": "ES",
+   "name": "Italy",
    "current": 6,
-   "previous": 1,
-   "diff": 5
+   "previous": 0,
+   "diff": 6
   },
   {
    "name": "China",
@@ -215,7 +215,7 @@
    "diff": 5
   },
   {
-   "name": "Germany",
+   "name": "Canada",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -235,15 +235,15 @@
    "diff": 51
   },
   {
-   "name": "Hospitality",
-   "current": 11,
-   "previous": 7,
-   "diff": 4
-  },
-  {
    "name": "Financial Services",
    "current": 26,
    "previous": 22,
+   "diff": 4
+  },
+  {
+   "name": "Hospitality",
+   "current": 11,
+   "previous": 7,
    "diff": 4
   },
   {

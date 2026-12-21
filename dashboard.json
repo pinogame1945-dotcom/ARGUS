@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:47:04.453754+00:00",
+ "generated_at": "2026-12-21T01:49:22.096982+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31776,
@@ -69,27 +69,27 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 646
+    "count": 624
    },
    {
     "name": "アメリカ",
-    "count": 537
+    "count": 542
    },
    {
     "name": "イギリス",
-    "count": 112
+    "count": 114
    },
    {
     "name": "ドイツ",
-    "count": 65
-   },
-   {
-    "name": "ブラジル",
-    "count": 53
+    "count": 66
    },
    {
     "name": "カナダ",
-    "count": 53
+    "count": 55
+   },
+   {
+    "name": "ブラジル",
+    "count": 54
    },
    {
     "name": "フランス",
@@ -108,11 +108,11 @@
     "count": 34
    },
    {
-    "name": "オーストラリア",
-    "count": 21
+    "name": "スペイン",
+    "count": 22
    },
    {
-    "name": "スペイン",
+    "name": "オーストラリア",
     "count": 21
    },
    {
@@ -505,7 +505,7 @@
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 71.5,
+  "country_known_pct": 72.6,
   "sector_known_pct": 76.1
  },
  "commercial_ok_only": {
@@ -576,38 +576,46 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 485
+    "count": 467
    },
    {
     "name": "アメリカ",
-    "count": 68
+    "count": 71
    },
    {
     "name": "ブラジル",
-    "count": 14
+    "count": 15
    },
    {
     "name": "ロシア",
     "count": 10
    },
    {
-    "name": "スイス",
+    "name": "カナダ",
     "count": 8
    },
    {
-    "name": "カナダ",
-    "count": 6
+    "name": "イギリス",
+    "count": 8
    },
    {
-    "name": "イギリス",
-    "count": 6
+    "name": "スイス",
+    "count": 8
    },
    {
     "name": "インド",
     "count": 6
    },
    {
+    "name": "スペイン",
+    "count": 5
+   },
+   {
     "name": "フィリピン",
+    "count": 5
+   },
+   {
+    "name": "ドイツ",
     "count": 5
    },
    {
@@ -616,14 +624,6 @@
    },
    {
     "name": "中国",
-    "count": 4
-   },
-   {
-    "name": "スペイン",
-    "count": 4
-   },
-   {
-    "name": "ドイツ",
     "count": 4
    },
    {
@@ -944,7 +944,7 @@
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 32.7,
+  "country_known_pct": 35.5,
   "sector_known_pct": 32.4
  }
 }
