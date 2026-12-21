@@ -105,15 +105,15 @@
    "diff": 12
   },
   {
-   "name": "vortex",
-   "current": 11,
-   "previous": 3,
-   "diff": 8
-  },
-  {
    "name": "genesis",
    "current": 10,
    "previous": 2,
+   "diff": 8
+  },
+  {
+   "name": "vortex",
+   "current": 11,
+   "previous": 3,
    "diff": 8
   },
   {
@@ -135,13 +135,19 @@
    "diff": 5
   },
   {
-   "name": "payoutsking",
+   "name": "osiris2026",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "osiris2026",
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -150,12 +156,6 @@
    "name": "barracuda",
    "current": 6,
    "previous": 2,
-   "diff": 4
-  },
-  {
-   "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
    "diff": 4
   }
  ],
@@ -203,13 +203,13 @@
    "diff": 6
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -265,6 +265,12 @@
    "diff": 3
   },
   {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
+  },
+  {
    "name": "Education",
    "current": 13,
    "previous": 11,
@@ -274,12 +280,6 @@
    "name": "Construction",
    "current": 3,
    "previous": 1,
-   "diff": 2
-  },
-  {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
    "diff": 2
   }
  ],
