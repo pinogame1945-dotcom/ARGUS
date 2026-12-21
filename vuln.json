@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:29:05.223199+00:00",
+ "generated_at": "2026-12-21T14:44:01.579673+00:00",
  "total": 1861,
  "recent_7d": 37,
  "items": [
@@ -13,7 +13,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
    "ransomware": "Unknown",
-   "epss": 0.00801,
+   "epss": 0.01124,
    "summary_ja": "cPanel & WHM向けAcronis Backupプラグインのシステムログ収集における不適切な認可により、ローカルでの権限昇格が可能になる脆弱性。"
   },
   {
@@ -39,7 +39,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
    "ransomware": "Unknown",
-   "epss": 0.03068,
+   "epss": 0.0408,
    "summary_ja": "Mitel MiCollabのOSコマンドインジェクションにより、認証なしのリモート攻撃者が任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -104,7 +104,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
    "ransomware": "Unknown",
-   "epss": 0.00601,
+   "epss": 0.00642,
    "summary_ja": "Mitel MiCollabのNuPoint Unified Messagingにおける信頼できない検索パスの問題により、認証済みローカル攻撃者が昇格した権限で任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -117,7 +117,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
    "ransomware": "Unknown",
-   "epss": 0.01642,
+   "epss": 0.01771,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）における安全でないデフォルト値での初期化により、認証なしの攻撃者が事前に配置された不正な処理を実行できる脆弱性。"
   },
   {
@@ -130,7 +130,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
-   "epss": 0.03215,
+   "epss": 0.03292,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のOSコマンドインジェクションにより、認証済み攻撃者がシステムの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -468,7 +468,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
    "ransomware": "Unknown",
-   "epss": 0.32436,
+   "epss": 0.34091,
    "summary_ja": "Mono上で動作するLinux版ONLYOFFICE WorkspaceにおいてViewStateデータの完全性を検証しないため、認証なしのリモート攻撃者がONLYOFFICEサービスアカウントの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -481,7 +481,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
    "ransomware": "Unknown",
-   "epss": 0.85561,
+   "epss": 0.86046,
    "summary_ja": "Broadcom VMware vCenter ServerのVMware Directory Service（vmdir）における不適切な認証により、ネットワークアクセスを持つ認証なしのリモート攻撃者が認証を回避して特権的なディレクトリ操作を行い、管理者アカウントの作成やvCenter SSO情報へのアクセスが可能になる脆弱性。"
   },
   {

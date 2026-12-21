@@ -135,6 +135,12 @@
    "diff": 5
   },
   {
+   "name": "incransom",
+   "current": 9,
+   "previous": 5,
+   "diff": 4
+  },
+  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
@@ -144,12 +150,6 @@
    "name": "barracuda",
    "current": 6,
    "previous": 2,
-   "diff": 4
-  },
-  {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
    "diff": 4
   },
   {
@@ -197,15 +197,15 @@
    "diff": 7
   },
   {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
-   "diff": 6
-  },
-  {
    "name": "Canada",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "BR",
+   "current": 13,
+   "previous": 7,
    "diff": 6
   },
   {
@@ -247,27 +247,27 @@
    "diff": 4
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 16,
-   "diff": 3
-  },
-  {
    "name": "Energy & Utilities",
    "current": 11,
    "previous": 8,
    "diff": 3
   },
   {
-   "name": "Construction",
-   "current": 3,
-   "previous": 1,
-   "diff": 2
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 16,
+   "diff": 3
   },
   {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Construction",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Legal",
-   "current": 1,
-   "previous": 1,
+   "name": "Education",
+   "current": 11,
+   "previous": 11,
    "diff": 0
   }
  ],
