@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-20T23:54:40.861122+00:00",
+ "generated_at": "2026-12-21T00:10:37.325186+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-07",
-   "count": 68
-  },
   {
    "date": "2026-12-08",
    "count": 43
@@ -56,6 +52,10 @@
   {
    "date": "2026-12-20",
    "count": 18
+  },
+  {
+   "date": "2026-12-21",
+   "count": 0
   }
  ],
  "active_groups_7d": [
@@ -69,7 +69,7 @@
   },
   {
    "name": "2027 dataleaks",
-   "count": 87
+   "count": 72
   },
   {
    "name": "n0n",
@@ -92,24 +92,16 @@
    "count": 15
   },
   {
-   "name": "qilin",
-   "count": 14
-  },
-  {
    "name": "rhysida",
    "count": 13
   },
   {
-   "name": "ven0m",
-   "count": 12
-  },
-  {
-   "name": "metaencryptor",
-   "count": 12
-  },
-  {
    "name": "tempest",
    "count": 12
+  },
+  {
+   "name": "qilin",
+   "count": 11
   },
   {
    "name": "emperador",
@@ -118,6 +110,14 @@
   {
    "name": "genesis",
    "count": 10
+  },
+  {
+   "name": "incransom",
+   "count": 9
+  },
+  {
+   "name": "play",
+   "count": 9
   }
  ]
 }
