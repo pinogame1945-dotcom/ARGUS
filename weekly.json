@@ -153,7 +153,7 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
+   "name": "osiris2026",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -259,13 +259,13 @@
    "diff": 2
   },
   {
-   "name": "Insurance",
+   "name": "Automotive",
    "current": 1,
    "previous": 0,
    "diff": 1
   },
   {
-   "name": "Automotive",
+   "name": "Insurance",
    "current": 1,
    "previous": 0,
    "diff": 1
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Education",
-   "current": 11,
-   "previous": 11,
+   "name": "Legal",
+   "current": 1,
+   "previous": 1,
    "diff": 0
   }
  ],
