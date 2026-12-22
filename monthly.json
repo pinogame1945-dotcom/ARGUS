@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2018,
+ "current_total": 2024,
  "previous_total": 1231,
- "change_pct": 63.9,
+ "change_pct": 64.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "m3rx",
-   "current": 35,
-   "previous": 0,
-   "diff": 35
-  },
-  {
    "name": "thegentlemen",
    "current": 159,
    "previous": 124,
+   "diff": 35
+  },
+  {
+   "name": "m3rx",
+   "current": 35,
+   "previous": 0,
    "diff": 35
   },
   {
@@ -153,9 +153,9 @@
    "diff": 15
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
+   "name": "play",
+   "current": 32,
+   "previous": 18,
    "diff": 14
   }
  ],
@@ -174,15 +174,15 @@
   },
   {
    "name": "GB",
-   "current": 105,
+   "current": 106,
    "previous": 40,
-   "diff": 65
+   "diff": 66
   },
   {
    "name": "US",
-   "current": 536,
+   "current": 537,
    "previous": 485,
-   "diff": 51
+   "diff": 52
   },
   {
    "name": "CH",
@@ -236,15 +236,15 @@
   },
   {
    "name": "Professional Services",
-   "current": 191,
+   "current": 193,
    "previous": 143,
-   "diff": 48
+   "diff": 50
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 149,
+   "current": 150,
    "previous": 109,
-   "diff": 40
+   "diff": 41
   },
   {
    "name": "Healthcare",
@@ -266,15 +266,15 @@
   },
   {
    "name": "Other",
-   "current": 110,
+   "current": 111,
    "previous": 93,
-   "diff": 17
+   "diff": 18
   },
   {
    "name": "Transportation",
-   "current": 50,
+   "current": 51,
    "previous": 38,
-   "diff": 12
+   "diff": 13
   },
   {
    "name": "Manufacturing",

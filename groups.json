@@ -698,6 +698,56 @@
   ]
  },
  {
+  "name": "safepay",
+  "total": 415,
+  "first_seen": "2025-07-01",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    124
+   ],
+   [
+    "DE",
+    94
+   ],
+   [
+    "CA",
+    27
+   ],
+   [
+    "GB",
+    23
+   ],
+   [
+    "IT",
+    17
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    70
+   ],
+   [
+    "Professional Services",
+    67
+   ],
+   [
+    "Retail & E-Commerce",
+    50
+   ],
+   [
+    "Technology",
+    48
+   ],
+   [
+    "Healthcare",
+    33
+   ]
+  ]
+ },
+ {
   "name": "8base",
   "total": 410,
   "first_seen": "2023-05-23",
@@ -728,56 +778,6 @@
    [
     "Manufacturing",
     4
-   ]
-  ]
- },
- {
-  "name": "safepay",
-  "total": 410,
-  "first_seen": "2025-07-01",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    123
-   ],
-   [
-    "DE",
-    94
-   ],
-   [
-    "CA",
-    26
-   ],
-   [
-    "GB",
-    23
-   ],
-   [
-    "IT",
-    17
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    70
-   ],
-   [
-    "Professional Services",
-    66
-   ],
-   [
-    "Retail & E-Commerce",
-    49
-   ],
-   [
-    "Technology",
-    48
-   ],
-   [
-    "Healthcare",
-    33
    ]
   ]
  },
@@ -5411,6 +5411,56 @@
   ]
  },
  {
+  "name": "whitearmor",
+  "total": 39,
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "CO",
+    4
+   ],
+   [
+    "BR",
+    3
+   ],
+   [
+    "CN",
+    2
+   ],
+   [
+    "GB",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    8
+   ],
+   [
+    "Healthcare",
+    7
+   ],
+   [
+    "Transportation",
+    5
+   ],
+   [
+    "Manufacturing",
+    5
+   ],
+   [
+    "Other",
+    4
+   ]
+  ]
+ },
+ {
   "name": "alduin",
   "total": 39,
   "first_seen": "2026-12-04",
@@ -5548,56 +5598,6 @@
    ],
    [
     "Not Found",
-    4
-   ]
-  ]
- },
- {
-  "name": "whitearmor",
-  "total": 38,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "CO",
-    4
-   ],
-   [
-    "BR",
-    3
-   ],
-   [
-    "CN",
-    2
-   ],
-   [
-    "AR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    8
-   ],
-   [
-    "Healthcare",
-    7
-   ],
-   [
-    "Transportation",
-    5
-   ],
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Other",
     4
    ]
   ]
