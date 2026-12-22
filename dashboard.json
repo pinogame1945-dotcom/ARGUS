@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:22:59.890520+00:00",
+ "generated_at": "2026-12-22T01:46:03.941556+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31743,
@@ -69,31 +69,31 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 610
+    "count": 600
    },
    {
     "name": "アメリカ",
-    "count": 542
+    "count": 545
    },
    {
     "name": "イギリス",
-    "count": 106
+    "count": 107
    },
    {
     "name": "ドイツ",
-    "count": 71
+    "count": 72
+   },
+   {
+    "name": "カナダ",
+    "count": 55
    },
    {
     "name": "ブラジル",
     "count": 54
    },
    {
-    "name": "カナダ",
-    "count": 54
-   },
-   {
     "name": "フランス",
-    "count": 47
+    "count": 48
    },
    {
     "name": "スイス",
@@ -101,7 +101,7 @@
    },
    {
     "name": "イタリア",
-    "count": 35
+    "count": 37
    },
    {
     "name": "インド",
@@ -109,7 +109,7 @@
    },
    {
     "name": "オーストラリア",
-    "count": 26
+    "count": 27
    },
    {
     "name": "スペイン",
@@ -505,7 +505,7 @@
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 73.1,
+  "country_known_pct": 73.6,
   "sector_known_pct": 76.8
  },
  "commercial_ok_only": {
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 453
+    "count": 444
    },
    {
     "name": "アメリカ",
-    "count": 101
+    "count": 103
    },
    {
     "name": "ブラジル",
@@ -588,10 +588,14 @@
    },
    {
     "name": "ドイツ",
-    "count": 12
+    "count": 13
    },
    {
     "name": "ロシア",
+    "count": 10
+   },
+   {
+    "name": "イギリス",
     "count": 10
    },
    {
@@ -599,7 +603,7 @@
     "count": 10
    },
    {
-    "name": "イギリス",
+    "name": "カナダ",
     "count": 9
    },
    {
@@ -607,15 +611,15 @@
     "count": 9
    },
    {
-    "name": "カナダ",
-    "count": 8
+    "name": "オーストラリア",
+    "count": 7
    },
    {
     "name": "スペイン",
     "count": 6
    },
    {
-    "name": "オーストラリア",
+    "name": "イタリア",
     "count": 6
    },
    {
@@ -628,10 +632,6 @@
    },
    {
     "name": "UAE",
-    "count": 4
-   },
-   {
-    "name": "中国",
     "count": 4
    }
   ],
@@ -944,7 +944,7 @@
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 42.3,
+  "country_known_pct": 43.5,
   "sector_known_pct": 40.4
  }
 }

@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 526,
+   "current": 516,
    "previous": 172,
-   "diff": 354
+   "diff": 344
   },
   {
    "name": "Non Disponibile",
@@ -174,15 +174,15 @@
   },
   {
    "name": "GB",
-   "current": 102,
+   "current": 103,
    "previous": 40,
-   "diff": 62
+   "diff": 63
   },
   {
    "name": "US",
-   "current": 523,
+   "current": 526,
    "previous": 485,
-   "diff": 38
+   "diff": 41
   },
   {
    "name": "CH",
@@ -192,9 +192,9 @@
   },
   {
    "name": "FR",
-   "current": 45,
+   "current": 46,
    "previous": 20,
-   "diff": 25
+   "diff": 26
   },
   {
    "name": "BR",
@@ -216,9 +216,9 @@
   },
   {
    "name": "AU",
-   "current": 25,
+   "current": 26,
    "previous": 11,
-   "diff": 14
+   "diff": 15
   }
  ],
  "sector_bias": [
@@ -271,15 +271,15 @@
    "diff": 13
   },
   {
-   "name": "Financial Services",
-   "current": 87,
-   "previous": 76,
-   "diff": 11
-  },
-  {
    "name": "Transportation",
    "current": 49,
    "previous": 38,
+   "diff": 11
+  },
+  {
+   "name": "Financial Services",
+   "current": 87,
+   "previous": 76,
    "diff": 11
   }
  ],

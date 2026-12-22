@@ -111,12 +111,6 @@
    "diff": 5
   },
   {
-   "name": "payoutsking",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
@@ -129,10 +123,22 @@
    "diff": 4
   },
   {
+   "name": "payoutsking",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
    "name": "aoqin",
    "current": 4,
    "previous": 0,
    "diff": 4
+  },
+  {
+   "name": "sub-rosa",
+   "current": 4,
+   "previous": 1,
+   "diff": 3
   },
   {
    "name": "nightspire",
@@ -147,13 +153,7 @@
    "diff": 3
   },
   {
-   "name": "sub-rosa",
-   "current": 4,
-   "previous": 1,
-   "diff": 3
-  },
-  {
-   "name": "climax inc",
+   "name": "moneymessage",
    "current": 2,
    "previous": 0,
    "diff": 2
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 347,
+   "current": 337,
    "previous": 96,
-   "diff": 251
+   "diff": 241
   },
   {
    "name": "Non Disponibile",
@@ -209,15 +209,15 @@
    "diff": 6
   },
   {
-   "name": "China",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
+   "name": "AU",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   }
  ],
@@ -241,27 +241,27 @@
    "diff": 7
   },
   {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 23,
-   "diff": 4
-  },
-  {
    "name": "Energy & Utilities",
    "current": 11,
    "previous": 7,
    "diff": 4
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 23,
+   "diff": 4
   },
   {
    "name": "Construction",
    "current": 3,
    "previous": 1,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {

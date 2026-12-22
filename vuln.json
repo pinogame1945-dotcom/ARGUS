@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:23:17.352605+00:00",
+ "generated_at": "2026-12-22T01:46:25.418934+00:00",
  "total": 1861,
  "recent_7d": 37,
  "items": [
@@ -599,7 +599,7 @@
    "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
    "ransomware": "Unknown",
    "epss": 0.13865,
-   "summary_ja": null
+   "summary_ja": "F5 BIG-IP APMで、APM有効化とVDIプロファイル設定時に、未認証の遠隔攻撃者が細工したリクエストでTMMに任意コードを実行させられる脆弱性。"
   },
   {
    "cve": "CVE-2026-144435",
@@ -612,7 +612,7 @@
    "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
    "ransomware": "Unknown",
    "epss": 0.05105,
-   "summary_ja": null
+   "summary_ja": "F5 AI Guardrails／AI Red Teamで、非既定の設定を有効化した場合に、高権限の認証済み攻撃者がローカルネットワーク内のサービスへHTTPリクエストを送らせられるSSRFの脆弱性。"
   },
   {
    "cve": "CVE-2026-131530",
@@ -625,7 +625,7 @@
    "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
    "ransomware": "Unknown",
    "epss": 0.10178,
-   "summary_ja": null
+   "summary_ja": "Cisco Secure Email GatewayのAsyncOSで、Anti-Spamエンジンのメールヘッダー解析に欠陥があり、未認証の攻撃者が細工したメールでOS上のroot権限コマンド実行に至る恐れがある脆弱性。"
   },
   {
    "cve": "CVE-2026-145693",
@@ -638,7 +638,7 @@
    "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
    "ransomware": "Unknown",
    "epss": 0.30282,
-   "summary_ja": null
+   "summary_ja": "Microsoft Exchange ServerのOutlook on the webで、細工したメールを閲覧したユーザーのセッション内で攻撃者のスクリプトが実行され、そのユーザーとしてメールの閲覧・送信が可能になるXSSの脆弱性。"
   },
   {
    "cve": "CVE-2026-139934",
@@ -651,7 +651,7 @@
    "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
    "ransomware": "Unknown",
    "epss": 0.11676,
-   "summary_ja": null
+   "summary_ja": "Microsoft Azure API Managementで認可の欠陥があり、未認証の遠隔攻撃者がAPIM Classicインスタンスへ細工したリクエストを送り、シークレット管理を含む管理操作を不正に行える脆弱性。"
   },
   {
    "cve": "CVE-2026-87887",
@@ -664,7 +664,7 @@
    "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
    "ransomware": "Unknown",
    "epss": 0.04853,
-   "summary_ja": null
+   "summary_ja": "cPanel & WHM向けAcronis BackupプラグインとPlesk向け拡張で認可の欠陥があり、機密情報が漏えいする恐れがある脆弱性。"
   },
   {
    "cve": "CVE-2026-125160",
@@ -677,7 +677,7 @@
    "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
    "ransomware": "Unknown",
    "epss": 0.0092,
-   "summary_ja": null
+   "summary_ja": "TYPO3 CMSで、エラーメッセージに機密情報が含まれ、未認証の遠隔攻撃者がアップロード保存先パスやアップロードファイルの公開URLを特定できる脆弱性。構成によってはXSSにつながる恐れがある。"
   },
   {
    "cve": "CVE-2026-61500",
@@ -690,7 +690,7 @@
    "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
    "ransomware": "Unknown",
    "epss": 0.55588,
-   "summary_ja": null
+   "summary_ja": "Rejetto HTTP File Server (HFS)で暗号学的に弱い乱数生成が使われ、未認証の攻撃者がログイン応答からセッションCookie署名鍵を復元して管理者Cookieを偽造し、任意コードを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-120705",
@@ -703,7 +703,7 @@
    "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
    "ransomware": "Unknown",
    "epss": 0.39686,
-   "summary_ja": null
+   "summary_ja": "GeoServerでXMLインジェクションが可能で、未認証の遠隔攻撃者がWFS 2.0の細工したIDパラメーターによりローカルファイルの読み取りや任意URLへのアクセスを行える脆弱性。他の脆弱性と連鎖すると未認証の遠隔コード実行に至る恐れがある。"
   },
   {
    "cve": "CVE-2026-129243",
@@ -716,7 +716,7 @@
    "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
    "ransomware": "Unknown",
    "epss": 0.39579,
-   "summary_ja": null
+   "summary_ja": "GeoServerで認可の欠陥があり、未認証の遠隔攻撃者がサービス単位のロールチェックを回避して保護された操作を呼び出せる脆弱性。他の脆弱性と連鎖すると未認証の遠隔コード実行に至る恐れがある。"
   },
   {
    "cve": "CVE-2026-136716",
@@ -729,7 +729,7 @@
    "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
    "ransomware": "Unknown",
    "epss": 0.55343,
-   "summary_ja": null
+   "summary_ja": "Drupal Coreで、異常・不完全なインストール状態にあるサイトでは、公開されたインストーラー経由で未認証の遠隔攻撃者にサイトを乗っ取られる恐れがある脆弱性。"
   },
   {
    "cve": "CVE-2026-103406",
@@ -742,7 +742,7 @@
    "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
    "ransomware": "Unknown",
    "epss": 0.01822,
-   "summary_ja": null
+   "summary_ja": "HPE Juniper Session Smart Conductor／Session Smart RouterでOSコマンドインジェクションが可能で、細工したsalt minion IDにより遠隔攻撃者がroot権限で任意コマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-133469",
@@ -755,7 +755,7 @@
    "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
    "ransomware": "Unknown",
    "epss": 0.33324,
-   "summary_ja": null
+   "summary_ja": "Vates Xen Orchestraで入力型検証の欠陥があり、空のJSONオブジェクトを含む細工した認証トークンで未認証の攻撃者が認証を回避し、管理者権限で操作できる脆弱性。"
   },
   {
    "cve": "CVE-2025-41450",
@@ -768,7 +768,7 @@
    "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
    "ransomware": "Unknown",
    "epss": 0.05092,
-   "summary_ja": null
+   "summary_ja": "Danfoss AK-SM 800Aシリーズで認証の欠陥があり、内部IPアドレスやユーザー名、店舗名を含む機密情報を含むWebレポートを生成される恐れがある脆弱性。"
   },
   {
    "cve": "CVE-2023-25914",
@@ -781,7 +781,7 @@
    "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
    "ransomware": "Unknown",
    "epss": 0.22055,
-   "summary_ja": null
+   "summary_ja": "Danfoss AK-SM 800Aシリーズでパストラバーサルが可能で、XMLインターフェース経由でサーバーのシステムファイルを読み取られる恐れがある脆弱性。"
   },
   {
    "cve": "CVE-2023-25915",
@@ -794,7 +794,7 @@
    "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
    "ransomware": "Unknown",
    "epss": 0.28316,
-   "summary_ja": null
+   "summary_ja": "Danfoss AK-SM 800Aシリーズで入力検証の欠陥があり、遠隔攻撃者が対象システム上で任意コマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-133324",
@@ -807,7 +807,7 @@
    "desc": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
    "ransomware": "Unknown",
    "epss": 0.00973,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabのAWVコンポーネントで安全側に失敗しない欠陥があり、未認証の攻撃者が認証制御を回避して不正な操作を行える脆弱性。"
   },
   {
    "cve": "CVE-2026-133275",
@@ -820,7 +820,7 @@
    "desc": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
    "ransomware": "Unknown",
    "epss": 0.00903,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabのAWVコンポーネントでファイル種別検証が不十分なため、未認証の攻撃者が危険な形式のファイルを無制限にアップロードできる脆弱性。"
   },
   {
    "cve": "CVE-2026-133311",
@@ -833,7 +833,7 @@
    "desc": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
    "ransomware": "Unknown",
    "epss": 0.01128,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabのAWVコンポーネントで認証が弱く、未認証の攻撃者が特定のシステム生成識別子や事前配置コンテンツを用いて機密情報へアクセスできる脆弱性。"
   },
   {
    "cve": "CVE-2026-133303",
@@ -846,7 +846,7 @@
    "desc": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
    "ransomware": "Unknown",
    "epss": 0.01551,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabのAWVコンポーネントでXMLインジェクションが可能で、未認証の攻撃者が事前配置した悪性コンテンツを用いて任意コマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-133323",
