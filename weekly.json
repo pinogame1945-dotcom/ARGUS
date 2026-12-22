@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 781,
+ "current_total": 783,
  "previous_total": 456,
- "change_pct": 71.3,
+ "change_pct": 71.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -51,12 +51,12 @@
    "count": 11
   },
   {
-   "name": "sanguis",
+   "name": "incransom",
    "count": 10
   },
   {
-   "name": "incransom",
-   "count": 9
+   "name": "sanguis",
+   "count": 10
   },
   {
    "name": "genesis",
@@ -111,6 +111,12 @@
    "diff": 11
   },
   {
+   "name": "aoqin leaks",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "sanguis",
    "current": 10,
    "previous": 5,
@@ -123,19 +129,13 @@
    "diff": 5
   },
   {
-   "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "kn0tt",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "aoqin leaks",
+   "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -147,15 +147,15 @@
    "diff": 4
   },
   {
-   "name": "sub-rosa",
-   "current": 4,
-   "previous": 1,
-   "diff": 3
-  },
-  {
    "name": "spacebears",
    "current": 5,
    "previous": 2,
+   "diff": 3
+  },
+  {
+   "name": "sub-rosa",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
@@ -209,15 +209,15 @@
    "diff": 6
   },
   {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "AU",
    "current": 6,
    "previous": 1,
+   "diff": 5
+  },
+  {
+   "name": "NZ",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 7
   },
   {
-   "name": "Healthcare",
-   "current": 47,
-   "previous": 43,
-   "diff": 4
-  },
-  {
    "name": "Financial Services",
    "current": 27,
    "previous": 23,
+   "diff": 4
+  },
+  {
+   "name": "Healthcare",
+   "current": 47,
+   "previous": 43,
    "diff": 4
   },
   {
@@ -265,15 +265,15 @@
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
    "name": "Education",
    "current": 13,
    "previous": 11,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
