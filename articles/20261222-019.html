@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="シックス・アパートは12月22日、CMS「Movable Type」の4件の脆弱性を修正した。うち非公開情報を取得できるCVE-2026-144980について攻撃を観測している。認証なしでコードを実行できる別の脆弱性も含まれる。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261222-019.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も | ARGUS">
+<meta property="og:description" content="シックス・アパートは12月22日、CMS「Movable Type」の4件の脆弱性を修正した。うち非公開情報を取得できるCVE-2026-144980について攻撃を観測している。認証なしでコードを実行できる別の脆弱性も含まれる。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261222-019.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も", "description": "シックス・アパートは12月22日、CMS「Movable Type」の4件の脆弱性を修正した。うち非公開情報を取得できるCVE-2026-144980について攻撃を観測している。認証なしでコードを実行できる別の脆弱性も含まれる。", "datePublished": "2026-12-22T20:43:22+09:00", "dateModified": "2026-12-22T18:02:11+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261222-019.html", "url": "https://argus-jp.com/articles/20261222-019.html", "keywords": ["Movable Type", "脆弱性", "情報漏えい", "CVE-2026-144980"], "citation": ["https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html", "https://jvn.jp/jp/JVN87281170/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+</style></head><body><main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も</h1>
+<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
+<div class="sub">2026-12-22　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#4件の脆弱性と影響">4件の脆弱性と影響</a></li><li><a href="#修正版と対応">修正版と対応</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>シックス・アパートは12月22日、CMS「Movable Type」の4件の脆弱性を修正した。うち非公開情報を取得できるCVE-2026-144980について攻撃を観測している。認証なしでコードを実行できる別の脆弱性も含まれる。</p>
+<h2 id="4件の脆弱性と影響">4件の脆弱性と影響</h2>
+<p>いずれも遠隔から認証なしで悪用されるおそれがある。JVNが公表したCVSS v4.0基本値と影響は以下のとおりである。</p>
+<ul><li>CVE-2026-139968（9.3）：一覧表示機能のコード処理に不備があり、サーバー上で任意のPerlコードを実行される可能性がある。</li><li>CVE-2026-144980（8.7）：Data APIの一覧取得機能で、本来非公開の情報が取得される可能性がある。開発元はこの脆弱性への攻撃を観測している。</li><li>CVE-2026-150519（6.9）：パスワード再設定時に送信されるメールの内容が改変される可能性がある。</li><li>CVE-2026-154040（6.9）：コンテンツ項目の一覧処理で不正なSQLが実行され、データベースの機密性・完全性・可用性が損なわれるおそれがある。</li></ul>
+<h2 id="修正版と対応">修正版と対応</h2>
+<p>Movable Typeは9.3.3、9.0.13、8.8.9、Premiumは9.3.3、9.0.13、2.21が修正版である。サポート終了済みの5.1以降の旧版も対象となる。開発元はクラウド版の全環境で更新を完了したと説明しており、別サービスのMovableType.netは影響を受けない。</p>
+<p>更新を直ちに行えない場合は、開発元が示すData APIの無効化と管理・API機能へのアクセス制限を検討する。ソフトウェア版・AMI版の利用組織は、更新と並行してData APIへの不審なアクセスがなかったかログを確認する必要がある。クラウド版では攻撃を受けた疑いのある顧客に個別連絡が行われている。アップデートの完了は、過去の侵害がなかったことを意味しない。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html" rel="noopener">シックス・アパート：12月22日セキュリティアップデート</a></li><li><a href="https://jvn.jp/jp/JVN87281170/" rel="noopener">JVN：JVN#87281170</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html" rel="noopener">シックス・アパート：12月22日セキュリティアップデート</a></li><li><a href="https://jvn.jp/jp/JVN87281170/" rel="noopener">JVN：JVN#87281170</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261222-008.html">Tanium Automateの自動化機能に脆弱性　端末上で意図しないコードが動くおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-013.html">Linux版mackerel-agentにファイル破損のおそれ　修正版の適用後に再起動を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-010.html">LiteLLM Proxyに管理者権限奪取と認証情報漏えいの脆弱性　部分修正で止めず更新を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261222-015.html">組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-020.html">infoCMSの不正アクセス、全面復旧は2027年1月から順次　暫定サイトの公開を継続</a></div><div class="meta">2026-12-22</div></div></section>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

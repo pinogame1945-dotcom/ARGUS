@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Appleは米国時間12月21日、iPhoneとiPad向けのiOS・iPadOS 27.3.1を公開した。バックアップ処理に関する脆弱性CVE-2026-145459は、iOS 27.3より前の端末で特定の個人を狙った高度な攻撃に利用された可能性があるという。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261222-021.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Apple、iOS 27.3.1を公開　バックアップ処理の脆弱性が標的型攻撃に悪用された可能性 | ARGUS">
+<meta property="og:description" content="Appleは米国時間12月21日、iPhoneとiPad向けのiOS・iPadOS 27.3.1を公開した。バックアップ処理に関する脆弱性CVE-2026-145459は、iOS 27.3より前の端末で特定の個人を狙った高度な攻撃に利用された可能性があるという。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261222-021.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Apple、iOS 27.3.1を公開　バックアップ処理の脆弱性が標的型攻撃に悪用された可能性 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Apple、iOS 27.3.1を公開　バックアップ処理の脆弱性が標的型攻撃に悪用された可能性", "description": "Appleは米国時間12月21日、iPhoneとiPad向けのiOS・iPadOS 27.3.1を公開した。バックアップ処理に関する脆弱性CVE-2026-145459は、iOS 27.3より前の端末で特定の個人を狙った高度な攻撃に利用された可能性があるという。", "datePublished": "2026-12-22T20:43:22+09:00", "dateModified": "2026-12-22T19:58:56+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261222-021.html", "url": "https://argus-jp.com/articles/20261222-021.html", "keywords": ["Apple", "iOS", "iPadOS", "CVE-2026-145459", "標的型攻撃"], "citation": ["https://support.apple.com/en-us/150281", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145459.json", "https://support.apple.com/en-us/150282", "https://support.apple.com/en-us/150283", "https://support.apple.com/en-us/150284", "https://support.apple.com/en-us/100100"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+</style></head><body><main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Apple、iOS 27.3.1を公開　バックアップ処理の脆弱性が標的型攻撃に悪用された可能性</h1>
+<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
+<div class="sub">2026-12-22　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#バックアップ処理でコード実行のおそれ">バックアップ処理でコード実行のおそれ</a></li><li><a href="#管理端末は修正内容まで確認を">管理端末は修正内容まで確認を</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>Appleは米国時間12月21日、iPhoneとiPad向けのiOS・iPadOS 27.3.1を公開した。バックアップ処理に関する脆弱性CVE-2026-145459は、iOS 27.3より前の端末で特定の個人を狙った高度な攻撃に利用された可能性があるという。</p>
+<h2 id="バックアップ処理でコード実行のおそれ">バックアップ処理でコード実行のおそれ</h2>
+<p>MobileBackup（CVE-2026-145459）は、細工されたSQLiteデータベースをバックアップ時に処理することで、意図しないコードが実行されるおそれがある。Appleはデータベースを処理できるフォルダーを制限して対処した。同社が把握しているのは悪用の可能性を示す報告であり、具体的な侵入経路や被害の規模は公表していない。</p>
+<p>今回の更新では、以下の2件も修正された。</p>
+<ul><li>CVE-2026-114015：BoringSSLの証明書検証不備により、通信経路上で特権的な位置にいる攻撃者による通信傍受のおそれ。</li><li>CVE-2026-145443：WebKitの情報漏えいにより、iCloudプライベートリレー有効時でも閲覧先に利用者のIPアドレスが判明するおそれ。</li></ul>
+<h2 id="管理端末は修正内容まで確認を">管理端末は修正内容まで確認を</h2>
+<p>CVE-2026-145459の修正版は27.3.1である。悪用の報告が27.3未満を対象としていても、27.3のままで対応済みとは判断せず、対応機種は27.3.1へ更新する。iPhone 11以降と対応するiPadが対象となる。</p>
+<p>同日公開のiPadOS 26.7.5、iOS・iPadOS 18.7.13、iPadOS 17.7.12の告知には証明書検証の修正のみが記載されており、MobileBackupの修正は明記されていない。旧機種を含む企業のモバイル端末管理では、最新更新の適用有無に加えて、個々のCVEに対する修正状況を機種・OS系統別に確認したい。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://support.apple.com/en-us/150281" rel="noopener">Apple：iOS 27.3.1 / iPadOS 27.3.1のセキュリティ情報</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145459.json" rel="noopener">CVE Program：CVE-2026-145459（Apple CNA）</a></li><li><a href="https://support.apple.com/en-us/150282" rel="noopener">Apple：iPadOS 26.7.5</a></li><li><a href="https://support.apple.com/en-us/150283" rel="noopener">Apple：iOS / iPadOS 18.7.13</a></li><li><a href="https://support.apple.com/en-us/150284" rel="noopener">Apple：iPadOS 17.7.12</a></li><li><a href="https://support.apple.com/en-us/100100" rel="noopener">Apple：セキュリティリリース一覧</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://support.apple.com/en-us/150281" rel="noopener">Apple：iOS 27.3.1 / iPadOS 27.3.1のセキュリティ情報</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145459.json" rel="noopener">CVE Program：CVE-2026-145459（Apple CNA）</a></li><li><a href="https://support.apple.com/en-us/150282" rel="noopener">Apple：iPadOS 26.7.5</a></li><li><a href="https://support.apple.com/en-us/150283" rel="noopener">Apple：iOS / iPadOS 18.7.13</a></li><li><a href="https://support.apple.com/en-us/150284" rel="noopener">Apple：iPadOS 17.7.12</a></li><li><a href="https://support.apple.com/en-us/100100" rel="noopener">Apple：セキュリティリリース一覧</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261221-006.html">Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261222-019.html">Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-016.html">ServiceNow AI Platformの脆弱性で悪用確認　認証なしでコード実行、修正ビルドの確認を</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-015.html">組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-008.html">Tanium Automateの自動化機能に脆弱性　端末上で意図しないコードが動くおそれ</a></div><div class="meta">2026-12-22</div></div></section>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
