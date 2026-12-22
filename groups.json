@@ -6036,6 +6036,40 @@
   ]
  },
  {
+  "name": "the gentlemen",
+  "total": 34,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "RW",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Transportation",
+    1
+   ],
+   [
+    "Construction",
+    1
+   ],
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
   "name": "helldown",
   "total": 33,
   "first_seen": "2024-08-19",

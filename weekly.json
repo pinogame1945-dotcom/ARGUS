@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 741,
+ "current_total": 775,
  "previous_total": 456,
- "change_pct": 62.5,
+ "change_pct": 70.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -17,6 +17,10 @@
   {
    "name": "medusalocker",
    "count": 95
+  },
+  {
+   "name": "the gentlemen",
+   "count": 34
   },
   {
    "name": "thegentlemen",
@@ -61,10 +65,6 @@
   {
    "name": "ven0m",
    "count": 7
-  },
-  {
-   "name": "metaencryptor",
-   "count": 6
   }
  ],
  "group_contribution": [
@@ -85,6 +85,12 @@
    "current": 102,
    "previous": 27,
    "diff": 75
+  },
+  {
+   "name": "the gentlemen",
+   "current": 34,
+   "previous": 0,
+   "diff": 34
   },
   {
    "name": "memory hole",
@@ -111,19 +117,7 @@
    "diff": 5
   },
   {
-   "name": "payoutsking",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "aoqin leaks",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -135,21 +129,27 @@
    "diff": 4
   },
   {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
+   "name": "aoqin leaks",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
-   "name": "global secret group",
-   "current": 3,
+   "name": "payoutsking",
+   "current": 4,
    "previous": 0,
-   "diff": 3
+   "diff": 4
   },
   {
    "name": "nightspire",
    "current": 6,
    "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   },
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 338,
+   "current": 371,
    "previous": 96,
-   "diff": 242
+   "diff": 275
   },
   {
    "name": "Non Disponibile",
@@ -215,18 +215,18 @@
    "diff": 5
   },
   {
-   "name": "AU",
-   "current": 6,
-   "previous": 1,
+   "name": "NZ",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 390,
+   "current": 419,
    "previous": 63,
-   "diff": 327
+   "diff": 356
   },
   {
    "name": "Not Found",
@@ -241,16 +241,28 @@
    "diff": 7
   },
   {
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 7,
+   "diff": 4
+  },
+  {
    "name": "Financial Services",
    "current": 27,
    "previous": 23,
    "diff": 4
   },
   {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 7,
-   "diff": 4
+   "name": "Healthcare",
+   "current": 46,
+   "previous": 43,
+   "diff": 3
+  },
+  {
+   "name": "Construction",
+   "current": 4,
+   "previous": 1,
+   "diff": 3
   },
   {
    "name": "Automotive",
@@ -259,27 +271,15 @@
    "diff": 2
   },
   {
-   "name": "Healthcare",
-   "current": 45,
-   "previous": 43,
-   "diff": 2
-  },
-  {
-   "name": "Construction",
-   "current": 3,
-   "previous": 1,
-   "diff": 2
+   "name": "Insurance",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
    "name": "Education",
    "current": 12,
    "previous": 11,
-   "diff": 1
-  },
-  {
-   "name": "Insurance",
-   "current": 1,
-   "previous": 0,
    "diff": 1
   }
  ],
@@ -293,7 +293,8 @@
   "space bears",
   "takeover",
   "tempest",
-  "the cabal"
+  "the cabal",
+  "the gentlemen"
  ],
  "jp_current": 4
 }

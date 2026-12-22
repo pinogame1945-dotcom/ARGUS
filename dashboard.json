@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T12:26:53.184026+00:00",
+ "generated_at": "2026-12-22T13:22:50.095091+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31754,
-  "recent_30d": 1965,
+  "total": 31788,
+  "recent_30d": 1999,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -54,22 +54,22 @@
     "count": 34
    },
    {
+    "name": "the gentlemen",
+    "count": 34
+   },
+   {
     "name": "play",
     "count": 29
    },
    {
     "name": "silentransomgroup",
     "count": 28
-   },
-   {
-    "name": "booba project",
-    "count": 28
    }
   ],
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 601
+    "count": 634
    },
    {
     "name": "アメリカ",
@@ -131,19 +131,19 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 628
+    "count": 657
+   },
+   {
+    "name": "医療",
+    "count": 190
    },
    {
     "name": "専門サービス",
     "count": 190
    },
    {
-    "name": "医療",
-    "count": 189
-   },
-   {
     "name": "製造業",
-    "count": 182
+    "count": 183
    },
    {
     "name": "テクノロジー",
@@ -155,7 +155,7 @@
    },
    {
     "name": "その他",
-    "count": 106
+    "count": 107
    },
    {
     "name": "金融",
@@ -166,12 +166,12 @@
     "count": 55
    },
    {
-    "name": "教育",
+    "name": "運輸",
     "count": 50
    },
    {
-    "name": "運輸",
-    "count": 49
+    "name": "教育",
+    "count": 50
    },
    {
     "name": "宿泊・観光",
@@ -187,7 +187,7 @@
    },
    {
     "name": "建設",
-    "count": 4
+    "count": 5
    }
   ],
   "by_month": [
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1678
+    "count": 1712
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 73.7,
-  "sector_known_pct": 76.9
+  "country_known_pct": 72.5,
+  "sector_known_pct": 75.9
  },
  "commercial_ok_only": {
-  "total": 16678,
-  "recent_30d": 720,
+  "total": 16738,
+  "recent_30d": 780,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -519,6 +519,14 @@
    {
     "name": "2027 dataleaks",
     "count": 117
+   },
+   {
+    "name": "the gentlemen",
+    "count": 34
+   },
+   {
+    "name": "thegentlemen",
+    "count": 26
    },
    {
     "name": "n0n",
@@ -563,39 +571,35 @@
    {
     "name": "emperador",
     "count": 10
-   },
-   {
-    "name": "genesis",
-    "count": 10
-   },
-   {
-    "name": "nightspire",
-    "count": 9
    }
   ],
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 445
+    "count": 480
    },
    {
     "name": "アメリカ",
-    "count": 106
+    "count": 115
    },
    {
     "name": "ブラジル",
-    "count": 16
+    "count": 17
    },
    {
     "name": "ドイツ",
-    "count": 13
+    "count": 14
    },
    {
     "name": "イギリス",
-    "count": 12
+    "count": 13
    },
    {
     "name": "ロシア",
+    "count": 10
+   },
+   {
+    "name": "カナダ",
     "count": 10
    },
    {
@@ -603,15 +607,15 @@
     "count": 10
    },
    {
-    "name": "カナダ",
-    "count": 9
-   },
-   {
     "name": "インド",
     "count": 9
    },
    {
     "name": "フィリピン",
+    "count": 8
+   },
+   {
+    "name": "スペイン",
     "count": 7
    },
    {
@@ -619,65 +623,65 @@
     "count": 7
    },
    {
-    "name": "スペイン",
-    "count": 6
-   },
-   {
     "name": "イタリア",
     "count": 6
    },
    {
-    "name": "ニュージーランド",
+    "name": "フランス",
     "count": 5
    },
    {
-    "name": "UAE",
-    "count": 4
+    "name": "イスラエル",
+    "count": 5
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 453
+    "count": 483
    },
    {
     "name": "医療",
-    "count": 47
+    "count": 51
    },
    {
     "name": "専門サービス",
-    "count": 35
+    "count": 39
    },
    {
     "name": "テクノロジー",
-    "count": 31
+    "count": 36
    },
    {
     "name": "製造業",
-    "count": 26
+    "count": 31
    },
    {
     "name": "金融",
-    "count": 24
+    "count": 26
    },
    {
     "name": "その他",
-    "count": 18
+    "count": 19
    },
    {
     "name": "政府・防衛",
     "count": 18
    },
    {
+    "name": "運輸",
+    "count": 13
+   },
+   {
+    "name": "小売・EC",
+    "count": 13
+   },
+   {
     "name": "宿泊・観光",
     "count": 12
    },
    {
-    "name": "運輸",
-    "count": 11
-   },
-   {
-    "name": "小売・EC",
+    "name": "エネルギー・公益",
     "count": 11
    },
    {
@@ -685,16 +689,12 @@
     "count": 10
    },
    {
-    "name": "エネルギー・公益",
-    "count": 8
-   },
-   {
     "name": "農業・食品",
-    "count": 6
+    "count": 7
    },
    {
     "name": "建設",
-    "count": 4
+    "count": 5
    }
   ],
   "by_month": [
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 720
+    "count": 780
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 44.2,
-  "sector_known_pct": 41.2
+  "country_known_pct": 44.0,
+  "sector_known_pct": 42.1
  }
 }
