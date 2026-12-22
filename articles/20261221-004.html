@@ -27,7 +27,7 @@ section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
 .row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
 .badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
 footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
-.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
 @media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
 
 /* 2026-12-21 専門メディア風リデザイン */
@@ -42,12 +42,34 @@ h1{font-size:21px;margin:18px 0 2px}
 .tabs a{flex:0 0 auto;padding:12px 18px}
 .cards,.kpi{margin:12px 0}.card{padding:10px 14px}
 .track{background:#232a33}.fill{background:#a7a294}
-</style></head><body><main>
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>お名前.comとConoHa WING、全サーバーのWeb表示を再開　復元後の更新差分に注意</h1>
-<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
 <div class="sub">2026-12-21　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<nav class="toc"><strong>目次</strong><ul><li><a href="#メールとWebは別-に再開">メールとWebは別々に再開</a></li><li><a href="#利用企業は表示に加え-業務データを照合">利用企業は表示に加え、業務データを照合</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>GMOインターネットは2026年12月20日午後3時30分ごろ、不正アクセスを受けて停止していた「お名前.com レンタルサーバー」と「ConoHa WING」で、全サーバーのWeb表示を再開した。復旧したデータは12月12日午前6時より前のバックアップに基づくため、再開したサイトでも、その後に行った更新が反映されていない場合がある。</p>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#メールとWebは別-に再開">メールとWebは別々に再開</a></li><li><a href="#利用企業は表示に加え-業務データを照合">利用企業は表示に加え、業務データを照合</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>GMOインターネットは2026年12月20日午後3時30分ごろ、不正アクセスを受けて停止していた「お名前.com レンタルサーバー」と「ConoHa WING」で、全サーバーのWeb表示を再開した。復旧したデータは12月12日午前6時より前のバックアップに基づくため、再開したサイトでも、その後に行った更新が反映されていない場合がある。</p>
 <h2 id="メールとWebは別-に再開">メールとWebは別々に再開</h2>
 <p>同社は12月13日に不正アクセスを確認し、影響拡大を防ぐため両サービスを停止した。メール送受信は14日までに再開し、Web表示は17日から順次再開した。対象のサーバー環境を作り直し、不正アクセスの影響を受けていないバックアップからデータを復元したという。一部では設定やカスタマイズによって、再開後もサイトが正常に表示・動作しない事象があり、同社が個別に対応している。</p>
 <h2 id="利用企業は表示に加え-業務データを照合">利用企業は表示に加え、業務データを照合</h2>
@@ -56,5 +78,6 @@ h1{font-size:21px;margin:18px 0 2px}
 <ul><li><a href="https://www.onamae.com/news/article/11718/" rel="noopener">お名前.com レンタルサーバー：12月20日の再開報告</a></li><li><a href="https://www.conoha.jp/wing/news/?ap=2015055114&amp;btn_id=top--news_wing-news" rel="noopener">ConoHa WING：12月20日の再開報告</a></li></ul></section>
 <section><h2>出典</h2><ul><li><a href="https://www.onamae.com/news/article/11718/" rel="noopener">お名前.com レンタルサーバー：12月20日の再開報告</a></li><li><a href="https://www.conoha.jp/wing/news/?ap=2015055114&amp;btn_id=top--news_wing-news" rel="noopener">ConoHa WING：12月20日の再開報告</a></li></ul></section>
 <section><h2>関連記事</h2><div class="row"><div><a href="20261221-014.html">TOPPANのホスティングでデータベースに不正アクセスの痕跡　停止継続、漏えいは未確認</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-007.html">サービスは戻った。業務は戻ったか　ホスティングと賃貸管理の停止から考える復旧の判定</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261222-020.html">infoCMSの不正アクセス、全面復旧は2027年1月から順次　暫定サイトの公開を継続</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-022.html">サンケイリビング新聞社、個人情報135万2663件の漏えいを確認　システムの認証情報が悪用された</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-018.html">ココス、連携用の一時保管ファイルに不正アクセス　顧客情報114万9405件が閲覧された可能性</a></div><div class="meta">2026-12-22</div></div></section>
+</div></div>
 <footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
 </main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

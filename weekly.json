@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 775,
+ "current_total": 781,
  "previous_total": 456,
- "change_pct": 70.0,
+ "change_pct": 71.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -56,7 +56,7 @@
   },
   {
    "name": "incransom",
-   "count": 8
+   "count": 9
   },
   {
    "name": "genesis",
@@ -111,19 +111,25 @@
    "diff": 11
   },
   {
+   "name": "aoqin",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "sanguis",
    "current": 10,
    "previous": 5,
    "diff": 5
   },
   {
-   "name": "ransomhouse",
+   "name": "kn0tt",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "aoqin",
+   "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -141,30 +147,24 @@
    "diff": 4
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
    "name": "sub-rosa",
    "current": 4,
    "previous": 1,
+   "diff": 3
+  },
+  {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 371,
+   "current": 375,
    "previous": 96,
-   "diff": 275
+   "diff": 279
   },
   {
    "name": "Non Disponibile",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 419,
+   "current": 421,
    "previous": 63,
-   "diff": 356
+   "diff": 358
   },
   {
    "name": "Not Found",
@@ -241,12 +241,6 @@
    "diff": 7
   },
   {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 7,
-   "diff": 4
-  },
-  {
    "name": "Financial Services",
    "current": 27,
    "previous": 23,
@@ -254,9 +248,15 @@
   },
   {
    "name": "Healthcare",
-   "current": 46,
+   "current": 47,
    "previous": 43,
-   "diff": 3
+   "diff": 4
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 7,
+   "diff": 4
   },
   {
    "name": "Construction",
@@ -271,15 +271,15 @@
    "diff": 2
   },
   {
+   "name": "Education",
+   "current": 13,
+   "previous": 11,
+   "diff": 2
+  },
+  {
    "name": "Insurance",
    "current": 1,
    "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Education",
-   "current": 12,
-   "previous": 11,
    "diff": 1
   }
  ],
@@ -287,6 +287,7 @@
   "aoqin leaks",
   "black nevas",
   "climax",
+  "kn0tt",
   "leakeddata",
   "memory hole",
   "soul",

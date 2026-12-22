@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T13:22:50.095091+00:00",
+ "generated_at": "2026-12-22T14:23:10.052004+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31788,
-  "recent_30d": 1999,
+  "total": 31794,
+  "recent_30d": 2005,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -31,7 +31,7 @@
    },
    {
     "name": "incransom",
-    "count": 48
+    "count": 49
    },
    {
     "name": "braincipher",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 634
+    "count": 638
    },
    {
     "name": "アメリカ",
-    "count": 548
+    "count": 549
    },
    {
     "name": "イギリス",
@@ -131,11 +131,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 657
+    "count": 659
    },
    {
     "name": "医療",
-    "count": 190
+    "count": 191
    },
    {
     "name": "専門サービス",
@@ -155,7 +155,7 @@
    },
    {
     "name": "その他",
-    "count": 107
+    "count": 108
    },
    {
     "name": "金融",
@@ -163,14 +163,14 @@
    },
    {
     "name": "政府・防衛",
-    "count": 55
-   },
-   {
-    "name": "運輸",
-    "count": 50
+    "count": 56
    },
    {
     "name": "教育",
+    "count": 51
+   },
+   {
+    "name": "運輸",
     "count": 50
    },
    {
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1712
+    "count": 1718
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.5,
+  "country_known_pct": 72.4,
   "sector_known_pct": 75.9
  },
  "commercial_ok_only": {
-  "total": 16738,
-  "recent_30d": 780,
+  "total": 16743,
+  "recent_30d": 785,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -557,16 +557,16 @@
     "count": 14
    },
    {
+    "name": "incransom",
+    "count": 12
+   },
+   {
     "name": "metaencryptor",
     "count": 12
    },
    {
     "name": "tempest",
     "count": 12
-   },
-   {
-    "name": "incransom",
-    "count": 11
    },
    {
     "name": "emperador",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 480
+    "count": 484
    },
    {
     "name": "アメリカ",
-    "count": 115
+    "count": 116
    },
    {
     "name": "ブラジル",
@@ -638,11 +638,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 483
+    "count": 485
    },
    {
     "name": "医療",
-    "count": 51
+    "count": 52
    },
    {
     "name": "専門サービス",
@@ -666,7 +666,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 18
+    "count": 19
    },
    {
     "name": "運輸",
@@ -681,12 +681,12 @@
     "count": 12
    },
    {
-    "name": "エネルギー・公益",
+    "name": "教育",
     "count": 11
    },
    {
-    "name": "教育",
-    "count": 10
+    "name": "エネルギー・公益",
+    "count": 11
    },
    {
     "name": "農業・食品",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 780
+    "count": 785
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 44.0,
-  "sector_known_pct": 42.1
+  "country_known_pct": 43.8,
+  "sector_known_pct": 42.2
  }
 }

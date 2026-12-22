@@ -27,7 +27,7 @@ section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
 .row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
 .badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
 footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
-.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
 @media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
 
 /* 2026-12-21 専門メディア風リデザイン */
@@ -42,12 +42,34 @@ h1{font-size:21px;margin:18px 0 2px}
 .tabs a{flex:0 0 auto;padding:12px 18px}
 .cards,.kpi{margin:12px 0}.card{padding:10px 14px}
 .track{background:#232a33}.fill{background:#a7a294}
-</style></head><body><main>
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Linux版mackerel-agentにファイル破損のおそれ　修正版の適用後に再起動を</h1>
-<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
 <div class="sub">2026-12-21　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<nav class="toc"><strong>目次</strong><ul><li><a href="#対象はrpm・debで導入したエージェント">対象はrpm・debで導入したエージェント</a></li><li><a href="#更新後は監視データが再び届くことまで確認">更新後は監視データが再び届くことまで確認</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>はてなは12月21日、サーバー監視用のmackerel-agentのLinux版に、一時ディレクトリのアクセス権設定の不備があると公表した。対象サーバーにログインできる第三者に、システム上のファイルを破損させられるおそれがある。</p>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#対象はrpm・debで導入したエージェント">対象はrpm・debで導入したエージェント</a></li><li><a href="#更新後は監視データが再び届くことまで確認">更新後は監視データが再び届くことまで確認</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>はてなは12月21日、サーバー監視用のmackerel-agentのLinux版に、一時ディレクトリのアクセス権設定の不備があると公表した。対象サーバーにログインできる第三者に、システム上のファイルを破損させられるおそれがある。</p>
 <h2 id="対象はrpm・debで導入したエージェント">対象はrpm・debで導入したエージェント</h2>
 <p>CVE-2026-154848の対象は、Linux上でrpmまたはdebから導入したv0.35.1以上、v0.89.0未満である。Windows版と、Linuxでもtar.gzからバイナリを直接配置した環境は対象外である。悪用には対象サーバーにログインできることが前提となり、監視サービスの画面にアクセスするだけで成立するものではない。確認したベンダー告知に実環境で悪用が確認されたとの記載はない。</p>
 <h2 id="更新後は監視データが再び届くことまで確認">更新後は監視データが再び届くことまで確認</h2>
@@ -57,5 +79,6 @@ h1{font-size:21px;margin:18px 0 2px}
 <ul><li><a href="https://mackerel.io/ja/blog/entry/announcement/20261221" rel="noopener">Mackerel：mackerel-agentの脆弱性と修正・回避策</a></li></ul></section>
 <section><h2>出典</h2><ul><li><a href="https://mackerel.io/ja/blog/entry/announcement/20261221" rel="noopener">Mackerel：mackerel-agentの脆弱性と修正・回避策</a></li></ul></section>
 <section><h2>関連記事</h2><div class="row"><div><a href="20261222-019.html">Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-008.html">Tanium Automateの自動化機能に脆弱性　端末上で意図しないコードが動くおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-010.html">LiteLLM Proxyに管理者権限奪取と認証情報漏えいの脆弱性　部分修正で止めず更新を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261222-021.html">Apple、iOS 27.3.1を公開　バックアップ処理の脆弱性が標的型攻撃に悪用された可能性</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-016.html">ServiceNow AI Platformの脆弱性で悪用確認　認証なしでコード実行、修正ビルドの確認を</a></div><div class="meta">2026-12-22</div></div></section>
+</div></div>
 <footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
 </main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

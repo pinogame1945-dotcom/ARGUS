@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1999,
+ "current_total": 2005,
  "previous_total": 1231,
- "change_pct": 62.4,
+ "change_pct": 62.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "incransom",
-   "count": 48
+   "count": 49
   },
   {
    "name": "braincipher",
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "thegentlemen",
-   "current": 159,
-   "previous": 124,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "thegentlemen",
+   "current": 159,
+   "previous": 124,
    "diff": 35
   },
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 550,
+   "current": 554,
    "previous": 172,
-   "diff": 378
+   "diff": 382
   },
   {
    "name": "Non Disponibile",
@@ -180,9 +180,9 @@
   },
   {
    "name": "US",
-   "current": 529,
+   "current": 530,
    "previous": 485,
-   "diff": 44
+   "diff": 45
   },
   {
    "name": "CH",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 482,
+   "current": 484,
    "previous": 1,
-   "diff": 481
+   "diff": 483
   },
   {
    "name": "Not Found",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 190,
+   "current": 191,
    "previous": 161,
-   "diff": 29
+   "diff": 30
   },
   {
    "name": "Agriculture and Food Production",
@@ -260,15 +260,15 @@
   },
   {
    "name": "Government & Defense",
-   "current": 55,
+   "current": 56,
    "previous": 36,
-   "diff": 19
+   "diff": 20
   },
   {
    "name": "Other",
-   "current": 107,
+   "current": 108,
    "previous": 93,
-   "diff": 14
+   "diff": 15
   },
   {
    "name": "Transportation",
@@ -297,6 +297,7 @@
   "gorgona",
   "h4x0r laab",
   "iah647",
+  "kn0tt",
   "kotik",
   "leakeddata",
   "memory hole",

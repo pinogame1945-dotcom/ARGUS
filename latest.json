@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:22:50.389322+00:00",
+ "generated_at": "2026-12-22T14:23:10.389966+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-09",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 47
+   "count": 53
   }
  ],
  "active_groups_7d": [
@@ -109,7 +109,7 @@
   },
   {
    "name": "incransom",
-   "count": 8
+   "count": 9
   },
   {
    "name": "genesis",
