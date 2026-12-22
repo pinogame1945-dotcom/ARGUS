@@ -51,6 +51,7 @@ h1{font-size:21px;margin:18px 0 2px}
 </head><body><main>
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>脆弱性情報</h1><div class="tabs"><a href="index.html" class="">ランサムウェア動向</a><a href="vuln.html" class="active">脆弱性情報</a><a href="news.html" class="">セキュリティニュース</a><a href="feature.html">特集</a></div>
 <div class="sub">CISA KEV（悪用確認済み脆弱性カタログ）の新規追加を毎時更新。EPSSは30日以内の悪用確率（FIRST）。</div>
+<div class="sub" id="updated"></div>
 <nav class="nav"></nav>
 <div class="cards" id="cards"></div>
 <section><h2>KEV新規追加（最新100件）</h2><div id="list">読み込み中…</div></section>
@@ -58,6 +59,12 @@ h1{font-size:21px;margin:18px 0 2px}
 </main><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 fetch("vuln.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+ const fmtJst=iso=>{const t=new Date(iso);if(isNaN(t))return "";const p=new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(t);const g=k=>p.find(x=>x.type===k)?.value??"";return `${g("month")}/${g("day")} ${g("hour")}:${g("minute")} JST`;};
+ const latest=d.items&&d.items.length?d.items[0].date_added:"";
+ const latestFmt=latest?latest.slice(5).replace("-","/"):"";
+ document.getElementById("updated").textContent=
+  (d.generated_at?`KEV最終更新 ${fmtJst(d.generated_at)}`:"")+
+  (latestFmt?`　最新追加 ${latestFmt}`:"");
  document.getElementById("cards").innerHTML=
   `<div class="card"><div class="num">${d.recent_7d}</div><div class="sub">直近7日のKEV新規追加</div></div>`+
   `<div class="card"><div class="num">${d.total.toLocaleString()}</div><div class="sub">KEV累計</div></div>`+
