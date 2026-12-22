@@ -123,22 +123,16 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
+   "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "spacebears",
@@ -150,6 +144,12 @@
    "name": "sub-rosa",
    "current": 4,
    "previous": 1,
+   "diff": 3
+  },
+  {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   },
   {
@@ -209,9 +209,9 @@
    "diff": 6
   },
   {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
+   "name": "AU",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
@@ -241,22 +241,16 @@
    "diff": 7
   },
   {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 7,
-   "diff": 4
-  },
-  {
    "name": "Financial Services",
    "current": 27,
    "previous": 23,
    "diff": 4
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 7,
+   "diff": 4
   },
   {
    "name": "Construction",
@@ -265,15 +259,21 @@
    "diff": 2
   },
   {
-   "name": "Education",
-   "current": 12,
-   "previous": 11,
-   "diff": 1
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
   },
   {
    "name": "Insurance",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Education",
+   "current": 12,
+   "previous": 11,
    "diff": 1
   },
   {
