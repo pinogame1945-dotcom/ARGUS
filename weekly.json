@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 800,
+ "current_total": 812,
  "previous_total": 456,
- "change_pct": 75.4,
+ "change_pct": 78.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -19,12 +19,8 @@
    "count": 95
   },
   {
-   "name": "the gentlemen",
-   "count": 34
-  },
-  {
    "name": "thegentlemen",
-   "count": 31
+   "count": 48
   },
   {
    "name": "n0n",
@@ -33,6 +29,10 @@
   {
    "name": "memory hole",
    "count": 20
+  },
+  {
+   "name": "the gentlemen",
+   "count": 17
   },
   {
    "name": "rhysida",
@@ -59,12 +59,12 @@
    "count": 10
   },
   {
-   "name": "play",
-   "count": 8
+   "name": "safepay",
+   "count": 9
   },
   {
-   "name": "genesis",
-   "count": 7
+   "name": "play",
+   "count": 8
   }
  ],
  "group_contribution": [
@@ -87,16 +87,16 @@
    "diff": 75
   },
   {
-   "name": "the gentlemen",
-   "current": 34,
-   "previous": 0,
-   "diff": 34
-  },
-  {
    "name": "memory hole",
    "current": 20,
    "previous": 0,
    "diff": 20
+  },
+  {
+   "name": "the gentlemen",
+   "current": 17,
+   "previous": 0,
+   "diff": 17
   },
   {
    "name": "tempest",
@@ -111,7 +111,7 @@
    "diff": 11
   },
   {
-   "name": "aoqin leaks",
+   "name": "global secret group",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -123,27 +123,27 @@
    "diff": 6
   },
   {
+   "name": "aoqin leaks",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
    "name": "sanguis",
    "current": 10,
    "previous": 5,
    "diff": 5
   },
   {
-   "name": "global secret group",
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "kn0tt",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
+   "name": "thegentlemen",
+   "current": 48,
+   "previous": 44,
    "diff": 4
   },
   {
@@ -153,30 +153,30 @@
    "diff": 4
   },
   {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
+   "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 376,
+   "current": 359,
    "previous": 96,
-   "diff": 280
+   "diff": 263
   },
   {
    "name": "Non Disponibile",
-   "current": 84,
+   "current": 86,
    "previous": 0,
-   "diff": 84
+   "diff": 86
   },
   {
    "name": "USA",
-   "current": 19,
+   "current": 39,
    "previous": 0,
-   "diff": 19
+   "diff": 39
   },
   {
    "name": "Brazil",
@@ -185,37 +185,37 @@
    "diff": 17
   },
   {
+   "name": "ES",
+   "current": 11,
+   "previous": 0,
+   "diff": 11
+  },
+  {
    "name": "India",
    "current": 10,
    "previous": 0,
    "diff": 10
   },
   {
-   "name": "ES",
-   "current": 9,
+   "name": "Italy",
+   "current": 8,
    "previous": 0,
-   "diff": 9
+   "diff": 8
   },
   {
    "name": "Canada",
-   "current": 6,
+   "current": 8,
    "previous": 0,
-   "diff": 6
+   "diff": 8
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
-   "name": "NZ",
+   "name": "China",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "China",
+   "name": "Germany",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -224,15 +224,15 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 422,
+   "current": 423,
    "previous": 63,
-   "diff": 359
+   "diff": 360
   },
   {
    "name": "Not Found",
-   "current": 73,
+   "current": 76,
    "previous": 34,
-   "diff": 39
+   "diff": 42
   },
   {
    "name": "Hospitality",
@@ -286,6 +286,7 @@
  "new_groups": [
   "aoqin leaks",
   "black nevas",
+  "brain cipher",
   "climax",
   "kn0tt",
   "leakeddata",

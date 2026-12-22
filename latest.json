@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:43:55.733160+00:00",
+ "generated_at": "2026-12-22T21:21:59.746140+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-09",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 72
+   "count": 84
   }
  ],
  "active_groups_7d": [
@@ -72,12 +72,8 @@
    "count": 95
   },
   {
-   "name": "the gentlemen",
-   "count": 34
-  },
-  {
    "name": "thegentlemen",
-   "count": 31
+   "count": 48
   },
   {
    "name": "n0n",
@@ -86,6 +82,10 @@
   {
    "name": "memory hole",
    "count": 20
+  },
+  {
+   "name": "the gentlemen",
+   "count": 17
   },
   {
    "name": "rhysida",
@@ -112,12 +112,12 @@
    "count": 10
   },
   {
-   "name": "play",
-   "count": 8
+   "name": "safepay",
+   "count": 9
   },
   {
-   "name": "genesis",
-   "count": 7
+   "name": "play",
+   "count": 8
   }
  ]
 }

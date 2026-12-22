@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-22T20:43:55.340175+00:00",
+ "generated_at": "2026-12-22T21:21:59.347521+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31813,
-  "recent_30d": 2024,
+  "total": 31825,
+  "recent_30d": 2036,
   "by_group_30d": [
    {
     "name": "bavacai",
     "count": 246
    },
    {
-    "name": "n0n",
-    "count": 161
+    "name": "thegentlemen",
+    "count": 176
    },
    {
-    "name": "thegentlemen",
-    "count": 159
+    "name": "n0n",
+    "count": 161
    },
    {
     "name": "2027 dataleaks",
@@ -35,7 +35,7 @@
    },
    {
     "name": "braincipher",
-    "count": 46
+    "count": 47
    },
    {
     "name": "rhysida",
@@ -54,12 +54,12 @@
     "count": 34
    },
    {
-    "name": "the gentlemen",
-    "count": 34
-   },
-   {
     "name": "play",
     "count": 32
+   },
+   {
+    "name": "safepay",
+    "count": 29
    },
    {
     "name": "silentransomgroup",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 639
+    "count": 624
    },
    {
     "name": "アメリカ",
-    "count": 556
+    "count": 571
    },
    {
     "name": "イギリス",
@@ -85,7 +85,7 @@
    },
    {
     "name": "カナダ",
-    "count": 56
+    "count": 58
    },
    {
     "name": "ブラジル",
@@ -101,7 +101,7 @@
    },
    {
     "name": "イタリア",
-    "count": 39
+    "count": 41
    },
    {
     "name": "インド",
@@ -113,7 +113,7 @@
    },
    {
     "name": "スペイン",
-    "count": 24
+    "count": 26
    },
    {
     "name": "メキシコ",
@@ -131,11 +131,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 660
+    "count": 664
    },
    {
     "name": "専門サービス",
-    "count": 193
+    "count": 196
    },
    {
     "name": "医療",
@@ -143,11 +143,11 @@
    },
    {
     "name": "製造業",
-    "count": 187
+    "count": 189
    },
    {
     "name": "テクノロジー",
-    "count": 154
+    "count": 155
    },
    {
     "name": "小売・EC",
@@ -155,7 +155,7 @@
    },
    {
     "name": "その他",
-    "count": 111
+    "count": 112
    },
    {
     "name": "金融",
@@ -178,12 +178,12 @@
     "count": 41
    },
    {
-    "name": "宿泊・観光",
+    "name": "農業・食品",
     "count": 40
    },
    {
-    "name": "農業・食品",
-    "count": 39
+    "name": "宿泊・観光",
+    "count": 40
    },
    {
     "name": "建設",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1737
+    "count": 1749
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.6,
-  "sector_known_pct": 76.0
+  "country_known_pct": 73.6,
+  "sector_known_pct": 76.1
  },
  "commercial_ok_only": {
-  "total": 16755,
-  "recent_30d": 797,
+  "total": 16762,
+  "recent_30d": 804,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -521,12 +521,8 @@
     "count": 117
    },
    {
-    "name": "the gentlemen",
-    "count": 34
-   },
-   {
     "name": "thegentlemen",
-    "count": 26
+    "count": 43
    },
    {
     "name": "n0n",
@@ -534,7 +530,7 @@
    },
    {
     "name": "braincipher",
-    "count": 22
+    "count": 23
    },
    {
     "name": "qilin",
@@ -543,6 +539,10 @@
    {
     "name": "memory hole",
     "count": 20
+   },
+   {
+    "name": "the gentlemen",
+    "count": 17
    },
    {
     "name": "rhysida",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 485
+    "count": 469
    },
    {
     "name": "アメリカ",
-    "count": 121
+    "count": 135
    },
    {
     "name": "ブラジル",
@@ -595,11 +595,11 @@
     "count": 14
    },
    {
-    "name": "ロシア",
-    "count": 10
+    "name": "カナダ",
+    "count": 12
    },
    {
-    "name": "カナダ",
+    "name": "ロシア",
     "count": 10
    },
    {
@@ -611,16 +611,16 @@
     "count": 9
    },
    {
+    "name": "スペイン",
+    "count": 8
+   },
+   {
     "name": "フィリピン",
     "count": 8
    },
    {
-    "name": "スペイン",
-    "count": 7
-   },
-   {
     "name": "イタリア",
-    "count": 7
+    "count": 8
    },
    {
     "name": "オーストラリア",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 486
+    "count": 489
    },
    {
     "name": "医療",
@@ -646,15 +646,15 @@
    },
    {
     "name": "専門サービス",
-    "count": 41
+    "count": 43
    },
    {
     "name": "テクノロジー",
-    "count": 36
+    "count": 37
    },
    {
     "name": "製造業",
-    "count": 34
+    "count": 35
    },
    {
     "name": "金融",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 797
+    "count": 804
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 44.5,
-  "sector_known_pct": 42.9
+  "country_known_pct": 47.3,
+  "sector_known_pct": 43.3
  }
 }

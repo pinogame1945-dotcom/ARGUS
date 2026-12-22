@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2024,
+ "current_total": 2036,
  "previous_total": 1231,
- "change_pct": 64.4,
+ "change_pct": 65.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -11,12 +11,12 @@
    "count": 246
   },
   {
-   "name": "n0n",
-   "count": 161
+   "name": "thegentlemen",
+   "count": 176
   },
   {
-   "name": "thegentlemen",
-   "count": 159
+   "name": "n0n",
+   "count": 161
   },
   {
    "name": "2027 dataleaks",
@@ -36,7 +36,7 @@
   },
   {
    "name": "braincipher",
-   "count": 46
+   "count": 47
   },
   {
    "name": "rhysida",
@@ -55,12 +55,12 @@
    "count": 34
   },
   {
-   "name": "the gentlemen",
-   "count": 34
-  },
-  {
    "name": "play",
    "count": 32
+  },
+  {
+   "name": "safepay",
+   "count": 29
   },
   {
    "name": "silentransomgroup",
@@ -87,6 +87,12 @@
    "diff": 76
   },
   {
+   "name": "thegentlemen",
+   "current": 176,
+   "previous": 124,
+   "diff": 52
+  },
+  {
    "name": "n0n",
    "current": 161,
    "previous": 115,
@@ -105,22 +111,10 @@
    "diff": 35
   },
   {
-   "name": "thegentlemen",
-   "current": 159,
-   "previous": 124,
-   "diff": 35
-  },
-  {
-   "name": "the gentlemen",
-   "current": 34,
-   "previous": 0,
-   "diff": 34
-  },
-  {
    "name": "braincipher",
-   "current": 46,
+   "current": 47,
    "previous": 16,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "ven0m",
@@ -141,6 +135,12 @@
    "diff": 18
   },
   {
+   "name": "the gentlemen",
+   "current": 17,
+   "previous": 0,
+   "diff": 17
+  },
+  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
@@ -153,36 +153,42 @@
    "diff": 15
   },
   {
-   "name": "play",
-   "current": 32,
-   "previous": 18,
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
    "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 555,
+   "current": 538,
    "previous": 172,
-   "diff": 383
+   "diff": 366
   },
   {
    "name": "Non Disponibile",
-   "current": 84,
+   "current": 86,
    "previous": 0,
-   "diff": 84
+   "diff": 86
   },
   {
    "name": "GB",
-   "current": 106,
+   "current": 105,
    "previous": 40,
-   "diff": 66
+   "diff": 65
   },
   {
    "name": "US",
-   "current": 537,
+   "current": 532,
    "previous": 485,
-   "diff": 52
+   "diff": 47
+  },
+  {
+   "name": "USA",
+   "current": 39,
+   "previous": 0,
+   "diff": 39
   },
   {
    "name": "CH",
@@ -203,12 +209,6 @@
    "diff": 23
   },
   {
-   "name": "USA",
-   "current": 19,
-   "previous": 0,
-   "diff": 19
-  },
-  {
    "name": "Brazil",
    "current": 17,
    "previous": 0,
@@ -224,21 +224,21 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 485,
+   "current": 486,
    "previous": 1,
-   "diff": 484
+   "diff": 485
   },
   {
    "name": "Not Found",
-   "current": 175,
+   "current": 178,
    "previous": 123,
-   "diff": 52
+   "diff": 55
   },
   {
    "name": "Professional Services",
-   "current": 193,
+   "current": 196,
    "previous": 143,
-   "diff": 50
+   "diff": 53
   },
   {
    "name": "Retail & E-Commerce",
@@ -254,9 +254,9 @@
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 39,
+   "current": 40,
    "previous": 16,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "Government & Defense",
@@ -266,21 +266,21 @@
   },
   {
    "name": "Other",
-   "current": 111,
+   "current": 112,
    "previous": 93,
-   "diff": 18
+   "diff": 19
+  },
+  {
+   "name": "Manufacturing",
+   "current": 189,
+   "previous": 175,
+   "diff": 14
   },
   {
    "name": "Transportation",
    "current": 51,
    "previous": 38,
    "diff": 13
-  },
-  {
-   "name": "Manufacturing",
-   "current": 187,
-   "previous": 175,
-   "diff": 12
   }
  ],
  "new_groups": [
@@ -293,6 +293,7 @@
   "black nevas",
   "black-eris",
   "booba team",
+  "brain cipher",
   "climax",
   "gorgona",
   "h4x0r laab",
