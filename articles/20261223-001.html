@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Apache Mynewtプロジェクトは12月21日（UTC）、Bluetooth Low Energyの実装であるApache NimBLEの1.11.0を公開し、複数の脆弱性を公表した。近距離の無線通信を通じ、認証の回避や機器の停止、条件によってメモリ上の情報の露出につながる。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261223-001.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正 | ARGUS">
+<meta property="og:description" content="Apache Mynewtプロジェクトは12月21日（UTC）、Bluetooth Low Energyの実装であるApache NimBLEの1.11.0を公開し、複数の脆弱性を公表した。近距離の無線通信を通じ、認証の回避や機器の停止、条件によってメモリ上の情報の露出につながる。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261223-001.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正", "description": "Apache Mynewtプロジェクトは12月21日（UTC）、Bluetooth Low Energyの実装であるApache NimBLEの1.11.0を公開し、複数の脆弱性を公表した。近距離の無線通信を通じ、認証の回避や機器の停止、条件によってメモリ上の情報の露出につながる。", "datePublished": "2026-12-23T02:43:57+09:00", "dateModified": "2026-12-23T00:02:16+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261223-001.html", "url": "https://argus-jp.com/articles/20261223-001.html", "keywords": ["Apache NimBLE", "Bluetooth LE", "IoT", "脆弱性"], "citation": ["https://mynewt.apache.org/download/", "https://github.com/apache/mynewt-nimble", "https://seclists.org/oss-sec/2026/q4/1268", "https://seclists.org/oss-sec/2026/q4/1274", "https://seclists.org/oss-sec/2026/q4/1266", "https://cwiki.apache.org/confluence/spaces/MYNEWT/pages/473400013/RN-NimBLE-1.11.0"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正</h1>
+<div class="sub">2026-12-23　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#脆弱性の概要">脆弱性の概要</a></li><li><a href="#対象バージョンと対応">対象バージョンと対応</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>Apache Mynewtプロジェクトは12月21日（UTC）、Bluetooth Low Energyの実装であるApache NimBLEの1.11.0を公開し、複数の脆弱性を公表した。近距離の無線通信を通じ、認証の回避や機器の停止、条件によってメモリ上の情報の露出につながる。</p>
+<h2 id="脆弱性の概要">脆弱性の概要</h2>
+<p>NimBLEは組み込み機器でBluetooth LEの通信を処理するオープンソースのソフトウェアである。接続や認証を管理するホスト部分と、無線通信に近い制御を担当するコントローラー部分を備える。今回の更新では両方に修正が入った。以下は公表された脆弱性のうち、製品の影響評価で注目すべき3件である。</p>
+<div class="table-wrap"><table><thead><tr><th>CVE番号</th><th>開発元の重要度</th><th>弱点と想定される影響</th></tr></thead><tbody><tr><td>CVE-2026-125417</td><td>Important</td><td>ホストの認証処理の不備。認証の回避や登録済み機器の信頼関係の上書きにつながるおそれがある。</td></tr><tr><td>CVE-2026-151692</td><td>Important</td><td>コントローラーの入力検証の不備。接続相手によって機器の再起動やハングアップが生じるおそれがある。</td></tr><tr><td>CVE-2026-107760</td><td>Moderate</td><td>無線広告データの検証不足によるメモリの範囲外読み取り。スキャン方式によってはメモリ上の一部情報が無線に送出される可能性がある。</td></tr></tbody></table></div>
+<p>CVE-2026-125417では、互いを認証してペアリングする機能や、登録済み機器との接続関係を保持するボンディング機能の利用状況が影響評価に関係する。CVE-2026-151692ではペアリングを済ませていない接続相手も影響を及ぼし得るが、コントローラーが接続を主導する役割で稼働していることが条件となる。CVE-2026-107760は拡張広告を利用するスキャン機能が対象となる。</p>
+<h2 id="対象バージョンと対応">対象バージョンと対応</h2>
+<p>上記3件の影響範囲はいずれもNimBLE 1.10.0以下であり、修正版は1.11.0である。Apacheは更新を推奨している。確認した開発元の勧告には、実際の悪用を確認したとの記載はない。</p>
+<p>NimBLEは他の組み込み向け開発基盤にも移植されている。開発元の資料にはEspressifのESP-IDFやRIOTなどでの採用例が挙げられているが、これらの特定バージョンや完成品が今回の脆弱性の影響を受けるかは、各製品の実装と修正取り込み状況を確認する必要がある。</p>
+<p>機器メーカーは、採用したNimBLEの版と有効化した通信機能を確認し、修正版を組み込んだファームウェアを提供することが重要である。利用組織ではソフトウェア部品表（SBOM）やメーカーの回答を用いて対象機器を洗い出し、ファームウェアの更新計画を立てる。更新までの間、業務に不要なBluetooth機能の停止も検討できる。インターネットへの公開有無だけでなく、機器に無線で接近できる環境や、停止時に業務へ及ぼす影響を考慮した優先順位付けが必要である。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://mynewt.apache.org/download/" rel="noopener">Apache Mynewt：ダウンロード</a></li><li><a href="https://github.com/apache/mynewt-nimble" rel="noopener">Apache NimBLE：プロジェクト概要</a></li><li><a href="https://seclists.org/oss-sec/2026/q4/1268" rel="noopener">Apache開発者の勧告：CVE-2026-125417</a></li><li><a href="https://seclists.org/oss-sec/2026/q4/1274" rel="noopener">Apache開発者の勧告：CVE-2026-151692</a></li><li><a href="https://seclists.org/oss-sec/2026/q4/1266" rel="noopener">Apache開発者の勧告：CVE-2026-107760</a></li><li><a href="https://cwiki.apache.org/confluence/spaces/MYNEWT/pages/473400013/RN-NimBLE-1.11.0" rel="noopener">Apache NimBLE 1.11.0 リリースノート</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://mynewt.apache.org/download/" rel="noopener">Apache Mynewt：ダウンロード</a></li><li><a href="https://github.com/apache/mynewt-nimble" rel="noopener">Apache NimBLE：プロジェクト概要</a></li><li><a href="https://seclists.org/oss-sec/2026/q4/1268" rel="noopener">Apache開発者の勧告：CVE-2026-125417</a></li><li><a href="https://seclists.org/oss-sec/2026/q4/1274" rel="noopener">Apache開発者の勧告：CVE-2026-151692</a></li><li><a href="https://seclists.org/oss-sec/2026/q4/1266" rel="noopener">Apache開発者の勧告：CVE-2026-107760</a></li><li><a href="https://cwiki.apache.org/confluence/spaces/MYNEWT/pages/473400013/RN-NimBLE-1.11.0" rel="noopener">Apache NimBLE 1.11.0 リリースノート</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261221-010.html">LiteLLM Proxyに管理者権限奪取と認証情報漏えいの脆弱性　部分修正で止めず更新を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261222-025.html">Hitachi Replication Managerに9件の脆弱性　認証不要で悪用可能な欠陥、最大CVSS 9.8</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-019.html">Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-015.html">組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-008.html">Tanium Automateの自動化機能に脆弱性　端末上で意図しないコードが動くおそれ</a></div><div class="meta">2026-12-22</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
