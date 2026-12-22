@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="警察庁統計を中心に日本と世界の公式統計を分析。中小企業の被害増加、二重恐喝型の定着、リモートアクセス経路への侵入集中、導入と実効性の乖離から、企業防衛の再設計を論じる。">
+<link rel="canonical" href="https://argus-jp.com/articles/INT-20261222-001.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="ランサムウェア被害はなぜ減らないのか――公式統計から読み解く脅威の構造変化と企業防衛の再設計 | ARGUS">
+<meta property="og:description" content="警察庁統計を中心に日本と世界の公式統計を分析。中小企業の被害増加、二重恐喝型の定着、リモートアクセス経路への侵入集中、導入と実効性の乖離から、企業防衛の再設計を論じる。">
+<meta property="og:url" content="https://argus-jp.com/articles/INT-20261222-001.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>ランサムウェア被害はなぜ減らないのか――公式統計から読み解く脅威の構造変化と企業防衛の再設計 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ランサムウェア被害はなぜ減らないのか――公式統計から読み解く脅威の構造変化と企業防衛の再設計", "description": "警察庁統計を中心に日本と世界の公式統計を分析。中小企業の被害増加、二重恐喝型の定着、リモートアクセス経路への侵入集中、導入と実効性の乖離から、企業防衛の再設計を論じる。", "datePublished": "2026-12-22T13:08:00+09:00", "dateModified": "2026-12-22T13:08:00+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/INT-20261222-001.html", "url": "https://argus-jp.com/articles/INT-20261222-001.html", "keywords": ["ransomware", "official-statistics", "risk-management", "business-continuity"], "citation": []}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+</style><style>.chart{font-size:13px;margin:16px 0}.chart .row{display:grid;grid-template-columns:150px 1fr 60px;align-items:center;gap:8px;margin:8px 0;padding:0;border:none}.chart .lab{text-align:right;color:var(--muted);white-space:nowrap}.chart .track{background:#232a33;height:16px;display:block;overflow:hidden}.chart .bar{display:block;height:16px;min-width:2px}.chart .val{white-space:nowrap}@media(max-width:640px){.chart .row{grid-template-columns:132px 1fr 54px}.chart .lab{font-size:11.5px}}</style></head><body><main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ランサムウェア被害はなぜ減らないのか――公式統計から読み解く脅威の構造変化と企業防衛の再設計<span class="badge">INTELLIGENCE</span></h1>
+<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html">セキュリティニュース</a><a href="../feature.html" class="active">特集</a></div>
+<div class="sub">2026-12-22　ARGUS編集部</div>
+<nav class="nav"><a href="../feature.html">特集一覧</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#sec1">Executive Summary</a></li><li><a href="#sec2">1. 被害件数の高止まりと、その内側の変化</a></li><li><a href="#sec3">2. 暗号化対策だけでは恐喝リスクを抑制できない</a></li><li><a href="#sec4">3. 侵入経路は5年間集中している</a></li><li><a href="#sec5">4. 導入と実効性の乖離</a></li><li><a href="#sec6">5. バックアップはなぜ機能しなかったのか</a></li><li><a href="#sec7">6. ログの喪失と対応の不確実性</a></li><li><a href="#sec8">7. 事業継続リスクとしてのランサムウェア</a></li><li><a href="#sec9">8. 世界の統計：共通性と相違点</a></li><li><a href="#sec10">9. 経済的損失の評価</a></li><li><a href="#sec11">10. 対策の優先順位</a></li><li><a href="#sec12">11. 監査の評価基準を変える</a></li><li><a href="#sec13">12. 経営層が管理すべき指標</a></li><li><a href="#sec14">Conclusion</a></li><li><a href="#sec15">分析方法・制約・出典</a></li></ul></nav><section class="article"><h2 id="sec1">Executive Summary</h2>
+<p>国内のランサムウェア被害報告は2022年以降、高い水準で推移している。しかし被害件数の総数だけでは脅威の構造変化を捉えられない。警察庁統計を詳細に分析すると、中小企業の被害件数の増加、二重恐喝型の定着、リモートアクセス経路への侵入の集中が確認できる。一方、被害企業の約9割はウイルス対策ソフトやバックアップを導入していたにもかかわらず、検知や復元では実効性に課題が見られる。問題は対策の不足ではない。導入と、実際の防御・検知・復旧能力との乖離である。</p>
+<h2 id="sec2">1. 被害件数の高止まりと、その内側の変化</h2>
+<div class="chart">
+<div class="row"><span class="lab">2021年</span><span class="track"><span class="bar" style="width:63.5%;background:#2563eb"></span></span><span class="val">146件</span></div>
+<div class="row"><span class="lab">2022年</span><span class="track"><span class="bar" style="width:100.0%;background:#2563eb"></span></span><span class="val">230件</span></div>
+<div class="row"><span class="lab">2023年</span><span class="track"><span class="bar" style="width:85.7%;background:#2563eb"></span></span><span class="val">197件</span></div>
+<div class="row"><span class="lab">2024年</span><span class="track"><span class="bar" style="width:96.5%;background:#2563eb"></span></span><span class="val">222件</span></div>
+<div class="row"><span class="lab">2025年</span><span class="track"><span class="bar" style="width:98.3%;background:#2563eb"></span></span><span class="val">226件</span></div>
+<div class="row"><span class="lab">2026年上半期</span><span class="track"><span class="bar" style="width:53.5%;background:#2563eb"></span></span><span class="val">123件</span></div>
+</div>
+<p>2022〜2025年の年間平均は218.8件。急増は終わったが、減少もしていない。</p>
+<h3>企業規模別：絶対件数で見る重心の移動</h3>
+<div class="table-wrap"><table><tr><th>年</th><th>中小企業</th><th>大企業</th><th>団体等</th><th>中小比率</th></tr>
+<tr><td>2021</td><td>79</td><td>49</td><td>18</td><td>54.1%</td></tr>
+<tr><td>2022</td><td>119</td><td>65</td><td>46</td><td>51.7%</td></tr>
+<tr><td>2023</td><td>102</td><td>71</td><td>24</td><td>51.8%</td></tr>
+<tr><td>2024</td><td>140</td><td>61</td><td>21</td><td>63.1%</td></tr>
+<tr><td>2025</td><td>143</td><td>64</td><td>19</td><td>63.3%</td></tr>
+<tr><td>2026年上半期</td><td>79</td><td>31</td><td>13</td><td>64.2%</td></tr></table></div>
+<p>2022年と2025年を比べると全体は230件→226件（−1.7%）だが、中小企業は119件→143件（+20.2%）と増加し、団体等は46件→19件（−58.7%）と減少した。比率上昇は大企業の減少だけでは説明できず、中小企業の絶対件数の増加が主因である。</p><div class="table-wrap"><table><tr><th>区分</th><th>2022年</th><th>2025年</th><th>増減率</th></tr>
+<tr><td>中小企業</td><td>119</td><td>143</td><td>+20.2%</td></tr><tr><td>大企業</td><td>65</td><td>64</td><td>−1.5%</td></tr>
+<tr><td>団体等</td><td>46</td><td>19</td><td>−58.7%</td></tr><tr><td>全体</td><td>230</td><td>226</td><td>−1.7%</td></tr></table></div>
+<p>2026年上半期の中小企業被害79件は、2021年の年間件数に既に達している。</p>
+<p class="note">大企業が自社を固めても、取引先・委託先の被害で事業は止まる。リスク評価の範囲はサプライチェーンまで広げる必要がある。</p>
+<h2 id="sec3">2. 暗号化対策だけでは恐喝リスクを抑制できない</h2>
+<div class="chart">
+<div class="row"><span class="lab">2021年 二重恐喝割合</span><span class="track"><span class="bar" style="width:84.5%;background:#dc2626"></span></span><span class="val">84.5%</span></div>
+<div class="row"><span class="lab">2022年</span><span class="track"><span class="bar" style="width:65.4%;background:#dc2626"></span></span><span class="val">65.4%</span></div>
+<div class="row"><span class="lab">2023年</span><span class="track"><span class="bar" style="width:74.3%;background:#dc2626"></span></span><span class="val">74.3%</span></div>
+<div class="row"><span class="lab">2024年</span><span class="track"><span class="bar" style="width:82.8%;background:#dc2626"></span></span><span class="val">82.8%</span></div>
+<div class="row"><span class="lab">2025年</span><span class="track"><span class="bar" style="width:88.9%;background:#dc2626"></span></span><span class="val">88.9%</span></div>
+<div class="row"><span class="lab">2026年上半期</span><span class="track"><span class="bar" style="width:92.4%;background:#dc2626"></span></span><span class="val">92.4%</span></div>
+</div>
+<p>従来型は63件（2022年）→17件（2025年）と73.0%減少し、二重恐喝型は119件→136件と14.3%増加した。ノーウェアランサムは30件（2023年）→17件（2025年）と43.3%減少しており、暗号化型から暗号化なし恐喝への置き換わりは起きていない。可用性の喪失と機密性の喪失を別シナリオとして評価する必要がある。復元できても窃取された情報は取り戻せない。</p><div class="table-wrap"><table><tr><th>年</th><th>ノーウェアランサム報告</th></tr>
+<tr><td>2023</td><td>30件</td></tr><tr><td>2024</td><td>22件</td></tr><tr><td>2025</td><td>17件</td></tr><tr><td>2026年上半期</td><td>9件</td></tr></table></div>
+<div class="table-wrap"><table><tr><th>リスクシナリオ</th><th>主な対策</th></tr>
+<tr><td>データの暗号化</td><td>バックアップ、復元訓練</td></tr>
+<tr><td>機密情報の窃取</td><td>アクセス制御、DLP、通信監視</td></tr>
+<tr><td>広範囲なシステム侵害</td><td>ネットワーク分離、特権管理</td></tr>
+<tr><td>情報公開による恐喝</td><td>CSIRT、法務、広報対応</td></tr>
+<tr><td>取引先への被害波及</td><td>サプライチェーン管理</td></tr></table></div>
+<h2 id="sec4">3. 侵入経路は5年間集中している</h2>
+<div class="chart">
+<div class="row"><span class="lab">VPN機器</span><span class="track"><span class="bar" style="width:60.4%;background:#0891b2"></span></span><span class="val">60.4%</span></div>
+<div class="row"><span class="lab">リモートデスクトップ</span><span class="track"><span class="bar" style="width:21.6%;background:#0891b2"></span></span><span class="val">21.6%</span></div>
+<div class="row"><span class="lab">その他</span><span class="track"><span class="bar" style="width:13.0%;background:#0891b2"></span></span><span class="val">13.0%</span></div>
+<div class="row"><span class="lab">不審メール</span><span class="track"><span class="bar" style="width:4.9%;background:#0891b2"></span></span><span class="val">4.9%</span></div>
+</div>
+<p>2021〜2025年の485件中、VPN機器293件とリモートデスクトップ105件で82.1%。各年ともリモートアクセス経路が7割以上を占める。公開機器の把握、悪用確認済み脆弱性の優先対応、多要素認証、サポート終了製品の排除、ログ保全、内部到達範囲の制限が評価観点になる。</p><div class="table-wrap"><table><tr><th>年</th><th>VPN・リモートデスクトップ合計</th><th>構成比</th></tr>
+<tr><td>2021</td><td>56/76</td><td>73.7%</td></tr><tr><td>2022</td><td>82/102</td><td>80.4%</td></tr>
+<tr><td>2023</td><td>94/115</td><td>81.7%</td></tr><tr><td>2024</td><td>86/100</td><td>86.0%</td></tr>
+<tr><td>2025</td><td>80/92</td><td>87.0%</td></tr><tr><td>2026年上半期</td><td>27/36</td><td>75.0%</td></tr></table></div>
+<ul><li>公開機器とサービスを網羅的に把握しているか</li><li>悪用確認済み脆弱性への対応を優先できているか</li>
+<li>多要素認証と適切なアクセス制限が適用されているか</li><li>サポート終了製品が残存していないか</li>
+<li>認証ログや管理操作ログを保全しているか</li><li>侵入された場合の内部ネットワークへの到達範囲を制限しているか</li></ul>
+<h2 id="sec5">4. 導入と実効性の乖離</h2>
+<div class="chart">
+<div class="row"><span class="lab">ウイルス対策導入</span><span class="track"><span class="bar" style="width:90.8%;background:#7c3aed"></span></span><span class="val">90.8%</span></div>
+<div class="row"><span class="lab">ウイルス対策検出</span><span class="track"><span class="bar" style="width:19.6%;background:#7c3aed"></span></span><span class="val">19.6%</span></div>
+<div class="row"><span class="lab">バックアップ取得</span><span class="track"><span class="bar" style="width:89.3%;background:#7c3aed"></span></span><span class="val">89.3%</span></div>
+<div class="row"><span class="lab">バックアップ復元可</span><span class="track"><span class="bar" style="width:21.9%;background:#7c3aed"></span></span><span class="val">21.9%</span></div>
+<div class="row"><span class="lab">ログ完全保全</span><span class="track"><span class="bar" style="width:25.5%;background:#7c3aed"></span></span><span class="val">25.5%</span></div>
+</div>
+<p>被害企業の回答ではウイルス対策585/644件（90.8%）、バックアップ582/652件（89.3%）が導入済み。一方、検出あり105/537件（19.6%）、復元可能120/547件（21.9%）、ログ完全保全143/560件（25.5%）。導入率9割に対して、検知・復元・保全は2割前後。製品を入れることと、攻撃に耐えることは別である。</p><div class="table-wrap"><table><tr><th>対策・評価項目</th><th>該当件数</th><th>割合</th></tr>
+<tr><td>ウイルス対策ソフト導入済み</td><td>585/644</td><td>90.8%</td></tr>
+<tr><td>バックアップ取得済み</td><td>582/652</td><td>89.3%</td></tr>
+<tr><td>セキュリティ監査実施</td><td>260/637</td><td>40.8%</td></tr>
+<tr><td>最新パッチ適用済み</td><td>141/344</td><td>41.0%</td></tr></table></div>
+<p class="meta">2021〜2025年の累積回答。パッチ状況は2022〜2025年の収録値。各項目の分母は異なる。</p>
+<h2 id="sec6">5. バックアップはなぜ機能しなかったのか</h2>
+<div class="chart">
+<div class="row"><span class="lab">暗号化・消去</span><span class="track"><span class="bar" style="width:70.2%;background:#ea580c"></span></span><span class="val">70.2%</span></div>
+<div class="row"><span class="lab">運用不備</span><span class="track"><span class="bar" style="width:19.3%;background:#ea580c"></span></span><span class="val">19.3%</span></div>
+<div class="row"><span class="lab">その他</span><span class="track"><span class="bar" style="width:10.4%;background:#ea580c"></span></span><span class="val">10.4%</span></div>
+</div>
+<p>復元失敗理由336件（2022〜2025年）の約7割がバックアップ自体の暗号化・消去。取得頻度ではなく、基盤の独立性、変更・削除保護、管理権限分離、復元試験が評価軸になる。</p>
+<h2 id="sec7">6. ログの喪失と対応の不確実性</h2>
+<p>ログ保全560件中、完全保全は25.5%で、74.5%は一部・全部が利用不可か未取得。二重恐喝が主流の状況では情報窃取の有無を判断する証跡が重要であり、ログ管理は経営判断・顧客説明・当局報告・法的対応を支える基盤である。</p><div class="table-wrap"><table><tr><th>ログ保全状況</th><th>件数</th><th>構成比</th></tr>
+<tr><td>すべて保全</td><td>143</td><td>25.5%</td></tr><tr><td>一部利用不可</td><td>316</td><td>56.4%</td></tr>
+<tr><td>利用不可</td><td>72</td><td>12.9%</td></tr><tr><td>ログ取得なし</td><td>29</td><td>5.2%</td></tr></table></div>
+<h2 id="sec8">7. 事業継続リスクとしてのランサムウェア</h2>
+<p>業務影響663件中93.2%で何らかの影響が発生し、全業務停止は9.5%。一方、サイバー攻撃を含むBCP策定は2025年18.0%、2026年上半期13.3%にとどまる。自然災害型BCPへの文言追加では不十分で、再稼働判断基準、代替環境の侵害波及、証拠保全を含む設計が必要である。</p><div class="table-wrap"><table><tr><th>業務影響</th><th>件数</th><th>構成比</th></tr>
+<tr><td>全業務停止</td><td>63</td><td>9.5%</td></tr><tr><td>一部業務に影響</td><td>555</td><td>83.7%</td></tr>
+<tr><td>影響なし</td><td>45</td><td>6.8%</td></tr></table></div>
+<div class="table-wrap"><table><tr><th>BCP策定状況</th><th>2025年</th><th>2026年上半期</th></tr>
+<tr><td>サイバー攻撃を含むBCP</td><td>20</td><td>6</td></tr>
+<tr><td>サイバー攻撃を含まないBCP</td><td>44</td><td>18</td></tr>
+<tr><td>BCP未策定</td><td>47</td><td>21</td></tr><tr><td>有効回答数</td><td>111</td><td>45</td></tr></table></div>
+<div class="table-wrap"><table><tr><th>評価項目</th><th>自然災害を想定したBCP</th><th>サイバー攻撃を想定したBCP</th></tr>
+<tr><td>代替拠点</td><td>拠点の物理的利用可否</td><td>代替環境への侵害波及</td></tr>
+<tr><td>バックアップ</td><td>データの物理的保全</td><td>暗号化・消去・改ざん</td></tr>
+<tr><td>復旧判断</td><td>設備の復旧状況</td><td>攻撃者の排除と安全性確認</td></tr>
+<tr><td>通信手段</td><td>通信設備の稼働</td><td>メール・認証基盤の侵害</td></tr>
+<tr><td>復旧作業</td><td>設備・システムの再稼働</td><td>証拠保全、原因調査、再侵害防止</td></tr></table></div>
+<h2 id="sec9">8. 世界の統計：共通性と相違点</h2>
+<p>ランサムウェアは日本固有の脅威ではない。ただし各国が数えているものは違う。日本は警察への被害報告、米国はIC3への申告、フランスはANSSIが把握した侵害、豪州はASDが対応した事象である。件数の大小で国の被害規模は測れない。</p>
+<div class="table-wrap"><table><tr><th>国</th><th>機関</th><th>件数</th><th>対象</th></tr>
+<tr><td>日本</td><td>警察庁</td><td>226</td><td>2025年 被害報告</td></tr>
+<tr><td>米国</td><td>FBI IC3</td><td>3,611</td><td>2025年 申告</td></tr>
+<tr><td>フランス</td><td>ANSSI</td><td>128</td><td>2025年 把握した侵害（確認インシデント1,366件の9.4%）</td></tr>
+<tr><td>豪州</td><td>ASD</td><td>139</td><td>2025–26年度 対応事象（対応インシデント1,524件の9.1%）</td></tr></table></div>
+<p>分母を持つフランスと豪州では、ランサムウェアの割合は9.4%と9.1%で近い。数え方が違っても、対応・確認されたインシデントに占める重みは似ている。</p>
+<h3>グループの交代</h3>
+<div class="table-wrap"><table><tr><th>グループ</th><th>2024年</th><th>2025年</th></tr>
+<tr><td>Qilin</td><td>個別集計なし</td><td>32</td></tr>
+<tr><td>LockBit</td><td>31</td><td>19</td></tr>
+<tr><td>Akira</td><td>9</td><td>17</td></tr>
+<tr><td>RansomHub</td><td>12</td><td>8</td></tr></table></div>
+<p>日本の種別判明分（2024年133件、2025年149件）では、首位がLockBitからQilinへ交代した。LockBitは38.7%減り、Akiraは88.9%増えた。QilinはIC3申告でも2位、ANSSI把握分でも21%で首位にある。グループは交代しても、侵入経路と手口は残る。守るべきは個別グループへの備えではなく、交代しても通用する防御である。</p>
+<h2 id="sec10">9. 経済的損失の評価</h2>
+<p>IC3の2025年申告被害額は約3,232万ドル（1件平均約8,950ドル）だが事業停止・復旧費用を含まない。日本では調査・復旧費用527件中239件（45.4%）が1,000万円以上で、下限額試算は約70億3,800万円。身代金や直接被害だけでなく、調査・復旧・事業停止・顧客対応・法的対応を分けて見積もる必要がある。</p>
+<h2 id="sec11">10. 対策の優先順位</h2>
+<div class="table-wrap"><table><tr><th>優先度</th><th>対策領域</th><th>統計上の根拠</th></tr>
+<tr><td>最優先</td><td>リモートアクセス基盤</td><td>侵入経路の82.1%</td></tr>
+<tr><td>最優先</td><td>バックアップの独立性</td><td>復元失敗理由の70.2%</td></tr>
+<tr><td>最優先</td><td>サイバー攻撃を想定したBCP</td><td>策定割合18.0%</td></tr>
+<tr><td>高</td><td>ログ保全</td><td>74.5%が完全保全できていない</td></tr>
+<tr><td>高</td><td>情報窃取対策</td><td>二重恐喝92.4%</td></tr>
+<tr><td>高</td><td>脆弱性管理</td><td>59.0%に未適用パッチ</td></tr>
+<tr><td>高</td><td>サプライチェーン管理</td><td>中小企業被害比率64.2%</td></tr>
+<tr><td>高</td><td>検知能力の検証</td><td>検出あり19.6%</td></tr></table></div>
+<h2 id="sec12">11. 監査の評価基準を変える</h2>
+<p>存在確認型（製品導入・手順整備）から実効性重視（期限内解消、検知から対応、独立した復元、侵害後も使えるログ、訓練で事業継続）へ。侵入防止だけでなく、被害限定・証拠保全・復旧・事業継続までを一連の統制として評価する。</p><div class="table-wrap"><table><tr><th>評価領域</th><th>存在確認型の評価</th><th>実効性重視の評価</th></tr>
+<tr><td>脆弱性管理</td><td>管理手順が存在する</td><td>重要脆弱性が期限内に解消される</td></tr>
+<tr><td>EDR・ウイルス対策</td><td>製品を導入している</td><td>検知から対応まで機能する</td></tr>
+<tr><td>バックアップ</td><td>定期取得している</td><td>侵害環境から独立して復元できる</td></tr>
+<tr><td>ログ管理</td><td>ログを取得している</td><td>侵害後も調査に利用できる</td></tr>
+<tr><td>CSIRT</td><td>体制を整備している</td><td>有事に判断・連携・対応できる</td></tr>
+<tr><td>BCP</td><td>計画を策定している</td><td>想定シナリオで事業を継続できる</td></tr>
+<tr><td>委託先管理</td><td>チェックシートを回収する</td><td>重要な対策の実施証跡を確認できる</td></tr></table></div>
+<h2 id="sec13">12. 経営層が管理すべき指標</h2>
+<p>未管理の公開資産数、重大脆弱性の期限超過率、MFA未適用の重要アカウント数、模擬攻撃の検知成功率、検知から封じ込めまでの時間、復元試験成功率、重要システムのログ保全率、復旧訓練のRTO達成率、重大リスク未改善の重要委託先数。</p><div class="table-wrap"><table><tr><th>管理領域</th><th>推奨KPI・KRI</th></tr>
+<tr><td>外部公開資産</td><td>未管理の公開資産数</td></tr>
+<tr><td>脆弱性管理</td><td>重大脆弱性の対応期限超過率</td></tr>
+<tr><td>認証管理</td><td>MFA未適用の重要アカウント数</td></tr>
+<tr><td>検知</td><td>模擬攻撃に対する検知成功率</td></tr>
+<tr><td>対応</td><td>検知から封じ込めまでの時間</td></tr>
+<tr><td>バックアップ</td><td>復元試験成功率</td></tr>
+<tr><td>ログ管理</td><td>重要システムのログ保全率</td></tr>
+<tr><td>事業継続</td><td>復旧訓練におけるRTO達成率</td></tr>
+<tr><td>委託先管理</td><td>重大リスク未改善の重要委託先数</td></tr></table></div>
+<h2 id="sec14">Conclusion</h2>
+<p>企業が見直すべきは対策の量だけではない。対策が実際に機能するか、侵入後も被害を限定できるか、事業を再開できるかという統制の実効性である。セキュリティ対策を実施している企業と、サイバー攻撃に耐えられる企業は必ずしも同じではない。</p>
+<h2 id="sec15">分析方法・制約・出典</h2><p>本レポートは、ARGUS INTELLIGENCEの構造化済み公式統計データを用い、年度別比較、累積集計、構成比分析、増減要因の分解、費用区分下限による試算を実施したものである。異なる統計の分母を混合せず、累積値と年度別データの二重計上を避けている。</p><p class="meta">出典：警察庁「令和8年上半期におけるサイバー空間をめぐる脅威の情勢等について」統計データ、FBI IC3「2025 IC3 Annual Report」、ANSSI「Panorama de la cybermenace 2025」、ASD「Annual Cyber Threat Report 2025-26」。ARGUS INTELLIGENCE公式統計系列1,555レコード・136系列から集計。分母は項目ごとに異なる。</p>
+</section>
+<footer>本稿はARGUS INTELLIGENCEによる公式統計の分析です。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
