@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2008,
+ "current_total": 2010,
  "previous_total": 1231,
- "change_pct": 63.1,
+ "change_pct": 63.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -180,9 +180,9 @@
   },
   {
    "name": "US",
-   "current": 531,
+   "current": 532,
    "previous": 485,
-   "diff": 46
+   "diff": 47
   },
   {
    "name": "CH",
@@ -254,9 +254,9 @@
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 37,
+   "current": 38,
    "previous": 16,
-   "diff": 21
+   "diff": 22
   },
   {
    "name": "Government & Defense",

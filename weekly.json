@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 784,
+ "current_total": 786,
  "previous_total": 456,
- "change_pct": 71.9,
+ "change_pct": 72.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -112,8 +112,14 @@
   },
   {
    "name": "aoqin",
-   "current": 5,
+   "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "sanguis",
+   "current": 10,
+   "previous": 5,
    "diff": 5
   },
   {
@@ -123,10 +129,10 @@
    "diff": 5
   },
   {
-   "name": "sanguis",
-   "current": 10,
-   "previous": 5,
-   "diff": 5
+   "name": "kn0tt",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "ransomhouse",
@@ -136,12 +142,6 @@
   },
   {
    "name": "payoutsking",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "kn0tt",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -197,27 +197,27 @@
    "diff": 8
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "AU",
+   "name": "Italy",
    "current": 6,
-   "previous": 1,
+   "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "NZ",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
-   "name": "China",
-   "current": 5,
-   "previous": 0,
+   "name": "AU",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   }
  ],
@@ -242,9 +242,9 @@
   },
   {
    "name": "Energy & Utilities",
-   "current": 11,
+   "current": 12,
    "previous": 7,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "Healthcare",
@@ -265,15 +265,15 @@
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
    "name": "Education",
    "current": 13,
    "previous": 11,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {

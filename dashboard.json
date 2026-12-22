@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T16:23:47.543694+00:00",
+ "generated_at": "2026-12-22T17:23:10.688498+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31797,
-  "recent_30d": 2008,
+  "total": 31799,
+  "recent_30d": 2010,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 550
+    "count": 551
    },
    {
     "name": "イギリス",
@@ -174,16 +174,16 @@
     "count": 50
    },
    {
+    "name": "エネルギー・公益",
+    "count": 40
+   },
+   {
     "name": "宿泊・観光",
     "count": 40
    },
    {
-    "name": "エネルギー・公益",
-    "count": 39
-   },
-   {
     "name": "農業・食品",
-    "count": 37
+    "count": 38
    },
    {
     "name": "建設",
@@ -501,12 +501,12 @@
    },
    {
     "month": "2026-12",
-    "count": 1721
+    "count": 1723
    }
   ],
   "jp_total": 214,
   "country_known_pct": 72.4,
-  "sector_known_pct": 75.8
+  "sector_known_pct": 75.9
  },
  "commercial_ok_only": {
   "total": 16746,
