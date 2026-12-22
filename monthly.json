@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2062,
+ "current_total": 2065,
  "previous_total": 1231,
- "change_pct": 67.5,
+ "change_pct": 67.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -153,18 +153,18 @@
    "diff": 15
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
+   "name": "play",
+   "current": 32,
+   "previous": 18,
    "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 516,
+   "current": 519,
    "previous": 172,
-   "diff": 344
+   "diff": 347
   },
   {
    "name": "Non Disponibile",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 491,
+   "current": 493,
    "previous": 1,
-   "diff": 490
+   "diff": 492
   },
   {
    "name": "Not Found",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 152,
+   "current": 153,
    "previous": 109,
-   "diff": 43
+   "diff": 44
   },
   {
    "name": "Healthcare",
@@ -317,6 +317,7 @@
   "takeover",
   "tempest",
   "the cabal",
+  "the gentlemen",
   "thecabal",
   "ven0m"
  ],

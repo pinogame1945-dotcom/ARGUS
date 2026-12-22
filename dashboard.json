@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T23:22:01.087894+00:00",
+ "generated_at": "2026-12-22T23:44:29.457395+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31851,
-  "recent_30d": 2062,
+  "total": 31854,
+  "recent_30d": 2065,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 602
+    "count": 605
    },
    {
     "name": "アメリカ",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 669
+    "count": 671
    },
    {
     "name": "医療",
@@ -151,7 +151,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 152
+    "count": 153
    },
    {
     "name": "その他",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1775
+    "count": 1778
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 75.0,
-  "sector_known_pct": 76.2
+  "country_known_pct": 74.9,
+  "sector_known_pct": 76.1
  },
  "commercial_ok_only": {
-  "total": 16776,
-  "recent_30d": 818,
+  "total": 16779,
+  "recent_30d": 821,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -576,7 +576,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 447
+    "count": 450
    },
    {
     "name": "アメリカ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 494
+    "count": 496
    },
    {
     "name": "医療",
@@ -670,7 +670,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 14
+    "count": 15
    },
    {
     "name": "エネルギー・公益",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 818
+    "count": 821
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 50.9,
+  "country_known_pct": 50.7,
   "sector_known_pct": 43.6
  }
 }

@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VulnCheckは12月21日、Linuxなどのサーバーをブラウザで管理するWebminに、認証されていない第三者が管理者権限を取得し、OSコマンドを実行できる脆弱性（CVE-2026-156569）があると公表した。影響範囲には現行の安定版2.680も含まれる。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261223-009.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Webminに認証回避の脆弱性、未認証でroot権限の取得のおそれ　安定版2.680も対象 | ARGUS">
+<meta property="og:description" content="VulnCheckは12月21日、Linuxなどのサーバーをブラウザで管理するWebminに、認証されていない第三者が管理者権限を取得し、OSコマンドを実行できる脆弱性（CVE-2026-156569）があると公表した。影響範囲には現行の安定版2.680も含まれる。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261223-009.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Webminに認証回避の脆弱性、未認証でroot権限の取得のおそれ　安定版2.680も対象 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Webminに認証回避の脆弱性、未認証でroot権限の取得のおそれ　安定版2.680も対象", "description": "VulnCheckは12月21日、Linuxなどのサーバーをブラウザで管理するWebminに、認証されていない第三者が管理者権限を取得し、OSコマンドを実行できる脆弱性（CVE-2026-156569）があると公表した。影響範囲には現行の安定版2.680も含まれる。", "datePublished": "2026-12-23T08:44:02+09:00", "dateModified": "2026-12-23T08:02:28+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261223-009.html", "url": "https://argus-jp.com/articles/20261223-009.html", "keywords": ["Webmin", "CVE-2026-156569", "認証回避", "Linux"], "citation": ["https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection", "https://webmin.com/download/", "https://github.com/webmin/webmin/releases/tag/2.680", "https://webmin.com/security/", "https://webmin.com/docs/modules/webmin-configuration/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Webminに認証回避の脆弱性、未認証でroot権限の取得のおそれ　安定版2.680も対象</h1>
+<div class="sub">2026-12-23　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#脆弱性の概要">脆弱性の概要</a></li><li><a href="#修正版と悪用状況">修正版と悪用状況</a></li><li><a href="#推奨する暫定対策">推奨する暫定対策</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>VulnCheckは12月21日、Linuxなどのサーバーをブラウザで管理するWebminに、認証されていない第三者が管理者権限を取得し、OSコマンドを実行できる脆弱性（CVE-2026-156569）があると公表した。影響範囲には現行の安定版2.680も含まれる。</p>
+<h2 id="脆弱性の概要">脆弱性の概要</h2>
+<p>問題は、OS側の認証機構であるPAM（Pluggable Authentication Modules）との対話型のログイン処理にある。認証結果の解釈に不備があり、本来は拒否すべき認証を成功と誤認する可能性がある。攻撃者が有効なログイン情報を保持していなくても、root権限のセッションを得てOSコマンドを実行できるおそれがある。</p>
+<ul><li>CVE番号：CVE-2026-156569</li><li>CWE：CWE-287（不適切な認証）</li><li>影響範囲：Webmin 2.680およびそれ以前</li><li>深刻度：CVSS v4.0 基本値9.3（VulnCheck評価）</li><li>攻撃の前提：対象のPAM対話型ログイン機能が利用される環境。管理画面へのネットワーク到達が可能であること。</li></ul>
+<p>Webminの公式セキュリティ情報では、2.680より前の版にもPAM対話型認証の問題が記載され、この認証オプションは既定では有効でないと説明されている。ただし、今回のCVEの勧告は2.680自体も対象としており、同版への更新で今回の問題が解消したと判断してはならない。</p>
+<h2 id="修正版と悪用状況">修正版と悪用状況</h2>
+<p>12月23日時点で確認した公式配布ページおよびGitHubの最新版は2.680であり、CVE-2026-156569を修正した安定版の公開は確認できていない。VulnCheckの勧告にも修正済みリリース番号は記載されていない。実環境での悪用についても、確認した勧告には記載がない。</p>
+<h2 id="推奨する暫定対策">推奨する暫定対策</h2>
+<p>Webminはサーバー上の各種サービスや利用者アカウントを管理するため、侵害されれば管理機能にとどまらず、OSや業務データの機密性・完全性・可用性にも影響し得る。</p>
+<ul><li>Webminの稼働バージョンと認証設定を確認する。PAM対話型ログインが不要な環境では、業務影響を確認したうえで無効化を検討する。</li><li>ファイアウォールや管理ネットワークのアクセス制御で、信頼された管理端末以外からの接続を遮断する。使用していない場合は停止する。</li><li>外部に公開していたシステムでは、Webminのアクセス・操作記録やOS側の認証記録を保全し、不審な管理者操作や設定変更がないか調査する。</li><li>公式の修正版が提供されたら速やかに更新する。</li></ul>
+<p>認証回避の問題であるため、パスワード強化のみをもって対策済みとしないことが重要である。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection" rel="noopener">VulnCheck：CVE-2026-156569（12月21日付勧告）</a></li><li><a href="https://webmin.com/download/" rel="noopener">Webmin：最新版の配布ページ</a></li><li><a href="https://github.com/webmin/webmin/releases/tag/2.680" rel="noopener">Webmin：公式リリース</a></li><li><a href="https://webmin.com/security/" rel="noopener">Webmin：セキュリティ情報</a></li><li><a href="https://webmin.com/docs/modules/webmin-configuration/" rel="noopener">Webmin：構成管理の公式文書</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection" rel="noopener">VulnCheck：CVE-2026-156569（12月21日付勧告）</a></li><li><a href="https://webmin.com/download/" rel="noopener">Webmin：最新版の配布ページ</a></li><li><a href="https://github.com/webmin/webmin/releases/tag/2.680" rel="noopener">Webmin：公式リリース</a></li><li><a href="https://webmin.com/security/" rel="noopener">Webmin：セキュリティ情報</a></li><li><a href="https://webmin.com/docs/modules/webmin-configuration/" rel="noopener">Webmin：構成管理の公式文書</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261221-013.html">Linux版mackerel-agentにファイル破損のおそれ　修正版の適用後に再起動を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261223-001.html">Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261222-016.html">ServiceNow AI Platformの脆弱性で悪用確認　認証なしでコード実行、修正ビルドの確認を</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-011.html">cPanel向けAcronis Backupプラグインの権限昇格2件で悪用確認　管理画面ではなくプラグインの版を確認</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-010.html">LiteLLM Proxyに管理者権限奪取と認証情報漏えいの脆弱性　部分修正で止めず更新を</a></div><div class="meta">2026-12-21</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

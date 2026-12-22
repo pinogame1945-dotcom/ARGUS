@@ -1,7 +1,112 @@
 {
- "generated_at": "2026-12-22T23:22:18.643428+00:00",
- "total": 50,
+ "generated_at": "2026-12-22T23:44:50.617860+00:00",
+ "total": 53,
  "articles": [
+  {
+   "id": "20261223-007",
+   "title": "SHIRO、外部のレコメンド機能改ざんでカード・配送情報流出のおそれ　対象者への通知を完了",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "化粧品ブランドSHIROを展開するシロは12月22日、オンラインストアの外部サービス改ざんに伴う情報流出のおそれについて、影響を受けた可能性のある顧客へのメール通知を完了したと発表した。21日の第二報では、カード情報だけでなく配送先などの情報も流出した可能性が示されていた。",
+   "tags": [
+    "SHIRO",
+    "サプライチェーン",
+    "ECサイト",
+    "Webスキミング"
+   ],
+   "sources": [
+    {
+     "name": "株式会社シロ：第三報（12月22日）",
+     "url": "https://hello.shiro-shiro.jp/news/2026/12/post-5.html"
+    },
+    {
+     "name": "株式会社シロ：第二報（12月21日）",
+     "url": "https://hello.shiro-shiro.jp/news/2026/12/post-3.html"
+    }
+   ],
+   "created_at": "2026-12-23T05:55:43+09:00",
+   "updated_at": "2026-12-23T05:55:43+09:00",
+   "published_at": "2026-12-23T08:44:02+09:00",
+   "html": "<p>化粧品ブランドSHIROを展開するシロは12月22日、オンラインストアの外部サービス改ざんに伴う情報流出のおそれについて、影響を受けた可能性のある顧客へのメール通知を完了したと発表した。21日の第二報では、カード情報だけでなく配送先などの情報も流出した可能性が示されていた。</p>\n<h2 id=\"カード情報を保存していないサイトでも被害のおそれ\">カード情報を保存していないサイトでも被害のおそれ</h2>\n<p>第三者がエクスプロージョンの提供する「EC RECOMMENDER」のサーバーを侵害し、配信されるJavaScriptを改ざんした。購入手続き中の利用者の画面で情報が読み取られ、外部へ送信された可能性がある。シロ自身はカード情報を保管していないが、入力段階で情報が取得されるおそれが生じた。</p>\n<p>対象期間は12月15日16時04分から16日16時03分まで。15日に起きた決済エラーの調査で16日に発覚し、同日、外部サービスとの連携をすべて解除した。</p>\n<p>新規入力したカードの番号・セキュリティコード等のほか、登録済みカードの一部情報、配送先や注文者の氏名・住所・電話番号なども操作内容に応じて対象となる。決済が成立しなかった利用者も含まれる。対象者数は明示されていない。</p>\n<h2 id=\"対応と実務上の示唆\">対応と実務上の示唆</h2>\n<p>21日時点でカードの不正利用は確認されていない。シロは対象者にカード再発行と利用明細の確認を求め、再発行費用を負担するとしている。オンラインストアと公式アプリは停止中で、再開時期は未定である。</p>\n<p>EC事業者は、決済システムだけでなく購入画面で動く第三者製スクリプトも管理対象とし、配信元と変更内容、利用範囲を確認する必要がある。決済エラーの急増も、障害としてのみ扱わず、改ざんの有無を調査する契機にできる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://hello.shiro-shiro.jp/news/2026/12/post-5.html\" rel=\"noopener\">株式会社シロ：第三報（12月22日）</a></li><li><a href=\"https://hello.shiro-shiro.jp/news/2026/12/post-3.html\" rel=\"noopener\">株式会社シロ：第二報（12月21日）</a></li></ul>"
+  },
+  {
+   "id": "20261223-008",
+   "title": "IvantiのITSMクラウド停止続く　流出した連携用認証情報で顧客のMicrosoft 365にも不正アクセス",
+   "category": "incident",
+   "type": "INCIDENT",
+   "author": "ARGUS編集部",
+   "summary": "IvantiはITサービス管理（ITSM）のクラウド環境を不正アクセスの封じ込めのため停止した。12月22日付の英国NHS Englandの警告では、同サービスから流出した認証情報を使って顧客環境が侵害されたと報告されている。サービスの復旧とは別に、外部連携先での被害拡大を防ぐ対応が必要である。",
+   "tags": [
+    "Ivanti",
+    "ITSM",
+    "Microsoft 365",
+    "サプライチェーン",
+    "認証情報"
+   ],
+   "sources": [
+    {
+     "name": "Ivanti：クラウド稼働状況（ITSM停止）",
+     "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914"
+    },
+    {
+     "name": "英国NHS England：顧客環境への侵害に関する警告 CC-4928（12月22日）",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4928"
+    },
+    {
+     "name": "Nomios：SOCの調査結果と対応指針（12月21日）",
+     "url": "https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/"
+    },
+    {
+     "name": "TechTarget：12月22日の停止継続報道（Ivantiへの取材）",
+     "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+    }
+   ],
+   "created_at": "2026-12-23T07:01:19+09:00",
+   "updated_at": "2026-12-23T07:01:19+09:00",
+   "published_at": "2026-12-23T08:44:02+09:00",
+   "html": "<p>IvantiはITサービス管理（ITSM）のクラウド環境を不正アクセスの封じ込めのため停止した。12月22日付の英国NHS Englandの警告では、同サービスから流出した認証情報を使って顧客環境が侵害されたと報告されている。サービスの復旧とは別に、外部連携先での被害拡大を防ぐ対応が必要である。</p>\n<h2 id=\"停止の経緯と顧客への波及\">停止の経緯と顧客への波及</h2>\n<p>Ivantiの稼働状況ページによると、12月21日03時22分（UTC）にITSMの停止を告知し、22日21時32分（UTC）の更新でも停止を継続している。復旧時期は示されていない。</p>\n<p>Nomiosが引用したIvantiの説明では、17日に最初の不審な活動が検知され、20日には別のクラウド環境にも及んだ。同社は全ITSMクラウド環境を停止した。AIを利用した自動化ツールによる正規機能の悪用が報告されており、現時点ではゼロデイ脆弱性が使われたとは考えていないという。侵害の全容は調査中である。Ivantiの詳細なインシデント告知はログインが必要なため、本稿では公開の稼働状況、NHSの警告、Nomiosの原著報告と報道を照合した。</p>\n<h2 id=\"利用者のログインとは異なる侵害経路\">利用者のログインとは異なる侵害経路</h2>\n<p>NomiosのSOCは、ITSMと連携するMicrosoft Entraのアプリケーション認証で不審な成功・失敗を観測し、成功後にMicrosoft Graphを通じた不審なアクセスが行われたことを確認した。英国NHSの22日付警告にも、顧客のシステムに関する情報収集、メールボックスへのアクセス、別のシステムへ侵害を広げようとする動きが記載されている。</p>\n<p>サービス間の連携では、人のアカウントではなく、アプリケーション自体にアクセス権を与える場合がある。こうした認証情報が漏えいした場合、利用者向けの多要素認証だけでは防げない。アクセス可能な情報の範囲は連携に付与された権限によって異なる。</p>\n<h2 id=\"利用企業が優先すべき対応\">利用企業が優先すべき対応</h2>\n<p>NHSはIvanti ITSMクラウド利用組織に対し、該当する認証情報の再発行・更新と、不審な利用の調査を求めている。</p>\n<ul><li>ITSMと接続しているシステムおよびアプリケーションの一覧を確認し、影響を受ける認証情報を失効・再発行する。</li><li>Entraのサービスプリンシパルのサインイン記録と、Microsoft GraphやExchangeの監査記録を照合し、通常と異なる認証やアクセスを調べる。</li><li>顧客側の追加の認証情報の流出が認められる場合は、その認証情報も対象に含め、影響を受けた権限・資産を再評価する。</li></ul>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>業務委託先が提供するSaaSを停止できても、自社側の連携認証情報が有効なままなら、侵害の波及を止められない場合がある。利用企業は連携先と付与権限だけでなく、サービスが利用不能な状態でも自社の管理機能から認証情報を失効できるか確認しておく必要がある。</p>\n<p>ITSMは障害受付や対応記録を担う基盤でもある。停止中の代替受付・記録方法を用意し、サービス復旧と顧客側の侵害調査を別の完了条件として管理することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://status.ivanticloud.com/incidents/7s1snlgcr914\" rel=\"noopener\">Ivanti：クラウド稼働状況（ITSM停止）</a></li><li><a href=\"https://digital.nhs.uk/cyber-alerts/2026/cc-4928\" rel=\"noopener\">英国NHS England：顧客環境への侵害に関する警告 CC-4928（12月22日）</a></li><li><a href=\"https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/\" rel=\"noopener\">Nomios：SOCの調査結果と対応指針（12月21日）</a></li><li><a href=\"https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/\" rel=\"noopener\">TechTarget：12月22日の停止継続報道（Ivantiへの取材）</a></li></ul>"
+  },
+  {
+   "id": "20261223-009",
+   "title": "Webminに認証回避の脆弱性、未認証でroot権限の取得のおそれ　安定版2.680も対象",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "VulnCheckは12月21日、Linuxなどのサーバーをブラウザで管理するWebminに、認証されていない第三者が管理者権限を取得し、OSコマンドを実行できる脆弱性（CVE-2026-156569）があると公表した。影響範囲には現行の安定版2.680も含まれる。",
+   "tags": [
+    "Webmin",
+    "CVE-2026-156569",
+    "認証回避",
+    "Linux"
+   ],
+   "sources": [
+    {
+     "name": "VulnCheck：CVE-2026-156569（12月21日付勧告）",
+     "url": "https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection"
+    },
+    {
+     "name": "Webmin：最新版の配布ページ",
+     "url": "https://webmin.com/download/"
+    },
+    {
+     "name": "Webmin：公式リリース",
+     "url": "https://github.com/webmin/webmin/releases/tag/2.680"
+    },
+    {
+     "name": "Webmin：セキュリティ情報",
+     "url": "https://webmin.com/security/"
+    },
+    {
+     "name": "Webmin：構成管理の公式文書",
+     "url": "https://webmin.com/docs/modules/webmin-configuration/"
+    }
+   ],
+   "created_at": "2026-12-23T08:02:28+09:00",
+   "updated_at": "2026-12-23T08:02:28+09:00",
+   "published_at": "2026-12-23T08:44:02+09:00",
+   "html": "<p>VulnCheckは12月21日、Linuxなどのサーバーをブラウザで管理するWebminに、認証されていない第三者が管理者権限を取得し、OSコマンドを実行できる脆弱性（CVE-2026-156569）があると公表した。影響範囲には現行の安定版2.680も含まれる。</p>\n<h2 id=\"脆弱性の概要\">脆弱性の概要</h2>\n<p>問題は、OS側の認証機構であるPAM（Pluggable Authentication Modules）との対話型のログイン処理にある。認証結果の解釈に不備があり、本来は拒否すべき認証を成功と誤認する可能性がある。攻撃者が有効なログイン情報を保持していなくても、root権限のセッションを得てOSコマンドを実行できるおそれがある。</p>\n<ul><li>CVE番号：CVE-2026-156569</li><li>CWE：CWE-287（不適切な認証）</li><li>影響範囲：Webmin 2.680およびそれ以前</li><li>深刻度：CVSS v4.0 基本値9.3（VulnCheck評価）</li><li>攻撃の前提：対象のPAM対話型ログイン機能が利用される環境。管理画面へのネットワーク到達が可能であること。</li></ul>\n<p>Webminの公式セキュリティ情報では、2.680より前の版にもPAM対話型認証の問題が記載され、この認証オプションは既定では有効でないと説明されている。ただし、今回のCVEの勧告は2.680自体も対象としており、同版への更新で今回の問題が解消したと判断してはならない。</p>\n<h2 id=\"修正版と悪用状況\">修正版と悪用状況</h2>\n<p>12月23日時点で確認した公式配布ページおよびGitHubの最新版は2.680であり、CVE-2026-156569を修正した安定版の公開は確認できていない。VulnCheckの勧告にも修正済みリリース番号は記載されていない。実環境での悪用についても、確認した勧告には記載がない。</p>\n<h2 id=\"推奨する暫定対策\">推奨する暫定対策</h2>\n<p>Webminはサーバー上の各種サービスや利用者アカウントを管理するため、侵害されれば管理機能にとどまらず、OSや業務データの機密性・完全性・可用性にも影響し得る。</p>\n<ul><li>Webminの稼働バージョンと認証設定を確認する。PAM対話型ログインが不要な環境では、業務影響を確認したうえで無効化を検討する。</li><li>ファイアウォールや管理ネットワークのアクセス制御で、信頼された管理端末以外からの接続を遮断する。使用していない場合は停止する。</li><li>外部に公開していたシステムでは、Webminのアクセス・操作記録やOS側の認証記録を保全し、不審な管理者操作や設定変更がないか調査する。</li><li>公式の修正版が提供されたら速やかに更新する。</li></ul>\n<p>認証回避の問題であるため、パスワード強化のみをもって対策済みとしないことが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection\" rel=\"noopener\">VulnCheck：CVE-2026-156569（12月21日付勧告）</a></li><li><a href=\"https://webmin.com/download/\" rel=\"noopener\">Webmin：最新版の配布ページ</a></li><li><a href=\"https://github.com/webmin/webmin/releases/tag/2.680\" rel=\"noopener\">Webmin：公式リリース</a></li><li><a href=\"https://webmin.com/security/\" rel=\"noopener\">Webmin：セキュリティ情報</a></li><li><a href=\"https://webmin.com/docs/modules/webmin-configuration/\" rel=\"noopener\">Webmin：構成管理の公式文書</a></li></ul>"
+  },
   {
    "id": "20261223-005",
    "title": "ユナイテッドアローズ、約542万人の情報流出を確認　管理・分析システムが侵害",

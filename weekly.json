@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 838,
+ "current_total": 841,
  "previous_total": 456,
- "change_pct": 83.8,
+ "change_pct": 84.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -117,12 +117,6 @@
    "diff": 11
   },
   {
-   "name": "global secret group",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "aoqin leaks",
    "current": 6,
    "previous": 0,
@@ -135,10 +129,10 @@
    "diff": 6
   },
   {
-   "name": "sanguis",
-   "current": 10,
-   "previous": 5,
-   "diff": 5
+   "name": "global secret group",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
   },
   {
    "name": "kn0tt",
@@ -147,13 +141,19 @@
    "diff": 5
   },
   {
-   "name": "ransomhouse",
+   "name": "sanguis",
+   "current": 10,
+   "previous": 5,
+   "diff": 5
+  },
+  {
+   "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "payoutsking",
+   "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 337,
+   "current": 340,
    "previous": 96,
-   "diff": 241
+   "diff": 244
   },
   {
    "name": "Non Disponibile",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 428,
+   "current": 430,
    "previous": 63,
-   "diff": 365
+   "diff": 367
   },
   {
    "name": "Not Found",
@@ -241,13 +241,13 @@
    "diff": 10
   },
   {
-   "name": "Energy & Utilities",
+   "name": "Hospitality",
    "current": 15,
    "previous": 7,
    "diff": 8
   },
   {
-   "name": "Hospitality",
+   "name": "Energy & Utilities",
    "current": 15,
    "previous": 7,
    "diff": 8
@@ -259,9 +259,9 @@
    "diff": 6
   },
   {
-   "name": "Technology",
-   "current": 40,
-   "previous": 37,
+   "name": "Construction",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
@@ -271,9 +271,9 @@
    "diff": 3
   },
   {
-   "name": "Construction",
-   "current": 4,
-   "previous": 1,
+   "name": "Technology",
+   "current": 40,
+   "previous": 37,
    "diff": 3
   },
   {
@@ -296,7 +296,8 @@
   "space bears",
   "takeover",
   "tempest",
-  "the cabal"
+  "the cabal",
+  "the gentlemen"
  ],
  "jp_current": 4
 }
