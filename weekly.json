@@ -123,22 +123,16 @@
    "diff": 4
   },
   {
-   "name": "payoutsking",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "global secret group",
-   "current": 3,
+   "name": "payoutsking",
+   "current": 4,
    "previous": 0,
-   "diff": 3
+   "diff": 4
   },
   {
    "name": "nightspire",
@@ -156,6 +150,12 @@
    "name": "sub-rosa",
    "current": 4,
    "previous": 1,
+   "diff": 3
+  },
+  {
+   "name": "global secret group",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -209,13 +209,13 @@
    "diff": 6
   },
   {
-   "name": "China",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "NZ",
+   "name": "China",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -253,22 +253,16 @@
    "diff": 4
   },
   {
-   "name": "Construction",
-   "current": 3,
-   "previous": 1,
-   "diff": 2
-  },
-  {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Healthcare",
-   "current": 44,
-   "previous": 43,
-   "diff": 1
+   "name": "Construction",
+   "current": 3,
+   "previous": 1,
+   "diff": 2
   },
   {
    "name": "Education",
@@ -280,6 +274,12 @@
    "name": "Insurance",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Healthcare",
+   "current": 44,
+   "previous": 43,
    "diff": 1
   }
  ],

@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="JPCERT/CCとIPAは12月21日、組込み機器向け通信部品Cente MQTTcの脆弱性（CVE-2026-154327）をJVNで公表した。通信データの処理時にメモリの範囲外を読み取り、搭載機器が停止する可能性がある。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261222-015.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ | ARGUS">
+<meta property="og:description" content="JPCERT/CCとIPAは12月21日、組込み機器向け通信部品Cente MQTTcの脆弱性（CVE-2026-154327）をJVNで公表した。通信データの処理時にメモリの範囲外を読み取り、搭載機器が停止する可能性がある。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261222-015.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ", "description": "JPCERT/CCとIPAは12月21日、組込み機器向け通信部品Cente MQTTcの脆弱性（CVE-2026-154327）をJVNで公表した。通信データの処理時にメモリの範囲外を読み取り、搭載機器が停止する可能性がある。", "datePublished": "2026-12-22T14:44:02+09:00", "dateModified": "2026-12-22T14:07:42+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261222-015.html", "url": "https://argus-jp.com/articles/20261222-015.html", "keywords": ["CVE-2026-154327", "組込み機器", "IoT", "MQTT"], "citation": ["https://jvn.jp/vu/JVNVU99894117/index.html", "https://www.cente.jp/obstacle/6107/", "https://www.cente.jp/product/cente-middle/tcpip/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+</style></head><body><main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ</h1>
+<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
+<div class="sub">2026-12-22　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#影響はVer-1-21以前-通信を受信するクライアント側">影響はVer.1.21以前、通信を受信するクライアント側</a></li><li><a href="#完成品のメーカーにも修正状況を確認">完成品のメーカーにも修正状況を確認</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>JPCERT/CCとIPAは12月21日、組込み機器向け通信部品Cente MQTTcの脆弱性（CVE-2026-154327）をJVNで公表した。通信データの処理時にメモリの範囲外を読み取り、搭載機器が停止する可能性がある。</p>
+<h2 id="影響はVer-1-21以前-通信を受信するクライアント側">影響はVer.1.21以前、通信を受信するクライアント側</h2>
+<p>Cente MQTTcは、計測機器やIoT端末などに組み込むMQTTクライアントである。MQTTでは機器間のメッセージをブローカーと呼ばれるサーバーが仲介する。この脆弱性はブローカー側ではなく、受信した通信データを処理するクライアント側にある。入力の検証不足により、本来アクセスすべきでないメモリ領域を読み取り、機器の動作が止まる可能性がある。</p>
+<p>JVNの評価はCVSS v4.0で6.9、v3.1で5.3。主な影響は可用性の低下であり、今回の公表資料では情報漏えいやコード実行、実際の悪用は報告されていない。ベンダーは、別のMQTT実装で公表された脆弱性を受けて自社製品を調査した結果、独立した実装にも同種の不備を発見したと説明している。</p>
+<h2 id="完成品のメーカーにも修正状況を確認">完成品のメーカーにも修正状況を確認</h2>
+<p>JVNは最新版への更新を推奨している。ベンダーの技術情報ではソースコードの修正が必要とされ、公開資料には具体的な修正版番号が示されていない。機器の開発元・提供元に修正の適用状況と提供時期を確認する必要がある。</p>
+<p>完成品を利用する企業では、機器の製品名だけでなく、搭載する通信部品やファームウェアの版をメーカーに確認する。修正適用まで通信先を必要なブローカーに限定するなどの緩和を検討し、停止時に業務への影響が大きい機器を優先して対応したい。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://jvn.jp/vu/JVNVU99894117/index.html" rel="noopener">JVN：JVNVU#99894117</a></li><li><a href="https://www.cente.jp/obstacle/6107/" rel="noopener">Cente：脆弱性情報 Cente013-0002</a></li><li><a href="https://www.cente.jp/product/cente-middle/tcpip/" rel="noopener">Cente：組込みネットワーク製品の概要</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://jvn.jp/vu/JVNVU99894117/index.html" rel="noopener">JVN：JVNVU#99894117</a></li><li><a href="https://www.cente.jp/obstacle/6107/" rel="noopener">Cente：脆弱性情報 Cente013-0002</a></li><li><a href="https://www.cente.jp/product/cente-middle/tcpip/" rel="noopener">Cente：組込みネットワーク製品の概要</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261222-008.html">Tanium Automateの自動化機能に脆弱性　端末上で意図しないコードが動くおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-013.html">Linux版mackerel-agentにファイル破損のおそれ　修正版の適用後に再起動を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-011.html">cPanel向けAcronis Backupプラグインの権限昇格2件で悪用確認　管理画面ではなくプラグインの版を確認</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-010.html">LiteLLM Proxyに管理者権限奪取と認証情報漏えいの脆弱性　部分修正で止めず更新を</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-006.html">Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認</a></div><div class="meta">2026-12-21</div></div></section>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ferret Oneでは流出した連携用認証情報が接続先で使われ、MMDSではメール署名の秘密鍵を漏えい扱いとした。二つの事案から、委託先の停止と利用企業側の失効を分け、何を止め、何をもって確認するかを整理する。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261222-013.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="委託先を止めても、渡した権限は残る　ferret OneとMMDSから考える連携の遮断 | ARGUS">
+<meta property="og:description" content="ferret Oneでは流出した連携用認証情報が接続先で使われ、MMDSではメール署名の秘密鍵を漏えい扱いとした。二つの事案から、委託先の停止と利用企業側の失効を分け、何を止め、何をもって確認するかを整理する。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261222-013.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>委託先を止めても、渡した権限は残る　ferret OneとMMDSから考える連携の遮断 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "委託先を止めても、渡した権限は残る　ferret OneとMMDSから考える連携の遮断", "description": "ferret Oneでは流出した連携用認証情報が接続先で使われ、MMDSではメール署名の秘密鍵を漏えい扱いとした。二つの事案から、委託先の停止と利用企業側の失効を分け、何を止め、何をもって確認するかを整理する。", "datePublished": "2026-12-22T14:44:02+09:00", "dateModified": "2026-12-22T12:22:31+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261222-013.html", "url": "https://argus-jp.com/articles/20261222-013.html", "keywords": ["サプライチェーン", "SaaS連携", "DKIM", "インシデント対応"], "citation": ["https://basicinc.jp/5592085", "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105", "https://www.e-grant.co.jp/news/20261217/", "https://datatracker.ietf.org/doc/html/rfc6376", "https://www.rfc-editor.org/rfc/rfc7009.html", "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-161r1-upd1.pdf#page=120"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+</style></head><body><main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>委託先を止めても、渡した権限は残る　ferret OneとMMDSから考える連携の遮断<span class="badge">深堀り</span></h1>
+<div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="../vuln.html">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div>
+<div class="sub">2026-12-22　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<nav class="toc"><strong>目次</strong><ul><li><a href="#1-二つの公表が示したこと">1．二つの公表が示したこと</a></li><li><a href="#2-権限を止める場所はどこか">2．権限を止める場所はどこか</a></li><li><a href="#3-現場が残すべき証拠">3．現場が残すべき証拠</a></li><li><a href="#4-委託先の通知を待つ作業と-待たない作業を切り分ける">4．委託先の通知を待つ作業と、待たない作業を切り分ける</a></li><li><a href="#5-ARGUSの見方-次の訓練は-夜に連携を切れるか">5．ARGUSの見方：次の訓練は「夜に連携を切れるか」</a></li><li><a href="#参考情報">参考情報</a></li></ul></nav><section class="article"><p>委託先がサービスを止めても、自社のCRMが委託先に発行した連携用認証情報や、委託先によるメール署名を検証するため自社DNSに置いた設定まで、同時に無効になるとは限らない。2026年12月21日のferret OneとMMDSの公表は、委託先の復旧を待つだけでは閉じられない経路を、それぞれ別の形で示している。[1][2]</p>
+<h2 id="1-二つの公表が示したこと">1．二つの公表が示したこと</h2>
+<h3 id="ferret-One-認証情報が持ち出され-接続先で使われた">ferret One：認証情報が持ち出され、接続先で使われた</h3>
+<p>ベーシックによると、11月27日から12月17日にかけて、マーケティング基盤「ferret One」に登録された外部サービス連携用の認証情報が取得された。12月17日には一部顧客の外部サービスへの不正アクセスが確認され、同日、Salesforceは予防措置として連携アプリを停止した。ベーシックが経路を遮断し、修正版を出したのは18日である。21日13時時点の106サイトは、認証情報が取得されたサイトの数であり、接続先で不正アクセスを受けた環境の数でも、漏えいした人数でもない。[1]</p>
+<p>ベーシックもferret Oneの利用者で、自社で登録した連携用認証情報を通じてSalesforce環境に不正アクセスを受けた。そこでは顧客・見込み客・従業員に関する情報の読み出しが確認されたが、対象者数やアクセス期間は調査中である。これとは別に、ferret Oneに保存されていた顧客の見込み客情報などの漏えいは、同じ発表時点で確認されていない。同じ会社が提供元と利用者を兼ねるため、どのシステムで何が確認されたかを区別しないと、説明が逆になる。[1]</p>
+<h3 id="MMDS-メール配信の停止とは別に-署名の信頼を取り消す必要が生じた">MMDS：メール配信の停止とは別に、署名の信頼を取り消す必要が生じた</h3>
+<p>NHNテコラスはメール配信サービス「MMDS」の第4報を12月21日に更新し、侵害の起点を12月6日17時38分に改めた。以前の案内の18時05分は別の管理用サーバーへの不正アクセスの時刻である。全34社を影響対象としつつ、持ち出しが確認されたのは一部の顧客環境である。同社はDKIM署名用の秘密鍵を漏えいしたものとして扱い、全契約企業に、各社のDNSにあるMMDS用のDKIMレコードの削除を求めた。秘密鍵を漏えい扱いとしたことは、その鍵によるなりすましが確認されたという意味ではない。[2]</p>
+<p>下流のE-Grantは、CRMサービス「うちでのこづち」の顧客向けメール配信にMMDSを使っていた。12月21日更新では、自社利用環境で持ち出しの痕跡を確認していないとした一方、顧客ごとの件数を確認中とした。また、CRMの管理画面のログイン情報は別管理で、確認範囲では不正アクセスがないとしている。上流の「34社」を、そのままE-Grantが抱える顧客数や被害人数に置き換えることはできない。契約の層を一段下るたびに、対象環境と確認できた事実を結び直す必要がある。[2][3]</p>
+<h2 id="2-権限を止める場所はどこか">2．権限を止める場所はどこか</h2>
+<p>ferret Oneの事案で問題となった認証情報は、接続先の機能を利用するためのものである。委託先の修正は、新たに認証情報を取られる経路を閉じる。すでに取得された認証情報が受け入れられるかは、接続先の状態で決まる。したがって、顧客が連携サービスの画面で設定を消したという事実だけでは、接続先での失効まで確認したことにはならない。たとえばOAuthを採用する製品では、更新用トークンを無効にした場合の発行済みアクセストークンの扱いは実装や方針によって異なる。RFC 7009は失効の反映に時間差が生じ得ることも示す。これは一般的な例であり、ベーシックの公表は、取得された認証情報がすべてOAuthだったとは説明していない。[1][5]</p>
+<p>MMDSの場合は、受信側が企業のドメインを署名元とするメールを検証するための設定である。DKIMでは、受信側が署名に示されたドメインと鍵の識別子に対応する公開鍵をDNSから参照する。削除の対象はNHNテコラスが案内したMMDS用レコードであり、全社のメール設定を削除する話ではない。権威DNSに変更が入ったことと、すべての受信側のキャッシュが更新されたことは同じではない。変更時刻に加え、変更前のTTLを把握し、外部から確認できた時刻を記録しておくと、影響の残る時間を説明しやすい。また、DKIMが通らないことは、すべての受信サービスがメールを拒否することとは異なる。署名に対する処置だけで、なりすましメールが届かなくなるとは言えない。[2][4]</p>
+<p>この差は「秘密を交換したか」ではなく、「誰が何を信頼しなくなったか」に現れる。CRM連携なら接続先が旧認証情報を拒否するか、メール署名なら受信側の検証に使われるDNS設定がどうなったかである。一方を処理しても、既に読まれたデータや送られたメールを取り消すことはできない。遮断と影響調査には別々の完了条件を置くべきである。</p>
+<h2 id="3-現場が残すべき証拠">3．現場が残すべき証拠</h2>
+<div class="table-wrap"><table><thead><tr><th>判断</th><th>確認先と残す記録</th><th>それだけでは言えないこと</th></tr></thead><tbody><tr><td>旧連携を止めた</td><td>接続先の管理記録。対象の連携ID、無効化した認証情報の種類、変更時刻、既存セッションやトークンの扱い</td><td>流出前後にデータが読まれていない</td></tr><tr><td>旧署名の検証設定を外した</td><td>対象ドメインとMMDS用の鍵識別子、DNS変更履歴、変更前のTTL、外部からの確認結果</td><td>すべての受信者で直ちに反映され、偽メールが届かない</td></tr><tr><td>自社の影響を調べた</td><td>照合した期間、ログの取得元、正常な利用との比較、対象環境、見られなかったログの範囲</td><td>記録がない時間帯にも不正利用がなかった</td></tr><tr><td>連携を再開できる</td><td>新しい認証情報や署名設定、必要権限、業務担当による受入れ、切り戻し手順</td><td>旧設定への復元が安全である</td></tr></tbody></table></div>
+<p>CRM側の調査は、アプリの認証履歴だけで終わらせない。取れる範囲でAPI利用やデータ参照・エクスポートの記録を照合する。正常な大量参照があるなら、日次同期や通常のエクスポート時刻と区別する。接続先が保持する記録の期間が短ければ、ログが消える前に提供元へ保存を依頼する。記録から分かるのが認証の成功までなら、「認証は確認、操作内容は不明」と残す。接続先で読み出しが確認されたベーシックと、持ち出しの痕跡を認めていないE-Grantは、調査対象も比較すべき証拠も違う。[1][3]</p>
+<p>メール側では、配送待ちだったメールの件名・本文・添付と、配信アプリ内のアドレス帳などを分ける。前者を絞り込むには、送信予約時刻だけでなく、実際の受理・配送の状態が必要である。後者は、その期間に送信されていなかった宛先でも保存されていれば調査の対象になり得る。利用企業の送信履歴と委託先からの個別連絡が食い違う場合は、記録の時刻基準や、双方が指す「送信済み」の意味を確認する。本件では、リレーに入った時点と受信先に配送された時点を同じと扱わないことが、通知対象を説明する出発点になる。[2][3]</p>
+<h2 id="4-委託先の通知を待つ作業と-待たない作業を切り分ける">4．委託先の通知を待つ作業と、待たない作業を切り分ける</h2>
+<p>ARGUSは、利用企業の初動を二つの担当に分けることを提案する。接続先やDNSを管理する担当は、停止対象を提供元の通知と自社の台帳で照合し、旧設定を失効させる。CSIRTや情報管理の担当は、対象環境ごとの閲覧・流出・変更の裏付けを集める。封じ込めに必要な操作が特定できているなら、人数や流出の確定を待つ理由はない。逆に、失効を完了したからといって調査を閉じない。業務担当は、停止の影響と代替手段を並行して判断する。</p>
+<p>たとえば、CRMの自動登録を止めるなら、停止中に着いた問い合わせを空白にせず、承認済みの窓口と保管先を決める。ただし、復旧後に一括登録する前に二重登録・漏れを照合する。メールの例では、同じドメインから複数の配信サービスを使う企業ほど、削除の対象がMMDS専用か先に確かめる。顧客への重要な案内は、影響を受けた送信経路に頼らない。代替事業者を使うなら、既存の承認範囲内で、必要な宛先や添付だけを渡す。旧設定が効いている状態を「暫定復旧」として常態化させてはならない。</p>
+<p>平時の委託台帳には、契約先一覧に加えて、接続元・接続先、環境、連携IDまたはドメインと鍵の識別子、許可した操作、無効化を実施できる担当と代行者、参照できるログと保存期間を記録する。値そのものを共有台帳に貼り付ける必要はない。調達や契約更新では、発覚の通知だけでなく、顧客が失効対象を識別できる情報、ログ保全依頼の窓口、追加調査の回答予定、再委託先から連絡が届く経路を合意する。NIST SP 800-161r1-upd1のIR-6も、供給網をまたぐ事故を想定し、誰が何をいつ共有するかを決め、双方向の連絡を契約で定める考え方を示している。[6]</p>
+<h2 id="5-ARGUSの見方-次の訓練は-夜に連携を切れるか">5．ARGUSの見方：次の訓練は「夜に連携を切れるか」</h2>
+<p>訓練では、次の一報を渡す。「配信委託先がサービスを停止した。自社の設定の失効を求められたが、対象レコードはメールに記載されていない。CRM連携については、接続先の利用有無を確認中」。次に、担当者が通知の真偽を既知の窓口で確認し、該当する設定と操作権限を見つけ、操作時刻と検証結果を残せるかを見る。設定の特定ができないチームに、正解を教えて手順だけを完走させても、夜間に生じる詰まりは測れない。同じ担当が不在の場合と、委託先の管理画面に入れない場合を別々に試すと、代行者の不足と権限の所在の不明を切り分けられる。</p>
+<p>合格条件は「委託先に連絡した」ではない。自社が止められるものを特定し、接続先またはDNSの状態を確かめ、どの時間帯の影響がまだ分からないかを引き継げることである。これは委託先に秘密を預けないという話ではない。業務上預ける必要があるなら、誰が信頼を取り消せるかまで含めて委託を設計する、という話である。</p>
+<h2 id="参考情報">参考情報</h2>
+<ol><li><a href="https://basicinc.jp/5592085" rel="noopener">ベーシック：ferret Oneへの不正アクセスに関する第1報</a></li><li><a href="https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105" rel="noopener">NHNテコラス：MMDSに関する第4報（12月21日更新）</a></li><li><a href="https://www.e-grant.co.jp/news/20261217/" rel="noopener">E-Grant：業務委託先への不正アクセスに関する公表（12月21日更新）</a></li><li><a href="https://datatracker.ietf.org/doc/html/rfc6376" rel="noopener">IETF RFC 6376：DKIM署名（§3.1、§3.6、§6.1）</a></li><li><a href="https://www.rfc-editor.org/rfc/rfc7009.html" rel="noopener">IETF RFC 7009：OAuth 2.0のトークン失効（§2.1、§2.2）</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-161r1-upd1.pdf#page=120" rel="noopener">NIST SP 800-161r1-upd1：サイバーサプライチェーンリスク管理（IR-6）</a></li></ol></section>
+<section><h2>出典</h2><ul><li><a href="https://basicinc.jp/5592085" rel="noopener">ベーシック：ferret Oneへの不正アクセスに関する第1報</a></li><li><a href="https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105" rel="noopener">NHNテコラス：MMDSに関する第4報（12月21日更新）</a></li><li><a href="https://www.e-grant.co.jp/news/20261217/" rel="noopener">E-Grant：業務委託先への不正アクセスに関する公表（12月21日更新）</a></li><li><a href="https://datatracker.ietf.org/doc/html/rfc6376" rel="noopener">IETF RFC 6376：DKIM署名（§3.1、§3.6、§6.1）</a></li><li><a href="https://www.rfc-editor.org/rfc/rfc7009.html" rel="noopener">IETF RFC 7009：OAuth 2.0のトークン失効（§2.1、§2.2）</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-161r1-upd1.pdf#page=120" rel="noopener">NIST SP 800-161r1-upd1：サイバーサプライチェーンリスク管理（IR-6）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261222-011.html">NHNテコラス、メール配信「MMDS」の侵害調査を更新　全34社にDKIM設定の削除を要請</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-001.html">ferret Oneで106サイト分の連携用認証情報が流出　接続先にも不正アクセス</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-007.html">サービスは戻った。業務は戻ったか　ホスティングと賃貸管理の停止から考える復旧の判定</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261222-012.html">IVRy、不正ログインで個人情報125件の漏えいを確認　別サービスでは13社のデータを閲覧される</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-010.html">ファンケルオンラインに不正アクセス、67万712人の個人情報が閲覧される</a></div><div class="meta">2026-12-22</div></div></section>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
