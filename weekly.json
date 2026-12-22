@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 783,
+ "current_total": 784,
  "previous_total": 456,
- "change_pct": 71.7,
+ "change_pct": 71.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,6 +111,12 @@
    "diff": 11
   },
   {
+   "name": "aoqin",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "aoqin leaks",
    "current": 5,
    "previous": 0,
@@ -121,18 +127,6 @@
    "current": 10,
    "previous": 5,
    "diff": 5
-  },
-  {
-   "name": "aoqin",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "kn0tt",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
   },
   {
    "name": "ransomhouse",
@@ -147,24 +141,30 @@
    "diff": 4
   },
   {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
+   "name": "kn0tt",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "sub-rosa",
    "current": 4,
    "previous": 1,
    "diff": 3
+  },
+  {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 375,
+   "current": 376,
    "previous": 96,
-   "diff": 279
+   "diff": 280
   },
   {
    "name": "Non Disponibile",
@@ -197,13 +197,13 @@
    "diff": 8
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -215,7 +215,7 @@
    "diff": 5
   },
   {
-   "name": "NZ",
+   "name": "China",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 421,
+   "current": 422,
    "previous": 63,
-   "diff": 358
+   "diff": 359
   },
   {
    "name": "Not Found",
@@ -241,9 +241,9 @@
    "diff": 7
   },
   {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 23,
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 7,
    "diff": 4
   },
   {
@@ -253,9 +253,9 @@
    "diff": 4
   },
   {
-   "name": "Energy & Utilities",
-   "current": 11,
-   "previous": 7,
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 23,
    "diff": 4
   },
   {
@@ -265,15 +265,15 @@
    "diff": 3
   },
   {
-   "name": "Education",
-   "current": 13,
-   "previous": 11,
-   "diff": 2
-  },
-  {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Education",
+   "current": 13,
+   "previous": 11,
    "diff": 2
   },
   {

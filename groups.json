@@ -11369,6 +11369,24 @@
   ]
  },
  {
+  "name": "obsoft",
+  "total": 3,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    1
+   ]
+  ]
+ },
+ {
   "name": "booba team",
   "total": 3,
   "first_seen": "2026-12-14",
@@ -11635,24 +11653,6 @@
    ],
    [
     "Technology",
-    1
-   ]
-  ]
- },
- {
-  "name": "obsoft",
-  "total": 2,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
     1
    ]
   ]

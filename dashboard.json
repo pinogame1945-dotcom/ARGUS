@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T15:23:46.344977+00:00",
+ "generated_at": "2026-12-22T16:23:47.543694+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31796,
-  "recent_30d": 2007,
+  "total": 31797,
+  "recent_30d": 2008,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 638
+    "count": 639
    },
    {
     "name": "アメリカ",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 659
+    "count": 660
    },
    {
     "name": "医療",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1720
+    "count": 1721
    }
   ],
   "jp_total": 214,
   "country_known_pct": 72.4,
-  "sector_known_pct": 75.9
+  "sector_known_pct": 75.8
  },
  "commercial_ok_only": {
-  "total": 16744,
-  "recent_30d": 786,
+  "total": 16746,
+  "recent_30d": 788,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -558,7 +558,7 @@
    },
    {
     "name": "incransom",
-    "count": 12
+    "count": 13
    },
    {
     "name": "metaencryptor",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 484
+    "count": 485
    },
    {
     "name": "アメリカ",
-    "count": 116
+    "count": 117
    },
    {
     "name": "ブラジル",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 485
+    "count": 486
    },
    {
     "name": "医療",
@@ -666,7 +666,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 19
+    "count": 20
    },
    {
     "name": "運輸",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 786
+    "count": 788
    }
   ],
   "jp_total": 3,
   "country_known_pct": 43.9,
-  "sector_known_pct": 42.2
+  "sector_known_pct": 42.3
  }
 }
