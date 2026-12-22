@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T02:43:55.881328+00:00",
+ "generated_at": "2026-12-22T03:23:58.841379+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31744,
-  "recent_30d": 1955,
+  "total": 31747,
+  "recent_30d": 1958,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -31,7 +31,7 @@
    },
    {
     "name": "incransom",
-    "count": 47
+    "count": 48
    },
    {
     "name": "braincipher",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 545
+    "count": 546
    },
    {
     "name": "イギリス",
@@ -124,22 +124,22 @@
     "count": 18
    },
    {
-    "name": "日本",
-    "count": 14
+    "name": "UAE",
+    "count": 15
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 626
+    "count": 627
    },
    {
     "name": "専門サービス",
-    "count": 189
+    "count": 190
    },
    {
     "name": "医療",
-    "count": 184
+    "count": 185
    },
    {
     "name": "製造業",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1668
+    "count": 1671
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 76.9
  },
  "commercial_ok_only": {
-  "total": 16669,
-  "recent_30d": 711,
+  "total": 16671,
+  "recent_30d": 713,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -558,7 +558,7 @@
    },
    {
     "name": "incransom",
-    "count": 10
+    "count": 11
    },
    {
     "name": "emperador",
@@ -619,12 +619,12 @@
     "count": 6
    },
    {
-    "name": "イタリア",
+    "name": "フィリピン",
     "count": 6
    },
    {
-    "name": "フィリピン",
-    "count": 5
+    "name": "イタリア",
+    "count": 6
    },
    {
     "name": "ニュージーランド",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 451
+    "count": 452
    },
    {
     "name": "医療",
@@ -666,7 +666,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 17
+    "count": 18
    },
    {
     "name": "宿泊・観光",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 711
+    "count": 713
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 43.6,
-  "sector_known_pct": 40.6
+  "country_known_pct": 43.8,
+  "sector_known_pct": 40.8
  }
 }

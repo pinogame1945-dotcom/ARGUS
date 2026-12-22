@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1955,
+ "current_total": 1958,
  "previous_total": 1231,
- "change_pct": 58.8,
+ "change_pct": 59.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "incransom",
-   "count": 47
+   "count": 48
   },
   {
    "name": "braincipher",
@@ -153,9 +153,9 @@
    "diff": 14
   },
   {
-   "name": "shard",
-   "current": 13,
-   "previous": 0,
+   "name": "iah6477",
+   "current": 14,
+   "previous": 1,
    "diff": 13
   }
  ],
@@ -180,9 +180,9 @@
   },
   {
    "name": "US",
-   "current": 526,
+   "current": 527,
    "previous": 485,
-   "diff": 41
+   "diff": 42
   },
   {
    "name": "CH",
@@ -230,15 +230,15 @@
   },
   {
    "name": "Not Found",
-   "current": 174,
+   "current": 175,
    "previous": 123,
-   "diff": 51
+   "diff": 52
   },
   {
    "name": "Professional Services",
-   "current": 189,
+   "current": 190,
    "previous": 143,
-   "diff": 46
+   "diff": 47
   },
   {
    "name": "Retail & E-Commerce",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 184,
+   "current": 185,
    "previous": 161,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "Agriculture and Food Production",
@@ -271,15 +271,15 @@
    "diff": 13
   },
   {
-   "name": "Financial Services",
-   "current": 87,
-   "previous": 76,
-   "diff": 11
-  },
-  {
    "name": "Transportation",
    "current": 49,
    "previous": 38,
+   "diff": 11
+  },
+  {
+   "name": "Financial Services",
+   "current": 87,
+   "previous": 76,
    "diff": 11
   }
  ],

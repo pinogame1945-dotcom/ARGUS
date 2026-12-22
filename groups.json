@@ -251,7 +251,7 @@
  },
  {
   "name": "incransom",
-  "total": 1013,
+  "total": 1014,
   "first_seen": "2023-08-11",
   "last_seen": "2026-12-22",
   "top_countries": [
@@ -8967,6 +8967,40 @@
   ]
  },
  {
+  "name": "redwire",
+  "total": 11,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    8
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "nefilim",
   "total": 10,
   "first_seen": "2021-09-09",
@@ -9487,32 +9521,6 @@
    ],
    [
     "Retail & E-Commerce",
-    1
-   ]
-  ]
- },
- {
-  "name": "redwire",
-  "total": 9,
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    9
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    7
-   ],
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Manufacturing",
     1
    ]
   ]
