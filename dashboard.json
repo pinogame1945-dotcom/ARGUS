@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T17:44:29.275738+00:00",
+ "generated_at": "2026-12-22T18:24:54.617351+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31799,
-  "recent_30d": 2010,
+  "total": 31804,
+  "recent_30d": 2015,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -59,7 +59,7 @@
    },
    {
     "name": "play",
-    "count": 29
+    "count": 32
    },
    {
     "name": "silentransomgroup",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 551
+    "count": 553
    },
    {
     "name": "イギリス",
@@ -81,7 +81,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 72
+    "count": 73
    },
    {
     "name": "カナダ",
@@ -101,7 +101,7 @@
    },
    {
     "name": "イタリア",
-    "count": 37
+    "count": 38
    },
    {
     "name": "インド",
@@ -135,15 +135,15 @@
    },
    {
     "name": "医療",
-    "count": 191
+    "count": 192
    },
    {
     "name": "専門サービス",
-    "count": 190
+    "count": 191
    },
    {
     "name": "製造業",
-    "count": 183
+    "count": 185
    },
    {
     "name": "テクノロジー",
@@ -183,7 +183,7 @@
    },
    {
     "name": "農業・食品",
-    "count": 38
+    "count": 39
    },
    {
     "name": "建設",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1723
+    "count": 1728
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.4,
+  "country_known_pct": 72.5,
   "sector_known_pct": 75.9
  },
  "commercial_ok_only": {
-  "total": 16746,
-  "recent_30d": 788,
+  "total": 16751,
+  "recent_30d": 793,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -565,12 +565,12 @@
     "count": 12
    },
    {
-    "name": "tempest",
+    "name": "play",
     "count": 12
    },
    {
-    "name": "emperador",
-    "count": 10
+    "name": "tempest",
+    "count": 12
    }
   ],
   "by_country_30d": [
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 117
+    "count": 119
    },
    {
     "name": "ブラジル",
@@ -588,7 +588,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 14
+    "count": 15
    },
    {
     "name": "イギリス",
@@ -642,11 +642,11 @@
    },
    {
     "name": "医療",
-    "count": 52
+    "count": 53
    },
    {
     "name": "専門サービス",
-    "count": 39
+    "count": 40
    },
    {
     "name": "テクノロジー",
@@ -654,7 +654,7 @@
    },
    {
     "name": "製造業",
-    "count": 31
+    "count": 32
    },
    {
     "name": "金融",
@@ -681,16 +681,16 @@
     "count": 12
    },
    {
+    "name": "エネルギー・公益",
+    "count": 12
+   },
+   {
     "name": "教育",
     "count": 11
    },
    {
-    "name": "エネルギー・公益",
-    "count": 11
-   },
-   {
     "name": "農業・食品",
-    "count": 7
+    "count": 8
    },
    {
     "name": "建設",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 788
+    "count": 793
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 43.9,
-  "sector_known_pct": 42.3
+  "country_known_pct": 44.3,
+  "sector_known_pct": 42.6
  }
 }

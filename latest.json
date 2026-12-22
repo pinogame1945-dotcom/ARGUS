@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:44:29.814681+00:00",
+ "generated_at": "2026-12-22T18:24:55.071117+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-09",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 58
+   "count": 63
   }
  ],
  "active_groups_7d": [
@@ -112,11 +112,11 @@
    "count": 10
   },
   {
-   "name": "genesis",
-   "count": 7
+   "name": "play",
+   "count": 8
   },
   {
-   "name": "ven0m",
+   "name": "genesis",
    "count": 7
   }
  ]

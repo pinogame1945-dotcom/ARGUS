@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 786,
+ "current_total": 791,
  "previous_total": 456,
- "change_pct": 72.4,
+ "change_pct": 73.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -59,11 +59,11 @@
    "count": 10
   },
   {
-   "name": "genesis",
-   "count": 7
+   "name": "play",
+   "count": 8
   },
   {
-   "name": "ven0m",
+   "name": "genesis",
    "count": 7
   }
  ],
@@ -117,25 +117,19 @@
    "diff": 6
   },
   {
+   "name": "aoqin leaks",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
    "name": "sanguis",
    "current": 10,
    "previous": 5,
    "diff": 5
   },
   {
-   "name": "aoqin leaks",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -147,15 +141,21 @@
    "diff": 4
   },
   {
+   "name": "payoutsking",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
    "name": "global secret group",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "climax inc",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -197,13 +197,13 @@
    "diff": 8
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -248,9 +248,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 47,
+   "current": 48,
    "previous": 43,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "Financial Services",
@@ -265,15 +265,15 @@
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
    "name": "Education",
    "current": 13,
    "previous": 11,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
