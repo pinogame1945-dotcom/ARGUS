@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 812,
+ "current_total": 838,
  "previous_total": 456,
- "change_pct": 78.1,
+ "change_pct": 83.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 48
+   "count": 78
   },
   {
    "name": "n0n",
@@ -31,8 +31,8 @@
    "count": 20
   },
   {
-   "name": "the gentlemen",
-   "count": 17
+   "name": "redwire",
+   "count": 16
   },
   {
    "name": "rhysida",
@@ -87,16 +87,22 @@
    "diff": 75
   },
   {
+   "name": "thegentlemen",
+   "current": 78,
+   "previous": 44,
+   "diff": 34
+  },
+  {
    "name": "memory hole",
    "current": 20,
    "previous": 0,
    "diff": 20
   },
   {
-   "name": "the gentlemen",
-   "current": 17,
-   "previous": 0,
-   "diff": 17
+   "name": "redwire",
+   "current": 16,
+   "previous": 2,
+   "diff": 14
   },
   {
    "name": "tempest",
@@ -111,7 +117,7 @@
    "diff": 11
   },
   {
-   "name": "global secret group",
+   "name": "aoqin leaks",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -123,7 +129,7 @@
    "diff": 6
   },
   {
-   "name": "aoqin leaks",
+   "name": "global secret group",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -141,12 +147,6 @@
    "diff": 5
   },
   {
-   "name": "thegentlemen",
-   "current": 48,
-   "previous": 44,
-   "diff": 4
-  },
-  {
    "name": "payoutsking",
    "current": 4,
    "previous": 0,
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 359,
+   "current": 337,
    "previous": 96,
-   "diff": 263
+   "diff": 241
   },
   {
    "name": "Non Disponibile",
@@ -174,9 +174,9 @@
   },
   {
    "name": "USA",
-   "current": 39,
+   "current": 56,
    "previous": 0,
-   "diff": 39
+   "diff": 56
   },
   {
    "name": "Brazil",
@@ -185,16 +185,22 @@
    "diff": 17
   },
   {
-   "name": "ES",
+   "name": "India",
    "current": 11,
    "previous": 0,
    "diff": 11
   },
   {
-   "name": "India",
+   "name": "ES",
    "current": 10,
    "previous": 0,
    "diff": 10
+  },
+  {
+   "name": "Canada",
+   "current": 9,
+   "previous": 0,
+   "diff": 9
   },
   {
    "name": "Italy",
@@ -203,30 +209,24 @@
    "diff": 8
   },
   {
-   "name": "Canada",
-   "current": 8,
-   "previous": 0,
-   "diff": 8
-  },
-  {
-   "name": "China",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "Germany",
-   "current": 5,
+   "current": 7,
    "previous": 0,
-   "diff": 5
+   "diff": 7
+  },
+  {
+   "name": "UK",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 423,
+   "current": 428,
    "previous": 63,
-   "diff": 360
+   "diff": 365
   },
   {
    "name": "Not Found",
@@ -235,28 +235,40 @@
    "diff": 42
   },
   {
+   "name": "Healthcare",
+   "current": 53,
+   "previous": 43,
+   "diff": 10
+  },
+  {
    "name": "Hospitality",
-   "current": 14,
+   "current": 15,
    "previous": 7,
-   "diff": 7
+   "diff": 8
   },
   {
    "name": "Energy & Utilities",
-   "current": 13,
+   "current": 15,
    "previous": 7,
-   "diff": 6
-  },
-  {
-   "name": "Healthcare",
-   "current": 48,
-   "previous": 43,
-   "diff": 5
+   "diff": 8
   },
   {
    "name": "Financial Services",
-   "current": 27,
+   "current": 29,
    "previous": 23,
-   "diff": 4
+   "diff": 6
+  },
+  {
+   "name": "Technology",
+   "current": 40,
+   "previous": 37,
+   "diff": 3
+  },
+  {
+   "name": "Education",
+   "current": 14,
+   "previous": 11,
+   "diff": 3
   },
   {
    "name": "Construction",
@@ -269,34 +281,22 @@
    "current": 2,
    "previous": 0,
    "diff": 2
-  },
-  {
-   "name": "Education",
-   "current": 13,
-   "previous": 11,
-   "diff": 2
-  },
-  {
-   "name": "Insurance",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
   }
  ],
  "new_groups": [
   "aoqin leaks",
   "black nevas",
-  "brain cipher",
   "climax",
   "kn0tt",
   "leakeddata",
+  "leaknet",
   "memory hole",
+  "run some wares",
   "soul",
   "space bears",
   "takeover",
   "tempest",
-  "the cabal",
-  "the gentlemen"
+  "the cabal"
  ],
  "jp_current": 4
 }

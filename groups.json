@@ -100,6 +100,56 @@
   ]
  },
  {
+  "name": "thegentlemen",
+  "total": 1330,
+  "first_seen": "2025-09-09",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    298
+   ],
+   [
+    "DE",
+    60
+   ],
+   [
+    "BR",
+    52
+   ],
+   [
+    "TH",
+    48
+   ],
+   [
+    "FR",
+    48
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    242
+   ],
+   [
+    "Technology",
+    170
+   ],
+   [
+    "Professional Services",
+    149
+   ],
+   [
+    "Healthcare",
+    134
+   ],
+   [
+    "Retail & E-Commerce",
+    94
+   ]
+  ]
+ },
+ {
   "name": "play",
   "total": 1322,
   "first_seen": "2022-12-11",
@@ -146,56 +196,6 @@
    [
     "Energy & Utilities",
     32
-   ]
-  ]
- },
- {
-  "name": "thegentlemen",
-  "total": 1300,
-  "first_seen": "2025-09-09",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    298
-   ],
-   [
-    "DE",
-    60
-   ],
-   [
-    "BR",
-    52
-   ],
-   [
-    "TH",
-    48
-   ],
-   [
-    "FR",
-    48
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    242
-   ],
-   [
-    "Technology",
-    169
-   ],
-   [
-    "Professional Services",
-    149
-   ],
-   [
-    "Healthcare",
-    134
-   ],
-   [
-    "Retail & E-Commerce",
-    93
    ]
   ]
  },
@@ -1743,6 +1743,56 @@
   ]
  },
  {
+  "name": "braincipher",
+  "total": 161,
+  "first_seen": "2024-11-18",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    56
+   ],
+   [
+    "CA",
+    20
+   ],
+   [
+    "GB",
+    12
+   ],
+   [
+    "DE",
+    6
+   ],
+   [
+    "ES",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    32
+   ],
+   [
+    "Healthcare",
+    23
+   ],
+   [
+    "Technology",
+    20
+   ],
+   [
+    "Financial Services",
+    10
+   ],
+   [
+    "Not Found",
+    9
+   ]
+  ]
+ },
+ {
   "name": "pear",
   "total": 161,
   "first_seen": "2025-08-05",
@@ -1839,56 +1889,6 @@
    [
     "Professional Services",
     15
-   ]
-  ]
- },
- {
-  "name": "braincipher",
-  "total": 158,
-  "first_seen": "2024-11-18",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    56
-   ],
-   [
-    "CA",
-    20
-   ],
-   [
-    "GB",
-    12
-   ],
-   [
-    "DE",
-    6
-   ],
-   [
-    "ES",
-    4
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    32
-   ],
-   [
-    "Healthcare",
-    22
-   ],
-   [
-    "Technology",
-    19
-   ],
-   [
-    "Financial Services",
-    10
-   ],
-   [
-    "Not Found",
-    9
    ]
   ]
  },
@@ -3949,11 +3949,15 @@
   "top_countries": [
    [
     "US",
-    41
+    40
    ],
    [
     "IN",
     5
+   ],
+   [
+    "USA",
+    3
    ],
    [
     "BR",
@@ -3961,10 +3965,6 @@
    ],
    [
     "CA",
-    2
-   ],
-   [
-    "USA",
     2
    ]
   ],
@@ -7188,6 +7188,52 @@
   ]
  },
  {
+  "name": "redwire",
+  "total": 24,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    21
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "CN",
+    1
+   ],
+   [
+    "IN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    12
+   ],
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Transportation",
+    3
+   ],
+   [
+    "Manufacturing",
+    2
+   ],
+   [
+    "Professional Services",
+    2
+   ]
+  ]
+ },
+ {
   "name": "lockbit3cronos",
   "total": 23,
   "first_seen": "2024-02-20",
@@ -7699,7 +7745,7 @@
    ],
    [
     "US",
-    4
+    3
    ],
    [
     "BE",
@@ -8121,33 +8167,16 @@
     3
    ],
    [
+    "Manufacturing",
+    3
+   ],
+   [
     "Technology",
     2
    ],
    [
     "Retail & E-Commerce",
     2
-   ],
-   [
-    "Manufacturing",
-    2
-   ]
-  ]
- },
- {
-  "name": "the gentlemen",
-  "total": 17,
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Transportation",
-    1
-   ],
-   [
-    "Construction",
-    1
    ]
   ]
  },
@@ -8790,40 +8819,6 @@
    ],
    [
     "Healthcare",
-    1
-   ],
-   [
-    "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "redwire",
-  "total": 12,
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    11
-   ],
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    8
-   ],
-   [
-    "Professional Services",
-    2
-   ],
-   [
-    "Financial Services",
     1
    ],
    [
@@ -10848,28 +10843,6 @@
   ]
  },
  {
-  "name": "runsomewares",
-  "total": 4,
-  "first_seen": "2025-08-13",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    4
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    3
-   ],
-   [
-    "Manufacturing",
-    1
-   ]
-  ]
- },
- {
   "name": "desolator",
   "total": 4,
   "first_seen": "2025-08-30",
@@ -11129,6 +11102,24 @@
    [
     "Transportation",
     1
+   ]
+  ]
+ },
+ {
+  "name": "runsomewares",
+  "total": 3,
+  "first_seen": "2025-08-13",
+  "last_seen": "2026-12-16",
+  "top_countries": [
+   [
+    "US",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    3
    ]
   ]
  },
@@ -11461,14 +11452,6 @@
     1
    ]
   ]
- },
- {
-  "name": "brain cipher",
-  "total": 3,
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "top_countries": [],
-  "top_sectors": []
  },
  {
   "name": "ragnarok",
@@ -12112,5 +12095,36 @@
     1
    ]
   ]
+ },
+ {
+  "name": "run some wares",
+  "total": 1,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "leaknet",
+  "total": 1,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": []
  }
 ]

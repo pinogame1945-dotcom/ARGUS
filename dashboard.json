@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T21:21:59.347521+00:00",
+ "generated_at": "2026-12-22T22:22:07.980855+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31825,
-  "recent_30d": 2036,
+  "total": 31851,
+  "recent_30d": 2062,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 176
+    "count": 206
    },
    {
     "name": "n0n",
@@ -35,7 +35,7 @@
    },
    {
     "name": "braincipher",
-    "count": 47
+    "count": 50
    },
    {
     "name": "rhysida",
@@ -69,23 +69,23 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 624
+    "count": 602
    },
    {
     "name": "アメリカ",
-    "count": 571
+    "count": 595
    },
    {
     "name": "イギリス",
-    "count": 110
+    "count": 111
    },
    {
     "name": "ドイツ",
-    "count": 73
+    "count": 75
    },
    {
     "name": "カナダ",
-    "count": 58
+    "count": 59
    },
    {
     "name": "ブラジル",
@@ -93,7 +93,7 @@
    },
    {
     "name": "フランス",
-    "count": 48
+    "count": 49
    },
    {
     "name": "スイス",
@@ -105,7 +105,7 @@
    },
    {
     "name": "インド",
-    "count": 34
+    "count": 36
    },
    {
     "name": "オーストラリア",
@@ -113,14 +113,14 @@
    },
    {
     "name": "スペイン",
-    "count": 26
-   },
-   {
-    "name": "メキシコ",
-    "count": 19
+    "count": 27
    },
    {
     "name": "フィリピン",
+    "count": 20
+   },
+   {
+    "name": "メキシコ",
     "count": 19
    },
    {
@@ -131,27 +131,27 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 664
+    "count": 669
+   },
+   {
+    "name": "医療",
+    "count": 197
    },
    {
     "name": "専門サービス",
     "count": 196
    },
    {
-    "name": "医療",
-    "count": 192
-   },
-   {
     "name": "製造業",
-    "count": 189
+    "count": 191
    },
    {
     "name": "テクノロジー",
-    "count": 155
+    "count": 158
    },
    {
     "name": "小売・EC",
-    "count": 150
+    "count": 152
    },
    {
     "name": "その他",
@@ -159,7 +159,7 @@
    },
    {
     "name": "金融",
-    "count": 87
+    "count": 89
    },
    {
     "name": "政府・防衛",
@@ -167,22 +167,22 @@
    },
    {
     "name": "運輸",
-    "count": 51
+    "count": 54
    },
    {
     "name": "教育",
-    "count": 51
+    "count": 52
    },
    {
     "name": "エネルギー・公益",
+    "count": 43
+   },
+   {
+    "name": "宿泊・観光",
     "count": 41
    },
    {
     "name": "農業・食品",
-    "count": 40
-   },
-   {
-    "name": "宿泊・観光",
     "count": 40
    },
    {
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1749
+    "count": 1775
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 73.6,
-  "sector_known_pct": 76.1
+  "country_known_pct": 75.0,
+  "sector_known_pct": 76.2
  },
  "commercial_ok_only": {
-  "total": 16762,
-  "recent_30d": 804,
+  "total": 16770,
+  "recent_30d": 812,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -522,15 +522,15 @@
    },
    {
     "name": "thegentlemen",
-    "count": 43
+    "count": 67
+   },
+   {
+    "name": "braincipher",
+    "count": 26
    },
    {
     "name": "n0n",
     "count": 25
-   },
-   {
-    "name": "braincipher",
-    "count": 23
    },
    {
     "name": "qilin",
@@ -539,10 +539,6 @@
    {
     "name": "memory hole",
     "count": 20
-   },
-   {
-    "name": "the gentlemen",
-    "count": 17
    },
    {
     "name": "rhysida",
@@ -571,16 +567,20 @@
    {
     "name": "tempest",
     "count": 12
+   },
+   {
+    "name": "emperador",
+    "count": 10
    }
   ],
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 469
+    "count": 447
    },
    {
     "name": "アメリカ",
-    "count": 135
+    "count": 144
    },
    {
     "name": "ブラジル",
@@ -588,18 +588,22 @@
    },
    {
     "name": "ドイツ",
-    "count": 15
+    "count": 17
    },
    {
     "name": "イギリス",
-    "count": 14
+    "count": 15
    },
    {
     "name": "カナダ",
-    "count": 12
+    "count": 13
    },
    {
     "name": "ロシア",
+    "count": 10
+   },
+   {
+    "name": "インド",
     "count": 10
    },
    {
@@ -607,16 +611,12 @@
     "count": 10
    },
    {
-    "name": "インド",
+    "name": "スペイン",
     "count": 9
    },
    {
-    "name": "スペイン",
-    "count": 8
-   },
-   {
     "name": "フィリピン",
-    "count": 8
+    "count": 9
    },
    {
     "name": "イタリア",
@@ -628,7 +628,7 @@
    },
    {
     "name": "フランス",
-    "count": 5
+    "count": 6
    },
    {
     "name": "イスラエル",
@@ -638,11 +638,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 489
+    "count": 491
    },
    {
     "name": "医療",
-    "count": 53
+    "count": 54
    },
    {
     "name": "専門サービス",
@@ -650,11 +650,11 @@
    },
    {
     "name": "テクノロジー",
-    "count": 37
+    "count": 38
    },
    {
     "name": "製造業",
-    "count": 35
+    "count": 36
    },
    {
     "name": "金融",
@@ -669,20 +669,20 @@
     "count": 20
    },
    {
+    "name": "小売・EC",
+    "count": 14
+   },
+   {
     "name": "運輸",
     "count": 13
    },
    {
-    "name": "小売・EC",
+    "name": "宿泊・観光",
     "count": 13
    },
    {
-    "name": "宿泊・観光",
-    "count": 12
-   },
-   {
     "name": "エネルギー・公益",
-    "count": 12
+    "count": 13
    },
    {
     "name": "教育",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 804
+    "count": 812
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 47.3,
-  "sector_known_pct": 43.3
+  "country_known_pct": 50.5,
+  "sector_known_pct": 43.6
  }
 }

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2036,
+ "current_total": 2062,
  "previous_total": 1231,
- "change_pct": 65.4,
+ "change_pct": 67.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 176
+   "count": 206
   },
   {
    "name": "n0n",
@@ -36,7 +36,7 @@
   },
   {
    "name": "braincipher",
-   "count": 47
+   "count": 50
   },
   {
    "name": "rhysida",
@@ -81,16 +81,16 @@
    "diff": 147
   },
   {
+   "name": "thegentlemen",
+   "current": 206,
+   "previous": 124,
+   "diff": 82
+  },
+  {
    "name": "medusalocker",
    "current": 102,
    "previous": 26,
    "diff": 76
-  },
-  {
-   "name": "thegentlemen",
-   "current": 176,
-   "previous": 124,
-   "diff": 52
   },
   {
    "name": "n0n",
@@ -112,15 +112,21 @@
   },
   {
    "name": "braincipher",
-   "current": 47,
+   "current": 50,
    "previous": 16,
-   "diff": 31
+   "diff": 34
   },
   {
    "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
+  },
+  {
+   "name": "redwire",
+   "current": 24,
+   "previous": 0,
+   "diff": 24
   },
   {
    "name": "memory hole",
@@ -133,12 +139,6 @@
    "current": 44,
    "previous": 26,
    "diff": 18
-  },
-  {
-   "name": "the gentlemen",
-   "current": 17,
-   "previous": 0,
-   "diff": 17
   },
   {
    "name": "gorgona",
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 538,
+   "current": 516,
    "previous": 172,
-   "diff": 366
+   "diff": 344
   },
   {
    "name": "Non Disponibile",
@@ -179,16 +179,16 @@
    "diff": 65
   },
   {
-   "name": "US",
-   "current": 532,
-   "previous": 485,
-   "diff": 47
+   "name": "USA",
+   "current": 56,
+   "previous": 0,
+   "diff": 56
   },
   {
-   "name": "USA",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
+   "name": "US",
+   "current": 539,
+   "previous": 485,
+   "diff": 54
   },
   {
    "name": "CH",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 486,
+   "current": 491,
    "previous": 1,
-   "diff": 485
+   "diff": 490
   },
   {
    "name": "Not Found",
@@ -242,15 +242,15 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 150,
+   "current": 152,
    "previous": 109,
-   "diff": 41
+   "diff": 43
   },
   {
    "name": "Healthcare",
-   "current": 192,
+   "current": 197,
    "previous": 161,
-   "diff": 31
+   "diff": 36
   },
   {
    "name": "Agriculture and Food Production",
@@ -272,15 +272,15 @@
   },
   {
    "name": "Manufacturing",
-   "current": 189,
+   "current": 191,
    "previous": 175,
-   "diff": 14
+   "diff": 16
   },
   {
    "name": "Transportation",
-   "current": 51,
+   "current": 54,
    "previous": 38,
-   "diff": 13
+   "diff": 16
   }
  ],
  "new_groups": [
@@ -293,7 +293,6 @@
   "black nevas",
   "black-eris",
   "booba team",
-  "brain cipher",
   "climax",
   "gorgona",
   "h4x0r laab",
@@ -301,12 +300,14 @@
   "kn0tt",
   "kotik",
   "leakeddata",
+  "leaknet",
   "memory hole",
   "obsoft",
   "onslaught",
   "osiris2026",
   "puppeteer",
   "redwire",
+  "run some wares",
   "sanguis",
   "shard",
   "soul",
@@ -316,7 +317,6 @@
   "takeover",
   "tempest",
   "the cabal",
-  "the gentlemen",
   "thecabal",
   "ven0m"
  ],
