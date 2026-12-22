@@ -1,7 +1,235 @@
 {
- "generated_at": "2026-12-22T14:23:27.487728+00:00",
- "total": 39,
+ "generated_at": "2026-12-22T14:45:46.300567+00:00",
+ "total": 45,
  "articles": [
+  {
+   "id": "20261222-023",
+   "title": "くらさぽコネクト、入居者・オーナー向けサービスを再開　個人情報漏えいを確認し個別通知へ",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "日本情報クリエイトは12月22日、不正アクセスのため停止していた不動産管理向けサービス「くらさぽコネクト」を同日午前9時から再開すると発表した。21日には個人情報を含むデータの漏えいを確認しており、対象となる顧客への個別連絡を進める。",
+   "tags": [
+    "くらさぽコネクト",
+    "不正アクセス",
+    "情報漏えい",
+    "復旧"
+   ],
+   "sources": [
+    {
+     "name": "日本情報クリエイト：サービス再開のお知らせ（12月22日）",
+     "url": "https://support.n-create.co.jp/information/info_20261222.php"
+    },
+    {
+     "name": "日本情報クリエイト：個人情報漏えいに関する発表（12月21日）",
+     "url": "https://www.n-create.co.jp/pr/news/20261221_info/"
+    },
+    {
+     "name": "ヴィガーコーポレーション：調査結果とサービス再開",
+     "url": "https://www.vigor-corp.co.jp/news/detail/453691"
+    }
+   ],
+   "created_at": "2026-12-22T21:02:33+09:00",
+   "updated_at": "2026-12-22T21:02:33+09:00",
+   "published_at": "2026-12-22T23:44:53+09:00",
+   "html": "<p>日本情報クリエイトは12月22日、不正アクセスのため停止していた不動産管理向けサービス「くらさぽコネクト」を同日午前9時から再開すると発表した。21日には個人情報を含むデータの漏えいを確認しており、対象となる顧客への個別連絡を進める。</p>\n<h2 id=\"約62時間の停止を経て4機能を再開\">約62時間の停止を経て4機能を再開</h2>\n<p>同社は19日19時頃からサービスを停止し、安全性の確認と対策を進めていた。今回の再開対象は、入居者アプリ、オーナーアプリ、不動産会社向け管理ページ、賃貸管理ソフト「賃貸革命」との連携機能の4つである。</p>\n<p>再開後も監視強化と調査を継続する。同社は20日に個人情報保護委員会へ速報を提出済みであり、本人への通知や二次被害の防止は不動産会社と連携して行うとしている。</p>\n<h2 id=\"利用企業が公表した影響範囲\">利用企業が公表した影響範囲</h2>\n<p>利用企業のヴィガーコーポレーションは、提供元の調査で自社の会社名、代表者名、住所、電話番号、メールアドレスなどの登録情報が流出したと説明した。同社の入居者・オーナーの個人情報については、発表時点で流出が確認されていない。</p>\n<p>これは同社が把握した範囲の結果であり、サービス全体の漏えい件数や対象項目は提供元の21日付発表では明示されていない。同社は22日9時の再開も確認し、利用者に最新版アプリへの更新を案内している。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>利用する不動産会社では、停止中に電話などで受け付けた修繕依頼や問い合わせを再開後の管理システムに反映し、対応漏れを防ぎたい。情報漏えいについては、個々の顧客が預けたデータの影響を提供元から確認し、通知が必要な対象を整理することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://support.n-create.co.jp/information/info_20261222.php\" rel=\"noopener\">日本情報クリエイト：サービス再開のお知らせ（12月22日）</a></li><li><a href=\"https://www.n-create.co.jp/pr/news/20261221_info/\" rel=\"noopener\">日本情報クリエイト：個人情報漏えいに関する発表（12月21日）</a></li><li><a href=\"https://www.vigor-corp.co.jp/news/detail/453691\" rel=\"noopener\">ヴィガーコーポレーション：調査結果とサービス再開</a></li></ul>"
+  },
+  {
+   "id": "20261222-024",
+   "title": "チャットプラスの不正アクセス、利用企業で影響範囲の公表続く　サイボウズなどが個別通知へ",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "オンライン資格講座「スタディング」を運営するKIYOラーニングは12月22日、委託先のチャットプラスへの不正アクセスで、176名の氏名とメールアドレスが漏えいした可能性があると発表した。21日にはサイボウズも、パートナー向けの情報11,518件が漏えいした可能性を公表している。",
+   "tags": [
+    "チャットプラス",
+    "不正アクセス",
+    "情報漏えい",
+    "委託先管理"
+   ],
+   "sources": [
+    {
+     "name": "KIYOラーニング：スタディングの第3報（12月22日）",
+     "url": "https://studying.jp/news/20261222.html"
+    },
+    {
+     "name": "サイボウズ：オフィシャルパートナーへの影響（12月21日）",
+     "url": "https://topics.cybozu.co.jp/news/2026/12/21-19617.html"
+    },
+    {
+     "name": "チャットプラス：第3報（12月17日）",
+     "url": "https://chatplus.jp/news/news2026121/"
+    },
+    {
+     "name": "チャットプラス：第2報（12月8日）",
+     "url": "https://chatplus.jp/news/news20261208/"
+    }
+   ],
+   "created_at": "2026-12-22T21:59:02+09:00",
+   "updated_at": "2026-12-22T21:59:02+09:00",
+   "published_at": "2026-12-22T23:44:53+09:00",
+   "html": "<p>オンライン資格講座「スタディング」を運営するKIYOラーニングは12月22日、委託先のチャットプラスへの不正アクセスで、176名の氏名とメールアドレスが漏えいした可能性があると発表した。21日にはサイボウズも、パートナー向けの情報11,518件が漏えいした可能性を公表している。</p>\n<h2 id=\"利用企業によって異なる影響\">利用企業によって異なる影響</h2>\n<p>スタディングでは当初最大187名が対象とされていたが、調査により176名に絞られた。問い合わせ本文は対象外と判明し、対象者には既に個別連絡を行っている。</p>\n<p>サイボウズでは、パートナー専用ポータルで扱う氏名、所属企業、連絡先、アクセス情報から推定される地域などが対象となる。kintoneなどの製品内データや一般顧客の問い合わせには影響しないという。</p>\n<h2 id=\"提供元が確認した侵入と対策\">提供元が確認した侵入と対策</h2>\n<p>チャットプラスでは11月12〜17日に、ファイルのアップロード制限の不備を起点とする侵入が発生し、関連データベースやクラウドストレージへの不正アクセスを確認した。17日付の第3報では、利用企業の管理担当者情報が最大12,237件、自社サイトの訪問者・問い合わせ関連情報が最大6,901件の漏えい対象となり得ると説明した。いずれの件数にも同一人物の情報が重複している可能性がある。利用企業側の訪問者情報は別区分であり、その全体件数は示していない。</p>\n<p>提供元はサーバーの再構築や認証情報・暗号鍵の変更を実施し、外部機関の検証後に通常運用を継続している。17日時点で情報の不正利用による二次被害は確認していない。</p>\n<p>利用企業は提供元から受領した対象データを自社のチャット設定や利用目的と照合し、対象者と通知範囲を確定する必要がある。問い合わせ本文の有無など、実際に委託していた情報の内容が対応判断を左右する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://studying.jp/news/20261222.html\" rel=\"noopener\">KIYOラーニング：スタディングの第3報（12月22日）</a></li><li><a href=\"https://topics.cybozu.co.jp/news/2026/12/21-19617.html\" rel=\"noopener\">サイボウズ：オフィシャルパートナーへの影響（12月21日）</a></li><li><a href=\"https://chatplus.jp/news/news2026121/\" rel=\"noopener\">チャットプラス：第3報（12月17日）</a></li><li><a href=\"https://chatplus.jp/news/news20261208/\" rel=\"noopener\">チャットプラス：第2報（12月8日）</a></li></ul>"
+  },
+  {
+   "id": "20261222-025",
+   "title": "Hitachi Replication Managerに9件の脆弱性　認証不要で悪用可能な欠陥、最大CVSS 9.8",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "日立製作所がCVE採番機関として12月22日に公開した情報から、ストレージのデータ複製を管理する「Hitachi Replication Manager」に9件の脆弱性が確認された。認証を必要としない攻撃が想定され、OSコマンドの不適切な処理や認証の欠落など6件のCVSS v3.1基本値は9.8である。9.0.3-00未満のバージョンが影響を受ける。",
+   "tags": [
+    "Hitachi",
+    "Replication Manager",
+    "脆弱性",
+    "ストレージ管理"
+   ],
+   "sources": [
+    {
+     "name": "日立（CNA）：CVE-2026-140449 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140449.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140450 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140450.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140451 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140451.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140452 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140452.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140453 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140453.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140454 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140454.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140455 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140455.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140456 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140456.json"
+    },
+    {
+     "name": "日立（CNA）：CVE-2026-140457 原本",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140457.json"
+    },
+    {
+     "name": "日立：Replication Managerの製品機能解説",
+     "url": "https://www.hitachi.co.jp/products/it/it-pf/mag/nattoku/02/p05.html"
+    }
+   ],
+   "created_at": "2026-12-22T23:05:37+09:00",
+   "updated_at": "2026-12-22T23:05:37+09:00",
+   "published_at": "2026-12-22T23:44:53+09:00",
+   "html": "<p>日立製作所がCVE採番機関として12月22日に公開した情報から、ストレージのデータ複製を管理する「Hitachi Replication Manager」に9件の脆弱性が確認された。認証を必要としない攻撃が想定され、OSコマンドの不適切な処理や認証の欠落など6件のCVSS v3.1基本値は9.8である。9.0.3-00未満のバージョンが影響を受ける。</p>\n<h2 id=\"脆弱性の概要\">脆弱性の概要</h2>\n<p>9件はいずれも日立のCNA（CVE採番機関）による評価で、ネットワーク経由の攻撃が可能であり、事前の権限や利用者の操作を必要としないとされる。弱点の種類と想定される影響は以下のとおりである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>CVE番号</th><th>弱点</th><th>CVSS v3.1</th><th>主な影響</th></tr></thead><tbody><tr><td>CVE-2026-140449</td><td>ファイル参照先の制限不備</td><td>7.5</td><td>情報漏えい</td></tr><tr><td>CVE-2026-140450</td><td>ファイル参照先の制限不備</td><td>9.8</td><td>機密性・完全性・可用性への重大な影響</td></tr><tr><td>CVE-2026-140451</td><td>ファイル名の外部入力の制限不備</td><td>9.1</td><td>改ざん・サービス停止</td></tr><tr><td>CVE-2026-140452</td><td>同上</td><td>9.4</td><td>改ざん・サービス停止・一部情報漏えい</td></tr><tr><td>CVE-2026-140453</td><td>同上</td><td>9.8</td><td>機密性・完全性・可用性への重大な影響</td></tr><tr><td>CVE-2026-140454</td><td>OSコマンドに渡す入力の処理不備</td><td>9.8</td><td>意図しないOSコマンドの実行</td></tr><tr><td>CVE-2026-140455</td><td>スタックのバッファオーバーフロー</td><td>9.8</td><td>メモリ破壊など</td></tr><tr><td>CVE-2026-140456</td><td>ヒープのバッファオーバーフロー</td><td>9.8</td><td>メモリ破壊など</td></tr><tr><td>CVE-2026-140457</td><td>重要機能における認証の欠落</td><td>9.8</td><td>本来認証が必要な機能への不正アクセス</td></tr></tbody></table></div>\n<p>ファイル参照先の制限不備は、本来アクセスを認めない場所のファイルが処理対象になり得る問題である。一方、バッファオーバーフローは確保された記憶領域を超えてデータを書き込み、正常な処理を損なう問題である。具体的な対象機能や実際の悪用について、確認したCVE原本には詳細な記載がない。</p>\n<h2 id=\"対応策\">対応策</h2>\n<p>9件すべてについて、CVE原本は9.0.3-00を影響対象外となる最初の版としている。利用企業は管理サーバーの導入バージョンを確認し、保守窓口で適用条件を確認の上、修正版への更新を優先する。更新までの間は管理機能への接続元を必要な管理ネットワークに制限し、不審なアクセス記録や管理設定の変更を確認する。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>Replication Managerはストレージのコピー構成や状態を管理するため、障害復旧にも関わる管理基盤である。管理サーバーの侵害が疑われる場合、製品自体の復旧だけでなく、コピー構成、複製先の状態、復旧に利用するデータの健全性を独立して確認することが望ましい。これは製品の役割から導く対応上の示唆であり、今回の脆弱性による実際の複製データの被害が確認されたという意味ではない。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140449.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140449 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140450.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140450 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140451.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140451 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140452.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140452 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140453.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140453 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140454.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140454 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140455.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140455 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140456.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140456 原本</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140457.json\" rel=\"noopener\">日立（CNA）：CVE-2026-140457 原本</a></li><li><a href=\"https://www.hitachi.co.jp/products/it/it-pf/mag/nattoku/02/p05.html\" rel=\"noopener\">日立：Replication Managerの製品機能解説</a></li></ul>"
+  },
+  {
+   "id": "20261222-026",
+   "title": "アクア、コインランドリー決済を順次再開　不正アクセス後の蓄積データ処理が残る",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "アクアは12月22日、不正アクセスに伴って停止していたコインランドリー向けの決済サービスなどを同日14時から順次再開すると発表した。店舗に蓄積されたデータの処理とICカードのポイント復旧が残っており、店舗や連携先ごとの復旧時期は異なる。",
+   "tags": [
+    "アクア",
+    "不正アクセス",
+    "決済",
+    "復旧"
+   ],
+   "sources": [
+    {
+     "name": "アクア：利用者向け第3報（12月22日）",
+     "url": "https://aqua-has.com/wp-content/uploads/2026/12/AQUA_laundry_system_service_suspension_notice1222.pdf"
+    },
+    {
+     "name": "アクア：加盟店向け第3報（12月21日）",
+     "url": "https://aqua-has.com/biz/wp-content/uploads/2026/12/Service_Disruption_Notice_261221.pdf"
+    },
+    {
+     "name": "アクア：加盟店向け第2報（12月17日）",
+     "url": "https://aqua-has.com/biz/wp-content/uploads/2026/12/Service_Disruption_Notice_261217.pdf"
+    }
+   ],
+   "created_at": "2026-12-22T23:11:51+09:00",
+   "updated_at": "2026-12-22T23:11:51+09:00",
+   "published_at": "2026-12-22T23:44:53+09:00",
+   "html": "<p>アクアは12月22日、不正アクセスに伴って停止していたコインランドリー向けの決済サービスなどを同日14時から順次再開すると発表した。店舗に蓄積されたデータの処理とICカードのポイント復旧が残っており、店舗や連携先ごとの復旧時期は異なる。</p>\n<h2 id=\"不正アクセスで管理システムを停止\">不正アクセスで管理システムを停止</h2>\n<p>同社は12月12日と13日に通信障害が発生したことを受け、13日12時50分に被害拡大防止のためシステムを停止した。17日の加盟店向け発表では不正アクセスが原因と特定され、データベースのログ調査では不正アクセスの痕跡を確認しておらず、個人情報やICカードの残高・ポイントへの影響も確認されていないと説明した。</p>\n<h2 id=\"店舗単位の復旧とデータの反映に時間\">店舗単位の復旧とデータの反映に時間</h2>\n<p>加盟店向けの21日付発表によれば、システムの安全性と動作を確認した後、通信を段階的に再開し、店舗の集中精算端末を順次復旧する計画である。通信状況などによっては現地での作業も必要となる。</p>\n<p>停止中に各店舗の機器へ蓄積した利用履歴や売上情報が一斉に送信されることから、再開後もしばらく決済や売上情報の反映に遅れが生じる可能性がある。同社は23日頃の安定化を見込み、ICカードのチャージポイントについては25日18時までの復旧を目指している。新規発行・機器利用に伴うポイントは別途集計する。</p>\n<p>利用者向け発表では、停止期間中に利用したICカードの残高を店舗の集中精算端末で照会するよう案内している。</p>\n<p>加盟店では、復旧の有無に加え、停止中の売上と復旧後の計上額、ICカードの利用履歴の整合を確認することが重要となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://aqua-has.com/wp-content/uploads/2026/12/AQUA_laundry_system_service_suspension_notice1222.pdf\" rel=\"noopener\">アクア：利用者向け第3報（12月22日）</a></li><li><a href=\"https://aqua-has.com/biz/wp-content/uploads/2026/12/Service_Disruption_Notice_261221.pdf\" rel=\"noopener\">アクア：加盟店向け第3報（12月21日）</a></li><li><a href=\"https://aqua-has.com/biz/wp-content/uploads/2026/12/Service_Disruption_Notice_261217.pdf\" rel=\"noopener\">アクア：加盟店向け第2報（12月17日）</a></li></ul>"
+  },
+  {
+   "id": "20261222-027",
+   "title": "Wantedly、Web版の再開を延期　採用管理は再開も4時間分の操作を再入力へ",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ウォンテッドリーは12月22日18時、不正アクセスに伴う全サービス停止について第5報を発表した。採用管理システム「Wantedly Hire」は21日18時11分に再開した一方、ビジネスSNS「Wantedly」のWeb版は再開を延期する。次の再開見通しは25日までに公表する。",
+   "tags": [
+    "Wantedly",
+    "不正アクセス",
+    "情報漏えい",
+    "復旧"
+   ],
+   "sources": [
+    {
+     "name": "ウォンテッドリー：不正アクセス第5報（12月22日）",
+     "url": "https://wantedlyinc.com/notice/5.html"
+    },
+    {
+     "name": "ウォンテッドリー：Wantedly Hire再開時の対応（12月21日）",
+     "url": "https://help-hire.wantedly.com/hc/ja/articles/65559509318681"
+    },
+    {
+     "name": "ウォンテッドリー：不正アクセス第4報（12月15日）",
+     "url": "https://wantedlyinc.com/notice/4.html"
+    }
+   ],
+   "created_at": "2026-12-22T23:16:38+09:00",
+   "updated_at": "2026-12-22T23:16:38+09:00",
+   "published_at": "2026-12-22T23:44:53+09:00",
+   "html": "<p>ウォンテッドリーは12月22日18時、不正アクセスに伴う全サービス停止について第5報を発表した。採用管理システム「Wantedly Hire」は21日18時11分に再開した一方、ビジネスSNS「Wantedly」のWeb版は再開を延期する。次の再開見通しは25日までに公表する。</p>\n<h2 id=\"クラウド環境への不正アクセスと情報取得\">クラウド環境への不正アクセスと情報取得</h2>\n<p>13日にサービスの機能不備を起点とするサーバー侵入が確認され、システム用認証情報が窃取された。クラウド環境への不正アクセスも判明し、同日14時8分に全サービスを停止した。</p>\n<p>第5報に記載された取得確認済み情報には、Wantedly People利用者の氏名・メールアドレス各5,469件、勤務先・役職6,128件、Wantedly Hireの企業担当者の内部識別子3,540件が含まれる。後者のうち2,395件にはメールアドレス、129件には電話番号が含まれる。項目ごとの件数であり、合計を被害者数とみなすことはできない。</p>\n<h2 id=\"採用管理の復旧後に必要な作業\">採用管理の復旧後に必要な作業</h2>\n<p>Wantedly Hireでは安全性を確保するため13日10時時点のデータで再開した。停止までの約4時間に入力された候補者情報、選考状況、評価や面接日程などは再入力が必要となる。外部採用媒体からの自動取り込みやレポート機能は再開時点では停止している。</p>\n<p>また、パスワード認証利用者の再設定、公開API・MCPのアクセストークンの再発行、Slackとの再接続が必要となる。停止中の受信メールは順次取り込まれるが、個別の受信通知は行われない。</p>\n<p>採用部門では停止中に別経路で受け付けた応募や選考記録を照合し、未対応の候補者や未送信メールがないか確認したい。復旧した機能と業務上のデータ欠落を区別する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://wantedlyinc.com/notice/5.html\" rel=\"noopener\">ウォンテッドリー：不正アクセス第5報（12月22日）</a></li><li><a href=\"https://help-hire.wantedly.com/hc/ja/articles/65559509318681\" rel=\"noopener\">ウォンテッドリー：Wantedly Hire再開時の対応（12月21日）</a></li><li><a href=\"https://wantedlyinc.com/notice/4.html\" rel=\"noopener\">ウォンテッドリー：不正アクセス第4報（12月15日）</a></li></ul>"
+  },
+  {
+   "id": "20261222-028",
+   "title": "eventos、年末年始に予防停止へ　不正アクセスで74社の会員情報取得を確認",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "bravesoftは12月21日、イベント運営サービス「eventos」と出展ブースターを12月27日20時から2027年1月5日11時まで予防的に停止すると発表した。同社は12月上旬の不正アクセスで、利用企業74社のイベント参加者情報が取得されたことを確認している。漏えいのおそれがあるデータは延べ約198万件である。",
+   "tags": [
+    "eventos",
+    "bravesoft",
+    "不正アクセス",
+    "情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "bravesoft：eventos不正アクセスの最新情報（12月21日更新）",
+     "url": "https://eventos.tokyo/incident/"
+    },
+    {
+     "name": "bravesoft：確報の連名受付（12月17日）",
+     "url": "https://eventos.tokyo/information/20261217/"
+    },
+    {
+     "name": "日本自動車工業会：公式アプリの情報漏えい（12月18日）",
+     "url": "https://www.jama.or.jp/release/news_release/2026/3960/"
+    },
+    {
+     "name": "KDDI：イベント参加者情報の漏えい（12月18日）",
+     "url": "https://www.kddi.com/important-news/20261217"
+    }
+   ],
+   "created_at": "2026-12-22T23:24:52+09:00",
+   "updated_at": "2026-12-22T23:24:52+09:00",
+   "published_at": "2026-12-22T23:44:53+09:00",
+   "html": "<p>bravesoftは12月21日、イベント運営サービス「eventos」と出展ブースターを12月27日20時から2027年1月5日11時まで予防的に停止すると発表した。同社は12月上旬の不正アクセスで、利用企業74社のイベント参加者情報が取得されたことを確認している。漏えいのおそれがあるデータは延べ約198万件である。</p>\n<h2 id=\"管理基盤の侵害が複数企業に波及\">管理基盤の侵害が複数企業に波及</h2>\n<p>運営会社のシステム管理画面への不正ログインを起点として、外部連携用の認証情報が第三者に悪用された。利用企業の一部では会員情報や申込・決済の記録も閲覧・出力された。12月10日に事態を確認し、侵入経路の遮断と認証情報の変更を行った。</p>\n<p>約198万件は複数イベントへの登録による重複を含む。クレジットカード番号とパスワードは対象に含まれず、来場者アカウントへの不正ログインも確認されていない。出展社管理画面への影響は調査中である。</p>\n<h2 id=\"主催者によって異なる被害項目\">主催者によって異なる被害項目</h2>\n<p>日本自動車工業会はJapan Mobility Show 2025公式アプリのメールアドレス54,221件の漏えいを確認した。KDDIはKDDI SUMMIT 2026の参加者情報が最大12,887件漏えいしたと発表し、氏名や連絡先などを対象としている。</p>\n<h2 id=\"年末年始の運用と報告\">年末年始の運用と報告</h2>\n<p>bravesoftは影響の有無を問わず、利用企業の管理画面における二段階認証を必須とした。また、情報漏えいに関する個人情報保護委員会への確報を2027年2月8日までに提出する予定とし、対象企業との連名報告の受付を進めている。</p>\n<p>計画停止中は管理画面だけでなく、eventos上のイベントサイト・アプリも利用できない。主催者は告知や受付などへの影響を事前に確認し、停止中の代替手段を用意する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://eventos.tokyo/incident/\" rel=\"noopener\">bravesoft：eventos不正アクセスの最新情報（12月21日更新）</a></li><li><a href=\"https://eventos.tokyo/information/20261217/\" rel=\"noopener\">bravesoft：確報の連名受付（12月17日）</a></li><li><a href=\"https://www.jama.or.jp/release/news_release/2026/3960/\" rel=\"noopener\">日本自動車工業会：公式アプリの情報漏えい（12月18日）</a></li><li><a href=\"https://www.kddi.com/important-news/20261217\" rel=\"noopener\">KDDI：イベント参加者情報の漏えい（12月18日）</a></li></ul>"
+  },
   {
    "id": "20261222-019",
    "title": "Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も",

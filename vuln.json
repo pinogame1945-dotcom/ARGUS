@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:23:27.397402+00:00",
+ "generated_at": "2026-12-22T14:45:46.183030+00:00",
  "total": 1861,
  "recent_7d": 37,
  "items": [
@@ -13,7 +13,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
    "ransomware": "Unknown",
-   "epss": 0.01124,
+   "epss": 0.01,
    "summary_ja": "cPanel & WHM向けAcronis Backupプラグインのシステムログ収集における不適切な認可により、ローカルでの権限昇格が可能になる脆弱性。"
   },
   {
@@ -26,7 +26,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
    "ransomware": "Unknown",
-   "epss": 0.03502,
+   "epss": 0.03462,
    "summary_ja": "cPanel & WHM向けAcronis BackupプラグインのOSコマンドインジェクションにより、ローカルでの権限昇格が可能になる脆弱性。"
   },
   {
@@ -39,7 +39,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
    "ransomware": "Unknown",
-   "epss": 0.0408,
+   "epss": 0.03843,
    "summary_ja": "Mitel MiCollabのOSコマンドインジェクションにより、認証なしのリモート攻撃者が任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -52,7 +52,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
    "ransomware": "Unknown",
-   "epss": 0.01572,
+   "epss": 0.01376,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）にハードコードされた認証情報があり、認証なしのリモート攻撃者が会議機能へ不正アクセスできる脆弱性。"
   },
   {
@@ -65,7 +65,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
    "ransomware": "Unknown",
-   "epss": 0.02095,
+   "epss": 0.02451,
    "summary_ja": "Mitel MiCollab／MiVoiceのクライアントサービスにおける危険なファイルの無制限アップロードにより、認証済み攻撃者が不正なファイルを配置できる脆弱性。"
   },
   {
@@ -78,7 +78,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
-   "epss": 0.03403,
+   "epss": 0.03163,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のOSコマンドインジェクションにより、管理者権限を持つ認証済み攻撃者が任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -91,7 +91,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
-   "epss": 0.01649,
+   "epss": 0.01488,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のSQLインジェクションにより、管理者権限を持つ認証済み攻撃者がデータベースへ不正な操作を行える脆弱性。"
   },
   {
@@ -104,7 +104,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
    "ransomware": "Unknown",
-   "epss": 0.00642,
+   "epss": 0.0057,
    "summary_ja": "Mitel MiCollabのNuPoint Unified Messagingにおける信頼できない検索パスの問題により、認証済みローカル攻撃者が昇格した権限で任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -117,7 +117,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
    "ransomware": "Unknown",
-   "epss": 0.01771,
+   "epss": 0.01739,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）における安全でないデフォルト値での初期化により、認証なしの攻撃者が事前に配置された不正な処理を実行できる脆弱性。"
   },
   {
@@ -130,7 +130,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
-   "epss": 0.03292,
+   "epss": 0.03128,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のOSコマンドインジェクションにより、認証済み攻撃者がシステムの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -169,7 +169,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
    "ransomware": "Unknown",
-   "epss": 0.02714,
+   "epss": 0.02874,
    "summary_ja": "Ping Identity PingAMにおける入力制限の不備により、予約済みIDと一致するユーザー名を登録して一時的に昇格したアクセスを得られる脆弱性。"
   },
   {
@@ -702,7 +702,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
    "ransomware": "Unknown",
-   "epss": 0.39686,
+   "epss": 0.71814,
    "summary_ja": "GeoServerでXMLインジェクションが可能で、未認証の遠隔攻撃者がWFS 2.0の細工したIDパラメーターによりローカルファイルの読み取りや任意URLへのアクセスを行える脆弱性。他の脆弱性と連鎖すると未認証の遠隔コード実行に至る恐れがある。"
   },
   {
@@ -962,7 +962,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
    "ransomware": "Unknown",
-   "epss": 0.01243,
+   "epss": 0.01379,
    "summary_ja": null
   },
   {

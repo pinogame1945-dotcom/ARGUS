@@ -111,25 +111,25 @@
    "diff": 11
   },
   {
-   "name": "aoqin",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "sanguis",
    "current": 10,
    "previous": 5,
    "diff": 5
   },
   {
-   "name": "kn0tt",
+   "name": "aoqin",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "ransomhouse",
+   "name": "kn0tt",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -153,9 +153,9 @@
    "diff": 3
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -197,27 +197,27 @@
    "diff": 8
   },
   {
-   "name": "Italy",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "China",
-   "current": 5,
+   "name": "Italy",
+   "current": 6,
    "previous": 0,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "NZ",
    "current": 5,
    "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "AU",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 7
   },
   {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 23,
-   "diff": 4
-  },
-  {
    "name": "Healthcare",
    "current": 47,
    "previous": 43,
+   "diff": 4
+  },
+  {
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 23,
    "diff": 4
   },
   {
