@@ -1,14 +1,14 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 798,
- "previous_total": 429,
- "change_pct": 86.0,
+ "current_total": 729,
+ "previous_total": 456,
+ "change_pct": 59.9,
  "change_note": null,
  "group_ranking": [
   {
    "name": "bavacai",
-   "count": 246
+   "count": 245
   },
   {
    "name": "2027 dataleaks",
@@ -16,7 +16,7 @@
   },
   {
    "name": "medusalocker",
-   "count": 96
+   "count": 95
   },
   {
    "name": "thegentlemen",
@@ -27,24 +27,12 @@
    "count": 24
   },
   {
-   "name": "braincipher",
-   "count": 22
-  },
-  {
    "name": "memory hole",
    "count": 20
   },
   {
-   "name": "sanguis",
-   "count": 15
-  },
-  {
    "name": "rhysida",
-   "count": 15
-  },
-  {
-   "name": "qilin",
-   "count": 12
+   "count": 14
   },
   {
    "name": "tempest",
@@ -55,30 +43,42 @@
    "count": 11
   },
   {
-   "name": "emperador",
+   "name": "qilin",
+   "count": 11
+  },
+  {
+   "name": "sanguis",
    "count": 10
   },
   {
    "name": "genesis",
-   "count": 10
+   "count": 7
+  },
+  {
+   "name": "ven0m",
+   "count": 7
   },
   {
    "name": "incransom",
-   "count": 9
+   "count": 6
+  },
+  {
+   "name": "metaencryptor",
+   "count": 6
   }
  ],
  "group_contribution": [
   {
    "name": "bavacai",
-   "current": 246,
-   "previous": 0,
-   "diff": 246
+   "current": 245,
+   "previous": 1,
+   "diff": 244
   },
   {
    "name": "medusalocker",
-   "current": 96,
-   "previous": 0,
-   "diff": 96
+   "current": 95,
+   "previous": 1,
+   "diff": 94
   },
   {
    "name": "2027 dataleaks",
@@ -93,57 +93,33 @@
    "diff": 20
   },
   {
-   "name": "sanguis",
-   "current": 15,
-   "previous": 0,
-   "diff": 15
-  },
-  {
    "name": "tempest",
    "current": 12,
    "previous": 0,
    "diff": 12
   },
   {
-   "name": "genesis",
-   "current": 10,
-   "previous": 2,
-   "diff": 8
-  },
-  {
    "name": "vortex",
    "current": 11,
-   "previous": 3,
-   "diff": 8
-  },
-  {
-   "name": "endzone",
-   "current": 7,
    "previous": 0,
-   "diff": 7
+   "diff": 11
   },
   {
-   "name": "emperador",
+   "name": "sanguis",
    "current": 10,
-   "previous": 3,
-   "diff": 7
-  },
-  {
-   "name": "handsome boy hacking club",
-   "current": 5,
-   "previous": 0,
+   "previous": 5,
    "diff": 5
   },
   {
-   "name": "osiris2026",
+   "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "incransom",
-   "current": 9,
-   "previous": 5,
+   "name": "aoqin leaks",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -153,18 +129,42 @@
    "diff": 4
   },
   {
-   "name": "barracuda",
-   "current": 6,
-   "previous": 2,
+   "name": "aoqin",
+   "current": 4,
+   "previous": 0,
    "diff": 4
+  },
+  {
+   "name": "sub-rosa",
+   "current": 4,
+   "previous": 1,
+   "diff": 3
+  },
+  {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "global secret group",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "climax inc",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 379,
-   "previous": 69,
-   "diff": 310
+   "current": 347,
+   "previous": 96,
+   "diff": 251
   },
   {
    "name": "Non Disponibile",
@@ -193,14 +193,8 @@
   {
    "name": "ES",
    "current": 8,
-   "previous": 1,
-   "diff": 7
-  },
-  {
-   "name": "BR",
-   "current": 13,
-   "previous": 7,
-   "diff": 6
+   "previous": 0,
+   "diff": 8
   },
   {
    "name": "Canada",
@@ -215,6 +209,12 @@
    "diff": 6
   },
   {
+   "name": "China",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "NZ",
    "current": 5,
    "previous": 0,
@@ -224,45 +224,39 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 416,
-   "previous": 37,
-   "diff": 379
+   "current": 390,
+   "previous": 63,
+   "diff": 327
   },
   {
    "name": "Not Found",
-   "current": 74,
-   "previous": 37,
-   "diff": 37
+   "current": 72,
+   "previous": 34,
+   "diff": 38
   },
   {
    "name": "Hospitality",
-   "current": 15,
+   "current": 14,
    "previous": 7,
-   "diff": 8
-  },
-  {
-   "name": "Financial Services",
-   "current": 29,
-   "previous": 22,
    "diff": 7
   },
   {
-   "name": "Healthcare",
-   "current": 48,
-   "previous": 42,
-   "diff": 6
-  },
-  {
    "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 8,
+   "current": 11,
+   "previous": 7,
    "diff": 4
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 16,
+   "name": "Financial Services",
+   "current": 26,
+   "previous": 23,
    "diff": 3
+  },
+  {
+   "name": "Construction",
+   "current": 3,
+   "previous": 1,
+   "diff": 2
   },
   {
    "name": "Automotive",
@@ -271,27 +265,30 @@
    "diff": 2
   },
   {
-   "name": "Education",
-   "current": 13,
-   "previous": 11,
-   "diff": 2
+   "name": "Insurance",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
-   "name": "Construction",
-   "current": 3,
+   "name": "Education",
+   "current": 12,
+   "previous": 11,
+   "diff": 1
+  },
+  {
+   "name": "Legal",
+   "current": 1,
    "previous": 1,
-   "diff": 2
+   "diff": 0
   }
  ],
  "new_groups": [
   "aoqin leaks",
-  "bavacai",
   "black nevas",
   "climax",
   "leakeddata",
   "memory hole",
-  "osiris2026",
-  "sanguis",
   "soul",
   "space bears",
   "takeover",

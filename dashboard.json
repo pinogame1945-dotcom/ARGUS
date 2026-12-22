@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T23:44:37.510123+00:00",
+ "generated_at": "2026-12-22T00:51:37.431516+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31741,
-  "recent_30d": 1971,
+  "total": 31742,
+  "recent_30d": 1953,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "n0n",
-    "count": 162
+    "count": 161
    },
    {
     "name": "thegentlemen",
@@ -23,15 +23,15 @@
    },
    {
     "name": "medusalocker",
-    "count": 105
+    "count": 102
    },
    {
     "name": "qilin",
-    "count": 98
+    "count": 97
    },
    {
     "name": "incransom",
-    "count": 49
+    "count": 46
    },
    {
     "name": "braincipher",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 44
+    "count": 43
    },
    {
     "name": "alduin",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 611
+    "count": 610
    },
    {
     "name": "アメリカ",
-    "count": 547
+    "count": 541
    },
    {
     "name": "イギリス",
@@ -93,19 +93,19 @@
    },
    {
     "name": "フランス",
-    "count": 48
+    "count": 47
    },
    {
     "name": "スイス",
     "count": 47
    },
    {
-    "name": "インド",
-    "count": 37
+    "name": "イタリア",
+    "count": 35
    },
    {
-    "name": "イタリア",
-    "count": 36
+    "name": "インド",
+    "count": 34
    },
    {
     "name": "オーストラリア",
@@ -121,7 +121,7 @@
    },
    {
     "name": "フィリピン",
-    "count": 18
+    "count": 17
    },
    {
     "name": "日本",
@@ -131,15 +131,15 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 630
+    "count": 627
    },
    {
     "name": "専門サービス",
-    "count": 190
+    "count": 189
    },
    {
     "name": "医療",
-    "count": 186
+    "count": 184
    },
    {
     "name": "製造業",
@@ -147,19 +147,19 @@
    },
    {
     "name": "テクノロジー",
-    "count": 158
+    "count": 154
    },
    {
     "name": "小売・EC",
-    "count": 150
+    "count": 149
    },
    {
     "name": "その他",
-    "count": 108
+    "count": 106
    },
    {
     "name": "金融",
-    "count": 87
+    "count": 86
    },
    {
     "name": "政府・防衛",
@@ -167,11 +167,11 @@
    },
    {
     "name": "教育",
-    "count": 52
+    "count": 50
    },
    {
     "name": "運輸",
-    "count": 50
+    "count": 49
    },
    {
     "name": "宿泊・観光",
@@ -183,7 +183,7 @@
    },
    {
     "name": "農業・食品",
-    "count": 38
+    "count": 37
    },
    {
     "name": "建設",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1665
+    "count": 1666
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 73.3,
-  "sector_known_pct": 77.0
+  "country_known_pct": 73.1,
+  "sector_known_pct": 76.8
  },
  "commercial_ok_only": {
-  "total": 16667,
-  "recent_30d": 709,
+  "total": 16668,
+  "recent_30d": 710,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -529,12 +529,12 @@
     "count": 22
    },
    {
-    "name": "memory hole",
+    "name": "qilin",
     "count": 20
    },
    {
-    "name": "qilin",
-    "count": 19
+    "name": "memory hole",
+    "count": 20
    },
    {
     "name": "sanguis",
@@ -603,11 +603,11 @@
     "count": 9
    },
    {
-    "name": "カナダ",
-    "count": 8
+    "name": "インド",
+    "count": 9
    },
    {
-    "name": "インド",
+    "name": "カナダ",
     "count": 8
    },
    {
@@ -650,7 +650,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 30
+    "count": 31
    },
    {
     "name": "製造業",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 709
+    "count": 710
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 42.2,
-  "sector_known_pct": 40.3
+  "country_known_pct": 42.3,
+  "sector_known_pct": 40.4
  }
 }

@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-21T23:44:37.742277+00:00",
+ "generated_at": "2026-12-22T00:51:37.698528+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-08",
-   "count": 43
-  },
   {
    "date": "2026-12-09",
    "count": 99
@@ -56,12 +52,16 @@
   {
    "date": "2026-12-21",
    "count": 67
+  },
+  {
+   "date": "2026-12-22",
+   "count": 1
   }
  ],
  "active_groups_7d": [
   {
    "name": "bavacai",
-   "count": 246
+   "count": 245
   },
   {
    "name": "2027 dataleaks",
@@ -69,7 +69,7 @@
   },
   {
    "name": "medusalocker",
-   "count": 96
+   "count": 95
   },
   {
    "name": "thegentlemen",
@@ -80,24 +80,12 @@
    "count": 24
   },
   {
-   "name": "braincipher",
-   "count": 22
-  },
-  {
    "name": "memory hole",
    "count": 20
   },
   {
-   "name": "sanguis",
-   "count": 15
-  },
-  {
    "name": "rhysida",
-   "count": 15
-  },
-  {
-   "name": "qilin",
-   "count": 12
+   "count": 14
   },
   {
    "name": "tempest",
@@ -108,16 +96,28 @@
    "count": 11
   },
   {
-   "name": "emperador",
+   "name": "qilin",
+   "count": 11
+  },
+  {
+   "name": "sanguis",
    "count": 10
   },
   {
    "name": "genesis",
-   "count": 10
+   "count": 7
+  },
+  {
+   "name": "ven0m",
+   "count": 7
   },
   {
    "name": "incransom",
-   "count": 9
+   "count": 6
+  },
+  {
+   "name": "metaencryptor",
+   "count": 6
   }
  ]
 }

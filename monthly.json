@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1971,
- "previous_total": 1253,
- "change_pct": 57.3,
+ "current_total": 1953,
+ "previous_total": 1231,
+ "change_pct": 58.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "n0n",
-   "count": 162
+   "count": 161
   },
   {
    "name": "thegentlemen",
@@ -24,15 +24,15 @@
   },
   {
    "name": "medusalocker",
-   "count": 105
+   "count": 102
   },
   {
    "name": "qilin",
-   "count": 98
+   "count": 97
   },
   {
    "name": "incransom",
-   "count": 49
+   "count": 46
   },
   {
    "name": "braincipher",
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 44
+   "count": 43
   },
   {
    "name": "alduin",
@@ -82,15 +82,15 @@
   },
   {
    "name": "medusalocker",
-   "current": 105,
-   "previous": 23,
-   "diff": 82
+   "current": 102,
+   "previous": 26,
+   "diff": 76
   },
   {
    "name": "n0n",
-   "current": 162,
-   "previous": 117,
-   "diff": 45
+   "current": 161,
+   "previous": 115,
+   "diff": 46
   },
   {
    "name": "alduin",
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "thegentlemen",
-   "current": 159,
-   "previous": 124,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "thegentlemen",
+   "current": 159,
+   "previous": 124,
    "diff": 35
   },
   {
@@ -130,8 +130,8 @@
   },
   {
    "name": "rhysida",
-   "current": 44,
-   "previous": 27,
+   "current": 43,
+   "previous": 26,
    "diff": 17
   },
   {
@@ -153,18 +153,18 @@
    "diff": 14
   },
   {
-   "name": "iah6477",
-   "current": 14,
-   "previous": 1,
+   "name": "shard",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 527,
-   "previous": 178,
-   "diff": 349
+   "current": 526,
+   "previous": 172,
+   "diff": 354
   },
   {
    "name": "Non Disponibile",
@@ -175,26 +175,26 @@
   {
    "name": "GB",
    "current": 102,
-   "previous": 41,
-   "diff": 61
+   "previous": 40,
+   "diff": 62
   },
   {
    "name": "US",
-   "current": 528,
-   "previous": 487,
-   "diff": 41
+   "current": 522,
+   "previous": 485,
+   "diff": 37
   },
   {
    "name": "CH",
    "current": 45,
-   "previous": 12,
-   "diff": 33
+   "previous": 10,
+   "diff": 35
   },
   {
    "name": "FR",
-   "current": 46,
-   "previous": 19,
-   "diff": 27
+   "current": 45,
+   "previous": 20,
+   "diff": 25
   },
   {
    "name": "BR",
@@ -217,8 +217,8 @@
   {
    "name": "AU",
    "current": 25,
-   "previous": 12,
-   "diff": 13
+   "previous": 11,
+   "diff": 14
   }
  ],
  "sector_bias": [
@@ -230,32 +230,32 @@
   },
   {
    "name": "Not Found",
-   "current": 177,
-   "previous": 124,
-   "diff": 53
-  },
-  {
-   "name": "Retail & E-Commerce",
-   "current": 150,
-   "previous": 110,
-   "diff": 40
+   "current": 174,
+   "previous": 123,
+   "diff": 51
   },
   {
    "name": "Professional Services",
-   "current": 190,
-   "previous": 150,
+   "current": 189,
+   "previous": 143,
+   "diff": 46
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 149,
+   "previous": 109,
    "diff": 40
   },
   {
    "name": "Healthcare",
-   "current": 186,
+   "current": 184,
    "previous": 161,
-   "diff": 25
+   "diff": 23
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 38,
-   "previous": 17,
+   "current": 37,
+   "previous": 16,
    "diff": 21
   },
   {
@@ -265,22 +265,22 @@
    "diff": 17
   },
   {
-   "name": "Financial Services",
-   "current": 87,
-   "previous": 76,
-   "diff": 11
+   "name": "Other",
+   "current": 106,
+   "previous": 93,
+   "diff": 13
   },
   {
    "name": "Transportation",
-   "current": 50,
-   "previous": 39,
+   "current": 49,
+   "previous": 38,
    "diff": 11
   },
   {
-   "name": "Technology",
-   "current": 158,
-   "previous": 147,
-   "diff": 11
+   "name": "Hospitality",
+   "current": 40,
+   "previous": 30,
+   "diff": 10
   }
  ],
  "new_groups": [
