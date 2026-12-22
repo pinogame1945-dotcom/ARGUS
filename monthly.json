@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2015,
+ "current_total": 2018,
  "previous_total": 1231,
- "change_pct": 63.7,
+ "change_pct": 63.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -153,9 +153,9 @@
    "diff": 15
   },
   {
-   "name": "play",
-   "current": 32,
-   "previous": 18,
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
    "diff": 14
   }
  ],
@@ -180,9 +180,9 @@
   },
   {
    "name": "US",
-   "current": 534,
+   "current": 536,
    "previous": 485,
-   "diff": 49
+   "diff": 51
   },
   {
    "name": "CH",
@@ -266,9 +266,9 @@
   },
   {
    "name": "Other",
-   "current": 109,
+   "current": 110,
    "previous": 93,
-   "diff": 16
+   "diff": 17
   },
   {
    "name": "Transportation",
@@ -277,10 +277,10 @@
    "diff": 12
   },
   {
-   "name": "Financial Services",
-   "current": 87,
-   "previous": 76,
-   "diff": 11
+   "name": "Manufacturing",
+   "current": 187,
+   "previous": 175,
+   "diff": 12
   }
  ],
  "new_groups": [

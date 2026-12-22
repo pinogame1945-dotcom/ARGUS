@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 791,
+ "current_total": 794,
  "previous_total": 456,
- "change_pct": 73.5,
+ "change_pct": 74.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,13 +111,13 @@
    "diff": 11
   },
   {
-   "name": "aoqin",
+   "name": "aoqin leaks",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "aoqin leaks",
+   "name": "aoqin",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -129,13 +129,19 @@
    "diff": 5
   },
   {
-   "name": "kn0tt",
+   "name": "global secret group",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "ransomhouse",
+   "name": "kn0tt",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -147,15 +153,9 @@
    "diff": 4
   },
   {
-   "name": "global secret group",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
+   "name": "sub-rosa",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
@@ -197,13 +197,13 @@
    "diff": 8
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -241,15 +241,15 @@
    "diff": 7
   },
   {
-   "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 7,
-   "diff": 5
-  },
-  {
    "name": "Healthcare",
    "current": 48,
    "previous": 43,
+   "diff": 5
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 12,
+   "previous": 7,
    "diff": 5
   },
   {
@@ -265,15 +265,15 @@
    "diff": 3
   },
   {
-   "name": "Education",
-   "current": 13,
-   "previous": 11,
-   "diff": 2
-  },
-  {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Education",
+   "current": 13,
+   "previous": 11,
    "diff": 2
   },
   {
