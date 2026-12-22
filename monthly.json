@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1962,
+ "current_total": 1965,
  "previous_total": 1231,
- "change_pct": 59.4,
+ "change_pct": 59.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 43
+   "count": 44
   },
   {
    "name": "alduin",
@@ -99,15 +99,15 @@
    "diff": 39
   },
   {
-   "name": "thegentlemen",
-   "current": 159,
-   "previous": 124,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "thegentlemen",
+   "current": 159,
+   "previous": 124,
    "diff": 35
   },
   {
@@ -130,9 +130,9 @@
   },
   {
    "name": "rhysida",
-   "current": 43,
+   "current": 44,
    "previous": 26,
-   "diff": 17
+   "diff": 18
   },
   {
    "name": "gorgona",
@@ -153,9 +153,9 @@
    "diff": 14
   },
   {
-   "name": "spacebears",
-   "current": 17,
-   "previous": 4,
+   "name": "shard",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],
@@ -180,9 +180,9 @@
   },
   {
    "name": "US",
-   "current": 527,
+   "current": 529,
    "previous": 485,
-   "diff": 42
+   "diff": 44
   },
   {
    "name": "CH",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 188,
+   "current": 189,
    "previous": 161,
-   "diff": 27
+   "diff": 28
   },
   {
    "name": "Agriculture and Food Production",

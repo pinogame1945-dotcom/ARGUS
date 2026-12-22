@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T08:44:10.719044+00:00",
+ "generated_at": "2026-12-22T09:23:50.964802+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31751,
-  "recent_30d": 1962,
+  "total": 31754,
+  "recent_30d": 1965,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 43
+    "count": 44
    },
    {
     "name": "alduin",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 546
+    "count": 548
    },
    {
     "name": "イギリス",
@@ -139,11 +139,11 @@
    },
    {
     "name": "医療",
-    "count": 188
+    "count": 189
    },
    {
     "name": "製造業",
-    "count": 180
+    "count": 182
    },
    {
     "name": "テクノロジー",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1675
+    "count": 1678
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 73.6,
+  "country_known_pct": 73.7,
   "sector_known_pct": 76.9
  },
  "commercial_ok_only": {
-  "total": 16675,
-  "recent_30d": 717,
+  "total": 16676,
+  "recent_30d": 718,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -537,11 +537,11 @@
     "count": 20
    },
    {
-    "name": "sanguis",
-    "count": 15
+    "name": "rhysida",
+    "count": 16
    },
    {
-    "name": "rhysida",
+    "name": "sanguis",
     "count": 15
    },
    {
@@ -654,7 +654,7 @@
    },
    {
     "name": "製造業",
-    "count": 24
+    "count": 25
    },
    {
     "name": "金融",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 717
+    "count": 718
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 43.9,
-  "sector_known_pct": 41.0
+  "country_known_pct": 44.0,
+  "sector_known_pct": 41.1
  }
 }
