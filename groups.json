@@ -1484,6 +1484,56 @@
   ]
  },
  {
+  "name": "spacebears",
+  "total": 180,
+  "first_seen": "2024-05-04",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    26
+   ],
+   [
+    "IT",
+    11
+   ],
+   [
+    "DE",
+    10
+   ],
+   [
+    "BR",
+    8
+   ],
+   [
+    "GB",
+    7
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    23
+   ],
+   [
+    "Healthcare",
+    21
+   ],
+   [
+    "Manufacturing",
+    20
+   ],
+   [
+    "Technology",
+    19
+   ],
+   [
+    "Retail & E-Commerce",
+    15
+   ]
+  ]
+ },
+ {
   "name": "krybit",
   "total": 179,
   "first_seen": "2026-04-03",
@@ -1529,56 +1579,6 @@
    ],
    [
     "Manufacturing",
-    15
-   ]
-  ]
- },
- {
-  "name": "spacebears",
-  "total": 178,
-  "first_seen": "2024-05-04",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    26
-   ],
-   [
-    "IT",
-    11
-   ],
-   [
-    "DE",
-    10
-   ],
-   [
-    "BR",
-    8
-   ],
-   [
-    "ES",
-    6
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    23
-   ],
-   [
-    "Manufacturing",
-    20
-   ],
-   [
-    "Technology",
-    19
-   ],
-   [
-    "Healthcare",
-    19
-   ],
-   [
-    "Retail & E-Commerce",
     15
    ]
   ]
@@ -8967,6 +8967,56 @@
   ]
  },
  {
+  "name": "spirals",
+  "total": 11,
+  "first_seen": "2026-09-18",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "OM",
+    1
+   ],
+   [
+    "UG",
+    1
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "JP",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Healthcare",
+    3
+   ],
+   [
+    "Transportation",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "redwire",
   "total": 11,
   "first_seen": "2026-12-02",
@@ -9106,56 +9156,6 @@
    ],
    [
     "Financial Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "spirals",
-  "total": 10,
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "OM",
-    1
-   ],
-   [
-    "UG",
-    1
-   ],
-   [
-    "AE",
-    1
-   ],
-   [
-    "JP",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Healthcare",
-    2
-   ],
-   [
-    "Transportation",
-    2
-   ],
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Professional Services",
     1
    ]
   ]
@@ -11577,6 +11577,24 @@
   ]
  },
  {
+  "name": "obsoft",
+  "total": 2,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    1
+   ]
+  ]
+ },
+ {
   "name": "azur group",
   "total": 2,
   "first_seen": "2026-12-14",
@@ -11884,24 +11902,6 @@
   "top_sectors": [
    [
     "Healthcare",
-    1
-   ]
-  ]
- },
- {
-  "name": "obsoft",
-  "total": 1,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10",
-  "top_countries": [
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
     1
    ]
   ]

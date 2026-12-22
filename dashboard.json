@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T03:23:58.841379+00:00",
+ "generated_at": "2026-12-22T04:23:53.126849+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31747,
-  "recent_30d": 1958,
+  "total": 31751,
+  "recent_30d": 1962,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 600
+    "count": 601
    },
    {
     "name": "アメリカ",
@@ -77,7 +77,7 @@
    },
    {
     "name": "イギリス",
-    "count": 107
+    "count": 109
    },
    {
     "name": "ドイツ",
@@ -121,7 +121,7 @@
    },
    {
     "name": "フィリピン",
-    "count": 18
+    "count": 19
    },
    {
     "name": "UAE",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 627
+    "count": 628
    },
    {
     "name": "専門サービス",
@@ -139,7 +139,7 @@
    },
    {
     "name": "医療",
-    "count": 185
+    "count": 188
    },
    {
     "name": "製造業",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1671
+    "count": 1675
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 76.9
  },
  "commercial_ok_only": {
-  "total": 16671,
-  "recent_30d": 713,
+  "total": 16675,
+  "recent_30d": 717,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -576,7 +576,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 444
+    "count": 445
    },
    {
     "name": "アメリカ",
@@ -591,11 +591,11 @@
     "count": 13
    },
    {
-    "name": "ロシア",
-    "count": 10
+    "name": "イギリス",
+    "count": 12
    },
    {
-    "name": "イギリス",
+    "name": "ロシア",
     "count": 10
    },
    {
@@ -611,15 +611,15 @@
     "count": 9
    },
    {
+    "name": "フィリピン",
+    "count": 7
+   },
+   {
     "name": "オーストラリア",
     "count": 7
    },
    {
     "name": "スペイン",
-    "count": 6
-   },
-   {
-    "name": "フィリピン",
     "count": 6
    },
    {
@@ -638,11 +638,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 452
+    "count": 453
    },
    {
     "name": "医療",
-    "count": 43
+    "count": 46
    },
    {
     "name": "専門サービス",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 713
+    "count": 717
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 43.8,
-  "sector_known_pct": 40.8
+  "country_known_pct": 43.9,
+  "sector_known_pct": 41.0
  }
 }
