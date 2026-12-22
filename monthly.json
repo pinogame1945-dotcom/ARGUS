@@ -271,15 +271,15 @@
    "diff": 19
   },
   {
-   "name": "Manufacturing",
-   "current": 191,
-   "previous": 175,
-   "diff": 16
-  },
-  {
    "name": "Transportation",
    "current": 54,
    "previous": 38,
+   "diff": 16
+  },
+  {
+   "name": "Manufacturing",
+   "current": 191,
+   "previous": 175,
    "diff": 16
   }
  ],
