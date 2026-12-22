@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 729,
+ "current_total": 730,
  "previous_total": 456,
- "change_pct": 59.9,
+ "change_pct": 60.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -51,16 +51,16 @@
    "count": 10
   },
   {
+   "name": "incransom",
+   "count": 7
+  },
+  {
    "name": "genesis",
    "count": 7
   },
   {
    "name": "ven0m",
    "count": 7
-  },
-  {
-   "name": "incransom",
-   "count": 6
   },
   {
    "name": "metaencryptor",
@@ -111,6 +111,12 @@
    "diff": 5
   },
   {
+   "name": "payoutsking",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
@@ -123,22 +129,10 @@
    "diff": 4
   },
   {
-   "name": "payoutsking",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "aoqin",
    "current": 4,
    "previous": 0,
    "diff": 4
-  },
-  {
-   "name": "sub-rosa",
-   "current": 4,
-   "previous": 1,
-   "diff": 3
   },
   {
    "name": "nightspire",
@@ -150,6 +144,12 @@
    "name": "global secret group",
    "current": 3,
    "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "sub-rosa",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
@@ -241,22 +241,16 @@
    "diff": 7
   },
   {
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 23,
+   "diff": 4
+  },
+  {
    "name": "Energy & Utilities",
    "current": 11,
    "previous": 7,
    "diff": 4
-  },
-  {
-   "name": "Financial Services",
-   "current": 26,
-   "previous": 23,
-   "diff": 3
-  },
-  {
-   "name": "Construction",
-   "current": 3,
-   "previous": 1,
-   "diff": 2
   },
   {
    "name": "Automotive",
@@ -265,15 +259,21 @@
    "diff": 2
   },
   {
-   "name": "Insurance",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
+   "name": "Construction",
+   "current": 3,
+   "previous": 1,
+   "diff": 2
   },
   {
    "name": "Education",
    "current": 12,
    "previous": 11,
+   "diff": 1
+  },
+  {
+   "name": "Insurance",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {

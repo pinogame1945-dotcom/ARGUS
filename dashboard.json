@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T00:51:37.431516+00:00",
+ "generated_at": "2026-12-22T01:22:59.890520+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31742,
-  "recent_30d": 1953,
+  "total": 31743,
+  "recent_30d": 1954,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -31,7 +31,7 @@
    },
    {
     "name": "incransom",
-    "count": 46
+    "count": 47
    },
    {
     "name": "braincipher",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 541
+    "count": 542
    },
    {
     "name": "イギリス",
@@ -159,7 +159,7 @@
    },
    {
     "name": "金融",
-    "count": 86
+    "count": 87
    },
    {
     "name": "政府・防衛",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1666
+    "count": 1667
    }
   ],
   "jp_total": 214,

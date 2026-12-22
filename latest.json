@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:51:37.698528+00:00",
+ "generated_at": "2026-12-22T01:23:00.251489+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-09",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 1
+   "count": 2
   }
  ],
  "active_groups_7d": [
@@ -104,16 +104,16 @@
    "count": 10
   },
   {
+   "name": "incransom",
+   "count": 7
+  },
+  {
    "name": "genesis",
    "count": 7
   },
   {
    "name": "ven0m",
    "count": 7
-  },
-  {
-   "name": "incransom",
-   "count": 6
   },
   {
    "name": "metaencryptor",
