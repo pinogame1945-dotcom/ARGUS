@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 730,
+ "current_total": 731,
  "previous_total": 456,
- "change_pct": 60.1,
+ "change_pct": 60.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,7 +111,7 @@
    "diff": 5
   },
   {
-   "name": "ransomhouse",
+   "name": "aoqin",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -123,16 +123,22 @@
    "diff": 4
   },
   {
+   "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
    "name": "payoutsking",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "aoqin",
-   "current": 4,
+   "name": "global secret group",
+   "current": 3,
    "previous": 0,
-   "diff": 4
+   "diff": 3
   },
   {
    "name": "sub-rosa",
@@ -147,13 +153,7 @@
    "diff": 3
   },
   {
-   "name": "global secret group",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
-   "name": "moneymessage",
+   "name": "climax inc",
    "current": 2,
    "previous": 0,
    "diff": 2
@@ -215,18 +215,18 @@
    "diff": 5
   },
   {
-   "name": "AU",
-   "current": 6,
-   "previous": 1,
+   "name": "China",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 390,
+   "current": 389,
    "previous": 63,
-   "diff": 327
+   "diff": 326
   },
   {
    "name": "Not Found",
@@ -265,15 +265,15 @@
    "diff": 2
   },
   {
-   "name": "Education",
-   "current": 12,
-   "previous": 11,
-   "diff": 1
-  },
-  {
    "name": "Insurance",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Education",
+   "current": 12,
+   "previous": 11,
    "diff": 1
   },
   {

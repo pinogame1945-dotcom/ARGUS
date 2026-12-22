@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 1954,
+ "current_total": 1955,
  "previous_total": 1231,
- "change_pct": 58.7,
+ "change_pct": 58.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 453,
+   "current": 452,
    "previous": 1,
-   "diff": 452
+   "diff": 451
   },
   {
    "name": "Not Found",
@@ -260,9 +260,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 53,
+   "current": 55,
    "previous": 36,
-   "diff": 17
+   "diff": 19
   },
   {
    "name": "Other",
@@ -271,15 +271,15 @@
    "diff": 13
   },
   {
-   "name": "Transportation",
-   "current": 49,
-   "previous": 38,
-   "diff": 11
-  },
-  {
    "name": "Financial Services",
    "current": 87,
    "previous": 76,
+   "diff": 11
+  },
+  {
+   "name": "Transportation",
+   "current": 49,
+   "previous": 38,
    "diff": 11
   }
  ],

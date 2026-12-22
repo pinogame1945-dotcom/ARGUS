@@ -7088,6 +7088,56 @@
   ]
  },
  {
+  "name": "black x",
+  "total": 24,
+  "first_seen": "2026-06-02",
+  "last_seen": "2026-12-22",
+  "top_countries": [
+   [
+    "KR",
+    4
+   ],
+   [
+    "PH",
+    4
+   ],
+   [
+    "ES",
+    3
+   ],
+   [
+    "DE",
+    2
+   ],
+   [
+    "YE",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ]
+  ]
+ },
+ {
   "name": "climax inc",
   "total": 24,
   "first_seen": "2026-11-10",
@@ -7144,56 +7194,6 @@
   "last_seen": "2024-02-21",
   "top_countries": [],
   "top_sectors": []
- },
- {
-  "name": "black x",
-  "total": 23,
-  "first_seen": "2026-06-02",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "KR",
-    4
-   ],
-   [
-    "PH",
-    3
-   ],
-   [
-    "ES",
-    3
-   ],
-   [
-    "DE",
-    2
-   ],
-   [
-    "YE",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Professional Services",
-    4
-   ],
-   [
-    "Financial Services",
-    3
-   ],
-   [
-    "Energy & Utilities",
-    2
-   ],
-   [
-    "Other",
-    2
-   ]
-  ]
  },
  {
   "name": "doommageddon",
