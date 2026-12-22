@@ -123,22 +123,16 @@
    "diff": 6
   },
   {
-   "name": "global secret group",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "sanguis",
    "current": 10,
    "previous": 5,
    "diff": 5
   },
   {
-   "name": "payoutsking",
-   "current": 4,
+   "name": "global secret group",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "kn0tt",
@@ -153,9 +147,15 @@
    "diff": 4
   },
   {
-   "name": "sub-rosa",
+   "name": "payoutsking",
    "current": 4,
-   "previous": 1,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -209,9 +209,9 @@
    "diff": 6
   },
   {
-   "name": "AU",
-   "current": 6,
-   "previous": 1,
+   "name": "NZ",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
