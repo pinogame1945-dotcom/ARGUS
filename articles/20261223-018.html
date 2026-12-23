@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="EC-CUBE 3系の認証回避CVE-2026-154041がJVN公開。修正ファイルと環境設定の確認が必要。4系では設定不備に起因する悪用事例も報告されている。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261223-018.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="EC-CUBE 3系の認証回避にCVE付与　4系でも設定不備を悪用した不正アクセス、修正と設定確認を | ARGUS">
+<meta property="og:description" content="EC-CUBE 3系の認証回避CVE-2026-154041がJVN公開。修正ファイルと環境設定の確認が必要。4系では設定不備に起因する悪用事例も報告されている。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261223-018.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>EC-CUBE 3系の認証回避にCVE付与　4系でも設定不備を悪用した不正アクセス、修正と設定確認を | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "EC-CUBE 3系の認証回避にCVE付与　4系でも設定不備を悪用した不正アクセス、修正と設定確認を", "description": "EC-CUBE 3系の認証回避CVE-2026-154041がJVN公開。修正ファイルと環境設定の確認が必要。4系では設定不備に起因する悪用事例も報告されている。", "datePublished": "2026-12-23T17:43:17+09:00", "dateModified": "2026-12-23T16:04:54+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261223-018.html", "url": "https://argus-jp.com/articles/20261223-018.html", "keywords": ["EC-CUBE", "CVE-2026-154041", "認証回避", "ECサイト"], "citation": ["https://jvn.jp/jp/JVN03446866/index.html", "https://www.ec-cube.net/info/weakness/20261130/index.php", "https://www.ec-cube.net/news/detail.php?news_id=498", "https://www.ec-cube.net/info/weakness/weakness.php?id=96"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>EC-CUBE 3系の認証回避にCVE付与　4系でも設定不備を悪用した不正アクセス、修正と設定確認を</h1>
+<div class="sub">2026-12-23　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#3系-修正ファイル適用後にも設定確認が必要な場合がある">3系：修正ファイル適用後にも設定確認が必要な場合がある</a></li><li><a href="#4系-同じ機能でも原因は運用環境の設定">4系：同じ機能でも原因は運用環境の設定</a></li><li><a href="#修正前の侵害を調べる">修正前の侵害を調べる</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>JPCERT/CCとIPAは2026年12月23日、ECサイト構築ソフトウェア「EC-CUBE」3系の認証回避の脆弱性についてJVNを公開した。外部の第三者がログインせずに管理機能を利用し、データを閲覧・改ざんするおそれがある。イーシーキューブは17日、4系でも設定に不備がある環境で関連機能を悪用した不正アクセスが報告されていると注意喚起している。</p>
+<h2 id="3系-修正ファイル適用後にも設定確認が必要な場合がある">3系：修正ファイル適用後にも設定確認が必要な場合がある</h2>
+<p>CVE-2026-154041は、Webページの一部分を生成するフラグメント機能に関する認証回避の脆弱性である。正当なリクエストかを確認するための署名鍵に推測可能な既定値が使用されているため、通常のログイン処理を経ずに管理機能を操作される可能性がある。</p>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>内容</th></tr></thead><tbody><tr><td>CVE</td><td>CVE-2026-154041</td></tr><tr><td>影響版</td><td>3.0.2〜3.0.18-p7</td></tr><tr><td>CVSS基本値（JVN）</td><td>v4.0：8.3、v3.0：6.5</td></tr><tr><td>修正</td><td>3.0.18-p8用修正ファイル、または開発元指定の修正差分</td></tr></tbody></table></div>
+<p>開発元は修正案内を11月30日に初版公開し、12月14日に注意喚起、23日にJVNへのリンクを追加した。最新の3系向け修正ファイルは3.0.18-p7を前提としており、旧版や対象ファイルに独自改修がある場合は差分による対応を求めている。</p>
+<p>また、既存の秘密値が固定値のまま、または漏えいしていた可能性がある環境では、パッチを反映するだけでは十分ではない。開発元は署名用の独立した秘密値（uri_signer_secret）の設定を求めている。既存の認証用秘密値を安易に変更すると会員や管理者がログインできなくなるため、公式の手順に従う必要がある。</p>
+<h2 id="4系-同じ機能でも原因は運用環境の設定">4系：同じ機能でも原因は運用環境の設定</h2>
+<p>4.0〜4.3系では、機能が有効であり、認証関連の秘密値が未設定、既定値のまま、または外部に知られている場合に影響を受けるおそれがある。古いサイトから設定を引き継いだ環境にも注意が必要である。開発元は実際の不正アクセス報告を受けているが、3系のCVE自体が悪用されたかどうかはJVNの記載からは確認できない。</p>
+<p>4系は、不要なフラグメント機能の無効化を恒久策として検討する。独自機能への影響がある場合や直ちに停止できない場合は、開発元が案内するWebサーバーやWAFでのアクセス制限を行う。3系も修正までの暫定的なアクセス制限が案内されている。</p>
+<h2 id="修正前の侵害を調べる">修正前の侵害を調べる</h2>
+<p>インターネットに公開しているECサイトでは、修正・設定変更と並行してアクセスログを保全し、不審なリクエスト、未知の管理者アカウント、見覚えのない設置ファイル、顧客情報への異常なアクセスを調査する。保守を委託している企業は、作業完了の報告だけでなく、個別設定の確認結果と侵害調査の結果を受領することが重要である。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://jvn.jp/jp/JVN03446866/index.html" rel="noopener">JVN#03446866（12月23日）</a></li><li><a href="https://www.ec-cube.net/info/weakness/20261130/index.php" rel="noopener">イーシーキューブ：3系脆弱性の修正方法（12月23日更新）</a></li><li><a href="https://www.ec-cube.net/news/detail.php?news_id=498" rel="noopener">イーシーキューブ：3系・4系のfragments機能に関する注意喚起（12月17日）</a></li><li><a href="https://www.ec-cube.net/info/weakness/weakness.php?id=96" rel="noopener">イーシーキューブ：3.0系脆弱性情報（12月14日）</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://jvn.jp/jp/JVN03446866/index.html" rel="noopener">JVN#03446866（12月23日）</a></li><li><a href="https://www.ec-cube.net/info/weakness/20261130/index.php" rel="noopener">イーシーキューブ：3系脆弱性の修正方法（12月23日更新）</a></li><li><a href="https://www.ec-cube.net/news/detail.php?news_id=498" rel="noopener">イーシーキューブ：3系・4系のfragments機能に関する注意喚起（12月17日）</a></li><li><a href="https://www.ec-cube.net/info/weakness/weakness.php?id=96" rel="noopener">イーシーキューブ：3.0系脆弱性情報（12月14日）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261223-009.html">Webminに認証回避の脆弱性、未認証でroot権限の取得のおそれ　安定版2.680も対象</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261222-019.html">Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-015.html">組込みMQTTクライアント「Cente MQTTc」に脆弱性　搭載機器が停止するおそれ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261223-007.html">SHIRO、外部のレコメンド機能改ざんでカード・配送情報流出のおそれ　対象者への通知を完了</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-015.html">OpenSSLが3件の脆弱性を公表、修正コードは公開済み　修正版リリースは1月26日予定</a></div><div class="meta">2026-12-23</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Web標準化団体W3Cは12月21日、公開HTML検証サービスの脆弱性を悪用され、内部システムへの侵入とアカウントのパスワードハッシュなどの流出が発生したと公表した。開発元のNu HTML Checkerは22日に修正版26.12.22を公開している。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261223-013.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="W3CのHTML検証サービスから内部環境に侵入　Nu HTML Checkerの修正版公開、全アカウントのパスワードをリセット | ARGUS">
+<meta property="og:description" content="Web標準化団体W3Cは12月21日、公開HTML検証サービスの脆弱性を悪用され、内部システムへの侵入とアカウントのパスワードハッシュなどの流出が発生したと公表した。開発元のNu HTML Checkerは22日に修正版26.12.22を公開している。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261223-013.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>W3CのHTML検証サービスから内部環境に侵入　Nu HTML Checkerの修正版公開、全アカウントのパスワードをリセット | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "W3CのHTML検証サービスから内部環境に侵入　Nu HTML Checkerの修正版公開、全アカウントのパスワードをリセット", "description": "Web標準化団体W3Cは12月21日、公開HTML検証サービスの脆弱性を悪用され、内部システムへの侵入とアカウントのパスワードハッシュなどの流出が発生したと公表した。開発元のNu HTML Checkerは22日に修正版26.12.22を公開している。", "datePublished": "2026-12-23T17:43:17+09:00", "dateModified": "2026-12-23T12:00:52+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261223-013.html", "url": "https://argus-jp.com/articles/20261223-013.html", "keywords": ["W3C", "Nu HTML Checker", "GHSA-h42g-x9f9-rgvr", "脆弱性", "不正アクセス"], "citation": ["https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/", "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr", "https://github.com/validator/validator/releases/tag/26.12.22"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>W3CのHTML検証サービスから内部環境に侵入　Nu HTML Checkerの修正版公開、全アカウントのパスワードをリセット</h1>
+<div class="sub">2026-12-23　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#HTML検証サービスの脆弱性">HTML検証サービスの脆弱性</a></li><li><a href="#W3Cでの悪用と情報流出">W3Cでの悪用と情報流出</a></li><li><a href="#利用組織が取るべき対応">利用組織が取るべき対応</a></li><li><a href="#ARGUS分析">ARGUS分析</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>Web標準化団体W3Cは12月21日、公開HTML検証サービスの脆弱性を悪用され、内部システムへの侵入とアカウントのパスワードハッシュなどの流出が発生したと公表した。開発元のNu HTML Checkerは22日に修正版26.12.22を公開している。</p>
+<h2 id="HTML検証サービスの脆弱性">HTML検証サービスの脆弱性</h2>
+<p>Nu HTML Checkerは、WebページがHTMLの仕様に適合しているかを検証するためのオープンソースのツールである。問題は、Webサービスとして稼働させた環境で、利用者が指定する検証用の定義（スキーマ）を適切に制限していなかったことにある。特定の実行環境では未認証の外部利用者がサーバー上で任意のコマンドを実行できる。さらに、検証サービスを実行するアカウントが読み取り可能なファイルも漏えいするおそれがある。</p>
+<p>開発元の評価はCVSS v3.1で9.8（Critical）。22日付の勧告ではCVE番号は示されておらず、GitHub Security Advisoryの識別子GHSA-h42g-x9f9-rgvrで公開されている。</p>
+<div class="table-wrap"><table><thead><tr><th>配布・実行形態</th><th>影響</th></tr></thead><tbody><tr><td>Mavenのnu.validator:validator、npmのvnu-jar</td><td>26.12.22未満が対象。修正版は26.12.22</td></tr><tr><td>Webサービスとして稼働するJAR、WAR、Dockerイメージ</td><td>同梱ライブラリの構成により任意コマンド実行とファイル読み取りのおそれ</td></tr><tr><td>Maven配布物の標準依存関係を使う環境</td><td>任意コマンド実行は制限されるが、ファイル読み取りの問題は残る</td></tr><tr><td>コマンドライン単体での利用</td><td>信頼できる利用者が指定するスキーマを使う通常の利用形態自体は対象外。ただし外部入力を渡すサービスは影響を受ける可能性がある</td></tr></tbody></table></div>
+<h2 id="W3Cでの悪用と情報流出">W3Cでの悪用と情報流出</h2>
+<p>W3Cによると、19日にHTML検証サービスを起点とする侵入が発生した。攻撃者は内部の認証情報を利用して複数のシステムに不正にアクセスした。20日に身に覚えのないアクセストークンの通知を契機として発覚し、同日にアクセスを遮断した。</p>
+<p>影響範囲には、ハッシュ化されたW3Cアカウントのパスワード、内部データベース、スタッフや理事会のメール、社内文書、ソースコード、システム間の認証情報などが含まれる。W3Cは公開済みの仕様書・文書に改変がなかったことを確認している。全アカウントのパスワードをリセットし、影響を受けた内部の認証情報も更新を進めている。</p>
+<h2 id="利用組織が取るべき対応">利用組織が取るべき対応</h2>
+<p>開発元は26.12.22への更新を推奨している。修正版では利用者が任意のスキーマを選択できないよう仕様が変更された。更新が難しい場合は、信頼できない利用者から検証サービスへのアクセスを遮断することが暫定対応となる。</p>
+<p>対象版を外部に公開していた場合、更新のみで対応を終えないことが重要である。アクセス記録とサーバーの状態を確認し、検証サービスがアクセスできた認証情報を必要に応じて失効・更新する。W3Cアカウントを保有する利用者は公式案内に沿ってパスワードを再設定し、同じパスワードを他サービスに使用していた場合も変更する。</p>
+<h2 id="ARGUS分析">ARGUS分析</h2>
+<p>本件は、公開の補助ツールが管理系システムへの侵入経路になり得ることを示している。W3Cは外部コンテンツを処理するサービスを内部基盤から分離し、バックアップや構成管理の保護を強化する方針である。</p>
+<p>HTML検証ツールに限らず、外部入力を処理する補助サービスを運用する際は、ネットワーク到達範囲と実行アカウントの権限の双方を棚卸しする必要がある。重要な情報を直接保管していないシステムでも、他システムへの接続権限が広ければ、侵害時の影響範囲はその機能の重要度を超えて拡大し得る。</p>
+<h2 id="参考情報">参考情報</h2>
+<ul><li><a href="https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/" rel="noopener">W3C：12月19〜20日のセキュリティインシデント報告</a></li><li><a href="https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr" rel="noopener">Nu HTML Checker：開発元セキュリティ勧告 GHSA-h42g-x9f9-rgvr</a></li><li><a href="https://github.com/validator/validator/releases/tag/26.12.22" rel="noopener">Nu HTML Checker：26.12.22リリース</a></li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/" rel="noopener">W3C：12月19〜20日のセキュリティインシデント報告</a></li><li><a href="https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr" rel="noopener">Nu HTML Checker：開発元セキュリティ勧告 GHSA-h42g-x9f9-rgvr</a></li><li><a href="https://github.com/validator/validator/releases/tag/26.12.22" rel="noopener">Nu HTML Checker：26.12.22リリース</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261223-017.html">JR東日本の荷物輸送予約サイトで513人の情報漏えい　予約を停止し、荷物輸送は継続</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-019.html">オートバックスの作業映像配信システムに侵入、顧客管理APIの不正利用で2万953人の情報漏えいのおそれ</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-012.html">スターバックス、停止中の会員向けサービスに不正アクセス　延べ約93万件のデータ読み取り</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-005.html">ユナイテッドアローズ、約542万人の情報流出を確認　管理・分析システムが侵害</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-001.html">Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正</a></div><div class="meta">2026-12-23</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

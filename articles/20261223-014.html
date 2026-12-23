@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Microsoftは12月21日、AIを利用した攻撃基盤ARTEXと派生系に関連する可能性のある公開ホストの観測結果を発表し、翌22日から防御側のAIエージェント機能をプレビュー提供するとした。JPCERT/CCの国内事例やNISTの対応指針と照らし、攻撃の高速化に対して企業が短縮すべき時間と、自動化しても残すべき判断を考える。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261223-014.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="AIによる攻撃は検知を待たない　ARTEXの観測とMicrosoftの新防御機能から考える対応時間の設計 | ARGUS">
+<meta property="og:description" content="Microsoftは12月21日、AIを利用した攻撃基盤ARTEXと派生系に関連する可能性のある公開ホストの観測結果を発表し、翌22日から防御側のAIエージェント機能をプレビュー提供するとした。JPCERT/CCの国内事例やNISTの対応指針と照らし、攻撃の高速化に対して企業が短縮すべき時間と、自動化しても残すべき判断を考える。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261223-014.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>AIによる攻撃は検知を待たない　ARTEXの観測とMicrosoftの新防御機能から考える対応時間の設計 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "AIによる攻撃は検知を待たない　ARTEXの観測とMicrosoftの新防御機能から考える対応時間の設計", "description": "Microsoftは12月21日、AIを利用した攻撃基盤ARTEXと派生系に関連する可能性のある公開ホストの観測結果を発表し、翌22日から防御側のAIエージェント機能をプレビュー提供するとした。JPCERT/CCの国内事例やNISTの対応指針と照らし、攻撃の高速化に対して企業が短縮すべき時間と、自動化しても残すべき判断を考える。", "datePublished": "2026-12-23T17:43:17+09:00", "dateModified": "2026-12-23T12:12:05+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261223-014.html", "url": "https://argus-jp.com/articles/20261223-014.html", "keywords": ["ARTEX", "AIエージェント", "AOF", "CVE-2026-142748", "インシデント対応", "SOC", "Microsoft Perception"], "citation": ["https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/", "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html", "https://www.jpcert.or.jp/at/2026/at260039.html", "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/", "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html", "https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/", "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/", "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf#page=35", "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=26EC89", "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>AIによる攻撃は検知を待たない　ARTEXの観測とMicrosoftの新防御機能から考える対応時間の設計<span class="badge">深堀り</span></h1>
+<div class="sub">2026-12-23　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#1-AIを悪用した攻撃を-従来の対応時間で扱えるか">1．AIを悪用した攻撃を、従来の対応時間で扱えるか</a></li><li><a href="#2-観測された数字は何を示しているのか">2．観測された数字は何を示しているのか</a></li><li><a href="#3-国内の悪用事例から分かる時間的制約">3．国内の悪用事例から分かる時間的制約</a></li><li><a href="#4-対応の遅れはエンドポイント数だけでは説明できない">4．対応の遅れはエンドポイント数だけでは説明できない</a></li><li><a href="#5-Microsoftの新しい防御機能をどう評価するか">5．Microsoftの新しい防御機能をどう評価するか</a></li><li><a href="#6-自社で短縮する時間を切り分ける">6．自社で短縮する時間を切り分ける</a></li><li><a href="#7-更新と侵害調査を二つの作業として進める">7．更新と侵害調査を二つの作業として進める</a></li><li><a href="#8-ARGUSの見方-防御の速度は-承認を消すことでは決まらない">8．ARGUSの見方：防御の速度は、承認を消すことでは決まらない</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>Microsoftは12月21日、AIを利用した攻撃基盤ARTEXと派生系に関連する可能性のある公開ホストの観測結果を発表し、翌22日から防御側のAIエージェント機能をプレビュー提供するとした。JPCERT/CCの国内事例やNISTの対応指針と照らし、攻撃の高速化に対して企業が短縮すべき時間と、自動化しても残すべき判断を考える。</p>
+<h2 id="1-AIを悪用した攻撃を-従来の対応時間で扱えるか">1．AIを悪用した攻撃を、従来の対応時間で扱えるか</h2>
+<p>AIを利用したセキュリティ診断の支援技術は、適切な契約と権限の下で運用すれば防御にも使える。その一方で、AIエージェントに調査や判断、ツールの実行を組み合わせたフレームワーク（Agentic Offensive Framework、AOF）が、不正アクセスに悪用されている。</p>
+<p>Microsoftは12月21日の報告で、ARTEXなどのAOFを国家関与の攻撃者と犯罪者の双方が利用していると説明し、10月1日から12月21日までの観測を示した。同社は22日から、Microsoft Perceptionで防御側のAIエージェントを組み合わせた調査・対応機能をプレビューとして拡充する。[1]</p>
+<p>注目すべきなのは、AIが新しい種類の脆弱性を作り出したという話ではない。既に知られている脆弱性やセキュリティ上の不備に対し、攻撃側が複数の処理を並行して進め、失敗時にも次の試行へ移れるという時間の変化である。防御側で担当者がアラートを確認するまでに数時間、次の担当者への引き継ぎにさらに数時間かかるなら、各工程の精度が高くても間に合わない可能性がある。</p>
+<h2 id="2-観測された数字は何を示しているのか">2．観測された数字は何を示しているのか</h2>
+<p>同社の調査では、対象期間にARTEXおよび派生形に関係する可能性のあるインターネット公開ホストを71か国で12,551台識別した。[1] この数字は攻撃件数でも被害組織数でもない。サーバーの所在国を攻撃者の国籍と読み替えてもいけない。</p>
+<p>独立した観測例として、Shadowserver Foundationは11月25日に、15種類のAOFを対象とするインターネットの調査と、同団体が設置する観測用システム（ハニーポット）の結果を報告した。11月23日の公開インスタンスは約4,200、11月9〜23日のセンサー観測ではAOFが動作していると判定された80以上のIPアドレスから1万件を超えるイベントがあった。[6]</p>
+<div class="table-wrap"><table><thead><tr><th>調査主体</th><th>観測期間・時点</th><th>数値の意味</th></tr></thead><tbody><tr><td>Microsoft</td><td>10月1日〜12月21日</td><td>関連する可能性のある公開ホスト12,551台、71か国</td></tr><tr><td>Shadowserver</td><td>11月23日</td><td>15種のフレームワークの公開インスタンス約4,200</td></tr><tr><td>Shadowserver</td><td>11月9〜23日</td><td>自組織のセンサーに到達した通信の発信元80以上、イベント1万件超</td></tr></tbody></table></div>
+<p>対象と期間も測定単位も異なるため、これらの数字から増加率を計算することはできない。しかし、複数の観測でAOFがインターネット上に広く存在し、センサーへの不審な通信も確認されている点は共通する。公開ホスト数と実際の被害の関係を知るには別の情報が必要である。</p>
+<p>JPCERT/CCは12月10日の報告で、調査対象となった攻撃インフラには数日程度で活動を終えるものがある一方、被害組織による認知や公表・報告も日単位になりやすいという問題を指摘した。[5] これは被害報告の価値がなくなったという意味ではない。対応時点までに情報の一部が古くなるなら、外部の観測や自組織内の通信・操作の記録を使った検知にも比重を移す必要があるということである。</p>
+<h2 id="3-国内の悪用事例から分かる時間的制約">3．国内の悪用事例から分かる時間的制約</h2>
+<p>JPCERT/CCは12月14日、.NET Frameworkの脆弱性CVE-2026-142748（NemesIIS）を悪用した国内向けの攻撃の調査結果を公表した（英語版は22日）。一つの調査対象からは国内の1万台を対象とするリストと3台での攻撃成功を示す痕跡が、別の対象からは145台分の記録と2台での成功を示す痕跡が見つかった。後者について実際の対象数はさらに多かった可能性がある。[2]</p>
+<p>これらは調査できた攻撃基盤に残っていた情報であり、国内全体における攻撃成功率を求めるための母集団ではない。残存記録にない成功や失敗も含まれ得るほか、対象の重複も排除できない。単純に足し合わせた件数を国内の被害総数とすることはできない。</p>
+<p>より実務的な意義があるのは、同報告にある個別の侵害事例である。12月10日の活動について攻撃元のファイルから再構成された時間経過は5時間に満たない。内部への侵入、情報資産へのアクセス、データの持ち出しに関する痕跡が確認されている。ただし、その時間経過は攻撃元で確認されたファイルの時刻を根拠としており、個々のファイルが被害側で実行された事実まで証明するものではない。[2]</p>
+<p>対象のCVE-2026-142748はASP.NETの実行時コンパイルに起因し、該当環境で認証を経ずに遠隔コード実行が可能となる問題である。.NET Frameworkの3.5、4.6.2、4.7、4.7.1、4.7.2、4.8、4.8.1がJPCERT/CCの注意喚起に列挙されている。.NET Coreと.NET 5以降は同脆弱性の対象外である。Exchange Server、SharePoint Serverや第三者製品についても製品ごとの勧告を確認する必要がある。</p>
+<p>また12月10日に別のIIS脆弱性CVE-2026-105519と緊急修正が公表された。こちらは特定のASP.NETフォーム認証構成におけるアクセス制限の回避に関係する問題で、構成次第では重大な影響が生じる。両方で実悪用が確認されているが、同一の攻撃活動で組み合わせて使われた証拠はJPCERT/CCの15日付注意喚起では確認されていない。[3] 両者の適用対象を独立に判定し、.NET FrameworkとWindowsの双方で必要な更新を実施することが求められる。</p>
+<h2 id="4-対応の遅れはエンドポイント数だけでは説明できない">4．対応の遅れはエンドポイント数だけでは説明できない</h2>
+<p>Microsoftが12月14日に公表した別の事例では、工業用エンジンの診断ソフトウェアSerDiaの更新経路が侵害された。同社の調査では短時間に7回の不正スクリプトの改訂・再配布が観測された。AOFの使用が推定されているが、特定のARTEX派生形への帰属はそれより確信度が低いとしている。[4]</p>
+<p>この事例は、脆弱性のある公開サーバーを守る場合とは、防御側が管理する入口が異なる。企業自身が公開していない端末も、日常業務で信頼するソフトウェアの更新を受け取る限り調査対象となる。仮に最初の不審ファイルを検疫できたとしても、その配布経路が正常になったことを確認するまでは、別の版を受け取る可能性が残る。</p>
+<p>国内のIIS事例とSerDia事例を同じ攻撃者の活動として扱う根拠はない。それでも、対応側が一度の照会で調査を完結させられない点は共通する。初動で判明したファイル名や通信先を全組織に展開することに加え、利用者の認証状況、想定外の実行やアクセス、同じ更新経路を使う他端末についても確認する必要がある。</p>
+<p>12月21日の香港証券先物委員会（SFC）の通達も、複数の証券会社で見つかった顧客口座の不正取引に関し、IISへの侵入が一部の事案で疑われるとした。修正が提供されていたにもかかわらず未適用だったサーバーがあると指摘している。[9] 当局の公表はCVEやAIの関与を特定していないため、NemesIISによるAI攻撃と同一視はできない。一方、IT側の侵害調査と取引の異常監視を相互に接続する必要性は、この事例からも読み取れる。</p>
+<h2 id="5-Microsoftの新しい防御機能をどう評価するか">5．Microsoftの新しい防御機能をどう評価するか</h2>
+<p>12月21日のMicrosoftの発表は、単一のAIにすべての運用を任せるという構成ではない。複数の役割に分けられたエージェントを定義済みの処理（プレイブック）で連携させるもので、初動から調査、対処までの時間短縮を図る。[1]</p>
+<p>主な機能と、導入組織が確認したい事項を整理する。</p>
+<div class="table-wrap"><table><thead><tr><th>用途</th><th>発表された機能</th><th>運用時の確認事項（ARGUS）</th></tr></thead><tbody><tr><td>事前の脆弱性評価</td><td>許可されたWebアプリの評価と対策提案</td><td>評価対象の承認、業務への負荷、試験の実施範囲</td></tr><tr><td>影響範囲の調査</td><td>脅威情報と自組織のログを関連付けるHunt for a threat</td><td>調査対象資産、ログの欠落、担当者による照会結果の再確認</td></tr><tr><td>初動調査</td><td>対象アラート・インシデントから調査を自動開始</td><td>開始条件、重複実行の防止、担当者への引き継ぎ</td></tr><tr><td>侵害への対処</td><td>アプリケーションの認証主体に対する対策候補を準備</td><td>実行権限、業務影響、承認、操作結果と取り消し手段</td></tr></tbody></table></div>
+<p>脅威調査では影響あり、疑いあり、影響を示す証拠なし、十分な情報なしの4種類を区別し、判定根拠や調査用の問い合わせ、記録の不足などを提示する設計となっている。またエージェントは独立した認証主体と必要最小限の権限を持つと説明されている。対処機能については、準備した変更の実行には承認を求める。[1][7]</p>
+<p>この点を既存のSOC（セキュリティ監視・分析組織）の運用と比較すると、自動化の価値は単に結果を速く出すことではなく、判断に必要な資料を早くそろえることにある。例えば調査ログが存在しない資産について、AIが検知結果ゼロを返しても、それを調査済みで被害がなかった資産と同じ欄で処理しない仕組みが必要である。</p>
+<p>発表はプレビュー機能についての製品提供者による説明である。検知率、誤判定率、特定組織での対応時間の削減効果を独立検証した結果ではない。どの機能が自社の契約、ログ、利用環境で使用できるかを確認した上で評価すべきである。</p>
+<h2 id="6-自社で短縮する時間を切り分ける">6．自社で短縮する時間を切り分ける</h2>
+<p>NIST SP 800-61 Rev.3（2025年4月）はCSF 2.0のインシデント対応を整理している。RS.MA-02は報告を受けた段階での検証と緊急度の評価、RS.AN-06は調査で行った操作と記録の完全性・由来の維持、RS.MI-01は被害拡大を防ぐ封じ込めを扱う。一定の封じ込めをセキュリティ機器などに自動実行させる選択肢も示されている。[8]</p>
+<p>迅速な対応と承認は対立する要件ではない。事前に許可された低影響の操作、条件に合致した限定的な封じ込め、人による個別判断を必要とする操作を分離しておけば、すべての作業が個別承認で滞留することも、AIが重要システムを書き換えることも避けやすい。</p>
+<p>ARGUSでは、対応時間を次の5段階に分けて記録することを提案する。</p>
+<ol><li>異常が発生してから監視で認識されるまで。</li><li>認識後、担当者が調査を開始するまで。</li><li>調査開始後、対象資産と緊急度を判断するまで。</li><li>判断後、封じ込め操作が承認され実施されるまで。</li><li>操作の実施後、被害拡大が抑制されたと確認するまで。</li></ol>
+<p>第1段階の開始時刻が不明なら、不明として扱う。推定時間を実測と混在させない。第2段階は自動的なログ調査や台帳との突合で短縮できる場合がある。第3段階には、通知の内容と資産の重要度を比較できる情報が必要となる。第4段階の遅延が大きい場合は、手順や権限を見直す。第5段階は、操作成功の表示と実際の通信遮断や権限失効を区別するために設ける。</p>
+<p>例えば外部公開Webサーバーの不審な操作が検知され、同じ時間帯に内部の認証ログでも異常があったとする。調査エージェントには必要なログの照合、資産台帳上の業務用途の提示、過去に同じ異常があったかの確認を先に実施させる。事前承認済みの隔離条件に合う端末は規則に従って処理し、重要業務を停止し得る場合は、影響範囲と代替策を添えて決裁者に通知する。判断結果、実施者、時刻、変更後の状態を別々に記録する。これはAI製品の導入の有無にかかわらず設計できる。</p>
+<p>自動化の評価では平均だけでなく、夜間、休日、資産台帳に載っていない対象や委託先が関与する場合など、条件別に遅延がどこで生じたかを見るべきだ。何分以内に処理するかは事業影響や実際の観測に応じて決定する。製品広告や他社事例の時間を、そのまま一律のSLAとして設定する根拠はない。</p>
+<h2 id="7-更新と侵害調査を二つの作業として進める">7．更新と侵害調査を二つの作業として進める</h2>
+<p>該当するASP.NET・IIS環境では、MicrosoftとJPCERT/CCが案内する更新の適用と、システム自体の再起動を確認する。公開範囲の縮小やWAFによる暫定措置は更新までのリスク低減として位置付け、未適用の資産を追跡し続ける。[3][7]</p>
+<p>調査の対象は、Webアクセス記録、エンドポイントの実行履歴、Web公開ディレクトリの変更履歴、認証・権限変更のログ、不審な外部通信などである。バックアップ保管先やデータベースのアクセス記録も、そこに到達できたと考えられる場合は確認する。公開された不審なIPアドレス等は照合の一材料とし、該当しないことだけで安全とみなさない。</p>
+<p>また、侵害の可能性を否定できない対象で保管されていたアプリケーションの秘密情報・暗号鍵については、製品の構成と影響を確認して失効や交換を計画する。修正プログラムによって侵入経路を閉じても、それまでのアクセスや情報流出がなくなるわけではない。[3]</p>
+<p>具体的な実務上の記録は「更新済み」「再起動済み」「侵害調査済み」「調査不能理由」「必要な認証情報の交換」「交換後の確認」に分けられる。対処が残っているなら、パッチ完了をもってチケット全体を閉じない。</p>
+<h2 id="8-ARGUSの見方-防御の速度は-承認を消すことでは決まらない">8．ARGUSの見方：防御の速度は、承認を消すことでは決まらない</h2>
+<p>IPAと国家サイバー統括室は12月17日、長期休暇中の緊急対応を想定し、外部公開システムの管理、関係者の連絡体制、対応方針の準備を求めた。[10] 今回のMicrosoftの発表は、その準備をAI時代の実行時間という視点で見直す契機となる。</p>
+<p>判断を自動化するほど、何を任せてよいかの境界は明確にしなければならない。AIに既知のログを照合させることと、顧客データへのアクセス権を削除させることでは、必要な権限も誤った場合の影響も異なる。</p>
+<p>次の演習では、同一の疑似アラートに対して平日日中と夜間で初動を比較し、担当者が情報を再収集する時間と承認を待つ時間を別々に計測したい。自動調査を導入済みの場合は、あえて主要なログを一つ欠けさせ、調査結果が「情報不足」と表示されるか、受け取った担当者が追加の調査先を選べるかも確認する。AIが正しい答えを出すことだけを試すのではなく、答えを出せない状況を正しく扱えるかを評価するのである。</p>
+<p>攻撃の高速化に対して、防御側がすべての操作を自動化する必要はない。人が判断するまでの準備を速くし、許可した範囲の対応は待たずに実施し、結果を確認できる設計に変えることが重要だ。AIを使う目的は人の責任をなくすことではなく、人が責任を果たせる時間を取り戻すことにある。</p>
+<h2 id="参考情報">参考情報</h2>
+<ol><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/" rel="noopener">Microsoft Security Blog：ARTEXに関する新たな観測と防御機能（12月21日）</a></li><li><a href="https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html" rel="noopener">JPCERT/CC Eyes：.NET Framework脆弱性を悪用したAIエージェント攻撃（12月14日）</a></li><li><a href="https://www.jpcert.or.jp/at/2026/at260039.html" rel="noopener">JPCERT/CC：CVE-2026-142748に関する注意喚起（12月15日更新）</a></li><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" rel="noopener">Microsoft Security Blog：ソフトウェア供給網の侵害事例（12月14日）</a></li><li><a href="https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html" rel="noopener">JPCERT/CC Eyes：AI悪用攻撃インフラの追跡（12月10日）</a></li><li><a href="https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/" rel="noopener">Shadowserver Foundation：公開インスタンスと観測センサーの研究（11月25日）</a></li><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/" rel="noopener">Microsoft Security Blog：ASP.NETおよびIISへの防御ガイダンス（12月21日更新）</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf#page=35" rel="noopener">NIST SP 800-61 Rev.3：インシデント対応のCSF 2.0コミュニティプロファイル</a></li><li><a href="https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&amp;refNo=26EC89" rel="noopener">香港SFC：オンライン取引システムの保護（12月21日）</a></li><li><a href="https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html" rel="noopener">IPA・国家サイバー統括室：2026年度年末年始のセキュリティ対策（12月17日）</a></li></ol></section>
+<section><h2>出典</h2><ul><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/" rel="noopener">Microsoft Security Blog：ARTEXに関する新たな観測と防御機能（12月21日）</a></li><li><a href="https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html" rel="noopener">JPCERT/CC Eyes：.NET Framework脆弱性を悪用したAIエージェント攻撃（12月14日）</a></li><li><a href="https://www.jpcert.or.jp/at/2026/at260039.html" rel="noopener">JPCERT/CC：CVE-2026-142748に関する注意喚起（12月15日更新）</a></li><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" rel="noopener">Microsoft Security Blog：ソフトウェア供給網の侵害事例（12月14日）</a></li><li><a href="https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html" rel="noopener">JPCERT/CC Eyes：AI悪用攻撃インフラの追跡（12月10日）</a></li><li><a href="https://www.shadowserver.org/news/agentic-ai-attack-frameworks-in-the-wild-what-our-scans-and-honeypots-show/" rel="noopener">Shadowserver Foundation：公開インスタンスと観測センサーの研究（11月25日）</a></li><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/" rel="noopener">Microsoft Security Blog：ASP.NETおよびIISへの防御ガイダンス（12月21日更新）</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf#page=35" rel="noopener">NIST SP 800-61 Rev.3：インシデント対応のCSF 2.0コミュニティプロファイル</a></li><li><a href="https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&amp;refNo=26EC89" rel="noopener">香港SFC：オンライン取引システムの保護（12月21日）</a></li><li><a href="https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html" rel="noopener">IPA・国家サイバー統括室：2026年度年末年始のセキュリティ対策（12月17日）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261222-013.html">委託先を止めても、渡した権限は残る　ferret OneとMMDSから考える連携の遮断</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-007.html">サービスは戻った。業務は戻ったか　ホスティングと賃貸管理の停止から考える復旧の判定</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261223-006.html">香港SFC、証券会社の不正取引を受けIISの更新を要求　インシデント初報は12時間以内</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261221-003.html">モデルを替えていなくても、AIの判断は変わる　NIST予測AI草案から読む変更管理</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-001.html">年末年始の緊急パッチ、誰が承認するか　IPAとNCOが休暇前の確認を呼びかけ</a></div><div class="meta">2026-12-21</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

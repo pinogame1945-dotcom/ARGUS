@@ -141,12 +141,6 @@
    "diff": 3
   },
   {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
    "name": "nightspire",
    "current": 6,
    "previous": 3,
@@ -156,6 +150,12 @@
    "name": "spacebears",
    "current": 5,
    "previous": 2,
+   "diff": 3
+  },
+  {
+   "name": "climax inc",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 10
   },
   {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 18,
-   "diff": 9
-  },
-  {
    "name": "Technology",
    "current": 39,
    "previous": 30,
+   "diff": 9
+  },
+  {
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 18,
    "diff": 9
   },
   {
@@ -265,21 +265,21 @@
    "diff": 8
   },
   {
-   "name": "Government & Defense",
-   "current": 18,
-   "previous": 15,
-   "diff": 3
-  },
-  {
    "name": "Construction",
    "current": 4,
    "previous": 1,
    "diff": 3
   },
   {
-   "name": "Manufacturing",
-   "current": 40,
-   "previous": 38,
+   "name": "Government & Defense",
+   "current": 18,
+   "previous": 15,
+   "diff": 3
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
