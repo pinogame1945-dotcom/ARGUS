@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2098,
+ "current_total": 2102,
  "previous_total": 1235,
- "change_pct": 69.9,
+ "change_pct": 70.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -47,16 +47,16 @@
    "count": 39
   },
   {
+   "name": "play",
+   "count": 36
+  },
+  {
    "name": "m3rx",
    "count": 35
   },
   {
    "name": "vortex",
    "count": 34
-  },
-  {
-   "name": "play",
-   "count": 32
   },
   {
    "name": "silentransomgroup",
@@ -135,6 +135,12 @@
    "diff": 20
   },
   {
+   "name": "play",
+   "current": 36,
+   "previous": 18,
+   "diff": 18
+  },
+  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
@@ -151,12 +157,6 @@
    "current": 15,
    "previous": 0,
    "diff": 15
-  },
-  {
-   "name": "play",
-   "current": 32,
-   "previous": 18,
-   "diff": 14
   }
  ],
  "country_bias": [
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 91,
+   "current": 93,
    "previous": 0,
-   "diff": 91
+   "diff": 93
   },
   {
    "name": "Non Disponibile",
@@ -215,10 +215,10 @@
    "diff": 18
   },
   {
-   "name": "Germany",
-   "current": 13,
+   "name": "Canada",
+   "current": 14,
    "previous": 0,
-   "diff": 13
+   "diff": 14
   }
  ],
  "sector_bias": [
@@ -230,15 +230,15 @@
   },
   {
    "name": "Not Found",
-   "current": 178,
+   "current": 180,
    "previous": 122,
-   "diff": 56
+   "diff": 58
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 157,
+   "current": 158,
    "previous": 107,
-   "diff": 50
+   "diff": 51
   },
   {
    "name": "Professional Services",
@@ -259,9 +259,9 @@
    "diff": 23
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 40,
-   "previous": 18,
+   "name": "Financial Services",
+   "current": 97,
+   "previous": 75,
    "diff": 22
   },
   {
@@ -271,10 +271,10 @@
    "diff": 22
   },
   {
-   "name": "Financial Services",
-   "current": 96,
-   "previous": 75,
-   "diff": 21
+   "name": "Agriculture and Food Production",
+   "current": 40,
+   "previous": 18,
+   "diff": 22
   },
   {
    "name": "Government & Defense",

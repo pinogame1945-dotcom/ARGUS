@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 770,
+ "current_total": 774,
  "previous_total": 498,
- "change_pct": 54.6,
+ "change_pct": 55.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -39,16 +39,16 @@
    "count": 13
   },
   {
+   "name": "play",
+   "count": 11
+  },
+  {
    "name": "safepay",
    "count": 9
   },
   {
    "name": "incransom",
    "count": 8
-  },
-  {
-   "name": "play",
-   "count": 7
   },
   {
    "name": "ransomhouse",
@@ -111,13 +111,13 @@
    "diff": 7
   },
   {
-   "name": "ransomhouse",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "global secret group",
+   "name": "ransomhouse",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -141,13 +141,13 @@
    "diff": 4
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "paradox",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
-   "name": "paradox",
+   "name": "climax",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 91,
+   "current": 93,
    "previous": 0,
-   "diff": 91
+   "diff": 93
   },
   {
    "name": "Non Disponibile",
@@ -179,16 +179,16 @@
    "diff": 18
   },
   {
+   "name": "Canada",
+   "current": 14,
+   "previous": 0,
+   "diff": 14
+  },
+  {
    "name": "Germany",
    "current": 13,
    "previous": 0,
    "diff": 13
-  },
-  {
-   "name": "Canada",
-   "current": 12,
-   "previous": 0,
-   "diff": 12
   },
   {
    "name": "India",
@@ -209,15 +209,15 @@
    "diff": 7
   },
   {
-   "name": "China",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "ES",
    "current": 9,
    "previous": 2,
+   "diff": 7
+  },
+  {
+   "name": "China",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   }
  ],
@@ -230,9 +230,9 @@
   },
   {
    "name": "Not Found",
-   "current": 76,
+   "current": 78,
    "previous": 29,
-   "diff": 47
+   "diff": 49
   },
   {
    "name": "Technology",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 33,
+   "current": 34,
    "previous": 18,
-   "diff": 15
+   "diff": 16
   },
   {
    "name": "Education",
@@ -271,15 +271,15 @@
    "diff": 8
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 12,
-   "previous": 8,
-   "diff": 4
-  },
-  {
    "name": "Government & Defense",
    "current": 19,
    "previous": 15,
+   "diff": 4
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 12,
+   "previous": 8,
    "diff": 4
   }
  ],

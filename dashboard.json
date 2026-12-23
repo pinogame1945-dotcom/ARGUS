@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T20:44:30.737715+00:00",
+ "generated_at": "2026-12-23T21:22:06.857654+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31924,
-  "recent_30d": 2098,
+  "total": 31928,
+  "recent_30d": 2102,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -46,16 +46,16 @@
     "count": 39
    },
    {
+    "name": "play",
+    "count": 36
+   },
+   {
     "name": "m3rx",
     "count": 35
    },
    {
     "name": "vortex",
     "count": 34
-   },
-   {
-    "name": "play",
-    "count": 32
    },
    {
     "name": "silentransomgroup",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 623
+    "count": 625
    },
    {
     "name": "不明",
@@ -85,7 +85,7 @@
    },
    {
     "name": "カナダ",
-    "count": 61
+    "count": 63
    },
    {
     "name": "ブラジル",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 686
+    "count": 688
    },
    {
     "name": "医療",
@@ -151,7 +151,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 157
+    "count": 158
    },
    {
     "name": "その他",
@@ -159,7 +159,7 @@
    },
    {
     "name": "金融",
-    "count": 96
+    "count": 97
    },
    {
     "name": "政府・防衛",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1848
+    "count": 1852
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 75.5,
+  "country_known_pct": 75.6,
   "sector_known_pct": 75.8
  },
  "commercial_ok_only": {
-  "total": 16841,
-  "recent_30d": 883,
+  "total": 16845,
+  "recent_30d": 887,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -545,6 +545,10 @@
     "count": 18
    },
    {
+    "name": "play",
+    "count": 16
+   },
+   {
     "name": "sanguis",
     "count": 15
    },
@@ -558,10 +562,6 @@
    },
    {
     "name": "metaencryptor",
-    "count": 12
-   },
-   {
-    "name": "play",
     "count": 12
    },
    {
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 184
+    "count": 186
    },
    {
     "name": "ドイツ",
@@ -592,7 +592,7 @@
    },
    {
     "name": "カナダ",
-    "count": 16
+    "count": 18
    },
    {
     "name": "イギリス",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 513
+    "count": 515
    },
    {
     "name": "医療",
@@ -658,18 +658,18 @@
    },
    {
     "name": "金融",
-    "count": 31
+    "count": 32
    },
    {
     "name": "その他",
     "count": 22
    },
    {
-    "name": "政府・防衛",
-    "count": 21
+    "name": "小売・EC",
+    "count": 22
    },
    {
-    "name": "小売・EC",
+    "name": "政府・防衛",
     "count": 21
    },
    {
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 883
+    "count": 887
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 54.2,
-  "sector_known_pct": 45.9
+  "country_known_pct": 54.5,
+  "sector_known_pct": 46.1
  }
 }

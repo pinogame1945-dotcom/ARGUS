@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:44:31.163774+00:00",
+ "generated_at": "2026-12-23T21:22:07.112552+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-10",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 68
+   "count": 72
   }
  ],
  "active_groups_7d": [
@@ -92,16 +92,16 @@
    "count": 13
   },
   {
+   "name": "play",
+   "count": 11
+  },
+  {
    "name": "safepay",
    "count": 9
   },
   {
    "name": "incransom",
    "count": 8
-  },
-  {
-   "name": "play",
-   "count": 7
   },
   {
    "name": "ransomhouse",
