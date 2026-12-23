@@ -832,6 +832,56 @@
   ]
  },
  {
+  "name": "n0n",
+  "total": 386,
+  "first_seen": "2026-09-18",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    149
+   ],
+   [
+    "GB",
+    57
+   ],
+   [
+    "CA",
+    24
+   ],
+   [
+    "USA",
+    15
+   ],
+   [
+    "KR",
+    14
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    96
+   ],
+   [
+    "Technology",
+    45
+   ],
+   [
+    "Financial Services",
+    43
+   ],
+   [
+    "Healthcare",
+    42
+   ],
+   [
+    "Transportation",
+    40
+   ]
+  ]
+ },
+ {
   "name": "rhysida",
   "total": 374,
   "first_seen": "2023-06-17",
@@ -907,56 +957,6 @@
    [
     "Technology",
     4
-   ]
-  ]
- },
- {
-  "name": "n0n",
-  "total": 364,
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    149
-   ],
-   [
-    "GB",
-    57
-   ],
-   [
-    "CA",
-    24
-   ],
-   [
-    "KR",
-    14
-   ],
-   [
-    "ID",
-    7
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
-    91
-   ],
-   [
-    "Healthcare",
-    41
-   ],
-   [
-    "Financial Services",
-    39
-   ],
-   [
-    "Technology",
-    39
-   ],
-   [
-    "Transportation",
-    39
    ]
   ]
  },
@@ -3925,7 +3925,7 @@
   "top_sectors": [
    [
     "Manufacturing",
-    14
+    15
    ],
    [
     "Technology",

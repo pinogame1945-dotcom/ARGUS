@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2070,
+ "current_total": 2092,
  "previous_total": 1235,
- "change_pct": 67.6,
+ "change_pct": 69.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "n0n",
-   "count": 161
+   "count": 183
   },
   {
    "name": "2027 dataleaks",
@@ -94,9 +94,9 @@
   },
   {
    "name": "n0n",
-   "current": 161,
+   "current": 183,
    "previous": 110,
-   "diff": 51
+   "diff": 73
   },
   {
    "name": "alduin",
@@ -135,15 +135,15 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "rhysida",
    "current": 44,
    "previous": 28,
+   "diff": 16
+  },
+  {
+   "name": "gorgona",
+   "current": 16,
+   "previous": 0,
    "diff": 16
   },
   {
@@ -167,16 +167,16 @@
    "diff": 340
   },
   {
+   "name": "USA",
+   "current": 91,
+   "previous": 0,
+   "diff": 91
+  },
+  {
    "name": "Non Disponibile",
    "current": 89,
    "previous": 0,
    "diff": 89
-  },
-  {
-   "name": "USA",
-   "current": 76,
-   "previous": 0,
-   "diff": 76
   },
   {
    "name": "GB",
@@ -224,33 +224,45 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 511,
+   "current": 510,
    "previous": 1,
-   "diff": 510
+   "diff": 509
   },
   {
    "name": "Not Found",
-   "current": 177,
+   "current": 178,
    "previous": 122,
-   "diff": 55
+   "diff": 56
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 152,
+   "current": 157,
    "previous": 107,
-   "diff": 45
+   "diff": 50
   },
   {
    "name": "Professional Services",
-   "current": 194,
+   "current": 196,
    "previous": 151,
-   "diff": 43
+   "diff": 45
   },
   {
    "name": "Healthcare",
-   "current": 197,
+   "current": 198,
    "previous": 161,
-   "diff": 36
+   "diff": 37
+  },
+  {
+   "name": "Technology",
+   "current": 167,
+   "previous": 144,
+   "diff": 23
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 40,
+   "previous": 18,
+   "diff": 22
   },
   {
    "name": "Other",
@@ -259,28 +271,16 @@
    "diff": 21
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 39,
-   "previous": 18,
-   "diff": 21
+   "name": "Financial Services",
+   "current": 95,
+   "previous": 75,
+   "diff": 20
   },
   {
    "name": "Government & Defense",
    "current": 56,
    "previous": 37,
    "diff": 19
-  },
-  {
-   "name": "Technology",
-   "current": 161,
-   "previous": 144,
-   "diff": 17
-  },
-  {
-   "name": "Financial Services",
-   "current": 91,
-   "previous": 75,
-   "diff": 16
   }
  ],
  "new_groups": [
