@@ -271,15 +271,15 @@
    "diff": 18
   },
   {
-   "name": "Financial Services",
-   "current": 89,
-   "previous": 75,
-   "diff": 14
-  },
-  {
    "name": "Transportation",
    "current": 53,
    "previous": 39,
+   "diff": 14
+  },
+  {
+   "name": "Financial Services",
+   "current": 89,
+   "previous": 75,
    "diff": 14
   }
  ],

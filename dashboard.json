@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:39:14.744760+00:00",
+ "generated_at": "2026-12-23T01:22:02.064960+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31860,
@@ -509,8 +509,8 @@
   "sector_known_pct": 75.5
  },
  "commercial_ok_only": {
-  "total": 16779,
-  "recent_30d": 821,
+  "total": 16785,
+  "recent_30d": 827,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -522,7 +522,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 76
+    "count": 82
    },
    {
     "name": "braincipher",
@@ -580,19 +580,19 @@
    },
    {
     "name": "アメリカ",
-    "count": 150
+    "count": 151
    },
    {
     "name": "ドイツ",
-    "count": 18
+    "count": 20
    },
    {
     "name": "ブラジル",
-    "count": 17
+    "count": 18
    },
    {
     "name": "イギリス",
-    "count": 15
+    "count": 16
    },
    {
     "name": "カナダ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 496
+    "count": 502
    },
    {
     "name": "医療",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 821
+    "count": 827
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 51.0,
-  "sector_known_pct": 43.6
+  "country_known_pct": 51.4,
+  "sector_known_pct": 43.3
  }
 }
