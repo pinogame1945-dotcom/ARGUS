@@ -2389,7 +2389,7 @@
   "top_countries": [
    [
     "US",
-    38
+    37
    ],
    [
     "MY",
@@ -8399,6 +8399,52 @@
   ]
  },
  {
+  "name": "sanguis",
+  "total": 16,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "JO",
+    2
+   ],
+   [
+    "ES",
+    1
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "Saudi Arabia",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "azroteam",
   "total": 15,
   "first_seen": "2021-09-09",
@@ -8555,52 +8601,6 @@
    [
     "Education",
     2
-   ]
-  ]
- },
- {
-  "name": "sanguis",
-  "total": 15,
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "JO",
-    2
-   ],
-   [
-    "ES",
-    1
-   ],
-   [
-    "AE",
-    1
-   ],
-   [
-    "Saudi Arabia",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    2
-   ],
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Other",
-    1
-   ],
-   [
-    "Not Found",
-    1
    ]
   ]
  },

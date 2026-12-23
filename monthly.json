@@ -1,7 +1,7 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2104,
+ "current_total": 2105,
  "previous_total": 1235,
  "change_pct": 70.4,
  "change_note": null,
@@ -141,7 +141,7 @@
    "diff": 18
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -153,24 +153,24 @@
    "diff": 16
   },
   {
-   "name": "sanguis",
-   "current": 15,
+   "name": "gorgona",
+   "current": 16,
    "previous": 0,
-   "diff": 15
+   "diff": 16
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 513,
+   "current": 514,
    "previous": 173,
-   "diff": 340
+   "diff": 341
   },
   {
    "name": "USA",
-   "current": 93,
+   "current": 94,
    "previous": 0,
-   "diff": 93
+   "diff": 94
   },
   {
    "name": "Non Disponibile",
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 533,
+   "current": 532,
    "previous": 482,
-   "diff": 51
+   "diff": 50
   },
   {
    "name": "CH",
@@ -259,15 +259,15 @@
    "diff": 23
   },
   {
-   "name": "Other",
-   "current": 114,
-   "previous": 92,
-   "diff": 22
-  },
-  {
    "name": "Agriculture and Food Production",
    "current": 40,
    "previous": 18,
+   "diff": 22
+  },
+  {
+   "name": "Other",
+   "current": 114,
+   "previous": 92,
    "diff": 22
   },
   {
