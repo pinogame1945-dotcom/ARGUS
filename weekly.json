@@ -135,15 +135,9 @@
    "diff": 4
   },
   {
-   "name": "climax",
+   "name": "climax inc",
    "current": 3,
    "previous": 0,
-   "diff": 3
-  },
-  {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 2,
    "diff": 3
   },
   {
@@ -153,7 +147,13 @@
    "diff": 3
   },
   {
-   "name": "climax inc",
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
+   "diff": 3
+  },
+  {
+   "name": "climax",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -241,12 +241,6 @@
    "diff": 10
   },
   {
-   "name": "Financial Services",
-   "current": 26,
-   "previous": 18,
-   "diff": 8
-  },
-  {
    "name": "Hospitality",
    "current": 15,
    "previous": 7,
@@ -265,6 +259,12 @@
    "diff": 8
   },
   {
+   "name": "Financial Services",
+   "current": 26,
+   "previous": 18,
+   "diff": 8
+  },
+  {
    "name": "Construction",
    "current": 4,
    "previous": 1,
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Manufacturing",
-   "current": 40,
-   "previous": 38,
+   "name": "Agriculture and Food Production",
+   "current": 10,
+   "previous": 8,
    "diff": 2
   }
  ],
