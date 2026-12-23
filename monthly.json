@@ -153,9 +153,9 @@
    "diff": 14
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
+   "name": "rhysida",
+   "current": 42,
+   "previous": 28,
    "diff": 14
   }
  ],
@@ -253,15 +253,15 @@
    "diff": 33
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 38,
-   "previous": 18,
-   "diff": 20
-  },
-  {
    "name": "Other",
    "current": 112,
    "previous": 92,
+   "diff": 20
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 38,
+   "previous": 18,
    "diff": 20
   },
   {
@@ -277,9 +277,9 @@
    "diff": 15
   },
   {
-   "name": "Transportation",
-   "current": 53,
-   "previous": 39,
+   "name": "Technology",
+   "current": 158,
+   "previous": 144,
    "diff": 14
   }
  ],

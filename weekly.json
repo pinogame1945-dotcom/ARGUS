@@ -117,9 +117,9 @@
    "diff": 5
   },
   {
-   "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
+   "name": "aoqin leaks",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
@@ -129,9 +129,9 @@
    "diff": 4
   },
   {
-   "name": "aoqin leaks",
-   "current": 5,
-   "previous": 1,
+   "name": "ransomhouse",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -141,9 +141,9 @@
    "diff": 3
   },
   {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 2,
+   "name": "climax inc",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
@@ -153,9 +153,9 @@
    "diff": 3
   },
   {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -209,15 +209,15 @@
    "diff": 7
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 2,
-   "diff": 6
-  },
-  {
    "name": "AU",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "ES",
+   "current": 8,
+   "previous": 2,
    "diff": 6
   }
  ],
@@ -253,22 +253,16 @@
    "diff": 9
   },
   {
-   "name": "Hospitality",
-   "current": 15,
-   "previous": 7,
-   "diff": 8
-  },
-  {
    "name": "Energy & Utilities",
    "current": 15,
    "previous": 7,
    "diff": 8
   },
   {
-   "name": "Construction",
-   "current": 4,
-   "previous": 1,
-   "diff": 3
+   "name": "Hospitality",
+   "current": 15,
+   "previous": 7,
+   "diff": 8
   },
   {
    "name": "Government & Defense",
@@ -277,9 +271,15 @@
    "diff": 3
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 10,
-   "previous": 8,
+   "name": "Construction",
+   "current": 4,
+   "previous": 1,
+   "diff": 3
+  },
+  {
+   "name": "Manufacturing",
+   "current": 40,
+   "previous": 38,
    "diff": 2
   }
  ],
