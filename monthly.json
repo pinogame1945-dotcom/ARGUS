@@ -141,15 +141,15 @@
    "diff": 16
   },
   {
-   "name": "sanguis",
-   "current": 15,
-   "previous": 0,
-   "diff": 15
-  },
-  {
    "name": "rhysida",
    "current": 43,
    "previous": 28,
+   "diff": 15
+  },
+  {
+   "name": "sanguis",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   },
   {
@@ -215,9 +215,9 @@
    "diff": 18
   },
   {
-   "name": "AU",
-   "current": 25,
-   "previous": 12,
+   "name": "Germany",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],

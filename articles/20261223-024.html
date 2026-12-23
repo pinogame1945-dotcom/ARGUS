@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="シンカが社内業務システムへの不正アクセスの最終報を公表した。Webアプリケーションの脆弱性が悪用され、管理者権限を奪われたと判断。請求先情報など5,310件の漏えいを確定した一方、カイクラ本体への侵害は確認されなかった。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261223-024.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="シンカ、社内業務サーバー侵害で5,310件の漏えい確定　認証を分離したカイクラ本体は影響なし | ARGUS">
+<meta property="og:description" content="シンカが社内業務システムへの不正アクセスの最終報を公表した。Webアプリケーションの脆弱性が悪用され、管理者権限を奪われたと判断。請求先情報など5,310件の漏えいを確定した一方、カイクラ本体への侵害は確認されなかった。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261223-024.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>シンカ、社内業務サーバー侵害で5,310件の漏えい確定　認証を分離したカイクラ本体は影響なし | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "シンカ、社内業務サーバー侵害で5,310件の漏えい確定　認証を分離したカイクラ本体は影響なし", "description": "シンカが社内業務システムへの不正アクセスの最終報を公表した。Webアプリケーションの脆弱性が悪用され、管理者権限を奪われたと判断。請求先情報など5,310件の漏えいを確定した一方、カイクラ本体への侵害は確認されなかった。", "datePublished": "2026-12-23T23:43:43+09:00", "dateModified": "2026-12-23T22:05:04+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261223-024.html", "url": "https://argus-jp.com/articles/20261223-024.html", "keywords": ["不正アクセス", "情報漏えい", "SaaS", "シンカ"], "citation": ["https://www.release.tdnet.info/inbs/140120261223501678.pdf", "https://www.thinca.co.jp/news/incident1126/", "https://www.thinca.co.jp/news/incident1202/", "https://www.thinca.co.jp/news/20261209-2/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>シンカ、社内業務サーバー侵害で5,310件の漏えい確定　認証を分離したカイクラ本体は影響なし</h1>
+<div class="sub">2026-12-23　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#漏えい件数が第一報から24件増加">漏えい件数が第一報から24件増加</a></li><li><a href="#社内業務システムとサービス提供基盤の分離">社内業務システムとサービス提供基盤の分離</a></li><li><a href="#ARGUS分析-顧客データの所在をサービス単位で整理する">ARGUS分析：顧客データの所在をサービス単位で整理する</a></li></ul></aside><div class="article-content"><section class="article"><p>株式会社シンカは2026年12月23日、社内業務システムへの不正アクセスに関する最終報を公表した。原因はWebアプリケーションの脆弱性の悪用による管理者権限の不正取得と判断した。漏えいしたデータは5,310件に確定したが、同社が提供するコミュニケーションサービス「カイクラ」の会話録音などが保存されるサービス本体への侵害はなかったという。</p>
+<h2 id="漏えい件数が第一報から24件増加">漏えい件数が第一報から24件増加</h2>
+<p>侵害は10月27日から発生していた。シンカは11月21日にサーバーの点検で異常を検出し、翌日に対策本部を設置した。8～9月に発生した同社運営サイトへの不正アクセスを契機とする点検強化の過程で発見したが、両事案は関連していないとしている。</p>
+<p>漏えいしたデータの内訳は次のとおりである。</p>
+<div class="table-wrap"><table><thead><tr><th>区分</th><th>11月26日公表</th><th>12月23日確定</th></tr></thead><tbody><tr><td>総件数</td><td>5,286</td><td>5,310</td></tr><tr><td>個人情報</td><td>4,777</td><td>4,785</td></tr><tr><td>個人情報以外</td><td>509</td><td>525</td></tr></tbody></table></div>
+<p>増えた24件は、当初の調査で確定していなかった情報を精査した結果である。うち8件は同社社員の氏名、残る16件は特定の個人に結び付かない企業名などであり、第一報後に新たな漏えいが発生したわけではない。</p>
+<p>対象は現契約・解約済みのカイクラ利用企業の請求先、代理店や提携先の情報、社員氏名である。企業名・所在地のほか、代表者・担当者の氏名、携帯電話番号やメールアドレスが含まれ得る。カイクラの利用者認証情報やカード・口座情報、要配慮個人情報は対象外である。12月23日時点で漏えいデータの悪用などの二次被害は確認されていない。</p>
+<h2 id="社内業務システムとサービス提供基盤の分離">社内業務システムとサービス提供基盤の分離</h2>
+<p>脆弱性が存在したWebアプリケーションの名称や具体的な攻撃方法は公表されていない。シンカは侵害サーバーを隔離し、悪用されたアカウントを停止したほか、調査用ログの確保や接続用認証情報の変更を実施した。最終報では対象サーバーを廃止し、他の管理システムにも同種の弱点がないことを点検したとしている。</p>
+<p>12月2日の続報では、カイクラへの影響がないと判断した根拠を示している。サービス提供用サーバーは侵害サーバーとは別であり、社内業務システムの認証情報ではサービス本体にログインできない設計だった。侵害開始日以降のカイクラ側のアクセス記録についても異常な接続元がないことを確認したという。カイクラは通常運用を継続している。</p>
+<h2 id="ARGUS分析-顧客データの所在をサービス単位で整理する">ARGUS分析：顧客データの所在をサービス単位で整理する</h2>
+<p>本事案では、サービス本体に記録された通話データが保護されていても、契約管理に用いる顧客情報は別のシステムから漏えいした。SaaSの利用企業は、契約時の担当者情報や請求先など、サービス提供に直接必要なデータ以外の所在にも目を向ける必要がある。</p>
+<p>提供事業者は、管理用システムと本番サービスの認証経路が実際に独立しているかを確認するとともに、侵害時に接続記録から影響範囲を説明できるようにしておきたい。契約終了後の顧客情報についても、業務上保持する必要がある期間を明確にし、保管範囲を見直すことが重要である。シンカも今後、社内業務システムの保有データと保存期間、脆弱性管理の運用方法を見直す方針を示している。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://www.release.tdnet.info/inbs/140120261223501678.pdf" rel="noopener">シンカ：最終報（2026年12月23日、適時開示）</a></li><li><a href="https://www.thinca.co.jp/news/incident1126/" rel="noopener">シンカ：第一報（2026年11月26日）</a></li><li><a href="https://www.thinca.co.jp/news/incident1202/" rel="noopener">シンカ：カイクラへの影響調査（2026年12月2日）</a></li><li><a href="https://www.thinca.co.jp/news/20261209-2/" rel="noopener">シンカ：個人情報漏えいに関する通知（2026年12月10日）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261223-012.html">スターバックス、停止中の会員向けサービスに不正アクセス　延べ約93万件のデータ読み取り</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-005.html">ユナイテッドアローズ、約542万人の情報流出を確認　管理・分析システムが侵害</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-002.html">REALITYに2度の不正アクセス　ユーザーID最大700万788件が閲覧・流出対象に</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261222-023.html">くらさぽコネクト、入居者・オーナー向けサービスを再開　個人情報漏えいを確認し個別通知へ</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-024.html">チャットプラスの不正アクセス、利用企業で影響範囲の公表続く　サイボウズなどが個別通知へ</a></div><div class="meta">2026-12-22</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
