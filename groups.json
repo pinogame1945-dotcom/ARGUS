@@ -101,9 +101,9 @@
  },
  {
   "name": "thegentlemen",
-  "total": 1330,
+  "total": 1339,
   "first_seen": "2025-09-09",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "top_countries": [
    [
     "US",
@@ -145,7 +145,7 @@
    ],
    [
     "Retail & E-Commerce",
-    94
+    95
    ]
   ]
  },
@@ -11449,19 +11449,6 @@
    ],
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "the gentlemen",
-  "total": 3,
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
     1
    ]
   ]

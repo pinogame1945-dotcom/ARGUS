@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 841,
- "previous_total": 456,
- "change_pct": 84.4,
+ "current_total": 706,
+ "previous_total": 498,
+ "change_pct": 41.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -11,24 +11,20 @@
    "count": 245
   },
   {
-   "name": "2027 dataleaks",
-   "count": 102
-  },
-  {
    "name": "medusalocker",
    "count": 95
   },
   {
    "name": "thegentlemen",
-   "count": 78
+   "count": 87
+  },
+  {
+   "name": "2027 dataleaks",
+   "count": 33
   },
   {
    "name": "n0n",
    "count": 24
-  },
-  {
-   "name": "memory hole",
-   "count": 20
   },
   {
    "name": "redwire",
@@ -36,35 +32,39 @@
   },
   {
    "name": "rhysida",
-   "count": 15
-  },
-  {
-   "name": "tempest",
    "count": 12
   },
   {
-   "name": "vortex",
-   "count": 11
-  },
-  {
    "name": "qilin",
-   "count": 11
-  },
-  {
-   "name": "incransom",
-   "count": 10
-  },
-  {
-   "name": "sanguis",
-   "count": 10
+   "count": 9
   },
   {
    "name": "safepay",
    "count": 9
   },
   {
-   "name": "play",
+   "name": "incransom",
    "count": 8
+  },
+  {
+   "name": "play",
+   "count": 7
+  },
+  {
+   "name": "ven0m",
+   "count": 7
+  },
+  {
+   "name": "vortex",
+   "count": 6
+  },
+  {
+   "name": "metaencryptor",
+   "count": 6
+  },
+  {
+   "name": "nightspire",
+   "count": 6
   }
  ],
  "group_contribution": [
@@ -81,22 +81,16 @@
    "diff": 94
   },
   {
-   "name": "2027 dataleaks",
-   "current": 102,
-   "previous": 27,
-   "diff": 75
-  },
-  {
    "name": "thegentlemen",
-   "current": 78,
+   "current": 87,
    "previous": 44,
-   "diff": 34
+   "diff": 43
   },
   {
-   "name": "memory hole",
-   "current": 20,
-   "previous": 0,
-   "diff": 20
+   "name": "n0n",
+   "current": 24,
+   "previous": 2,
+   "diff": 22
   },
   {
    "name": "redwire",
@@ -105,28 +99,10 @@
    "diff": 14
   },
   {
-   "name": "tempest",
-   "current": 12,
-   "previous": 0,
-   "diff": 12
-  },
-  {
-   "name": "vortex",
-   "current": 11,
-   "previous": 0,
-   "diff": 11
-  },
-  {
-   "name": "aoqin leaks",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
-   "name": "aoqin",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
+   "name": "safepay",
+   "current": 9,
+   "previous": 1,
+   "diff": 8
   },
   {
    "name": "global secret group",
@@ -141,31 +117,49 @@
    "diff": 5
   },
   {
-   "name": "sanguis",
-   "current": 10,
-   "previous": 5,
-   "diff": 5
-  },
-  {
-   "name": "payoutsking",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
+  },
+  {
+   "name": "aoqin leaks",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "aoqin",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "climax",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "climax inc",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
+   "diff": 3
   }
  ],
  "country_bias": [
-  {
-   "name": "不明",
-   "current": 340,
-   "previous": 96,
-   "diff": 244
-  },
   {
    "name": "Non Disponibile",
    "current": 86,
@@ -174,15 +168,15 @@
   },
   {
    "name": "USA",
-   "current": 56,
+   "current": 58,
    "previous": 0,
-   "diff": 56
+   "diff": 58
   },
   {
    "name": "Brazil",
-   "current": 17,
+   "current": 18,
    "previous": 0,
-   "diff": 17
+   "diff": 18
   },
   {
    "name": "India",
@@ -191,7 +185,7 @@
    "diff": 11
   },
   {
-   "name": "ES",
+   "name": "Germany",
    "current": 10,
    "previous": 0,
    "diff": 10
@@ -209,13 +203,19 @@
    "diff": 8
   },
   {
-   "name": "Germany",
+   "name": "UK",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "UK",
+   "name": "ES",
+   "current": 8,
+   "previous": 2,
+   "diff": 6
+  },
+  {
+   "name": "AU",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -224,26 +224,32 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 430,
-   "previous": 63,
-   "diff": 367
+   "current": 320,
+   "previous": 179,
+   "diff": 141
   },
   {
    "name": "Not Found",
-   "current": 76,
-   "previous": 34,
-   "diff": 42
+   "current": 74,
+   "previous": 29,
+   "diff": 45
   },
   {
-   "name": "Healthcare",
-   "current": 53,
-   "previous": 43,
+   "name": "Education",
+   "current": 14,
+   "previous": 4,
    "diff": 10
   },
   {
-   "name": "Hospitality",
-   "current": 15,
-   "previous": 7,
+   "name": "Technology",
+   "current": 38,
+   "previous": 30,
+   "diff": 8
+  },
+  {
+   "name": "Financial Services",
+   "current": 26,
+   "previous": 18,
    "diff": 8
   },
   {
@@ -253,10 +259,16 @@
    "diff": 8
   },
   {
-   "name": "Financial Services",
-   "current": 29,
-   "previous": 23,
-   "diff": 6
+   "name": "Hospitality",
+   "current": 15,
+   "previous": 7,
+   "diff": 8
+  },
+  {
+   "name": "Government & Defense",
+   "current": 18,
+   "previous": 15,
+   "diff": 3
   },
   {
    "name": "Construction",
@@ -265,39 +277,23 @@
    "diff": 3
   },
   {
-   "name": "Education",
-   "current": 14,
-   "previous": 11,
-   "diff": 3
-  },
-  {
-   "name": "Technology",
+   "name": "Manufacturing",
    "current": 40,
-   "previous": 37,
-   "diff": 3
-  },
-  {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
+   "previous": 38,
    "diff": 2
   }
  ],
  "new_groups": [
-  "aoqin leaks",
   "black nevas",
   "climax",
   "kn0tt",
   "leakeddata",
   "leaknet",
-  "memory hole",
   "run some wares",
   "soul",
   "space bears",
   "takeover",
-  "tempest",
-  "the cabal",
-  "the gentlemen"
+  "the cabal"
  ],
  "jp_current": 4
 }
