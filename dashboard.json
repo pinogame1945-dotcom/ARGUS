@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T17:44:20.546001+00:00",
+ "generated_at": "2026-12-23T18:24:56.504616+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31892,
-  "recent_30d": 2066,
+  "total": 31896,
+  "recent_30d": 2070,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 606
+    "count": 608
    },
    {
     "name": "不明",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 685
+    "count": 688
    },
    {
     "name": "医療",
@@ -171,7 +171,7 @@
    },
    {
     "name": "教育",
-    "count": 51
+    "count": 52
    },
    {
     "name": "エネルギー・公益",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1816
+    "count": 1820
    }
   ],
   "jp_total": 214,
   "country_known_pct": 75.2,
-  "sector_known_pct": 75.4
+  "sector_known_pct": 75.3
  },
  "commercial_ok_only": {
-  "total": 16815,
-  "recent_30d": 857,
+  "total": 16819,
+  "recent_30d": 861,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -526,7 +526,7 @@
    },
    {
     "name": "braincipher",
-    "count": 26
+    "count": 27
    },
    {
     "name": "n0n",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 167
+    "count": 169
    },
    {
     "name": "ドイツ",
@@ -627,18 +627,18 @@
     "count": 8
    },
    {
-    "name": "フランス",
+    "name": "中国",
     "count": 6
    },
    {
-    "name": "中国",
-    "count": 5
+    "name": "フランス",
+    "count": 6
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 512
+    "count": 515
    },
    {
     "name": "医療",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 49
+    "count": 50
    },
    {
     "name": "テクノロジー",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 857
+    "count": 861
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 52.9,
-  "sector_known_pct": 44.2
+  "country_known_pct": 53.1,
+  "sector_known_pct": 44.1
  }
 }

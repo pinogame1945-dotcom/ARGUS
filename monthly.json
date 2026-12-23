@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2066,
+ "current_total": 2070,
  "previous_total": 1235,
- "change_pct": 67.3,
+ "change_pct": 67.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,15 +135,15 @@
    "diff": 20
   },
   {
-   "name": "rhysida",
-   "current": 44,
-   "previous": 28,
-   "diff": 16
-  },
-  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "rhysida",
+   "current": 44,
+   "previous": 28,
    "diff": 16
   },
   {
@@ -174,9 +174,9 @@
   },
   {
    "name": "USA",
-   "current": 74,
+   "current": 76,
    "previous": 0,
-   "diff": 74
+   "diff": 76
   },
   {
    "name": "GB",
@@ -215,18 +215,18 @@
    "diff": 18
   },
   {
-   "name": "Germany",
-   "current": 13,
-   "previous": 0,
+   "name": "AU",
+   "current": 25,
+   "previous": 12,
    "diff": 13
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 508,
+   "current": 511,
    "previous": 1,
-   "diff": 507
+   "diff": 510
   },
   {
    "name": "Not Found",
@@ -253,15 +253,15 @@
    "diff": 36
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 39,
-   "previous": 18,
-   "diff": 21
-  },
-  {
    "name": "Other",
    "current": 113,
    "previous": 92,
+   "diff": 21
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 39,
+   "previous": 18,
    "diff": 21
   },
   {
@@ -321,6 +321,7 @@
   "the cabal",
   "thecabal",
   "ven0m",
+  "vexy",
   "x corp"
  ],
  "jp_current": 13

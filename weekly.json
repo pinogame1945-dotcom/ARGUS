@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 738,
+ "current_total": 742,
  "previous_total": 498,
- "change_pct": 48.2,
+ "change_pct": 49.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -63,8 +63,8 @@
    "count": 7
   },
   {
-   "name": "vortex",
-   "count": 6
+   "name": "global secret group",
+   "count": 7
   }
  ],
  "group_contribution": [
@@ -118,9 +118,9 @@
   },
   {
    "name": "global secret group",
-   "current": 6,
+   "current": 7,
    "previous": 0,
-   "diff": 6
+   "diff": 7
   },
   {
    "name": "kn0tt",
@@ -141,21 +141,21 @@
    "diff": 4
   },
   {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
    "name": "spacebears",
    "current": 5,
    "previous": 2,
    "diff": 3
   },
   {
-   "name": "paradox",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
+   "name": "falcon",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 74,
+   "current": 76,
    "previous": 0,
-   "diff": 74
+   "diff": 76
   },
   {
    "name": "Brazil",
@@ -203,19 +203,19 @@
    "diff": 9
   },
   {
+   "name": "China",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
    "name": "UK",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 2,
-   "diff": 6
-  },
-  {
-   "name": "China",
+   "name": "AU",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 329,
+   "current": 332,
    "previous": 179,
-   "diff": 150
+   "diff": 153
   },
   {
    "name": "Not Found",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Education",
-   "current": 14,
+   "current": 15,
    "previous": 4,
-   "diff": 10
+   "diff": 11
   },
   {
    "name": "Financial Services",
@@ -296,6 +296,7 @@
   "space bears",
   "takeover",
   "the cabal",
+  "vexy",
   "x corp"
  ],
  "jp_current": 4

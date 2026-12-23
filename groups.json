@@ -1708,7 +1708,7 @@
   "top_countries": [
    [
     "US",
-    57
+    56
    ],
    [
     "CA",
@@ -2730,13 +2730,13 @@
  },
  {
   "name": "interlock",
-  "total": 116,
+  "total": 117,
   "first_seen": "2024-10-25",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "top_countries": [
    [
     "US",
-    89
+    90
    ],
    [
     "GB",
@@ -2758,7 +2758,7 @@
   "top_sectors": [
    [
     "Education",
-    29
+    30
    ],
    [
     "Professional Services",
@@ -3896,6 +3896,56 @@
   ]
  },
  {
+  "name": "global secret group",
+  "total": 67,
+  "first_seen": "2026-07-26",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    40
+   ],
+   [
+    "IN",
+    5
+   ],
+   [
+    "USA",
+    4
+   ],
+   [
+    "BR",
+    2
+   ],
+   [
+    "CA",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    14
+   ],
+   [
+    "Technology",
+    10
+   ],
+   [
+    "Retail & E-Commerce",
+    8
+   ],
+   [
+    "Other",
+    7
+   ],
+   [
+    "Professional Services",
+    6
+   ]
+  ]
+ },
+ {
   "name": "vortex",
   "total": 67,
   "first_seen": "2026-11-10",
@@ -3938,56 +3988,6 @@
    [
     "Financial Services",
     2
-   ]
-  ]
- },
- {
-  "name": "global secret group",
-  "total": 66,
-  "first_seen": "2026-07-26",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    40
-   ],
-   [
-    "IN",
-    5
-   ],
-   [
-    "USA",
-    3
-   ],
-   [
-    "BR",
-    2
-   ],
-   [
-    "CA",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    14
-   ],
-   [
-    "Technology",
-    10
-   ],
-   [
-    "Retail & E-Commerce",
-    8
-   ],
-   [
-    "Other",
-    7
-   ],
-   [
-    "Professional Services",
-    6
    ]
   ]
  },
@@ -11797,6 +11797,23 @@
     1
    ]
   ]
+ },
+ {
+  "name": "vexy",
+  "total": 2,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "South Korea",
+    1
+   ],
+   [
+    "China",
+    1
+   ]
+  ],
+  "top_sectors": []
  },
  {
   "name": "robinhood",
