@@ -69,14 +69,13 @@ main{max-width:1080px}
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Linux版mackerel-agentにファイル破損のおそれ　修正版の適用後に再起動を</h1>
 <div class="sub">2026-12-21　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#対象はrpm・debで導入したエージェント">対象はrpm・debで導入したエージェント</a></li><li><a href="#更新後は監視データが再び届くことまで確認">更新後は監視データが再び届くことまで確認</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>はてなは12月21日、サーバー監視用のmackerel-agentのLinux版に、一時ディレクトリのアクセス権設定の不備があると公表した。対象サーバーにログインできる第三者に、システム上のファイルを破損させられるおそれがある。</p>
+<div class="article-layout no-toc"><div class="article-content"><section class="article"><p>はてなは12月21日、サーバー監視用のmackerel-agentのLinux版に、一時ディレクトリのアクセス権設定の不備があると公表した。対象サーバーにログインできる第三者に、システム上のファイルを破損させられるおそれがある。</p>
 <h2 id="対象はrpm・debで導入したエージェント">対象はrpm・debで導入したエージェント</h2>
 <p>CVE-2026-154848の対象は、Linux上でrpmまたはdebから導入したv0.35.1以上、v0.89.0未満である。Windows版と、Linuxでもtar.gzからバイナリを直接配置した環境は対象外である。悪用には対象サーバーにログインできることが前提となり、監視サービスの画面にアクセスするだけで成立するものではない。確認したベンダー告知に実環境で悪用が確認されたとの記載はない。</p>
 <h2 id="更新後は監視データが再び届くことまで確認">更新後は監視データが再び届くことまで確認</h2>
 <p>修正版のv0.89.0は12月15日に公開された。一時ディレクトリのアクセス権を設定し直すのはエージェントの起動時であるため、パッケージ更新だけでは対策が完了しない。ベンダーの案内に沿ってサービス設定を再読み込みし、エージェントを再起動したうえで、監視データが継続して届くことを確認する。</p>
 <p>すぐに更新できない場合、ベンダーは一時ディレクトリを適切な権限で作り直す回避策を案内している。この操作で集計に使う前回値も消えるため、一部の監視メトリックが一時的に欠けることがある。監視担当には作業時間を共有し、欠測が続く場合はエージェントの稼働とデータの到着を確認したい。</p>
-<h2 id="参考情報">参考情報</h2>
-<ul><li><a href="https://mackerel.io/ja/blog/entry/announcement/20261221" rel="noopener">Mackerel：mackerel-agentの脆弱性と修正・回避策</a></li></ul></section>
+</section>
 <section><h2>出典</h2><ul><li><a href="https://mackerel.io/ja/blog/entry/announcement/20261221" rel="noopener">Mackerel：mackerel-agentの脆弱性と修正・回避策</a></li></ul></section>
 <section><h2>関連記事</h2><div class="row"><div><a href="20261223-009.html">Webminに認証回避の脆弱性、未認証でroot権限の取得のおそれ　安定版2.680も対象</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-001.html">Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261222-025.html">Hitachi Replication Managerに9件の脆弱性　認証不要で悪用可能な欠陥、最大CVSS 9.8</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-019.html">Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-008.html">Tanium Automateの自動化機能に脆弱性　端末上で意図しないコードが動くおそれ</a></div><div class="meta">2026-12-22</div></div></section>
 </div></div>

@@ -69,14 +69,13 @@ main{max-width:1080px}
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ferret Oneで106サイト分の連携用認証情報が流出　接続先にも不正アクセス</h1>
 <div class="sub">2026-12-22　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#106は認証情報を取得されたサイト数">106は認証情報を取得されたサイト数</a></li><li><a href="#連携先で旧認証情報を無効化し-利用履歴を確認">連携先で旧認証情報を無効化し、利用履歴を確認</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>ベーシックは12月21日、マーケティング基盤「ferret One」で顧客が登録した外部サービスとの連携用認証情報が第三者に取得されたと発表した。対象は21日13時時点で106サイト。取得した認証情報を使い、一部顧客の外部環境とベーシック自身のSalesforce環境に不正アクセスが行われた。</p>
+<div class="article-layout no-toc"><div class="article-content"><section class="article"><p>ベーシックは12月21日、マーケティング基盤「ferret One」で顧客が登録した外部サービスとの連携用認証情報が第三者に取得されたと発表した。対象は21日13時時点で106サイト。取得した認証情報を使い、一部顧客の外部環境とベーシック自身のSalesforce環境に不正アクセスが行われた。</p>
 <h2 id="106は認証情報を取得されたサイト数">106は認証情報を取得されたサイト数</h2>
 <p>認証情報の取得は11月27日から12月17日にかけて行われた。106は連携用認証情報が取得されたサイト数であり、接続先まで侵害されたサイト数や、情報が漏えいした人数ではない。ベーシック自身のSalesforce環境では顧客・見込み客・従業員に関するメールや問い合わせ履歴などの読み出しが確認された。変更や削除は確認されていない。ferret One自体に保存された顧客の見込み客情報などの漏えいも、発表時点では確認されていない。</p>
 <h2 id="連携先で旧認証情報を無効化し-利用履歴を確認">連携先で旧認証情報を無効化し、利用履歴を確認</h2>
 <p>ベーシックは12月18日に問題の経路を遮断し、修正版を公開した。Salesforceは17日に予防措置として連携アプリを停止し、ferret OneのSalesforce連携機能は発表時点で利用できない。</p>
 <p>対象企業は、どの接続先にどの権限を与えていたかを洗い出し、通知された連携用認証情報を接続先の管理画面で無効化する。ferret One側での修正と、すでに取得された認証情報の失効は別の作業である。接続先では認証情報の利用とデータ参照の履歴を保全し、通常の連携で説明できない操作がなかったかを確認する。連携を戻す際は、必要な権限だけで新たに設定する。</p>
-<h2 id="参考情報">参考情報</h2>
-<ul><li><a href="https://www.release.tdnet.info/inbs/140120261221500200.pdf" rel="noopener">ベーシック：ferret Oneへの不正アクセスに関する第1報（適時開示）</a></li></ul></section>
+</section>
 <section><h2>出典</h2><ul><li><a href="https://www.release.tdnet.info/inbs/140120261221500200.pdf" rel="noopener">ベーシック：ferret Oneへの不正アクセスに関する第1報（適時開示）</a></li></ul></section>
 <section><h2>関連記事</h2><div class="row"><div><a href="20261223-013.html">W3CのHTML検証サービスから内部環境に侵入　Nu HTML Checkerの修正版公開、全アカウントのパスワードをリセット</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-017.html">JR東日本の荷物輸送予約サイトで513人の情報漏えい　予約を停止し、荷物輸送は継続</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-019.html">オートバックスの作業映像配信システムに侵入、顧客管理APIの不正利用で2万953人の情報漏えいのおそれ</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-012.html">スターバックス、停止中の会員向けサービスに不正アクセス　延べ約93万件のデータ読み取り</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-005.html">ユナイテッドアローズ、約542万人の情報流出を確認　管理・分析システムが侵害</a></div><div class="meta">2026-12-23</div></div></section>
 </div></div>

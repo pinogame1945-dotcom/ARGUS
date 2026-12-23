@@ -69,15 +69,14 @@ main{max-width:1080px}
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>LiteLLM Proxyに管理者権限奪取と認証情報漏えいの脆弱性　部分修正で止めず更新を</h1>
 <div class="sub">2026-12-21　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#管理者権限の奪取と接続先への波及">管理者権限の奪取と接続先への波及</a></li><li><a href="#系列ごとの修正版を適用する">系列ごとの修正版を適用する</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>LiteLLMの開発元は12月18日、生成AI向けゲートウェイ「LiteLLM Proxy」のセキュリティ勧告を公開した。認証なしでプロキシの管理者権限を奪われ得る問題と、利用者向けの仮想キーから接続先の認証情報を読み取られ得る問題が含まれる。</p>
+<div class="article-layout no-toc"><div class="article-content"><section class="article"><p>LiteLLMの開発元は12月18日、生成AI向けゲートウェイ「LiteLLM Proxy」のセキュリティ勧告を公開した。認証なしでプロキシの管理者権限を奪われ得る問題と、利用者向けの仮想キーから接続先の認証情報を読み取られ得る問題が含まれる。</p>
 <h2 id="管理者権限の奪取と接続先への波及">管理者権限の奪取と接続先への波及</h2>
 <p>LiteLLM Proxyは、社内アプリから複数の生成AIサービスへの接続を集約し、利用者ごとのキーや利用枠を管理する。GHSA-pr9m-xfj5-j534では、プロキシが認証に失敗したリクエストを処理する際の不備により、有効なキーを持たない第三者がプロキシの管理者権限を得るおそれがある。この勧告は別の管理者権限奪取の問題（GHSA-w3rf-r5cc-8jcg）のうち、認証なしで到達できる経路を扱ったものである。認証済みの利用者に関する問題もあるため、外部公開していないことだけで更新不要とは判断できない。</p>
 <p>一方、GHSA-6g5v-v6mm-qqfvは、要求内容の検査が不十分なため、利用者向けの仮想キーを持つ者が、プロキシの保持する認証情報を読み取れる問題である。モデルへのアクセスを許可するためのキーが、その利用者に渡していない上流サービスの認証情報にまで影響し得る点が異なる。確認した開発元の勧告には、実環境で悪用を確認したとの記載はない。</p>
 <h2 id="系列ごとの修正版を適用する">系列ごとの修正版を適用する</h2>
 <p>開発元が認証情報の漏えいと認証済み経路を含む問題の修正版として示したのは、1.108.33、1.112.9、1.113.7、1.114.1である。影響版は1.108.33未満、1.109.0以上1.112.9未満、1.113.0以上1.113.7未満、1.114.0以上1.114.1未満。認証なしの経路だけを先に塞いだ1.108.21や1.111.1を適用済みでも、部分修正で止めずに現在の稼働版を確認する。</p>
 <p>運用担当は、利用者がアクセスするプロキシと稼働中の複製環境の更新を確認する。侵害が疑われる場合は、管理者やキーの作成履歴、接続先のAPI利用記録を保全し、プロキシ側だけでなく接続先での不審な利用も確認する。露出した可能性のある認証情報は接続先ごとに失効・再発行し、更新前の調査結果はパッチの適用記録と分ける。</p>
-<h2 id="参考情報">参考情報</h2>
-<ul><li><a href="https://github.com/BerriAI/litellm/security/advisories" rel="noopener">LiteLLM開発元：セキュリティ勧告一覧（12月18日分）</a></li></ul></section>
+</section>
 <section><h2>出典</h2><ul><li><a href="https://github.com/BerriAI/litellm/security/advisories" rel="noopener">LiteLLM開発元：セキュリティ勧告一覧</a></li></ul></section>
 <section><h2>関連記事</h2><div class="row"><div><a href="20261223-001.html">Bluetooth LE実装のApache NimBLEに複数の脆弱性　認証回避や機器停止、1.11.0で修正</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-013.html">W3CのHTML検証サービスから内部環境に侵入　Nu HTML Checkerの修正版公開、全アカウントのパスワードをリセット</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261222-025.html">Hitachi Replication Managerに9件の脆弱性　認証不要で悪用可能な欠陥、最大CVSS 9.8</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-019.html">Movable Typeに4件の脆弱性、情報漏えいの悪用を確認　更新前のアクセス調査も</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-008.html">Tanium Automateの自動化機能に脆弱性　端末上で意図しないコードが動くおそれ</a></div><div class="meta">2026-12-22</div></div></section>
 </div></div>

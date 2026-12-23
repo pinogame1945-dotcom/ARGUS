@@ -69,7 +69,7 @@ main{max-width:1080px}
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>オートバックスの作業映像配信システムに侵入、顧客管理APIの不正利用で2万953人の情報漏えいのおそれ</h1>
 <div class="sub">2026-12-23　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
-<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#映像ではなく-連携先の会員情報が対象">映像ではなく、連携先の会員情報が対象</a></li><li><a href="#ARGUS分析">ARGUS分析</a></li><li><a href="#参考情報">参考情報</a></li></ul></aside><div class="article-content"><section class="article"><p>オートバックスセブンは2026年12月23日、店舗の整備作業を会員向けアプリで視聴できる「安心ピットカメラシステム」が侵害され、会員20,953人の個人情報が取得された可能性があると明らかにした。映像配信側のサーバーから顧客管理システムへの連携機能（API）を不正に使われたという。</p>
+<div class="article-layout no-toc"><div class="article-content"><section class="article"><p>オートバックスセブンは2026年12月23日、店舗の整備作業を会員向けアプリで視聴できる「安心ピットカメラシステム」が侵害され、会員20,953人の個人情報が取得された可能性があると明らかにした。映像配信側のサーバーから顧客管理システムへの連携機能（API）を不正に使われたという。</p>
 <h2 id="映像ではなく-連携先の会員情報が対象">映像ではなく、連携先の会員情報が対象</h2>
 <p>同社は12月11日に不正アクセスを検知し、対象サーバーの外部接続を遮断した。調査で漏えいのおそれが判明したのは、氏名、電話番号、メールアドレス、会員識別情報、会員区分、登録店舗に関する情報である。対象項目は会員によって異なる。</p>
 <p>作業映像やカード情報の流出はないとしており、会員情報の不正変更やアカウント乗っ取りも現時点では発見されていない。最初の侵入経路やAPIの不正利用を許した具体的な原因は公表されていない。</p>
@@ -77,8 +77,7 @@ main{max-width:1080px}
 <h2 id="ARGUS分析">ARGUS分析</h2>
 <p>本件は、あるシステム自体が保管していない情報でも、連携先へのアクセス権を通じて侵害の影響が広がり得る事例である。</p>
 <p>顧客情報を扱う企業では、各連携サービスが業務上必要とするデータ項目・件数・操作を整理し、APIに付与する権限を必要最小限に抑えるべきである。サービス側を遮断しても、連携用の認証情報が侵害されている可能性があれば失効や更新を検討する。調査には侵入されたサーバーだけでなく、顧客管理側のAPI利用履歴も含める必要がある。</p>
-<h2 id="参考情報">参考情報</h2>
-<ul><li><a href="https://www.autobacs.co.jp/ja/information/info-20261223.html" rel="noopener">オートバックスセブン：安心ピットカメラシステムへの不正アクセスに関するお知らせ（12月23日）</a></li></ul></section>
+</section>
 <section><h2>出典</h2><ul><li><a href="https://www.autobacs.co.jp/ja/information/info-20261223.html" rel="noopener">オートバックスセブン：安心ピットカメラシステムへの不正アクセスに関するお知らせ（12月23日）</a></li></ul></section>
 <section><h2>関連記事</h2><div class="row"><div><a href="20261223-017.html">JR東日本の荷物輸送予約サイトで513人の情報漏えい　予約を停止し、荷物輸送は継続</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261221-008.html">ZIPAIR、外部チャットから約9万7千件の情報流出　氏名や予約番号が対象</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261223-013.html">W3CのHTML検証サービスから内部環境に侵入　Nu HTML Checkerの修正版公開、全アカウントのパスワードをリセット</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-012.html">スターバックス、停止中の会員向けサービスに不正アクセス　延べ約93万件のデータ読み取り</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-005.html">ユナイテッドアローズ、約542万人の情報流出を確認　管理・分析システムが侵害</a></div><div class="meta">2026-12-23</div></div></section>
 </div></div>

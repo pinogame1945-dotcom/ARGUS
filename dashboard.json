@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T08:43:45.039170+00:00",
+ "generated_at": "2026-12-23T09:18:18.121630+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31862,
-  "recent_30d": 2036,
+  "total": 31863,
+  "recent_30d": 2037,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -27,7 +27,7 @@
    },
    {
     "name": "qilin",
-    "count": 93
+    "count": 94
    },
    {
     "name": "braincipher",
@@ -73,7 +73,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 590
+    "count": 591
    },
    {
     "name": "イギリス",
@@ -139,7 +139,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 187
+    "count": 188
    },
    {
     "name": "製造業",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1786
+    "count": 1787
    }
   ],
   "jp_total": 214,
