@@ -147,15 +147,15 @@
    "diff": 15
   },
   {
-   "name": "play",
-   "current": 32,
-   "previous": 18,
-   "diff": 14
-  },
-  {
    "name": "rhysida",
    "current": 42,
    "previous": 28,
+   "diff": 14
+  },
+  {
+   "name": "play",
+   "current": 32,
+   "previous": 18,
    "diff": 14
   }
  ],
@@ -253,15 +253,15 @@
    "diff": 33
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 38,
-   "previous": 18,
-   "diff": 20
-  },
-  {
    "name": "Other",
    "current": 112,
    "previous": 92,
+   "diff": 20
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 38,
+   "previous": 18,
    "diff": 20
   },
   {
