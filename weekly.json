@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 712,
+ "current_total": 715,
  "previous_total": 498,
- "change_pct": 43.0,
+ "change_pct": 43.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "rhysida",
-   "count": 12
+   "count": 13
   },
   {
    "name": "qilin",
@@ -117,6 +117,12 @@
    "diff": 5
   },
   {
+   "name": "ransomhouse",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "aoqin leaks",
    "current": 5,
    "previous": 1,
@@ -129,27 +135,21 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "falcon",
    "current": 4,
    "previous": 1,
    "diff": 3
   },
   {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
    "name": "nightspire",
    "current": 6,
    "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "climax inc",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 61,
+   "current": 62,
    "previous": 0,
-   "diff": 61
+   "diff": 62
   },
   {
    "name": "Brazil",
@@ -179,16 +179,16 @@
    "diff": 18
   },
   {
+   "name": "Germany",
+   "current": 12,
+   "previous": 0,
+   "diff": 12
+  },
+  {
    "name": "India",
    "current": 11,
    "previous": 0,
    "diff": 11
-  },
-  {
-   "name": "Germany",
-   "current": 10,
-   "previous": 0,
-   "diff": 10
   },
   {
    "name": "Canada",
@@ -241,22 +241,16 @@
    "diff": 10
   },
   {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 18,
-   "diff": 9
-  },
-  {
    "name": "Technology",
    "current": 39,
    "previous": 30,
    "diff": 9
   },
   {
-   "name": "Hospitality",
-   "current": 15,
-   "previous": 7,
-   "diff": 8
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 18,
+   "diff": 9
   },
   {
    "name": "Energy & Utilities",
@@ -265,21 +259,27 @@
    "diff": 8
   },
   {
+   "name": "Hospitality",
+   "current": 15,
+   "previous": 7,
+   "diff": 8
+  },
+  {
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 15,
+   "diff": 4
+  },
+  {
    "name": "Construction",
    "current": 4,
    "previous": 1,
    "diff": 3
   },
   {
-   "name": "Government & Defense",
-   "current": 18,
-   "previous": 15,
-   "diff": 3
-  },
-  {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
+   "name": "Agriculture and Food Production",
+   "current": 10,
+   "previous": 8,
    "diff": 2
   }
  ],

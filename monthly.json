@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2040,
+ "current_total": 2043,
  "previous_total": 1235,
- "change_pct": 65.2,
+ "change_pct": 65.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 42
+   "count": 43
   },
   {
    "name": "alduin",
@@ -148,9 +148,9 @@
   },
   {
    "name": "rhysida",
-   "current": 42,
+   "current": 43,
    "previous": 28,
-   "diff": 14
+   "diff": 15
   },
   {
    "name": "play",
@@ -180,9 +180,9 @@
   },
   {
    "name": "USA",
-   "current": 61,
+   "current": 62,
    "previous": 0,
-   "diff": 61
+   "diff": 62
   },
   {
    "name": "US",
@@ -236,9 +236,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 151,
+   "current": 152,
    "previous": 107,
-   "diff": 44
+   "diff": 45
   },
   {
    "name": "Professional Services",
@@ -253,22 +253,22 @@
    "diff": 34
   },
   {
+   "name": "Other",
+   "current": 113,
+   "previous": 92,
+   "diff": 21
+  },
+  {
    "name": "Agriculture and Food Production",
    "current": 38,
    "previous": 18,
    "diff": 20
   },
   {
-   "name": "Other",
-   "current": 112,
-   "previous": 92,
-   "diff": 20
-  },
-  {
    "name": "Government & Defense",
-   "current": 55,
+   "current": 56,
    "previous": 37,
-   "diff": 18
+   "diff": 19
   },
   {
    "name": "Financial Services",
@@ -277,9 +277,9 @@
    "diff": 15
   },
   {
-   "name": "Transportation",
-   "current": 53,
-   "previous": 39,
+   "name": "Technology",
+   "current": 158,
+   "previous": 144,
    "diff": 14
   }
  ],

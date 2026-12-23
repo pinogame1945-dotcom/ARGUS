@@ -862,9 +862,9 @@
  },
  {
   "name": "rhysida",
-  "total": 372,
+  "total": 373,
   "first_seen": "2023-06-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "top_countries": [
    [
     "US",
@@ -901,12 +901,12 @@
     36
    ],
    [
-    "Manufacturing",
+    "Government & Defense",
     20
    ],
    [
-    "Government & Defense",
-    19
+    "Manufacturing",
+    20
    ]
   ]
  },
@@ -1217,6 +1217,56 @@
   ]
  },
  {
+  "name": "ransomhouse",
+  "total": 246,
+  "first_seen": "2022-05-09",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    29
+   ],
+   [
+    "JP",
+    7
+   ],
+   [
+    "GB",
+    5
+   ],
+   [
+    "BR",
+    5
+   ],
+   [
+    "DE",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    24
+   ],
+   [
+    "Healthcare",
+    17
+   ],
+   [
+    "Government & Defense",
+    14
+   ],
+   [
+    "Retail & E-Commerce",
+    10
+   ],
+   [
+    "Technology",
+    10
+   ]
+  ]
+ },
+ {
   "name": "bavacai",
   "total": 246,
   "first_seen": "2026-12-15",
@@ -1263,56 +1313,6 @@
    [
     "Healthcare",
     4
-   ]
-  ]
- },
- {
-  "name": "ransomhouse",
-  "total": 245,
-  "first_seen": "2022-05-09",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    29
-   ],
-   [
-    "JP",
-    7
-   ],
-   [
-    "GB",
-    5
-   ],
-   [
-    "BR",
-    5
-   ],
-   [
-    "DE",
-    3
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    24
-   ],
-   [
-    "Healthcare",
-    17
-   ],
-   [
-    "Government & Defense",
-    14
-   ],
-   [
-    "Technology",
-    10
-   ],
-   [
-    "Professional Services",
-    10
    ]
   ]
  },
@@ -3355,7 +3355,7 @@
  },
  {
   "name": "aurora",
-  "total": 87,
+  "total": 88,
   "first_seen": "2026-04-29",
   "last_seen": "2026-12-23",
   "top_countries": [
@@ -3365,7 +3365,7 @@
    ],
    [
     "DE",
-    13
+    12
    ],
    [
     "GB",
@@ -3391,7 +3391,7 @@
    ],
    [
     "Other",
-    9
+    10
    ],
    [
     "Retail & E-Commerce",
