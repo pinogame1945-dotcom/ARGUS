@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T19:21:57.296726+00:00",
+ "generated_at": "2026-12-23T20:22:45.335946+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31918,
-  "recent_30d": 2092,
+  "total": 31924,
+  "recent_30d": 2098,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -108,12 +108,12 @@
     "count": 35
    },
    {
-    "name": "オーストラリア",
+    "name": "スペイン",
     "count": 27
    },
    {
-    "name": "スペイン",
-    "count": 26
+    "name": "オーストラリア",
+    "count": 27
    },
    {
     "name": "フィリピン",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 688
+    "count": 686
    },
    {
     "name": "医療",
@@ -143,7 +143,7 @@
    },
    {
     "name": "製造業",
-    "count": 182
+    "count": 184
    },
    {
     "name": "テクノロジー",
@@ -155,11 +155,11 @@
    },
    {
     "name": "その他",
-    "count": 113
+    "count": 114
    },
    {
     "name": "金融",
-    "count": 95
+    "count": 96
    },
    {
     "name": "政府・防衛",
@@ -167,19 +167,19 @@
    },
    {
     "name": "運輸",
-    "count": 54
+    "count": 56
    },
    {
     "name": "教育",
     "count": 52
    },
    {
-    "name": "エネルギー・公益",
-    "count": 42
+    "name": "宿泊・観光",
+    "count": 43
    },
    {
-    "name": "宿泊・観光",
-    "count": 41
+    "name": "エネルギー・公益",
+    "count": 42
    },
    {
     "name": "農業・食品",
@@ -501,12 +501,12 @@
    },
    {
     "month": "2026-12",
-    "count": 1842
+    "count": 1848
    }
   ],
   "jp_total": 214,
   "country_known_pct": 75.5,
-  "sector_known_pct": 75.6
+  "sector_known_pct": 75.8
  },
  "commercial_ok_only": {
   "total": 16841,
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 515
+    "count": 513
    },
    {
     "name": "医療",
@@ -654,7 +654,7 @@
    },
    {
     "name": "製造業",
-    "count": 40
+    "count": 41
    },
    {
     "name": "金融",
@@ -677,12 +677,12 @@
     "count": 14
    },
    {
-    "name": "エネルギー・公益",
+    "name": "宿泊・観光",
     "count": 14
    },
    {
-    "name": "宿泊・観光",
-    "count": 13
+    "name": "エネルギー・公益",
+    "count": 14
    },
    {
     "name": "教育",
@@ -945,6 +945,6 @@
   ],
   "jp_total": 3,
   "country_known_pct": 54.2,
-  "sector_known_pct": 45.6
+  "sector_known_pct": 45.9
  }
 }

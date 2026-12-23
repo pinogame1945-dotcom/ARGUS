@@ -2730,7 +2730,7 @@
  },
  {
   "name": "interlock",
-  "total": 117,
+  "total": 118,
   "first_seen": "2024-10-25",
   "last_seen": "2026-12-23",
   "top_countries": [
@@ -5811,6 +5811,56 @@
   ]
  },
  {
+  "name": "vexy ransomware",
+  "total": 36,
+  "first_seen": "2026-09-03",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "IN",
+    6
+   ],
+   [
+    "BR",
+    5
+   ],
+   [
+    "US",
+    5
+   ],
+   [
+    "GB",
+    2
+   ],
+   [
+    "VN",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    12
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Other",
+    4
+   ],
+   [
+    "Hospitality",
+    2
+   ]
+  ]
+ },
+ {
   "name": "hyflock",
   "total": 36,
   "first_seen": "2026-10-13",
@@ -5981,56 +6031,6 @@
    ],
    [
     "Manufacturing",
-    2
-   ]
-  ]
- },
- {
-  "name": "vexy ransomware",
-  "total": 34,
-  "first_seen": "2026-09-03",
-  "last_seen": "2026-12-10",
-  "top_countries": [
-   [
-    "IN",
-    6
-   ],
-   [
-    "BR",
-    5
-   ],
-   [
-    "US",
-    5
-   ],
-   [
-    "GB",
-    2
-   ],
-   [
-    "VN",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    12
-   ],
-   [
-    "Retail & E-Commerce",
-    5
-   ],
-   [
-    "Other",
-    4
-   ],
-   [
-    "Manufacturing",
-    3
-   ],
-   [
-    "Education",
     2
    ]
   ]
@@ -11799,6 +11799,32 @@
   ]
  },
  {
+  "name": "takeover",
+  "total": 2,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "AE",
+    1
+   ],
+   [
+    "ES",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    1
+   ],
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "vexy",
   "total": 2,
   "first_seen": "2026-12-23",
@@ -11813,7 +11839,34 @@
     1
    ]
   ],
-  "top_sectors": []
+  "top_sectors": [
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "rooklocker",
+  "total": 2,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "RU",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Transportation",
+    2
+   ]
+  ]
  },
  {
   "name": "robinhood",
@@ -12067,24 +12120,6 @@
   "top_sectors": [
    [
     "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
-  "name": "takeover",
-  "total": 1,
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
     1
    ]
   ]
