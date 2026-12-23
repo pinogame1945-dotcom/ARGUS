@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:22:07.112552+00:00",
+ "generated_at": "2026-12-23T22:22:16.345896+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-10",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 72
+   "count": 74
   }
  ],
  "active_groups_7d": [
@@ -104,6 +104,10 @@
    "count": 8
   },
   {
+   "name": "metaencryptor",
+   "count": 7
+  },
+  {
    "name": "ransomhouse",
    "count": 7
   },
@@ -113,10 +117,6 @@
   },
   {
    "name": "x corp",
-   "count": 7
-  },
-  {
-   "name": "global secret group",
    "count": 7
   }
  ]

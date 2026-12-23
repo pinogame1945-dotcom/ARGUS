@@ -2382,6 +2382,56 @@
   ]
  },
  {
+  "name": "direwolf",
+  "total": 129,
+  "first_seen": "2025-07-08",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    38
+   ],
+   [
+    "MY",
+    10
+   ],
+   [
+    "BR",
+    9
+   ],
+   [
+    "GB",
+    7
+   ],
+   [
+    "TH",
+    6
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    21
+   ],
+   [
+    "Technology",
+    19
+   ],
+   [
+    "Healthcare",
+    19
+   ],
+   [
+    "Manufacturing",
+    16
+   ],
+   [
+    "Financial Services",
+    11
+   ]
+  ]
+ },
+ {
   "name": "payoutsking",
   "total": 128,
   "first_seen": "2025-07-07",
@@ -2428,56 +2478,6 @@
    [
     "Healthcare",
     7
-   ]
-  ]
- },
- {
-  "name": "direwolf",
-  "total": 128,
-  "first_seen": "2025-07-08",
-  "last_seen": "2026-11-27",
-  "top_countries": [
-   [
-    "US",
-    37
-   ],
-   [
-    "MY",
-    10
-   ],
-   [
-    "BR",
-    9
-   ],
-   [
-    "GB",
-    7
-   ],
-   [
-    "TH",
-    6
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    21
-   ],
-   [
-    "Technology",
-    19
-   ],
-   [
-    "Healthcare",
-    19
-   ],
-   [
-    "Manufacturing",
-    16
-   ],
-   [
-    "Financial Services",
-    11
    ]
   ]
  },
@@ -3455,9 +3455,9 @@
  },
  {
   "name": "metaencryptor",
-  "total": 81,
+  "total": 82,
   "first_seen": "2023-08-17",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "top_countries": [
    [
     "US",

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2102,
+ "current_total": 2104,
  "previous_total": 1235,
- "change_pct": 70.2,
+ "change_pct": 70.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 532,
+   "current": 533,
    "previous": 482,
-   "diff": 50
+   "diff": 51
   },
   {
    "name": "CH",
@@ -259,12 +259,6 @@
    "diff": 23
   },
   {
-   "name": "Financial Services",
-   "current": 97,
-   "previous": 75,
-   "diff": 22
-  },
-  {
    "name": "Other",
    "current": 114,
    "previous": 92,
@@ -274,6 +268,12 @@
    "name": "Agriculture and Food Production",
    "current": 40,
    "previous": 18,
+   "diff": 22
+  },
+  {
+   "name": "Financial Services",
+   "current": 97,
+   "previous": 75,
    "diff": 22
   },
   {
