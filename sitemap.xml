@@ -5,7 +5,7 @@
   <url><loc>https://argus-jp.com/search.html</loc></url>
   <url><loc>https://argus-jp.com/report.html</loc></url>
   <url><loc>https://argus-jp.com/about.html</loc></url>
-  <url><loc>https://argus-jp.com/vuln/</loc></url>
+  <url><loc>https://argus-jp.com/vuln.html</loc></url>
   <url><loc>https://argus-jp.com/news.html</loc></url>
   <url><loc>https://argus-jp.com/feature.html</loc></url>
   <url><loc>https://argus-jp.com/scs/</loc></url>
@@ -153,9 +153,9 @@
   <url><loc>https://argus-jp.com/group.html?name=eclipse</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=nokoyawa</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=majinahanashi</loc></url>
+  <url><loc>https://argus-jp.com/group.html?name=hyflock</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=soulgroup</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=spook</loc></url>
-  <url><loc>https://argus-jp.com/group.html?name=hyflock</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=moneymessage</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=vexy%20ransomware</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=helldown</loc></url>

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2034,
+ "current_total": 2036,
  "previous_total": 1235,
- "change_pct": 64.7,
+ "change_pct": 64.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -147,15 +147,15 @@
    "diff": 15
   },
   {
-   "name": "rhysida",
-   "current": 42,
-   "previous": 28,
-   "diff": 14
-  },
-  {
    "name": "play",
    "current": 32,
    "previous": 18,
+   "diff": 14
+  },
+  {
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
    "diff": 14
   }
  ],
@@ -180,9 +180,9 @@
   },
   {
    "name": "USA",
-   "current": 58,
+   "current": 60,
    "previous": 0,
-   "diff": 58
+   "diff": 60
   },
   {
    "name": "US",
@@ -253,15 +253,15 @@
    "diff": 33
   },
   {
-   "name": "Other",
-   "current": 112,
-   "previous": 92,
-   "diff": 20
-  },
-  {
    "name": "Agriculture and Food Production",
    "current": 38,
    "previous": 18,
+   "diff": 20
+  },
+  {
+   "name": "Other",
+   "current": 112,
+   "previous": 92,
    "diff": 20
   },
   {
@@ -271,15 +271,15 @@
    "diff": 18
   },
   {
+   "name": "Financial Services",
+   "current": 90,
+   "previous": 75,
+   "diff": 15
+  },
+  {
    "name": "Transportation",
    "current": 53,
    "previous": 39,
-   "diff": 14
-  },
-  {
-   "name": "Financial Services",
-   "current": 89,
-   "previous": 75,
    "diff": 14
   }
  ],

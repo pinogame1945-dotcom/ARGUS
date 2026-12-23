@@ -5811,6 +5811,56 @@
   ]
  },
  {
+  "name": "hyflock",
+  "total": 36,
+  "first_seen": "2026-10-13",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    4
+   ],
+   [
+    "IN",
+    3
+   ],
+   [
+    "TR",
+    2
+   ],
+   [
+    "VN",
+    2
+   ],
+   [
+    "FR",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Government & Defense",
+    6
+   ],
+   [
+    "Not Found",
+    6
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "soulgroup",
   "total": 36,
   "first_seen": "2026-11-19",
@@ -5886,56 +5936,6 @@
    [
     "Automotive",
     1
-   ]
-  ]
- },
- {
-  "name": "hyflock",
-  "total": 35,
-  "first_seen": "2026-10-13",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "US",
-    4
-   ],
-   [
-    "IN",
-    3
-   ],
-   [
-    "TR",
-    2
-   ],
-   [
-    "VN",
-    2
-   ],
-   [
-    "FR",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    6
-   ],
-   [
-    "Government & Defense",
-    6
-   ],
-   [
-    "Not Found",
-    6
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Financial Services",
-    2
    ]
   ]
  },
@@ -8828,6 +8828,56 @@
   ]
  },
  {
+  "name": "spirals",
+  "total": 12,
+  "first_seen": "2026-09-18",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "OM",
+    1
+   ],
+   [
+    "UG",
+    1
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "JP",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Healthcare",
+    3
+   ],
+   [
+    "Transportation",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "tempest",
   "total": 12,
   "first_seen": "2026-12-16",
@@ -9005,56 +9055,6 @@
    [
     "Technology",
     2
-   ],
-   [
-    "Professional Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "spirals",
-  "total": 11,
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "OM",
-    1
-   ],
-   [
-    "UG",
-    1
-   ],
-   [
-    "AE",
-    1
-   ],
-   [
-    "JP",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Healthcare",
-    3
-   ],
-   [
-    "Transportation",
-    2
-   ],
-   [
-    "Financial Services",
-    1
    ],
    [
     "Professional Services",

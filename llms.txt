@@ -7,7 +7,7 @@ ARGUSは、ランサムウェア攻撃グループの動向、悪用が確認さ
 ## 主要ページ
 - [ランサムウェア最新動向](https://argus-jp.com/)
 - [日本関連一覧](https://argus-jp.com/japan.html)
-- [脆弱性情報](https://argus-jp.com/vuln/)
+- [脆弱性情報](https://argus-jp.com/vuln.html)
 - [セキュリティニュース](https://argus-jp.com/news.html)
 - [週間レポート](https://argus-jp.com/report.html)
 - [SCS CENTER](https://argus-jp.com/scs/)
