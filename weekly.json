@@ -135,15 +135,9 @@
    "diff": 4
   },
   {
-   "name": "falcon",
-   "current": 4,
-   "previous": 1,
-   "diff": 3
-  },
-  {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "climax",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
@@ -156,6 +150,12 @@
    "name": "spacebears",
    "current": 5,
    "previous": 2,
+   "diff": 3
+  },
+  {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   }
  ],
@@ -209,15 +209,15 @@
    "diff": 7
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 2,
-   "diff": 6
-  },
-  {
    "name": "AU",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "ES",
+   "current": 8,
+   "previous": 2,
    "diff": 6
   }
  ],
