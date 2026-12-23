@@ -1,7 +1,7 @@
 [
  {
   "name": "qilin",
-  "total": 2351,
+  "total": 2352,
   "first_seen": "2022-10-08",
   "last_seen": "2026-12-23",
   "top_countries": [
@@ -33,7 +33,7 @@
    ],
    [
     "Professional Services",
-    317
+    318
    ],
    [
     "Technology",
@@ -1218,13 +1218,13 @@
  },
  {
   "name": "ransomhouse",
-  "total": 246,
+  "total": 247,
   "first_seen": "2022-05-09",
   "last_seen": "2026-12-23",
   "top_countries": [
    [
     "US",
-    29
+    30
    ],
    [
     "JP",
@@ -1257,11 +1257,11 @@
     14
    ],
    [
-    "Retail & E-Commerce",
-    10
+    "Technology",
+    11
    ],
    [
-    "Technology",
+    "Retail & E-Commerce",
     10
    ]
   ]
@@ -8284,7 +8284,15 @@
   "top_countries": [
    [
     "US",
-    11
+    10
+   ],
+   [
+    "USA",
+    2
+   ],
+   [
+    "Switzerland",
+    2
    ],
    [
     "NZ",
@@ -8292,14 +8300,6 @@
    ],
    [
     "FI",
-    1
-   ],
-   [
-    "USA",
-    1
-   ],
-   [
-    "Switzerland",
     1
    ]
   ],

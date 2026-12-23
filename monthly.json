@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2043,
+ "current_total": 2045,
  "previous_total": 1235,
- "change_pct": 65.4,
+ "change_pct": 65.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "name": "qilin",
-   "count": 94
+   "count": 95
   },
   {
    "name": "braincipher",
@@ -141,15 +141,15 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 28,
-   "diff": 15
-  },
-  {
    "name": "sanguis",
    "current": 15,
    "previous": 0,
+   "diff": 15
+  },
+  {
+   "name": "rhysida",
+   "current": 43,
+   "previous": 28,
    "diff": 15
   },
   {
@@ -180,9 +180,9 @@
   },
   {
    "name": "USA",
-   "current": 62,
+   "current": 63,
    "previous": 0,
-   "diff": 62
+   "diff": 63
   },
   {
    "name": "US",
@@ -192,9 +192,9 @@
   },
   {
    "name": "CH",
-   "current": 46,
+   "current": 45,
    "previous": 10,
-   "diff": 36
+   "diff": 35
   },
   {
    "name": "FR",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 190,
+   "current": 191,
    "previous": 151,
-   "diff": 39
+   "diff": 40
   },
   {
    "name": "Healthcare",
@@ -271,16 +271,16 @@
    "diff": 19
   },
   {
+   "name": "Technology",
+   "current": 159,
+   "previous": 144,
+   "diff": 15
+  },
+  {
    "name": "Financial Services",
    "current": 90,
    "previous": 75,
    "diff": 15
-  },
-  {
-   "name": "Technology",
-   "current": 158,
-   "previous": 144,
-   "diff": 14
   }
  ],
  "new_groups": [

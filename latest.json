@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:43:45.990113+00:00",
+ "generated_at": "2026-12-23T12:27:16.841848+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-10",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 15
+   "count": 17
   }
  ],
  "active_groups_7d": [
@@ -89,7 +89,7 @@
   },
   {
    "name": "qilin",
-   "count": 10
+   "count": 11
   },
   {
    "name": "safepay",
@@ -116,7 +116,7 @@
    "count": 6
   },
   {
-   "name": "nightspire",
+   "name": "ransomhouse",
    "count": 6
   }
  ]
