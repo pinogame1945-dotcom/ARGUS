@@ -141,15 +141,15 @@
    "diff": 4
   },
   {
-   "name": "falcon",
-   "current": 4,
-   "previous": 1,
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "paradox",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
@@ -209,9 +209,9 @@
    "diff": 7
   },
   {
-   "name": "AU",
-   "current": 6,
-   "previous": 0,
+   "name": "ES",
+   "current": 8,
+   "previous": 2,
    "diff": 6
   },
   {
@@ -241,22 +241,16 @@
    "diff": 12
   },
   {
-   "name": "Financial Services",
-   "current": 28,
-   "previous": 18,
-   "diff": 10
-  },
-  {
    "name": "Education",
    "current": 14,
    "previous": 4,
    "diff": 10
   },
   {
-   "name": "Hospitality",
-   "current": 15,
-   "previous": 7,
-   "diff": 8
+   "name": "Financial Services",
+   "current": 28,
+   "previous": 18,
+   "diff": 10
   },
   {
    "name": "Energy & Utilities",
@@ -265,10 +259,10 @@
    "diff": 8
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 15,
-   "diff": 4
+   "name": "Hospitality",
+   "current": 15,
+   "previous": 7,
+   "diff": 8
   },
   {
    "name": "Manufacturing",
@@ -277,9 +271,15 @@
    "diff": 4
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 11,
-   "previous": 8,
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 15,
+   "diff": 4
+  },
+  {
+   "name": "Construction",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],

@@ -1,7 +1,124 @@
 {
- "generated_at": "2026-12-23T17:23:02.439543+00:00",
- "total": 69,
+ "generated_at": "2026-12-23T17:44:35.806566+00:00",
+ "total": 72,
  "articles": [
+  {
+   "id": "20261224-001",
+   "title": "豪Dicker Dataのクラウド管理基盤が侵害　委託先の管理権限を通じ57テナントへ不正アクセス",
+   "category": "incident",
+   "type": "INCIDENT",
+   "author": "ARGUS編集部",
+   "summary": "豪IT流通企業Dicker DataのMicrosoft CSP管理環境が侵害された。同社は57のMicrosoftテナントに不正アクセスがあったと公表。委任管理権限の見直しと、消失前の監査・サインインログの保全が重要となる。",
+   "tags": [
+    "Dicker Data",
+    "Microsoft Entra ID",
+    "GDAP",
+    "サプライチェーン"
+   ],
+   "sources": [
+    {
+     "name": "Dicker Data：Cyber Security Incident Update",
+     "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+    },
+    {
+     "name": "Dicker Data：12月22日ASX開示（Market Index掲載の開示原文）",
+     "url": "https://www.marketindex.com.au/asx/ddr/announcements/cyber-security-incident-2A1718496"
+    },
+    {
+     "name": "Dicker Data：Check your Microsoft tenancy",
+     "url": "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy"
+    },
+    {
+     "name": "Microsoft：GDAPの概要",
+     "url": "https://learn.microsoft.com/en-us/partner-center/customers/gdap-introduction?wt.mc_id=MVP_353010"
+    },
+    {
+     "name": "Microsoft：Entra IDのデータ保持期間",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention"
+    }
+   ],
+   "created_at": "2026-12-23T23:56:26+09:00",
+   "updated_at": "2026-12-23T23:56:26+09:00",
+   "published_at": "2026-12-24T02:43:53+09:00",
+   "html": "<p>オーストラリアのIT流通企業Dicker Dataは2026年12月22日、Microsoftのクラウドサービスをパートナー企業向けに管理する環境で不正アクセスが発生したことをオーストラリア証券取引所（ASX）への開示で報告した。第三者は同社の委任管理権限を悪用して、パートナーとその顧客が利用する57のMicrosoftテナントにアクセスした。影響を受けたテナントでは、管理権限を持つアカウントの作成などが確認されている。</p>\n<h2 id=\"委任管理権限を通じて顧客環境に波及\">委任管理権限を通じて顧客環境に波及</h2>\n<p>不正アクセスは12月19～20日に発生した。同社は20日夜に異常を検知して封じ込めに着手したとしている。侵害されたのはMicrosoft Cloud Solution Provider（CSP）の管理環境であり、同社の基幹業務システムや請求システムへの侵入は確認されていない。</p>\n<p>同社の発表によると、第三者は侵害された認証情報を使用した。多要素認証（MFA）が有効な環境だったものの、一時アクセスパス（Temporary Access Pass）という時間制限付きの認証機能が悪用されたという。顧客テナント側ではユーザー追加、管理者権限の付与、既存ユーザーのパスワード変更が行われた。</p>\n<p>22日のASX開示では48のパートナーに関係する57テナントへのアクセスが確認されている。一方、同社のWeb告知では53パートナーの62テナントが標的になったと説明している。両者はアクセスが確認された範囲と標的になった範囲の記述が異なり、62テナントすべてに侵入したとは断定できない。現時点で同社はデータ窃取や消失の証拠を確認していない。</p>\n<h2 id=\"ログの保全を優先\">ログの保全を優先</h2>\n<p>同社は不正なアクセスを無効化し、認証情報を刷新した。管理権限を監査し、業務に必要な範囲を超えて付与されていた既定のGDAP（Granular Delegated Admin Privileges）についても削減を進めている。</p>\n<p>顧客側で新たなアカウントやアプリケーション等が不正に登録されていた場合、Dicker Data側の侵害を封じ込めても顧客環境のリスクは解消しない。同社は自社および顧客のテナントについて、以下のような確認を推奨している。</p>\n<ul><li>サインイン記録・監査ログをエクスポートして保全する。</li><li>見覚えのないユーザーや管理者ロール、アプリ登録・権限を調査する。</li><li>不審な認証方法の登録やパスワード変更を確認する。</li><li>パートナーとの委任関係と付与中の権限を点検する。</li></ul>\n<p>特にEntra ID Freeの監査ログとサインインログは既定で7日間しか保持されない。P1/P2でも既定は30日間である。Dicker Dataは19日分が消失し始める前の24日までに、ログを保全するよう呼びかけている。後から上位ライセンスへ変更しても、既に消失した記録は復元できない。</p>\n<h2 id=\"ARGUS分析-委託先のアクセス権を顧客自身が管理する\">ARGUS分析：委託先のアクセス権を顧客自身が管理する</h2>\n<p>GDAPは外部パートナーに対して、業務に必要な管理者ロールと有効期間を限定して付与できる仕組みである。ただし、最小権限を実現できる機能が存在することと、実際の権限が最小化されていることは別である。</p>\n<p>クラウドサービスの導入・運用を委託する企業は、自社環境にどのパートナーが、どのような管理権限を、何の目的で保持しているかを把握しておきたい。運用委託先で侵害が発生したときに、顧客側で権限を停止する判断者と、既存ログや新規アカウント・権限を独立して確認する手順も定めておく必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.dickerdata.com.au/blog/cyber-security-incident-update\" rel=\"noopener\">Dicker Data：Cyber Security Incident Update</a></li><li><a href=\"https://www.marketindex.com.au/asx/ddr/announcements/cyber-security-incident-2A1718496\" rel=\"noopener\">Dicker Data：12月22日ASX開示（Market Index掲載の開示原文）</a></li><li><a href=\"https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy\" rel=\"noopener\">Dicker Data：Check your Microsoft tenancy</a></li><li><a href=\"https://learn.microsoft.com/en-us/partner-center/customers/gdap-introduction?wt.mc_id=MVP_353010\" rel=\"noopener\">Microsoft：GDAPの概要</a></li><li><a href=\"https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention\" rel=\"noopener\">Microsoft：Entra IDのデータ保持期間</a></li></ul>"
+  },
+  {
+   "id": "20261224-002",
+   "title": "Redisの開発環境侵害、流出した認証情報による不正アクセスを追加確認　配布ソフトの改ざんは確認されず",
+   "category": "incident",
+   "type": "INCIDENT",
+   "author": "ARGUS編集部",
+   "summary": "Redisは開発環境の侵害で漏えいした認証情報を使った不正アクセスを確認し、制限したと公表した。配布ソフトウェアの改ざんや新たな顧客被害は確認されていない。公式APT・RPMリポジトリ利用者は新しい署名鍵への移行が必要である。",
+   "tags": [
+    "Redis",
+    "CI/CD",
+    "サプライチェーン",
+    "認証情報"
+   ],
+   "sources": [
+    {
+     "name": "Redis：開発環境・ソフトウェアリリースに関するインシデント報告（12月22日20:33 UTC更新）",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+     "name": "Redis：公式APTリポジトリの導入・署名鍵変更手順",
+     "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/apt/"
+    },
+    {
+     "name": "Redis：公式RPMリポジトリの導入・署名鍵変更手順",
+     "url": "https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/rpm/"
+    }
+   ],
+   "created_at": "2026-12-24T01:00:12+09:00",
+   "updated_at": "2026-12-24T01:00:12+09:00",
+   "published_at": "2026-12-24T02:43:53+09:00",
+   "html": "<p>Redisは2026年12月22日20時33分（日本時間23日5時33分）、開発システムの侵害に関する最新の調査結果を公表した。侵害時に流出した認証情報の悪用が続いており、実際にそれらを使ったアクセスを確認して制限したという。配布済みのソフトウェアが改ざんされた証拠や、既に公表したバックアップデータ以外の新たな顧客への影響は確認されていない。</p>\n<h2 id=\"ソフトウェア開発・配布基盤への侵害\">ソフトウェア開発・配布基盤への侵害</h2>\n<p>同社の報告によると、13日にソフトウェアのテスト結果を管理するサービスが侵害され、14日には流出した認証情報を使ったGitHub Actionsの不正利用が発生した。内部リポジトリのワークフローが不正に実行され、一部の認証情報が外部に露出した。</p>\n<p>一方、Redis Search、RedisJSON、Redis Time Seriesなどの公開リポジトリに追加された不正ワークフローは、GitHubの承認待ちとなり実行されなかった。同社は15日までに調査対象の208リポジトリでGitHub Actionsが停止していることを確認し、影響を受けた認証情報の刷新を進めた。</p>\n<p>また、Redisの管理するストレージ内で、第三者サービスを経由して提供された26のデータベースのバックアップ計8.4MBが外部に取得されたことが確認されている。対象データベースの所有者には個別に連絡しており、22日付の最新報では追加の被害顧客は特定されていない。</p>\n<h2 id=\"配布パッケージを検証-署名鍵を更新\">配布パッケージを検証、署名鍵を更新</h2>\n<p>Redisは17日付の報告で、ソフトウェアリリースの調査が完了したと発表した。オープンソース版のコードとパッケージ、公式コンテナイメージ、クライアントライブラリなどに不正な変更は認められなかったという。</p>\n<p>TerraformでRedis Cloudを管理するためのプロバイダーv2.21.0についても、配布された13種類のプラットフォーム向けバイナリを署名付きチェックサムと照合し、公開タグのソースコードから再ビルドした結果と一致することを確認した。</p>\n<p>利用者に対しては、今回の事案を理由に既存バージョンをダウングレード、再インストールする必要はないとしている。ただし、Redis Open Sourceの公式APT・RPMリポジトリ（packages.redis.io）を利用する場合は、次回のインストール・更新前に旧署名鍵を削除し、新しい鍵を登録する必要がある。公式の導入手順に記載された指紋を確認し、署名検証を無効にしないことが重要である。</p>\n<h2 id=\"認証情報の悪用は引き続き監視\">認証情報の悪用は引き続き監視</h2>\n<p>22日の報告によれば、流出した認証情報を使う試行は継続している。利用された認証情報やセッションの再利用ができなくなったかを確認中である。これとは別に、21日にRedis Cloudへの自動化されたパスワード推測行為を検知して阻止した。現時点でこの行為による顧客アカウントへのアクセスの証拠はない。利用者にはMFAまたはSSOの有効化と、パスワードの使い回し回避が推奨されている。</p>\n<h2 id=\"ARGUS分析-開発環境の侵害と配布物の改ざんを切り分ける\">ARGUS分析：開発環境の侵害と配布物の改ざんを切り分ける</h2>\n<p>開発環境に侵入された場合でも、配布ソフトウェアが改ざんされたとは限らない。Redisの報告では、ソースコード、ビルドワークフロー、配布ストレージ、署名やレジストリなどを個別に確認している。利用者も製品ごとにどの配布元を利用しているかを把握し、その経路に対する検証結果と対応策を確認したい。</p>\n<p>開発事業者にとっては、公開リポジトリの不正ワークフローが承認によって止められた点が重要である。一方で内部リポジトリでは不正実行が発生した。内部であることだけを理由に自動実行を許可せず、リリース権限や署名鍵、CI/CDに渡す認証情報を分離して管理することが被害の限定につながる。Redisは署名処理にAWS KMSを用い、GitHub Actionsに署名用秘密鍵を保持させない方式に移行する方針を示している。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://redis.io/blog/security-incident-redis-development-systems-122026/\" rel=\"noopener\">Redis：開発環境・ソフトウェアリリースに関するインシデント報告（12月22日20:33 UTC更新）</a></li><li><a href=\"https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/apt/\" rel=\"noopener\">Redis：公式APTリポジトリの導入・署名鍵変更手順</a></li><li><a href=\"https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/rpm/\" rel=\"noopener\">Redis：公式RPMリポジトリの導入・署名鍵変更手順</a></li></ul>"
+  },
+  {
+   "id": "20261224-003",
+   "title": "DNSSECの仕様間の不整合で誤ったDNS応答を認証済みと判定　Unit 42が研究結果を公表",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "Unit 42と大学の共同研究は、DNSSECの検証とキャッシュ処理を組み合わせることで生じる問題を報告した。BIND、Knot Resolver、PowerDNS Recursor、Unboundの関連修正は2026年7月22日に公表済みであり、DNS管理者は適用状況を確認する必要がある。",
+   "tags": [
+    "DNSSEC",
+    "BIND",
+    "PowerDNS",
+    "Unbound",
+    "Knot Resolver"
+   ],
+   "sources": [
+    {
+     "name": "Palo Alto Networks Unit 42：A Valid Signature in the Wrong Zone",
+     "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+    },
+    {
+     "name": "ISC：CVE-2026-11721",
+     "url": "https://kb.isc.org/docs/cve-2026-11721"
+    },
+    {
+     "name": "PowerDNS：Security Advisory 2026-10",
+     "url": "https://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-2026-10.html"
+    },
+    {
+     "name": "NLnet Labs：Unboundセキュリティアドバイザリ",
+     "url": "https://nlnetlabs.nl/projects/unbound/security-advisories/"
+    },
+    {
+     "name": "Knot Resolver：リリースノート",
+     "url": "https://www.knot-resolver.cz/documentation/v6.5.0/NEWS.html"
+    },
+    {
+     "name": "IETF Datatracker：Signer-Zone Containment for DNSSEC Wildcard Validation（Internet-Draft）",
+     "url": "https://datatracker.ietf.org/doc/draft-zhang-dnssec-wildcard-validation/03/"
+    }
+   ],
+   "created_at": "2026-12-24T02:02:57+09:00",
+   "updated_at": "2026-12-24T02:02:57+09:00",
+   "published_at": "2026-12-24T02:43:53+09:00",
+   "html": "<p>Palo Alto NetworksのUnit 42は2026年12月、パデュー大学などとの共同研究によりDNSSECの複数仕様を組み合わせた場合に発生する問題を報告した。一部のDNSリゾルバーでは、正規の名前解決結果ではない応答がDNSSECによる検証を通過したものとして扱われることを実験で確認した。関連する4製品の修正版は7月22日にすでに公開されている。</p>\n<h2 id=\"署名の正当性と情報の適用範囲を取り違える\">署名の正当性と情報の適用範囲を取り違える</h2>\n<p>DNSSECは、DNS応答のデジタル署名を検証し、データの真正性と完全性を確かめる仕組みである。検証を行うリゾルバーは、認証されたデータであることを応答内のAD（Authenticated Data）フラグで示すことができる。</p>\n<p>今回の研究では、DNSSECの署名検証と、過去の問い合わせ結果から応答を生成するキャッシュ処理の間で、署名がどのDNSゾーンを対象としているかという情報が適切に引き継がれない問題が明らかになった。これにより、条件によっては本来の署名の適用範囲外にある名前について、不正な応答を正当なものとして返すおそれがある。</p>\n<p>研究者はBIND、Knot Resolver、PowerDNS Recursorで誤った応答にADフラグが付くことを確認した。Unboundでは同じ実験の結果が異なり、通常のケースは拒否されたものの、別の条件では認証済みとは扱われない不正な応答が返された。4製品の振る舞いは同一ではない。</p>\n<h2 id=\"対象製品と修正バージョン\">対象製品と修正バージョン</h2>\n<p>ベンダーの公表資料と研究報告に基づく、主なキャッシュ汚染問題の修正版は以下のとおりである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>製品</th><th>識別番号</th><th>修正版</th></tr></thead><tbody><tr><td>BIND 9</td><td>CVE-2026-11721</td><td>9.20.26、9.21.24（Preview 9.20.26-S1）</td></tr><tr><td>PowerDNS Recursor</td><td>CVE-2026-52688</td><td>5.2.12、5.3.9、5.4.4</td></tr><tr><td>Unbound</td><td>CVE-2026-44690</td><td>1.25.2</td></tr><tr><td>Knot Resolver</td><td>CVE番号なし（研究報告）</td><td>6.4.1</td></tr></tbody></table></div>\n<p>BINDの影響版は9.11.0～9.18.50、9.20.0～9.20.24、9.21.0～9.21.23および一部Preview版である。Unboundは1.7.0～1.25.1、PowerDNS Recursorは対象系統の5.2.11、5.3.8、5.4.3までが影響を受ける。Knot Resolverについて研究では6.2.0を検証しており、影響する全バージョンの範囲は本稿で確定していない。</p>\n<p>ISCとPowerDNSのCVSS v3.1基本値はともに7.5である。ISCは7月22日のアドバイザリで悪用を把握していないと説明しており、Unit 42の公表も研究結果であって、実際の攻撃事案を報告したものではない。</p>\n<h2 id=\"対応策と実務上の示唆\">対応策と実務上の示唆</h2>\n<p>DNSリゾルバーを運用する組織は、現在の利用バージョンとベンダーの修正履歴を照合し、修正を含むサポート対象版に更新する。DNSSECの検証を無効化するのではなく、更新した環境で通常の名前解決と検証が機能することを確認したい。OSベンダーによる修正のバックポートを採用している場合は、そのベンダーの情報を確認する。</p>\n<p>Knot Resolverの修正にはCVE番号が付与されていないと研究者は指摘した。CVE番号だけを起点にした脆弱性管理では、このような修正を拾えない可能性がある。DNSなどの基盤製品については、ベンダーのセキュリティ告知やリリースノートも定期的に確認する必要がある。</p>\n<p>研究者はIETFに関連仕様の改善案を提出しているが、現時点で個人提出のInternet-Draftであり、新たなRFCとして確定したものではない。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/\" rel=\"noopener\">Palo Alto Networks Unit 42：A Valid Signature in the Wrong Zone</a></li><li><a href=\"https://kb.isc.org/docs/cve-2026-11721\" rel=\"noopener\">ISC：CVE-2026-11721</a></li><li><a href=\"https://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-2026-10.html\" rel=\"noopener\">PowerDNS：Security Advisory 2026-10</a></li><li><a href=\"https://nlnetlabs.nl/projects/unbound/security-advisories/\" rel=\"noopener\">NLnet Labs：Unboundセキュリティアドバイザリ</a></li><li><a href=\"https://www.knot-resolver.cz/documentation/v6.5.0/NEWS.html\" rel=\"noopener\">Knot Resolver：リリースノート</a></li><li><a href=\"https://datatracker.ietf.org/doc/draft-zhang-dnssec-wildcard-validation/03/\" rel=\"noopener\">IETF Datatracker：Signer-Zone Containment for DNSSEC Wildcard Validation（Internet-Draft）</a></li></ul>"
+  },
   {
    "id": "20261223-023",
    "title": "スイスの保険会社Vaudoise、AIエージェントを使った攻撃で顧客・被害者の情報が流出",
