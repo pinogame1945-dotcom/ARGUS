@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 717,
+ "current_total": 721,
  "previous_total": 498,
- "change_pct": 44.0,
+ "change_pct": 44.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -105,13 +105,13 @@
    "diff": 8
   },
   {
-   "name": "ransomhouse",
+   "name": "global secret group",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "global secret group",
+   "name": "ransomhouse",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -147,9 +147,9 @@
    "diff": 3
   },
   {
-   "name": "falcon",
-   "current": 4,
-   "previous": 1,
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   },
   {
@@ -162,15 +162,15 @@
  "country_bias": [
   {
    "name": "Non Disponibile",
-   "current": 86,
+   "current": 87,
    "previous": 0,
-   "diff": 86
+   "diff": 87
   },
   {
    "name": "USA",
-   "current": 63,
+   "current": 65,
    "previous": 0,
-   "diff": 63
+   "diff": 65
   },
   {
    "name": "Brazil",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 320,
+   "current": 324,
    "previous": 179,
-   "diff": 141
+   "diff": 145
   },
   {
    "name": "Not Found",
@@ -253,13 +253,13 @@
    "diff": 9
   },
   {
-   "name": "Hospitality",
+   "name": "Energy & Utilities",
    "current": 15,
    "previous": 7,
    "diff": 8
   },
   {
-   "name": "Energy & Utilities",
+   "name": "Hospitality",
    "current": 15,
    "previous": 7,
    "diff": 8
@@ -289,11 +289,13 @@
   "kn0tt",
   "leakeddata",
   "leaknet",
+  "paradox",
   "run some wares",
   "soul",
   "space bears",
   "takeover",
-  "the cabal"
+  "the cabal",
+  "x corp"
  ],
  "jp_current": 4
 }

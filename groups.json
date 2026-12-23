@@ -1224,7 +1224,7 @@
   "top_countries": [
    [
     "US",
-    30
+    29
    ],
    [
     "JP",
@@ -11741,6 +11741,31 @@
     1
    ]
   ]
+ },
+ {
+  "name": "x corp",
+  "total": 2,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
+  "top_countries": [],
+  "top_sectors": []
+ },
+ {
+  "name": "paradox",
+  "total": 2,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ],
+   [
+    "Non Disponibile",
+    1
+   ]
+  ],
+  "top_sectors": []
  },
  {
   "name": "robinhood",

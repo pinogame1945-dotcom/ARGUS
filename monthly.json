@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2045,
+ "current_total": 2049,
  "previous_total": 1235,
- "change_pct": 65.6,
+ "change_pct": 65.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -153,24 +153,24 @@
    "diff": 15
   },
   {
-   "name": "play",
-   "current": 32,
-   "previous": 18,
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
    "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 511,
+   "current": 513,
    "previous": 173,
-   "diff": 338
+   "diff": 340
   },
   {
    "name": "Non Disponibile",
-   "current": 86,
+   "current": 87,
    "previous": 0,
-   "diff": 86
+   "diff": 87
   },
   {
    "name": "GB",
@@ -180,15 +180,15 @@
   },
   {
    "name": "USA",
-   "current": 63,
+   "current": 65,
    "previous": 0,
-   "diff": 63
+   "diff": 65
   },
   {
    "name": "US",
-   "current": 531,
+   "current": 530,
    "previous": 482,
-   "diff": 49
+   "diff": 48
   },
   {
    "name": "CH",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 499,
+   "current": 503,
    "previous": 1,
-   "diff": 498
+   "diff": 502
   },
   {
    "name": "Not Found",
@@ -305,6 +305,7 @@
   "obsoft",
   "onslaught",
   "osiris2026",
+  "paradox",
   "puppeteer",
   "redwire",
   "run some wares",
@@ -318,7 +319,8 @@
   "tempest",
   "the cabal",
   "thecabal",
-  "ven0m"
+  "ven0m",
+  "x corp"
  ],
  "jp_current": 13
 }
