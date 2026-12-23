@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:22:26.276647+00:00",
+ "generated_at": "2026-12-23T01:45:01.237879+00:00",
  "total": 1863,
  "recent_7d": 37,
  "items": [
@@ -14,7 +14,7 @@
    "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
    "ransomware": "Unknown",
    "epss": 0.01582,
-   "summary_ja": null
+   "summary_ja": "ServiceNow AI Platformで外部入力によるクラス・コード選択（安全でないリフレクション）が可能で、認証なしのリモート攻撃者がスクリプトのサンドボックス制限を回避し、対象インスタンス上で任意のコードを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-145459",
@@ -27,7 +27,7 @@
    "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
    "ransomware": "Unknown",
    "epss": 0.00355,
-   "summary_ja": null
+   "summary_ja": "Apple iOSおよびiPadOSのMobileBackupにおけるSQLインジェクションにより、バックアップ処理中に細工されたSQLiteデータベースを処理すると任意のコード実行につながるおそれがある脆弱性。"
   },
   {
    "cve": "CVE-2026-152070",
@@ -885,7 +885,7 @@
    "desc": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
    "ransomware": "Unknown",
    "epss": 0.12422,
-   "summary_ja": null
+   "summary_ja": "Mitel MiCollabの音声・Web・ビデオ会議（AWV）コンポーネントにおけるOSコマンドインジェクションにより、認証なしの攻撃者が任意のシステムコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-132224",
@@ -898,7 +898,7 @@
    "desc": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
    "ransomware": "Unknown",
    "epss": 0.01121,
-   "summary_ja": null
+   "summary_ja": "Optimizely Web Experimentationのアカウント登録フローで重要な状態データを外部から操作でき、攻撃者が既存顧客ユーザーになりすましてProject JavaScriptを変更できる脆弱性。悪用されると、攻撃者のJavaScriptがOptimizely配信アセット経由で対象顧客サイトの訪問者ブラウザ上で実行されるおそれがある。"
   },
   {
    "cve": "CVE-2026-131914",
@@ -911,7 +911,7 @@
    "desc": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "ransomware": "Unknown",
    "epss": 0.04238,
-   "summary_ja": null
+   "summary_ja": "Idunno AntiCsrfで信頼できないデータのデシリアライズが行われ、認証なしのリモート攻撃者がオブジェクトインジェクションにより任意のコードを実行できる脆弱性。対象製品はサポート終了の可能性があり、使用中止またはサポート対象版への移行が推奨されている。"
   },
   {
    "cve": "CVE-2026-132165",
@@ -924,7 +924,7 @@
    "desc": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
    "ransomware": "Unknown",
    "epss": 0.77298,
-   "summary_ja": null
+   "summary_ja": "Drupal Coreが安全側に失敗しないため、特定条件下で認証なしの攻撃者がインストーラー（install.php）から再インストールを試み、既存サイトの乗っ取りや任意のコード実行ができる脆弱性。"
   },
   {
    "cve": "CVE-2026-133968",
@@ -937,7 +937,7 @@
    "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
    "ransomware": "Unknown",
    "epss": 0.78206,
-   "summary_ja": null
+   "summary_ja": "Project MONAIのMONAI Labelにおけるパストラバーサルにより、認証なしのリモート攻撃者が意図したデータストア外へ任意のファイルを書き込め、リモートコード実行につながるおそれがある脆弱性。"
   },
   {
    "cve": "CVE-2026-134624",
@@ -950,7 +950,7 @@
    "desc": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
    "ransomware": "Unknown",
    "epss": 0.0186,
-   "summary_ja": null
+   "summary_ja": "N-able MailAssure（SpamExperts）のLDAP同期接続チェックにおけるサーバーサイドリクエストフォージェリ（SSRF）により、認証済みAPIユーザーが任意の内部ホスト・ポートへ接続し、到達可否の確認や細工したデータの送信ができる脆弱性。"
   },
   {
    "cve": "CVE-2026-129448",
@@ -963,7 +963,7 @@
    "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
    "ransomware": "Unknown",
    "epss": 0.51769,
-   "summary_ja": null
+   "summary_ja": "Apache RollerのXML-RPCエンドポイントが認証前にベンダー拡張型をデシリアライズするため、認証なしのリモート攻撃者が信頼できないデータのデシリアライズにより任意のコードを実行できる脆弱性。CVE-2026-82384と同一の根本原因で、より広いバージョン範囲が対象。"
   },
   {
    "cve": "CVE-2026-123890",
@@ -976,7 +976,7 @@
    "desc": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
    "ransomware": "Unknown",
    "epss": 0.13788,
-   "summary_ja": null
+   "summary_ja": "Broadcom VMware vCenterのVMware Directory Serviceにおける代替経路による認証回避により、vCenterへネットワーク到達可能な認証なしの攻撃者が認証を回避して不正アクセスできる脆弱性。"
   },
   {
    "cve": "CVE-2025-42884",
@@ -989,7 +989,7 @@
    "desc": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
    "ransomware": "Unknown",
    "epss": 0.01379,
-   "summary_ja": null
+   "summary_ja": "SAP NetWeaver Enterprise Portalのデータクエリ処理における特殊要素の無害化不足により、認証なしの攻撃者がJNDI環境プロパティやJNDIルックアップ時のURLを注入してサーバー情報を開示・変更できる脆弱性。"
   },
   {
    "cve": "CVE-2026-76466",
@@ -1002,7 +1002,7 @@
    "desc": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
    "ransomware": "Unknown",
    "epss": 0.02697,
-   "summary_ja": null
+   "summary_ja": "Cisco Expressway Seriesでハードコードされた認証情報が使われており、永続Cookieを持ちネットワーク到達可能な認証なしのリモート攻撃者が、データベースサービス経由でクラスタ機器上にてrootとしてコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2024-10441",
@@ -1015,7 +1015,7 @@
    "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
    "ransomware": "Known",
    "epss": 0.0309,
-   "summary_ja": null
+   "summary_ja": "Synology BeeStation OS（BSM）のシステムプラグインデーモンにおける出力のエンコード・エスケープ不足により、リモート攻撃者が未特定の経路で任意のコードを実行できるおそれがある脆弱性。"
   },
   {
    "cve": "CVE-2026-40217",
@@ -1028,7 +1028,7 @@
    "desc": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
    "ransomware": "Unknown",
    "epss": 0.84032,
-   "summary_ja": null
+   "summary_ja": "BerriAI LiteLLMの保護されていない代替チャネルにより、リモート攻撃者が/guardrails/test_custom_code URIでのバイトコード書き換えを通じて任意のコードを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-90817",
@@ -1041,7 +1041,7 @@
    "desc": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processing. Exploitation requires knowledge of a valid public survey hash.",
    "ransomware": "Unknown",
    "epss": 0.37584,
-   "summary_ja": null
+   "summary_ja": "Vanderbilt UniversityのREDCapにおけるコードインジェクションにより、認証なしの攻撃者がサーバー上で任意のコードを実行できる脆弱性。有効な公開アンケートのハッシュを知っていることが前提で、公開アンケート経由で意図しないコントローラールートへ細工したHTTPリクエストを送る手口が示されている。"
   },
   {
    "cve": "CVE-2026-90436",
@@ -1054,7 +1054,7 @@
    "desc": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "ransomware": "Unknown",
    "epss": 0.71864,
-   "summary_ja": null
+   "summary_ja": "Apache Axisの安全でないリフレクションにより、認証なしのリモート攻撃者が細工したSOAP Faultメッセージで、クラスパス上に適切なクラスがある場合に攻撃者指定のクラスを読み込み生成させ、任意のコードを実行できる脆弱性。対象製品はサポート終了の可能性があり、使用中止または移行が推奨されている。"
   },
   {
    "cve": "CVE-2026-115731",
@@ -1067,7 +1067,7 @@
    "desc": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
    "ransomware": "Unknown",
    "epss": 0.12274,
-   "summary_ja": null
+   "summary_ja": "Perforce Puppet Enterpriseのレポート処理における信頼できないデータのデシリアライズにより、CA署名済みエージェント証明書を持つクライアントが細工したrich-data型を含むレポートをPUT送信して、Puppet Server上でサービスユーザーとして任意のコードを実行できる脆弱性。CAが強い検証なしに自動署名する環境では、認証なしのネットワーク攻撃者も証明書を取得して悪用できる。"
   },
   {
    "cve": "CVE-2026-114713",
@@ -1080,7 +1080,7 @@
    "desc": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
    "ransomware": "Unknown",
    "epss": 0.10202,
-   "summary_ja": null
+   "summary_ja": "UnrealIRCdで区切り文字の無害化が不十分なため、2台以上のリンクサーバーがあるネットワークでは任意のユーザーがサーバー権限で実行されるサーバー間コマンドを注入できる脆弱性。"
   },
   {
    "cve": "CVE-2026-123039",
@@ -1093,7 +1093,7 @@
    "desc": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
    "ransomware": "Unknown",
    "epss": 0.03269,
-   "summary_ja": null
+   "summary_ja": "Check PointのFirewall、Multi-Domain Security Management Server、Scalable Platforms、Security Gateway、Security Management Serverで、Gaia OSのDynamicCLIデーモンがrootで動作し、接続プロセスを認証しないまま全ユーザーが書き込めるローカルソケットで待ち受けるため、認証済みローカルユーザーがソケットへコマンドを送ってrootとして実行させられる脆弱性。"
   },
   {
    "cve": "CVE-2026-124194",
@@ -1106,7 +1106,7 @@
    "desc": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
    "ransomware": "Unknown",
    "epss": 0.24894,
-   "summary_ja": null
+   "summary_ja": "Microsoft Office Outlookで危険な操作に対するユーザー操作確認が欠けているため、権限のない攻撃者がネットワーク越しになりすまし（スプーフィング）を行える脆弱性。"
   },
   {
    "cve": "CVE-2026-111793",
