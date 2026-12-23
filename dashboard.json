@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:18:18.121630+00:00",
+ "generated_at": "2026-12-23T09:23:16.420274+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31863,
@@ -509,8 +509,8 @@
   "sector_known_pct": 75.5
  },
  "commercial_ok_only": {
-  "total": 16787,
-  "recent_30d": 829,
+  "total": 16788,
+  "recent_30d": 830,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -534,7 +534,7 @@
    },
    {
     "name": "qilin",
-    "count": 20
+    "count": 21
    },
    {
     "name": "memory hole",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 153
+    "count": 154
    },
    {
     "name": "ドイツ",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 43
+    "count": 44
    },
    {
     "name": "テクノロジー",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 829
+    "count": 830
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 51.5,
-  "sector_known_pct": 43.4
+  "country_known_pct": 51.6,
+  "sector_known_pct": 43.5
  }
 }

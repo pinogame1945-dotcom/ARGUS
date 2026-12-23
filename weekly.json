@@ -209,15 +209,15 @@
    "diff": 7
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 2,
-   "diff": 6
-  },
-  {
    "name": "AU",
    "current": 6,
    "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "ES",
+   "current": 8,
+   "previous": 2,
    "diff": 6
   }
  ],
@@ -253,13 +253,13 @@
    "diff": 9
   },
   {
-   "name": "Hospitality",
+   "name": "Energy & Utilities",
    "current": 15,
    "previous": 7,
    "diff": 8
   },
   {
-   "name": "Energy & Utilities",
+   "name": "Hospitality",
    "current": 15,
    "previous": 7,
    "diff": 8
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 10,
-   "previous": 8,
+   "name": "Manufacturing",
+   "current": 40,
+   "previous": 38,
    "diff": 2
   }
  ],
