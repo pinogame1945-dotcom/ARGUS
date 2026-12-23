@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2059,
+ "current_total": 2063,
  "previous_total": 1235,
- "change_pct": 66.7,
+ "change_pct": 67.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 215
+   "count": 219
   },
   {
    "name": "n0n",
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 215,
+   "current": 219,
    "previous": 120,
-   "diff": 95
+   "diff": 99
   },
   {
    "name": "medusalocker",
@@ -141,42 +141,42 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 28,
-   "diff": 15
-  },
-  {
    "name": "sanguis",
    "current": 15,
    "previous": 0,
    "diff": 15
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
+   "name": "rhysida",
+   "current": 43,
+   "previous": 28,
+   "diff": 15
+  },
+  {
+   "name": "play",
+   "current": 32,
+   "previous": 18,
    "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 514,
+   "current": 513,
    "previous": 173,
-   "diff": 341
+   "diff": 340
   },
   {
    "name": "Non Disponibile",
-   "current": 88,
+   "current": 89,
    "previous": 0,
-   "diff": 88
+   "diff": 89
   },
   {
    "name": "USA",
-   "current": 70,
+   "current": 74,
    "previous": 0,
-   "diff": 70
+   "diff": 74
   },
   {
    "name": "GB",
@@ -215,18 +215,18 @@
    "diff": 18
   },
   {
-   "name": "Germany",
-   "current": 13,
-   "previous": 0,
+   "name": "AU",
+   "current": 25,
+   "previous": 12,
    "diff": 13
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 508,
+   "current": 510,
    "previous": 1,
-   "diff": 507
+   "diff": 509
   },
   {
    "name": "Not Found",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 195,
+   "current": 197,
    "previous": 161,
-   "diff": 34
+   "diff": 36
   },
   {
    "name": "Other",

@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 731,
+ "current_total": 735,
  "previous_total": 498,
- "change_pct": 46.8,
+ "change_pct": 47.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 87
+   "count": 91
   },
   {
    "name": "2027 dataleaks",
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 87,
+   "current": 91,
    "previous": 44,
-   "diff": 43
+   "diff": 47
   },
   {
    "name": "n0n",
@@ -105,13 +105,13 @@
    "diff": 8
   },
   {
-   "name": "ransomhouse",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "x corp",
+   "name": "ransomhouse",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -147,30 +147,30 @@
    "diff": 3
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
+   "name": "climax",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 2,
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "Non Disponibile",
-   "current": 88,
+   "current": 89,
    "previous": 0,
-   "diff": 88
+   "diff": 89
   },
   {
    "name": "USA",
-   "current": 70,
+   "current": 74,
    "previous": 0,
-   "diff": 70
+   "diff": 74
   },
   {
    "name": "Brazil",
@@ -191,13 +191,13 @@
    "diff": 11
   },
   {
-   "name": "Canada",
+   "name": "Italy",
    "current": 9,
    "previous": 0,
    "diff": 9
   },
   {
-   "name": "Italy",
+   "name": "Canada",
    "current": 9,
    "previous": 0,
    "diff": 9
@@ -209,13 +209,13 @@
    "diff": 7
   },
   {
-   "name": "AU",
+   "name": "China",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "China",
+   "name": "AU",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 329,
+   "current": 331,
    "previous": 179,
-   "diff": 150
+   "diff": 152
   },
   {
    "name": "Not Found",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:23:07.838082+00:00",
+ "generated_at": "2026-12-23T16:23:37.189563+00:00",
  "total": 1863,
  "recent_7d": 37,
  "items": [
@@ -13,7 +13,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
    "ransomware": "Unknown",
-   "epss": 0.01582,
+   "epss": 0.02836,
    "summary_ja": "ServiceNow AI Platformで外部入力によるクラス・コード選択（安全でないリフレクション）が可能で、認証なしのリモート攻撃者がスクリプトのサンドボックス制限を回避し、対象インスタンス上で任意のコードを実行できる脆弱性。"
   },
   {
@@ -26,7 +26,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
    "ransomware": "Unknown",
-   "epss": 0.00355,
+   "epss": 0.00574,
    "summary_ja": "Apple iOSおよびiPadOSのMobileBackupにおけるSQLインジェクションにより、バックアップ処理中に細工されたSQLiteデータベースを処理すると任意のコード実行につながるおそれがある脆弱性。"
   },
   {

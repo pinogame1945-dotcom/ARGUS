@@ -101,7 +101,7 @@
  },
  {
   "name": "thegentlemen",
-  "total": 1339,
+  "total": 1343,
   "first_seen": "2025-09-09",
   "last_seen": "2026-12-23",
   "top_countries": [
@@ -141,7 +141,7 @@
    ],
    [
     "Healthcare",
-    134
+    136
    ],
    [
     "Retail & E-Commerce",
@@ -8338,6 +8338,10 @@
    ],
    [
     "JP",
+    1
+   ],
+   [
+    "Non Disponibile",
     1
    ]
   ],
