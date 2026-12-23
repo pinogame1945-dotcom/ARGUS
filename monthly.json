@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2037,
+ "current_total": 2040,
  "previous_total": 1235,
- "change_pct": 64.9,
+ "change_pct": 65.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -153,9 +153,9 @@
    "diff": 14
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
+   "name": "play",
+   "current": 32,
+   "previous": 18,
    "diff": 14
   }
  ],
@@ -186,15 +186,15 @@
   },
   {
    "name": "US",
-   "current": 530,
+   "current": 531,
    "previous": 482,
-   "diff": 48
+   "diff": 49
   },
   {
    "name": "CH",
-   "current": 45,
+   "current": 46,
    "previous": 10,
-   "diff": 35
+   "diff": 36
   },
   {
    "name": "FR",
@@ -242,26 +242,26 @@
   },
   {
    "name": "Professional Services",
-   "current": 188,
+   "current": 190,
    "previous": 151,
-   "diff": 37
+   "diff": 39
   },
   {
    "name": "Healthcare",
-   "current": 194,
+   "current": 195,
    "previous": 161,
-   "diff": 33
-  },
-  {
-   "name": "Other",
-   "current": 112,
-   "previous": 92,
-   "diff": 20
+   "diff": 34
   },
   {
    "name": "Agriculture and Food Production",
    "current": 38,
    "previous": 18,
+   "diff": 20
+  },
+  {
+   "name": "Other",
+   "current": 112,
+   "previous": 92,
    "diff": 20
   },
   {

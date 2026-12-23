@@ -3355,9 +3355,9 @@
  },
  {
   "name": "aurora",
-  "total": 86,
+  "total": 87,
   "first_seen": "2026-04-29",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-23",
   "top_countries": [
    [
     "US",
@@ -3365,7 +3365,7 @@
    ],
    [
     "DE",
-    12
+    13
    ],
    [
     "GB",
@@ -3387,7 +3387,7 @@
    ],
    [
     "Professional Services",
-    15
+    16
    ],
    [
     "Other",
@@ -8277,6 +8277,56 @@
   ]
  },
  {
+  "name": "falcon",
+  "total": 16,
+  "first_seen": "2026-08-30",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    11
+   ],
+   [
+    "NZ",
+    1
+   ],
+   [
+    "FI",
+    1
+   ],
+   [
+    "USA",
+    1
+   ],
+   [
+    "Switzerland",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
   "name": "gorgona",
   "total": 16,
   "first_seen": "2026-12-13",
@@ -8672,56 +8722,6 @@
    ],
    [
     "Financial Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "falcon",
-  "total": 14,
-  "first_seen": "2026-08-30",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "NZ",
-    1
-   ],
-   [
-    "FI",
-    1
-   ],
-   [
-    "USA",
-    1
-   ],
-   [
-    "Switzerland",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Healthcare",
-    3
-   ],
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Energy & Utilities",
-    2
-   ],
-   [
-    "Hospitality",
     1
    ]
   ]

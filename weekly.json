@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 709,
+ "current_total": 712,
  "previous_total": 498,
- "change_pct": 42.4,
+ "change_pct": 43.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -123,16 +123,22 @@
    "diff": 4
   },
   {
+   "name": "aoqin",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
+  },
+  {
    "name": "ransomhouse",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "aoqin",
-   "current": 5,
+   "name": "falcon",
+   "current": 4,
    "previous": 1,
-   "diff": 4
+   "diff": 3
   },
   {
    "name": "climax inc",
@@ -150,12 +156,6 @@
    "name": "spacebears",
    "current": 5,
    "previous": 2,
-   "diff": 3
-  },
-  {
-   "name": "climax",
-   "current": 3,
-   "previous": 0,
    "diff": 3
   }
  ],
@@ -209,15 +209,15 @@
    "diff": 7
   },
   {
-   "name": "AU",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "ES",
    "current": 8,
    "previous": 2,
+   "diff": 6
+  },
+  {
+   "name": "AU",
+   "current": 6,
+   "previous": 0,
    "diff": 6
   }
  ],
@@ -241,25 +241,25 @@
    "diff": 10
   },
   {
-   "name": "Technology",
-   "current": 39,
-   "previous": 30,
-   "diff": 9
-  },
-  {
    "name": "Financial Services",
    "current": 27,
    "previous": 18,
    "diff": 9
   },
   {
-   "name": "Energy & Utilities",
+   "name": "Technology",
+   "current": 39,
+   "previous": 30,
+   "diff": 9
+  },
+  {
+   "name": "Hospitality",
    "current": 15,
    "previous": 7,
    "diff": 8
   },
   {
-   "name": "Hospitality",
+   "name": "Energy & Utilities",
    "current": 15,
    "previous": 7,
    "diff": 8
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Manufacturing",
-   "current": 40,
-   "previous": 38,
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
