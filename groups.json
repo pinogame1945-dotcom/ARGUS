@@ -1,7 +1,7 @@
 [
  {
   "name": "qilin",
-  "total": 2352,
+  "total": 2354,
   "first_seen": "2022-10-08",
   "last_seen": "2026-12-23",
   "top_countries": [
@@ -29,11 +29,11 @@
   "top_sectors": [
    [
     "Manufacturing",
-    455
+    456
    ],
    [
     "Professional Services",
-    318
+    319
    ],
    [
     "Technology",
@@ -8327,6 +8327,40 @@
   ]
  },
  {
+  "name": "everstake",
+  "total": 16,
+  "first_seen": "2026-10-29",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "US",
+    1
+   ],
+   [
+    "JP",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    10
+   ],
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Retail & E-Commerce",
+    2
+   ],
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
   "name": "gorgona",
   "total": 16,
   "first_seen": "2026-12-13",
@@ -8517,40 +8551,6 @@
    [
     "Education",
     2
-   ]
-  ]
- },
- {
-  "name": "everstake",
-  "total": 15,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-16",
-  "top_countries": [
-   [
-    "US",
-    1
-   ],
-   [
-    "JP",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Not Found",
-    9
-   ],
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Retail & E-Commerce",
-    2
-   ],
-   [
-    "Manufacturing",
-    1
    ]
   ]
  },

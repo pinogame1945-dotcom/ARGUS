@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2056,
+ "current_total": 2059,
  "previous_total": 1235,
- "change_pct": 66.5,
+ "change_pct": 66.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "name": "qilin",
-   "count": 95
+   "count": 97
   },
   {
    "name": "braincipher",
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 513,
+   "current": 514,
    "previous": 173,
-   "diff": 340
+   "diff": 341
   },
   {
    "name": "Non Disponibile",
@@ -174,9 +174,9 @@
   },
   {
    "name": "USA",
-   "current": 69,
+   "current": 70,
    "previous": 0,
-   "diff": 69
+   "diff": 70
   },
   {
    "name": "GB",
@@ -230,9 +230,9 @@
   },
   {
    "name": "Not Found",
-   "current": 176,
+   "current": 177,
    "previous": 122,
-   "diff": 54
+   "diff": 55
   },
   {
    "name": "Retail & E-Commerce",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 191,
+   "current": 192,
    "previous": 151,
-   "diff": 40
+   "diff": 41
   },
   {
    "name": "Healthcare",

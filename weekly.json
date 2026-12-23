@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 728,
+ "current_total": 731,
  "previous_total": 498,
- "change_pct": 46.2,
+ "change_pct": 46.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -36,7 +36,7 @@
   },
   {
    "name": "qilin",
-   "count": 11
+   "count": 13
   },
   {
    "name": "safepay",
@@ -141,21 +141,21 @@
    "diff": 4
   },
   {
-   "name": "climax",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
    "name": "climax inc",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "falcon",
-   "current": 4,
-   "previous": 1,
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "spacebears",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 69,
+   "current": 70,
    "previous": 0,
-   "diff": 69
+   "diff": 70
   },
   {
    "name": "Brazil",
@@ -209,9 +209,9 @@
    "diff": 7
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 2,
+   "name": "AU",
+   "current": 6,
+   "previous": 0,
    "diff": 6
   },
   {
@@ -230,9 +230,9 @@
   },
   {
    "name": "Not Found",
-   "current": 74,
+   "current": 75,
    "previous": 29,
-   "diff": 45
+   "diff": 46
   },
   {
    "name": "Technology",
@@ -253,28 +253,28 @@
    "diff": 9
   },
   {
-   "name": "Energy & Utilities",
-   "current": 15,
-   "previous": 7,
-   "diff": 8
-  },
-  {
    "name": "Hospitality",
    "current": 15,
    "previous": 7,
    "diff": 8
   },
   {
+   "name": "Energy & Utilities",
+   "current": 15,
+   "previous": 7,
+   "diff": 8
+  },
+  {
+   "name": "Manufacturing",
+   "current": 42,
+   "previous": 38,
+   "diff": 4
+  },
+  {
    "name": "Government & Defense",
    "current": 19,
    "previous": 15,
    "diff": 4
-  },
-  {
-   "name": "Manufacturing",
-   "current": 41,
-   "previous": 38,
-   "diff": 3
   },
   {
    "name": "Construction",

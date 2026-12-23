@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T14:44:09.593427+00:00",
+ "generated_at": "2026-12-23T15:22:53.287125+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31882,
-  "recent_30d": 2056,
+  "total": 31885,
+  "recent_30d": 2059,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -27,7 +27,7 @@
    },
    {
     "name": "qilin",
-    "count": 95
+    "count": 97
    },
    {
     "name": "braincipher",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 601
+    "count": 602
    },
    {
     "name": "アメリカ",
-    "count": 599
+    "count": 600
    },
    {
     "name": "イギリス",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 684
+    "count": 685
    },
    {
     "name": "医療",
@@ -139,11 +139,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 191
+    "count": 192
    },
    {
     "name": "製造業",
-    "count": 179
+    "count": 180
    },
    {
     "name": "テクノロジー",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1806
+    "count": 1809
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 75.3
  },
  "commercial_ok_only": {
-  "total": 16807,
-  "recent_30d": 849,
+  "total": 16809,
+  "recent_30d": 851,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -534,7 +534,7 @@
    },
    {
     "name": "qilin",
-    "count": 22
+    "count": 24
    },
    {
     "name": "memory hole",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 162
+    "count": 163
    },
    {
     "name": "ドイツ",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 47
+    "count": 48
    },
    {
     "name": "テクノロジー",
@@ -654,7 +654,7 @@
    },
    {
     "name": "製造業",
-    "count": 37
+    "count": 38
    },
    {
     "name": "金融",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 849
+    "count": 851
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 52.4,
-  "sector_known_pct": 43.7
+  "country_known_pct": 52.5,
+  "sector_known_pct": 43.8
  }
 }
