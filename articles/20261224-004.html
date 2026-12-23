@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="JR東日本は12月23日、既報とは異なる攻撃によるJRE IDの漏えいを確認したと発表した。パスワードの流出は確認されておらず、発生経緯は調査中。共通IDを利用する複数のサービスにまたがる影響調査が重要となる。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261224-004.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="「えきねっと」で再びJRE IDが漏えい、2,022人が対象　18日公表とは異なる攻撃手法 | ARGUS">
+<meta property="og:description" content="JR東日本は12月23日、既報とは異なる攻撃によるJRE IDの漏えいを確認したと発表した。パスワードの流出は確認されておらず、発生経緯は調査中。共通IDを利用する複数のサービスにまたがる影響調査が重要となる。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261224-004.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>「えきねっと」で再びJRE IDが漏えい、2,022人が対象　18日公表とは異なる攻撃手法 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "「えきねっと」で再びJRE IDが漏えい、2,022人が対象　18日公表とは異なる攻撃手法", "description": "JR東日本は12月23日、既報とは異なる攻撃によるJRE IDの漏えいを確認したと発表した。パスワードの流出は確認されておらず、発生経緯は調査中。共通IDを利用する複数のサービスにまたがる影響調査が重要となる。", "datePublished": "2026-12-24T05:44:02+09:00", "dateModified": "2026-12-24T02:59:31+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261224-004.html", "url": "https://argus-jp.com/articles/20261224-004.html", "keywords": ["情報漏えい", "認証", "JRE ID"], "citation": ["https://www.jreast.co.jp/press/2026/20261223_ho01.pdf", "https://www.jreast.co.jp/press/2026/20261218_ho01.pdf", "https://www.jreast.co.jp/press/2026/20261218_ho02.pdf", "https://www.jreast.co.jp/jreid/security/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>「えきねっと」で再びJRE IDが漏えい、2,022人が対象　18日公表とは異なる攻撃手法</h1>
+<div class="sub">2026-12-24　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#ログイン再開後に新たな漏えいを確認">ログイン再開後に新たな漏えいを確認</a></li><li><a href="#利用者とサービス運営者への示唆">利用者とサービス運営者への示唆</a></li><li><a href="#ARGUS分析">ARGUS分析</a></li></ul></aside><div class="article-content"><section class="article"><p>JR東日本は12月23日、きっぷ予約サービス「えきねっと」から2,022人のJRE IDが漏えいしたと発表した。18日に発表した漏えい事案とは攻撃手法が異なるという。同社は追加の防御措置を講じており、サービスは通常どおり提供されている。今回の攻撃の具体的な仕組みは調査中である。[1]</p>
+<h2 id="ログイン再開後に新たな漏えいを確認">ログイン再開後に新たな漏えいを確認</h2>
+<p>JRE IDはJR東日本グループの複数のオンラインサービスで共通利用できるアカウントである。18日の公表では、えきねっとで13,336人、ロッカーの検索・予約に用いるマルチエキューブ WEB サイトで1,694人が対象となった。両サービスでは共通IDによるログインが一時的に制限されたが、18日中に再開が発表されていた。[2][3]</p>
+<p>今回の漏えいは21日に判明した。対象となる情報はログインIDとして登録したメールアドレス、または利用者自身が選んだ文字列である。氏名や住所、電話番号、カード情報、パスワードが流出した事実は確認されていない。対象者には個別に通知する予定である。[1]</p>
+<p>18日公表分と今回の対象者の重複は明らかにされていないため、人数を合算して被害者の総数とすることはできない。</p>
+<h2 id="利用者とサービス運営者への示唆">利用者とサービス運営者への示唆</h2>
+<p>IDの漏えいとアカウントの乗っ取りは異なる。現時点で今回の漏えいを根拠に不正予約や不正決済が発生したとは判断できない。ただし、メールアドレスが漏えいした利用者には、サービスからの通知を装うフィッシングへの注意が必要となる。公式サイトから直接ログインし、利用履歴や心当たりのない認証通知を確認することが望ましい。</p>
+<p>JR東日本のセキュリティ案内では、パスキーやSMS認証の利用、他サービスと同じ認証情報を使用しないことを推奨している。[4]</p>
+<h2 id="ARGUS分析">ARGUS分析</h2>
+<p>共通IDの導入は利用者の利便性を高める一方、ID情報を取り扱う接続先が複数になる。今回のように異なる手法による再発が公表された場合、最初の事象に対する対策の有効性だけでなく、他の連携サービスにも同じ種類の情報が露出していないかを確認する必要がある。</p>
+<p>運営側では、共通認証基盤と各サービスが保持・処理するID情報を整理し、サービスごとにアクセス制御やログの取得状況を点検することが重要である。復旧確認と調査完了は別の判断として管理し、後から新しい事象が確認された場合に既存の調査範囲を見直せるようにしておくべきである。ただし、今回の侵入経路や認証基盤そのものの侵害は公表資料からは確認できない。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://www.jreast.co.jp/press/2026/20261223_ho01.pdf" rel="noopener">JR東日本：JRE ID漏えいの発生について（12月23日）</a></li><li><a href="https://www.jreast.co.jp/press/2026/20261218_ho01.pdf" rel="noopener">JR東日本：えきねっとにおけるJRE IDの漏えいについて（12月18日）</a></li><li><a href="https://www.jreast.co.jp/press/2026/20261218_ho02.pdf" rel="noopener">JR東日本：JRE IDによるログイン再開（12月18日）</a></li><li><a href="https://www.jreast.co.jp/jreid/security/" rel="noopener">JR東日本：JRE IDのセキュリティ対策</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261224-006.html">東京ガス、入金消込サービスの侵害で約4.5万件の取引情報が流出　振込先変更などの不審な連絡に注意</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261223-024.html">シンカ、社内業務サーバー侵害で5,310件の漏えい確定　認証を分離したカイクラ本体は影響なし</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-012.html">スターバックス、停止中の会員向けサービスに不正アクセス　延べ約93万件のデータ読み取り</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-005.html">ユナイテッドアローズ、約542万人の情報流出を確認　管理・分析システムが侵害</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-002.html">REALITYに2度の不正アクセス　ユーザーID最大700万788件が閲覧・流出対象に</a></div><div class="meta">2026-12-23</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

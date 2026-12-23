@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ScyllaDBのクラウドサービスへの不正アクセスを調査したNebuSecが12月22日に報告書を公開した。ビルド環境から漏えいした認証情報により本番管理基盤まで侵害され、顧客11社のデータが読み取られた。初動対応後も再侵入が確認され、認証情報を保管先で削除するだけでは不十分だった。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261224-005.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Scylla Cloud侵害の調査報告を公開　開発環境から顧客DBに被害拡大、認証情報の発行元での失効が課題 | ARGUS">
+<meta property="og:description" content="ScyllaDBのクラウドサービスへの不正アクセスを調査したNebuSecが12月22日に報告書を公開した。ビルド環境から漏えいした認証情報により本番管理基盤まで侵害され、顧客11社のデータが読み取られた。初動対応後も再侵入が確認され、認証情報を保管先で削除するだけでは不十分だった。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261224-005.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Scylla Cloud侵害の調査報告を公開　開発環境から顧客DBに被害拡大、認証情報の発行元での失効が課題 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Scylla Cloud侵害の調査報告を公開　開発環境から顧客DBに被害拡大、認証情報の発行元での失効が課題", "description": "ScyllaDBのクラウドサービスへの不正アクセスを調査したNebuSecが12月22日に報告書を公開した。ビルド環境から漏えいした認証情報により本番管理基盤まで侵害され、顧客11社のデータが読み取られた。初動対応後も再侵入が確認され、認証情報を保管先で削除するだけでは不十分だった。", "datePublished": "2026-12-24T05:44:02+09:00", "dateModified": "2026-12-24T03:58:00+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261224-005.html", "url": "https://argus-jp.com/articles/20261224-005.html", "keywords": ["ScyllaDB", "CI/CD", "クラウド", "認証情報管理"], "citation": ["https://nebusec.ai/research/scylladb-security-incident/", "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/", "https://status.cloud.scylladb.com/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Scylla Cloud侵害の調査報告を公開　開発環境から顧客DBに被害拡大、認証情報の発行元での失効が課題</h1>
+<div class="sub">2026-12-24　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#開発環境の認証情報が本番環境へ影響">開発環境の認証情報が本番環境へ影響</a></li><li><a href="#認証情報の削除と失効は別の操作">認証情報の削除と失効は別の操作</a></li><li><a href="#利用企業が確認すべき事項">利用企業が確認すべき事項</a></li><li><a href="#ARGUS分析">ARGUS分析</a></li></ul></aside><div class="article-content"><section class="article"><p>データベースサービス「Scylla Cloud」の不正アクセスについて、独立調査を担当したNebuSecが12月22日に報告書を発表した。ソフトウェアのビルドを管理する内部ツールの脆弱性を起点に、本番のクラウド管理基盤や一部の顧客データベースまで影響が及んだ。ScyllaDBは20日の更新で、データを読み取られた顧客11社に通知したと説明している。[1][2]</p>
+<h2 id="開発環境の認証情報が本番環境へ影響">開発環境の認証情報が本番環境へ影響</h2>
+<p>NebuSecによると、16日から19日にかけて発生した侵害の起点は、インターネットから到達可能だったビルド監視用サービスの未修正の脆弱性である。データベース製品そのものの欠陥ではなく、開発・テストや継続的インテグレーション（CI）で使用する認証情報の侵害が問題になった。</p>
+<p>公開された調査報告では、ソースコード、顧客クラスタのデータベース認証情報、クラウドの構成管理情報などの露出が確認された。本番管理基盤から一部クラスタのネットワーク制御も変更され、顧客データを読み取られた事例が確認された。[1][2]</p>
+<p>ScyllaDBによると、影響はScylla Cloudに限られ、同社のEnterprise版やオープンソース版を自ら運用する利用者は今回の対象ではない。公開済みの配布ファイルについても、事象発生期間中の改変は確認されていない。[2]</p>
+<h2 id="認証情報の削除と失効は別の操作">認証情報の削除と失効は別の操作</h2>
+<p>18日に最初の封じ込めを実施した後、19日にも窃取済みの認証情報による不正アクセスが確認された。ビルド環境に保存していた認証情報を取り除いても、それを発行したクラウドサービス側で有効なまま残っていたことが問題であった。同社は対象のAWSロールの信頼ポリシーを制限し、以降のセッション確立を阻止した。</p>
+<p>NebuSecは発行元での認証情報の無効化・更新やネットワークの見直しを確認したほか、元のビルド監視用ホストが外部から到達不能になったことを検証している。[1] Scylla Cloudのステータスページ上では21日にインシデント対応に伴うサービス障害が解消され、23日時点で掲載された管理サービスは稼働している。[3]</p>
+<h2 id="利用企業が確認すべき事項">利用企業が確認すべき事項</h2>
+<p>Scylla Cloudを利用する企業では、個別通知の内容を優先した上で、次の点を確認する必要がある。</p>
+<ul><li>顧客側で管理しているデータベース利用者の認証情報を更新する。</li><li>許可した覚えのないネットワーク設定や利用者・権限がないかを確認する。</li><li>自社のクラウドアカウントにクラスタを設置している場合は、委任した権限の使用履歴を監査ログで調べる。</li><li>外部サービスとの接続に使用している認証情報を見直し、関連するアクセス記録を保全する。</li></ul>
+<h2 id="ARGUS分析">ARGUS分析</h2>
+<p>開発環境と本番環境が別のクラウドアカウントで構成されていても、両方にアクセスできるCIの認証情報が集中していれば、実質的な分離は弱くなる。開発基盤のリスク評価ではネットワークの分離だけでなく、保有する認証情報が到達できる範囲を確認すべきである。</p>
+<p>認証情報の漏えいに対する対応記録も、保管先からの削除、発行元での失効、依存サービスの更新、有効なセッションの無効化、アクセスの再確認という各段階に分けるとよい。単に「認証情報を削除済み」と記録するだけでは、再利用が不可能になったことの証拠にはならない。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://nebusec.ai/research/scylladb-security-incident/" rel="noopener">NebuSec：ScyllaDB Cloudの独立調査報告（12月22日）</a></li><li><a href="https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/" rel="noopener">ScyllaDB：インシデントに関するCEOの説明・更新</a></li><li><a href="https://status.cloud.scylladb.com/" rel="noopener">ScyllaDB：サービス稼働状況</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261224-002.html">Redisの開発環境侵害、流出した認証情報による不正アクセスを追加確認　配布ソフトの改ざんは確認されず</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261223-022.html">コアコンセプト・テクノロジー、過去利用したIT管理サービスから認証情報流出　取引先にも侵害拡大</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-011.html">AI開発向けPyMilvusの正規配布版に不正コード　クラウドや開発ツールの認証情報が標的に</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261224-004.html">「えきねっと」で再びJRE IDが漏えい、2,022人が対象　18日公表とは異なる攻撃手法</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261224-006.html">東京ガス、入金消込サービスの侵害で約4.5万件の取引情報が流出　振込先変更などの不審な連絡に注意</a></div><div class="meta">2026-12-24</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
