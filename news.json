@@ -1,7 +1,92 @@
 {
- "generated_at": "2026-12-23T23:22:16.127041+00:00",
- "total": 75,
+ "generated_at": "2026-12-23T23:45:26.743719+00:00",
+ "total": 77,
  "articles": [
+  {
+   "id": "20261224-007",
+   "title": "HPEのサーバー管理機能iLOに複数の脆弱性　iLO 5・6・7共通の認証関連情報漏えいにも注意",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "TWCERT/CCは12月22日、HPEのサーバー遠隔管理機能iLO 7に関する6件の重要な脆弱性について注意を呼びかけた。うちCVE-2026-155706はiLO 5、6にも影響する。iLO 7では1.27以降への更新が推奨されている。",
+   "tags": [
+    "HPE",
+    "iLO",
+    "CVE-2026-155706",
+    "CVE-2026-155716",
+    "ファームウェア"
+   ],
+   "sources": [
+    {
+     "name": "TWCERT/CC：HPE iLO 7の脆弱性に関する注意喚起（12月22日）",
+     "url": "https://www.twcert.org.tw/tw/cp-169-11619-6963b-1.html"
+    },
+    {
+     "name": "CVE Program：HPE CNA / CVE-2026-155706",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155706.json"
+    },
+    {
+     "name": "CVE Program：HPE CNA / CVE-2026-155707",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155707.json"
+    },
+    {
+     "name": "CVE Program：HPE CNA / CVE-2026-155709",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155709.json"
+    },
+    {
+     "name": "CVE Program：HPE CNA / CVE-2026-155714",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155714.json"
+    },
+    {
+     "name": "CVE Program：HPE CNA / CVE-2026-155715",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155715.json"
+    },
+    {
+     "name": "CVE Program：HPE CNA / CVE-2026-155716",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155716.json"
+    }
+   ],
+   "created_at": "2026-12-24T06:02:17+09:00",
+   "updated_at": "2026-12-24T06:02:17+09:00",
+   "published_at": "2026-12-24T08:44:39+09:00",
+   "html": "<p>台湾のTWCERT/CCは12月22日、Hewlett Packard Enterprise（HPE）の遠隔サーバー管理機能Integrated Lights-Out（iLO）7に関する注意喚起を公表した。同機関が取り上げた6件のうち、CVE-2026-155706はiLO 5および6にも影響する。特定の条件下で認証されていない利用者に認証関連情報が露出する可能性がある。[1][2]</p>\n<h2 id=\"管理機能に影響する脆弱性\">管理機能に影響する脆弱性</h2>\n<p>iLOはサーバーのOSとは独立した管理機能で、遠隔から電源管理や機器状態の監視などを行うために利用される。CVE-2026-155706は、ネットワークを経由してハードウェアを管理するIPMI-over-LAN機能に存在する。HPEが登録したCVE情報では、CVSS v3.1が9.0、v4.0が9.2で、認証済みの権限を必要としない一方、攻撃の複雑さは高いと評価されている。[2]</p>\n<p>iLO 7ではファームウェア更新機能のメモリ破損や、権限分離の不備なども確認されている。CVE-2026-155716は高い権限を持つ認証済み利用者が前提であり、CVE-2026-155706と成立条件が異なる。</p>\n<h2 id=\"影響範囲\">影響範囲</h2>\n<p>TWCERT/CCが注意喚起した6件について、HPEのCVE登録内容に基づき整理する。スコアは同一バージョンのCVSS v3.1で比較した。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>CVE</th><th>iLO 7の影響バージョン</th><th>主な影響</th><th>CVSS v3.1</th></tr></thead><tbody><tr><td>CVE-2026-155706</td><td>1.19.00〜1.25.02</td><td>認証関連情報への未認証アクセス</td><td>9.0</td></tr><tr><td>CVE-2026-155707</td><td>1.11.00〜1.25.02</td><td>ASN.1データ解析時のメモリ破損、サービス妨害</td><td>8.8</td></tr><tr><td>CVE-2026-155709</td><td>1.25.00〜1.25.02</td><td>権限昇格、iLO上でのroot権限によるコード実行</td><td>8.8</td></tr><tr><td>CVE-2026-155714</td><td>1.24.00〜1.25.02</td><td>SSH設定のアクセス制御不備、権限昇格</td><td>8.8</td></tr><tr><td>CVE-2026-155715</td><td>1.19.00〜1.25.02</td><td>Web管理機能のアクセス制御不備、権限昇格</td><td>8.8</td></tr><tr><td>CVE-2026-155716</td><td>1.19.00〜1.25.02</td><td>ファームウェア更新処理のメモリ破損、コード実行やサービス妨害</td><td>9.1</td></tr></tbody></table></div>\n<p>CVE-2026-155706については、iLO 6の1.10〜1.79、iLO 5の1.35〜3.22も対象とされている。[2] これら6件のCVEには、12月21日時点のCISAの追加評価で悪用なしとの情報が付与されている。これは将来の悪用可能性を否定するものではない。</p>\n<h2 id=\"対応策\">対応策</h2>\n<p>TWCERT/CCはiLO 7について1.27以降への更新を勧告している。iLO 5・6の利用者は別の製品系列であるため、HPEの製品別勧告HPESBHF05205に従い、適用すべき修正版を確認すること。今回、HPEサポートサイトの勧告本文は直接取得できなかったため、上記の対象範囲はCNA登録、iLO 7の更新推奨版はTWCERT/CCの発表に基づく。</p>\n<p>実務上は、サーバーOSのパッチ管理とは別にiLOのファームウェアを資産台帳に登録し、IPMI-over-LANや管理画面が必要な管理端末以外から到達できない構成かを確認したい。更新作業に際しては、管理機能が一時的に利用できなくなる場合を考慮し、代替の管理経路と更新後の正常性確認を計画する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li>[1] <a href=\"https://www.twcert.org.tw/tw/cp-169-11619-6963b-1.html\" rel=\"noopener\">TWCERT/CC：HPE iLO 7の脆弱性に関する注意喚起（12月22日）</a></li><li>[2] <a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155706.json\" rel=\"noopener\">CVE Program：HPE CNA / CVE-2026-155706</a></li><li>[3] <a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155707.json\" rel=\"noopener\">CVE Program：HPE CNA / CVE-2026-155707</a></li><li>[4] <a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155709.json\" rel=\"noopener\">CVE Program：HPE CNA / CVE-2026-155709</a></li><li>[5] <a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155714.json\" rel=\"noopener\">CVE Program：HPE CNA / CVE-2026-155714</a></li><li>[6] <a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155715.json\" rel=\"noopener\">CVE Program：HPE CNA / CVE-2026-155715</a></li><li>[7] <a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155716.json\" rel=\"noopener\">CVE Program：HPE CNA / CVE-2026-155716</a></li></ul>"
+  },
+  {
+   "id": "20261224-009",
+   "title": "GrafanaのSQL処理に深刻な脆弱性　閲覧権限でもコード実行のおそれ、6系列で修正版公開",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "Grafana Labsは12月22日、SQL Expressionsのメモリ破損に起因する脆弱性CVE-2026-142621を公表した。Viewer権限の利用者がサーバーを停止させたり任意コードを実行したりするおそれがある。匿名閲覧を許可する構成にも影響し、対応する6系列の修正版が公開されている。",
+   "tags": [
+    "Grafana",
+    "CVE-2026-142621",
+    "リモートコード実行",
+    "監視"
+   ],
+   "sources": [
+    {
+     "name": "Grafana Labs：CVE-2026-142621に関するセキュリティ勧告",
+     "url": "https://grafana.com/security/security-advisories/cve-2026-142621/"
+    },
+    {
+     "name": "CVE Program：CVE-2026-142621（Grafana CNA・CISA追加評価）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142621.json"
+    },
+    {
+     "name": "Grafana：12月22日付リリース一覧",
+     "url": "https://github.com/grafana/grafana/releases"
+    },
+    {
+     "name": "Grafana Labs：バージョンのサポート期間・更新方針",
+     "url": "https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/"
+    }
+   ],
+   "created_at": "2026-12-24T07:58:10+09:00",
+   "updated_at": "2026-12-24T07:58:10+09:00",
+   "published_at": "2026-12-24T08:44:39+09:00",
+   "html": "<p>Grafana Labsは12月22日、システム監視やデータ可視化に用いられるGrafanaにおいて、閲覧権限の利用者がサーバー上で任意のコードを実行できるおそれのある脆弱性CVE-2026-142621を公表した。CVSS v4.0の基本値は9.2（Critical）である。対応する修正版が同日公開された。[1][3]</p>\n<h2 id=\"閲覧専用の権限でも影響\">閲覧専用の権限でも影響</h2>\n<p>脆弱性は、監視データなどの取得結果をサーバー上でSQLによって加工するSQL Expressions機能に存在する。同時に動作する処理間の同期に問題があり、メモリが破損することでGrafanaサーバーの異常終了や、Grafanaプロセスの権限による任意コード実行につながる可能性がある。</p>\n<p>管理者やダッシュボード編集者だけでなく、Viewer権限の利用者も影響する。匿名アクセスにViewer権限を割り当てている環境では、利用者が認証を受けていなくても影響を受け得る。[1]</p>\n<p>SQL Expressionsは13.1.0以降で初期設定から有効となっている。これより前の影響バージョンでは、機能を有効化していることが条件である。</p>\n<h2 id=\"対象バージョンと修正版\">対象バージョンと修正版</h2>\n<p>CVEの登録ではGrafana OSSとEnterpriseの両方について12.1.10、12.2.8、12.3.6、12.4.2、13.0.0が影響バージョンとして個別に記録されている。ただし、CNAの構造化データには13.1以降の対象範囲の上限が明記されておらず、説明文や実際の修正版一覧と完全には一致していない。[2]</p>\n<p>そのため、影響判定をこの個別バージョンの一覧だけで行わないことが重要となる。12月22日に公開された公式リリース情報から、CVE-2026-142621の修正を含む版として以下の6系列を確認した。[3]</p>\n<div class=\"table-wrap\"><table><thead><tr><th>利用系列</th><th>確認できた修正版</th></tr></thead><tbody><tr><td>12.4.x</td><td>12.4.18</td></tr><tr><td>13.0.x</td><td>13.0.16</td></tr><tr><td>13.1.x</td><td>13.1.13</td></tr><tr><td>13.2.x</td><td>13.2.9</td></tr><tr><td>13.3.x</td><td>13.3.4</td></tr><tr><td>13.4.x</td><td>13.4.1</td></tr></tbody></table></div>\n<p>12.1、12.2、12.3系はすでにサポート期間を満了しているため、サポート中の修正済み系列への移行が必要である。[4]</p>\n<p>CISAがCVEに付与した22日時点の追加評価では悪用なしとされている。今回確認した資料に実際の侵害事例は示されていない。</p>\n<h2 id=\"対応策\">対応策</h2>\n<p>対象を確認し、利用系列に対応する修正版へ速やかに更新することが望ましい。すぐに更新できない場合は、Grafana Labsが案内しているSQL Expressionsの機能フラグ `sqlExpressions` の無効化により、本脆弱性の発生を防げる。無効化は当該機能に依存するダッシュボードなどに影響するため、業務上の影響を確認する必要がある。[1]</p>\n<p>匿名アクセスやViewerの権限設定も確認し、監視環境への接続を必要な利用者に限定しておきたい。侵害が疑われる場合はGrafanaのアクセスログや異常終了記録、連携先への不審な通信を調べ、Grafanaが保持するデータソース接続情報などへの影響も確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li>[1] <a href=\"https://grafana.com/security/security-advisories/cve-2026-142621/\" rel=\"noopener\">Grafana Labs：CVE-2026-142621に関するセキュリティ勧告</a></li><li>[2] <a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142621.json\" rel=\"noopener\">CVE Program：CVE-2026-142621（Grafana CNA・CISA追加評価）</a></li><li>[3] <a href=\"https://github.com/grafana/grafana/releases\" rel=\"noopener\">Grafana：12月22日付リリース一覧</a></li><li>[4] <a href=\"https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/\" rel=\"noopener\">Grafana Labs：バージョンのサポート期間・更新方針</a></li></ul>"
+  },
   {
    "id": "20261224-004",
    "title": "「えきねっと」で再びJRE IDが漏えい、2,022人が対象　18日公表とは異なる攻撃手法",

@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TWCERT/CCは12月22日、HPEのサーバー遠隔管理機能iLO 7に関する6件の重要な脆弱性について注意を呼びかけた。うちCVE-2026-155706はiLO 5、6にも影響する。iLO 7では1.27以降への更新が推奨されている。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261224-007.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="HPEのサーバー管理機能iLOに複数の脆弱性　iLO 5・6・7共通の認証関連情報漏えいにも注意 | ARGUS">
+<meta property="og:description" content="TWCERT/CCは12月22日、HPEのサーバー遠隔管理機能iLO 7に関する6件の重要な脆弱性について注意を呼びかけた。うちCVE-2026-155706はiLO 5、6にも影響する。iLO 7では1.27以降への更新が推奨されている。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261224-007.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>HPEのサーバー管理機能iLOに複数の脆弱性　iLO 5・6・7共通の認証関連情報漏えいにも注意 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "HPEのサーバー管理機能iLOに複数の脆弱性　iLO 5・6・7共通の認証関連情報漏えいにも注意", "description": "TWCERT/CCは12月22日、HPEのサーバー遠隔管理機能iLO 7に関する6件の重要な脆弱性について注意を呼びかけた。うちCVE-2026-155706はiLO 5、6にも影響する。iLO 7では1.27以降への更新が推奨されている。", "datePublished": "2026-12-24T08:44:39+09:00", "dateModified": "2026-12-24T06:02:17+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261224-007.html", "url": "https://argus-jp.com/articles/20261224-007.html", "keywords": ["HPE", "iLO", "CVE-2026-155706", "CVE-2026-155716", "ファームウェア"], "citation": ["https://www.twcert.org.tw/tw/cp-169-11619-6963b-1.html", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155706.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155707.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155709.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155714.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155715.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155716.json"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>HPEのサーバー管理機能iLOに複数の脆弱性　iLO 5・6・7共通の認証関連情報漏えいにも注意</h1>
+<div class="sub">2026-12-24　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#管理機能に影響する脆弱性">管理機能に影響する脆弱性</a></li><li><a href="#影響範囲">影響範囲</a></li><li><a href="#対応策">対応策</a></li></ul></aside><div class="article-content"><section class="article"><p>台湾のTWCERT/CCは12月22日、Hewlett Packard Enterprise（HPE）の遠隔サーバー管理機能Integrated Lights-Out（iLO）7に関する注意喚起を公表した。同機関が取り上げた6件のうち、CVE-2026-155706はiLO 5および6にも影響する。特定の条件下で認証されていない利用者に認証関連情報が露出する可能性がある。[1][2]</p>
+<h2 id="管理機能に影響する脆弱性">管理機能に影響する脆弱性</h2>
+<p>iLOはサーバーのOSとは独立した管理機能で、遠隔から電源管理や機器状態の監視などを行うために利用される。CVE-2026-155706は、ネットワークを経由してハードウェアを管理するIPMI-over-LAN機能に存在する。HPEが登録したCVE情報では、CVSS v3.1が9.0、v4.0が9.2で、認証済みの権限を必要としない一方、攻撃の複雑さは高いと評価されている。[2]</p>
+<p>iLO 7ではファームウェア更新機能のメモリ破損や、権限分離の不備なども確認されている。CVE-2026-155716は高い権限を持つ認証済み利用者が前提であり、CVE-2026-155706と成立条件が異なる。</p>
+<h2 id="影響範囲">影響範囲</h2>
+<p>TWCERT/CCが注意喚起した6件について、HPEのCVE登録内容に基づき整理する。スコアは同一バージョンのCVSS v3.1で比較した。</p>
+<div class="table-wrap"><table><thead><tr><th>CVE</th><th>iLO 7の影響バージョン</th><th>主な影響</th><th>CVSS v3.1</th></tr></thead><tbody><tr><td>CVE-2026-155706</td><td>1.19.00〜1.25.02</td><td>認証関連情報への未認証アクセス</td><td>9.0</td></tr><tr><td>CVE-2026-155707</td><td>1.11.00〜1.25.02</td><td>ASN.1データ解析時のメモリ破損、サービス妨害</td><td>8.8</td></tr><tr><td>CVE-2026-155709</td><td>1.25.00〜1.25.02</td><td>権限昇格、iLO上でのroot権限によるコード実行</td><td>8.8</td></tr><tr><td>CVE-2026-155714</td><td>1.24.00〜1.25.02</td><td>SSH設定のアクセス制御不備、権限昇格</td><td>8.8</td></tr><tr><td>CVE-2026-155715</td><td>1.19.00〜1.25.02</td><td>Web管理機能のアクセス制御不備、権限昇格</td><td>8.8</td></tr><tr><td>CVE-2026-155716</td><td>1.19.00〜1.25.02</td><td>ファームウェア更新処理のメモリ破損、コード実行やサービス妨害</td><td>9.1</td></tr></tbody></table></div>
+<p>CVE-2026-155706については、iLO 6の1.10〜1.79、iLO 5の1.35〜3.22も対象とされている。[2] これら6件のCVEには、12月21日時点のCISAの追加評価で悪用なしとの情報が付与されている。これは将来の悪用可能性を否定するものではない。</p>
+<h2 id="対応策">対応策</h2>
+<p>TWCERT/CCはiLO 7について1.27以降への更新を勧告している。iLO 5・6の利用者は別の製品系列であるため、HPEの製品別勧告HPESBHF05205に従い、適用すべき修正版を確認すること。今回、HPEサポートサイトの勧告本文は直接取得できなかったため、上記の対象範囲はCNA登録、iLO 7の更新推奨版はTWCERT/CCの発表に基づく。</p>
+<p>実務上は、サーバーOSのパッチ管理とは別にiLOのファームウェアを資産台帳に登録し、IPMI-over-LANや管理画面が必要な管理端末以外から到達できない構成かを確認したい。更新作業に際しては、管理機能が一時的に利用できなくなる場合を考慮し、代替の管理経路と更新後の正常性確認を計画する。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://www.twcert.org.tw/tw/cp-169-11619-6963b-1.html" rel="noopener">TWCERT/CC：HPE iLO 7の脆弱性に関する注意喚起（12月22日）</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155706.json" rel="noopener">CVE Program：HPE CNA / CVE-2026-155706</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155707.json" rel="noopener">CVE Program：HPE CNA / CVE-2026-155707</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155709.json" rel="noopener">CVE Program：HPE CNA / CVE-2026-155709</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155714.json" rel="noopener">CVE Program：HPE CNA / CVE-2026-155714</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155715.json" rel="noopener">CVE Program：HPE CNA / CVE-2026-155715</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155716.json" rel="noopener">CVE Program：HPE CNA / CVE-2026-155716</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261224-009.html">GrafanaのSQL処理に深刻な脆弱性　閲覧権限でもコード実行のおそれ、6系列で修正版公開</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261222-025.html">Hitachi Replication Managerに9件の脆弱性　認証不要で悪用可能な欠陥、最大CVSS 9.8</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-021.html">Apple、iOS 27.3.1を公開　バックアップ処理の脆弱性が標的型攻撃に悪用された可能性</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261221-006.html">Mitelの会議機能にログイン不要のコマンド実行の脆弱性　製品全体で8件の悪用を確認</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261224-003.html">DNSSECの仕様間の不整合で誤ったDNS応答を認証済みと判定　Unit 42が研究結果を公表</a></div><div class="meta">2026-12-24</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

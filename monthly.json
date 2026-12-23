@@ -105,15 +105,15 @@
    "diff": 39
   },
   {
-   "name": "braincipher",
-   "current": 51,
-   "previous": 16,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "braincipher",
+   "current": 51,
+   "previous": 16,
    "diff": 35
   },
   {
@@ -141,7 +141,7 @@
    "diff": 18
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -153,7 +153,7 @@
    "diff": 16
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -259,15 +259,15 @@
    "diff": 23
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 40,
-   "previous": 18,
-   "diff": 22
-  },
-  {
    "name": "Other",
    "current": 114,
    "previous": 92,
+   "diff": 22
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 40,
+   "previous": 18,
    "diff": 22
   },
   {
