@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 735,
+ "current_total": 738,
  "previous_total": 498,
- "change_pct": 47.6,
+ "change_pct": 48.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "rhysida",
-   "count": 13
+   "count": 14
   },
   {
    "name": "qilin",
@@ -105,13 +105,13 @@
    "diff": 8
   },
   {
-   "name": "x corp",
+   "name": "ransomhouse",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "ransomhouse",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -129,33 +129,33 @@
    "diff": 5
   },
   {
-   "name": "aoqin leaks",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "aoqin",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
+   "name": "aoqin leaks",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
   },
   {
-   "name": "climax",
-   "current": 3,
-   "previous": 0,
+   "name": "falcon",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
    "name": "nightspire",
    "current": 6,
    "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "climax inc",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -209,13 +209,13 @@
    "diff": 7
   },
   {
-   "name": "China",
+   "name": "AU",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "AU",
+   "name": "China",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 331,
+   "current": 329,
    "previous": 179,
-   "diff": 152
+   "diff": 150
   },
   {
    "name": "Not Found",
@@ -236,21 +236,21 @@
   },
   {
    "name": "Technology",
-   "current": 41,
+   "current": 42,
    "previous": 30,
-   "diff": 11
+   "diff": 12
+  },
+  {
+   "name": "Financial Services",
+   "current": 28,
+   "previous": 18,
+   "diff": 10
   },
   {
    "name": "Education",
    "current": 14,
    "previous": 4,
    "diff": 10
-  },
-  {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 18,
-   "diff": 9
   },
   {
    "name": "Hospitality",
@@ -265,21 +265,21 @@
    "diff": 8
   },
   {
-   "name": "Manufacturing",
-   "current": 42,
-   "previous": 38,
-   "diff": 4
-  },
-  {
    "name": "Government & Defense",
    "current": 19,
    "previous": 15,
    "diff": 4
   },
   {
-   "name": "Construction",
-   "current": 4,
-   "previous": 1,
+   "name": "Manufacturing",
+   "current": 42,
+   "previous": 38,
+   "diff": 4
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 11,
+   "previous": 8,
    "diff": 3
   }
  ],

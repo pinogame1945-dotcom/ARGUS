@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2063,
+ "current_total": 2066,
  "previous_total": 1235,
- "change_pct": 67.0,
+ "change_pct": 67.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "braincipher",
-   "count": 50
+   "count": 51
   },
   {
    "name": "incransom",
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 43
+   "count": 44
   },
   {
    "name": "alduin",
@@ -112,9 +112,9 @@
   },
   {
    "name": "braincipher",
-   "current": 50,
+   "current": 51,
    "previous": 16,
-   "diff": 34
+   "diff": 35
   },
   {
    "name": "ven0m",
@@ -141,21 +141,21 @@
    "diff": 16
   },
   {
+   "name": "rhysida",
+   "current": 44,
+   "previous": 28,
+   "diff": 16
+  },
+  {
    "name": "sanguis",
    "current": 15,
    "previous": 0,
    "diff": 15
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 28,
-   "diff": 15
-  },
-  {
-   "name": "play",
-   "current": 32,
-   "previous": 18,
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
    "diff": 14
   }
  ],
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 530,
+   "current": 532,
    "previous": 482,
-   "diff": 48
+   "diff": 50
   },
   {
    "name": "CH",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 510,
+   "current": 508,
    "previous": 1,
-   "diff": 509
+   "diff": 507
   },
   {
    "name": "Not Found",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 192,
+   "current": 194,
    "previous": 151,
-   "diff": 41
+   "diff": 43
   },
   {
    "name": "Healthcare",
@@ -253,16 +253,16 @@
    "diff": 36
   },
   {
+   "name": "Agriculture and Food Production",
+   "current": 39,
+   "previous": 18,
+   "diff": 21
+  },
+  {
    "name": "Other",
    "current": 113,
    "previous": 92,
    "diff": 21
-  },
-  {
-   "name": "Agriculture and Food Production",
-   "current": 38,
-   "previous": 18,
-   "diff": 20
   },
   {
    "name": "Government & Defense",
@@ -272,15 +272,15 @@
   },
   {
    "name": "Technology",
-   "current": 160,
+   "current": 161,
    "previous": 144,
-   "diff": 16
+   "diff": 17
   },
   {
    "name": "Financial Services",
-   "current": 90,
+   "current": 91,
    "previous": 75,
-   "diff": 15
+   "diff": 16
   }
  ],
  "new_groups": [
