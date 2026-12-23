@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T13:22:59.951158+00:00",
+ "generated_at": "2026-12-23T14:23:29.488188+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31875,
-  "recent_30d": 2049,
+  "total": 31882,
+  "recent_30d": 2056,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 600
+    "count": 601
    },
    {
     "name": "アメリカ",
-    "count": 595
+    "count": 599
    },
    {
     "name": "イギリス",
@@ -81,7 +81,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 76
+    "count": 77
    },
    {
     "name": "カナダ",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 679
+    "count": 684
    },
    {
     "name": "医療",
@@ -143,11 +143,11 @@
    },
    {
     "name": "製造業",
-    "count": 178
+    "count": 179
    },
    {
     "name": "テクノロジー",
-    "count": 159
+    "count": 160
    },
    {
     "name": "小売・EC",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1799
+    "count": 1806
    }
   ],
   "jp_total": 214,
   "country_known_pct": 75.0,
-  "sector_known_pct": 75.5
+  "sector_known_pct": 75.3
  },
  "commercial_ok_only": {
-  "total": 16799,
-  "recent_30d": 841,
+  "total": 16807,
+  "recent_30d": 849,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -576,15 +576,15 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 449
+    "count": 451
    },
    {
     "name": "アメリカ",
-    "count": 158
+    "count": 162
    },
    {
     "name": "ドイツ",
-    "count": 22
+    "count": 23
    },
    {
     "name": "ブラジル",
@@ -631,14 +631,14 @@
     "count": 6
    },
    {
-    "name": "イスラエル",
+    "name": "中国",
     "count": 5
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 505
+    "count": 511
    },
    {
     "name": "医療",
@@ -650,11 +650,11 @@
    },
    {
     "name": "テクノロジー",
-    "count": 41
+    "count": 42
    },
    {
     "name": "製造業",
-    "count": 36
+    "count": 37
    },
    {
     "name": "金融",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 841
+    "count": 849
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 52.0,
-  "sector_known_pct": 43.9
+  "country_known_pct": 52.4,
+  "sector_known_pct": 43.7
  }
 }

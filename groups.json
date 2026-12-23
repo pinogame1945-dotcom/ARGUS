@@ -1218,7 +1218,7 @@
  },
  {
   "name": "ransomhouse",
-  "total": 247,
+  "total": 248,
   "first_seen": "2022-05-09",
   "last_seen": "2026-12-23",
   "top_countries": [
@@ -1246,7 +1246,7 @@
   "top_sectors": [
    [
     "Manufacturing",
-    24
+    25
    ],
    [
     "Healthcare",
@@ -9981,6 +9981,28 @@
   ]
  },
  {
+  "name": "x corp",
+  "total": 7,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "USA",
+    4
+   ],
+   [
+    "Non Disponibile",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
   "name": "babuk",
   "total": 6,
   "first_seen": "2021-09-09",
@@ -11743,14 +11765,6 @@
   ]
  },
  {
-  "name": "x corp",
-  "total": 2,
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-21",
-  "top_countries": [],
-  "top_sectors": []
- },
- {
   "name": "paradox",
   "total": 2,
   "first_seen": "2026-12-23",
@@ -12147,6 +12161,19 @@
   "top_countries": [
    [
     "USA",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "ivy glimmer",
+  "total": 1,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "top_countries": [
+   [
+    "Germany",
     1
    ]
   ],

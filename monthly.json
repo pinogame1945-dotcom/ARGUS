@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2049,
+ "current_total": 2056,
  "previous_total": 1235,
- "change_pct": 65.9,
+ "change_pct": 66.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -168,20 +168,20 @@
   },
   {
    "name": "Non Disponibile",
-   "current": 87,
+   "current": 88,
    "previous": 0,
-   "diff": 87
+   "diff": 88
+  },
+  {
+   "name": "USA",
+   "current": 69,
+   "previous": 0,
+   "diff": 69
   },
   {
    "name": "GB",
    "current": 104,
    "previous": 39,
-   "diff": 65
-  },
-  {
-   "name": "USA",
-   "current": 65,
-   "previous": 0,
    "diff": 65
   },
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 503,
+   "current": 508,
    "previous": 1,
-   "diff": 502
+   "diff": 507
   },
   {
    "name": "Not Found",
@@ -272,9 +272,9 @@
   },
   {
    "name": "Technology",
-   "current": 159,
+   "current": 160,
    "previous": 144,
-   "diff": 15
+   "diff": 16
   },
   {
    "name": "Financial Services",
@@ -297,6 +297,7 @@
   "gorgona",
   "h4x0r laab",
   "iah647",
+  "ivy glimmer",
   "kn0tt",
   "kotik",
   "leakeddata",

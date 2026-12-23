@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:23:00.233766+00:00",
+ "generated_at": "2026-12-23T14:23:29.827717+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-10",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 19
+   "count": 26
   }
  ],
  "active_groups_7d": [
@@ -104,19 +104,19 @@
    "count": 7
   },
   {
+   "name": "ransomhouse",
+   "count": 7
+  },
+  {
    "name": "ven0m",
    "count": 7
   },
   {
+   "name": "x corp",
+   "count": 7
+  },
+  {
    "name": "vortex",
-   "count": 6
-  },
-  {
-   "name": "metaencryptor",
-   "count": 6
-  },
-  {
-   "name": "ransomhouse",
    "count": 6
   }
  ]
