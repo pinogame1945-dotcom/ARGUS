@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SHIROは12月23日に情報流出の可能性がある操作を追加し、SansecはDigiCertなどに対する外部スクリプト経由の攻撃を報告した。こうした事例をPCI DSSの決済ページ要件、SAQ Aの適格性条件、国内ガイドラインと照合し、非保持化とブラウザー上の安全性を別々に評価する方法を考える。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261224-013.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="カード情報を持たないECサイトは何を守るのか　SHIROとDigiCertの事例から考える決済ページの管理 | ARGUS">
+<meta property="og:description" content="SHIROは12月23日に情報流出の可能性がある操作を追加し、SansecはDigiCertなどに対する外部スクリプト経由の攻撃を報告した。こうした事例をPCI DSSの決済ページ要件、SAQ Aの適格性条件、国内ガイドラインと照合し、非保持化とブラウザー上の安全性を別々に評価する方法を考える。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261224-013.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>カード情報を持たないECサイトは何を守るのか　SHIROとDigiCertの事例から考える決済ページの管理 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "カード情報を持たないECサイトは何を守るのか　SHIROとDigiCertの事例から考える決済ページの管理", "description": "SHIROは12月23日に情報流出の可能性がある操作を追加し、SansecはDigiCertなどに対する外部スクリプト経由の攻撃を報告した。こうした事例をPCI DSSの決済ページ要件、SAQ Aの適格性条件、国内ガイドラインと照合し、非保持化とブラウザー上の安全性を別々に評価する方法を考える。", "datePublished": "2026-12-24T14:44:02+09:00", "dateModified": "2026-12-24T11:47:40+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261224-013.html", "url": "https://argus-jp.com/articles/20261224-013.html", "keywords": ["Webスキミング", "PCI-DSS", "SAQ-A", "ECサイト", "サプライチェーン", "委託先管理"], "citation": ["https://hello.shiro-shiro.jp/news/2026/12/post-3.html", "https://hello.shiro-shiro.jp/news/2026/12/post-5.html", "https://sansec.io/research/quickfetch-supply-chain-attacks", "https://sansec.io/research/rencommerce-webrtc-skimmer", "https://blog.pcisecuritystandards.org/new-information-supplement-payment-page-security-and-preventing-e-skimming", "https://blog.pcisecuritystandards.org/important-updates-announced-for-merchants-validating-to-self-assessment-questionnaire-a", "https://www.pcisecuritystandards.org/faqs/1588/", "https://www.pcisecuritystandards.org/wp-content/uploads/2023/11/DAY-1_05_APAC_E-commerce-Threat-Trends-and-PCI-DSS-v4.0_FINAL.pdf#page=15", "https://www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf", "https://developer.mozilla.org/ja/docs/Web/Security/Practical_implementation_guides/SRI"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>カード情報を持たないECサイトは何を守るのか　SHIROとDigiCertの事例から考える決済ページの管理<span class="badge">深堀り</span></h1>
+<div class="sub">2026-12-24　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#1-決済を完了した人だけが調査対象ではない">1．決済を完了した人だけが調査対象ではない</a></li><li><a href="#2-外部コードは-その機能名からリスクを判断できない">2．外部コードは、その機能名からリスクを判断できない</a></li><li><a href="#3-カード情報の非保持化とブラウザー上の安全性">3．カード情報の非保持化とブラウザー上の安全性</a></li><li><a href="#4-PCI-DSSの決済ページ要件とSAQ-Aを混同しない">4．PCI DSSの決済ページ要件とSAQ Aを混同しない</a></li><li><a href="#5-承認済みの外部コードを-変更後も確認する">5．承認済みの外部コードを、変更後も確認する</a></li><li><a href="#6-監査対象は-ある一枚の画面-ではない">6．監査対象は「ある一枚の画面」ではない</a></li><li><a href="#7-停止と再開の判断を-売上だけで決めない">7．停止と再開の判断を、売上だけで決めない</a></li><li><a href="#8-ARGUSの見方-受け取るデータと実行できることを別-に管理する">8．ARGUSの見方：受け取るデータと実行できることを別々に管理する</a></li></ul></aside><div class="article-content"><section class="article"><p>カード番号を自社のデータベースに保存しない。決済処理を専門事業者に委託する。いずれもカード情報保護の重要な施策である。しかし、購入者が入力する情報を、購入手続き中のブラウザーで実行されるプログラムから守れるかは別の問題である。2026年12月、国内の化粧品ブランドSHIROと海外の電子証明書販売事業者DigiCertで、外部サービスの配信するコードを介した攻撃が報告された。両事例を決済ページの管理基準と照らし、企業が管理対象として捉えるべき範囲を整理する。</p>
+<h2 id="1-決済を完了した人だけが調査対象ではない">1．決済を完了した人だけが調査対象ではない</h2>
+<p>SHIROを展開する株式会社シロの公表によると、12月15日16時04分から、外部のレコメンド機能「EC RECOMMENDER」を経由して購入手続き中の入力情報が外部へ送信され得る状態となった。翌16日の決済エラー調査で15時08分に発覚し、16時03分に連携解除を完了した。同社は、それ以降の外部送信が止まったことを確認したとしている。[1]</p>
+<p>当初はスマートフォンから新たにカード情報を入力した利用者が主な対象とされていた。しかし21日の第二報で、他の端末や、決済方法・配送先の変更などにも調査対象が広がった。23日の追記では、在庫不足によるエラーが生じた場合にも、届け先や依頼主の情報が流出した可能性があるとされた。決済が成立せず途中で購入をやめた人も、操作の内容によっては調査対象となる。[1]</p>
+<p>第三報では、対象となり得る利用者へのメール通知を22日に終えたことが公表された。また、異なるシステムを使い、問題の外部サービスを導入していない海外店舗サイトや予約サービスは利用を継続できるとされた。[2]</p>
+<p>ここで注目したいのは、漏えいのおそれのある情報にカード番号だけでなく、注文者や配送先の情報も含まれていることである。漏えいの有無を調べるには、購入が成功した記録だけでは不十分であった。注文データの保存前にブラウザー上で行われる操作と、そこで表示・入力される情報が、影響範囲を判断する材料になる。</p>
+<p>また、SHIROはカード情報を自社で保存していないと説明している。[1] したがって、この事案から非保持化が未実施であったとは結論できない。そもそも非保持化の達成状況と、利用者の画面における情報窃取の可能性は別の問いである。</p>
+<h2 id="2-外部コードは-その機能名からリスクを判断できない">2．外部コードは、その機能名からリスクを判断できない</h2>
+<p>ECサイトのセキュリティを調査するSansecは、12月22日の研究報告でDigiCertの購入画面にカード情報窃取コードが存在したことを明らかにした。改ざんされたのは、TransPerfectの翻訳サービスOneLinkが配信するDigiCert向け設定ファイルである。調査した他の77社分の設定には同じ改ざんがなかったという。[3]</p>
+<p>同研究では、米書店Barnes &amp; Nobleなどが使用するプライバシー管理機能、豪州の衣料品販売事業者Supréが使用するアクセス解析機能を経由した事象も報告された。SansecはこれらをQuickFetchと呼ぶ活動に関連付けているが、被害企業ごとに実際の情報流出が確認されたかどうかは異なる。DigiCertの証明書発行基盤への侵害を示す発表でもない。[3]</p>
+<p>別の研究では、家具・家電向けのEC基盤RenCommerceのコンテンツ配信ネットワーク（CDN）上で、2026年11月25日に改ざんされた共通ライブラリーが確認された。Sansecは12月18日に報告し、20日の更新で当該ファイルを利用する自社ドメインの店舗数を79から220へ修正した。220は配信ファイルを読み込んでいた店舗の数であり、カード情報を窃取された顧客数ではない。Sansecは、このRenCommerceの事例とQuickFetchは異なる活動として扱っている。[3][4]</p>
+<div class="table-wrap"><table><thead><tr><th>事例</th><th>外部サービスの機能</th><th>公表資料から判断できる範囲</th></tr></thead><tbody><tr><td>SHIRO</td><td>商品の推薦</td><td>取引途中のさまざまな情報への影響の可能性、対象期間・解除時刻</td></tr><tr><td>DigiCert</td><td>翻訳</td><td>購入画面の不正コードを研究者が確認、実被害の規模は未確認</td></tr><tr><td>RenCommerce</td><td>ECサイトの共通ライブラリー配信</td><td>改ざんファイルを参照する複数店舗、顧客情報の流出件数とは別</td></tr></tbody></table></div>
+<p>こうした事象の共通点は、カード番号を保存する業務を受託した企業が必ずしも起点ではないことである。外部サービスがどの業務機能を提供しているかと、そのコードがどの情報へアクセスできるかは一致しない。</p>
+<p>あるサイトのマーケティング業務でのみ使用することを想定した機能が、システムの構成上は購入手続きの画面にも存在する場合がある。委託先台帳で機能が「翻訳」や「分析」とされているだけでは、決済情報を保護するうえでの重要性を把握できない。</p>
+<h2 id="3-カード情報の非保持化とブラウザー上の安全性">3．カード情報の非保持化とブラウザー上の安全性</h2>
+<p>非保持化は、加盟店の機器やネットワークにおけるカード情報の取扱範囲を抑えるための施策である。国内のクレジットカード・セキュリティガイドライン6.1版も、非保持化済みのEC加盟店で漏えいが生じてきた状況を踏まえ、保持の有無を問わず自社システムとWebサイトの脆弱性対策を求めている。[9]</p>
+<p>購入手続きの安全性を評価する際、まず実際の決済方式を把握する必要がある。例えば、加盟店のページから決済事業者の独立したページへ移動する方式と、加盟店のページ内に決済事業者の入力欄を埋め込む方式では、加盟店側で管理すべき画面の境界が異なる。埋め込み方式ではiframe（別のページを画面内に配置するHTMLの仕組み）などの分離が利用されるが、利用者が操作するページ全体への外部コードの影響も考慮する必要がある。</p>
+<p>したがって、決済代行事業者の名前や契約書の文言だけで評価を終えてはならない。利用者が最初に閲覧する商品ページから決済先への受け渡しまでを、実際の構成と証拠から確認する。決済事業者が提供する認証や不正利用防止対策は重要だが、それによって加盟店側の画面の安全性まで自動的に保証されるわけではない。</p>
+<p>同様にHTTPSは、利用者と接続先の間の通信の機密性や完全性を守る仕組みであって、正規サイトが配信するすべてのプログラムが安全であることを保証するものではない。この区別は、証明書を販売する企業の購入画面で問題が観測されたDigiCertの事例を理解する際にも重要である。</p>
+<h2 id="4-PCI-DSSの決済ページ要件とSAQ-Aを混同しない">4．PCI DSSの決済ページ要件とSAQ Aを混同しない</h2>
+<p>PCI Security Standards Council（PCI SSC）は、電子スキミング対策としてPCI DSSの要件6.4.3と11.6.1を設けている。公式補足資料の案内と説明資料を照らすと、両者が扱う管理対象は次のように整理できる。[5][8]</p>
+<div class="table-wrap"><table><thead><tr><th>要件</th><th>管理の目的</th><th>確認する証拠の例（ARGUS提案）</th></tr></thead><tbody><tr><td>6.4.3</td><td>決済ページで動く各スクリプトの承認、完全性、必要性の管理</td><td>スクリプト一覧、導入理由、承認記録、検証設定</td></tr><tr><td>11.6.1</td><td>利用者のブラウザーが受け取る決済ページとHTTPヘッダーの予期しない変更の検知・通報</td><td>監視範囲、比較結果、アラート、通知先、対応記録</td></tr></tbody></table></div>
+<p>6.4.3は、プログラムが置かれているサーバーを列挙するだけの要件ではない。それぞれについて利用を許可した根拠と、変更を検証する手段が必要となる。11.6.1で重視されているのは、サーバーの保存ファイルの状態だけではなく、利用者のブラウザーが受け取る内容である。例えばソースコード管理が適切でも、サイトの公開後に外部から配信される内容の変更は別の管理対象になる。</p>
+<p>一方、2025年1月30日にPCI SSCは、自己問診票A（SAQ A）の個別項目から6.4.3と11.6.1、および後者に対応するリスク分析の項目を削除すると公表した。改訂版は同年3月31日から適用された。これはPCI DSSそのものから当該要件を削除する変更ではない。[6]</p>
+<p>PCI SSCのFAQ 1588では、改訂によって追加されたスクリプト攻撃への安全性確認という適格性条件について、決済事業者の入力フォームを自社ページ内に埋め込む加盟店が対象であると説明している。決済事業者のサイトへ移動させる方式や決済機能を完全に外部化する方式には、この追加条件は適用されない。該当する加盟店は、自ら若しくは委託先が保護策を実装して確認する方法、又は所定の実装条件を満たすことを前提として決済事業者から保護機能に関する確認を受ける方法を選べる。[7]</p>
+<p>このため、例えば次の二つの指摘はいずれも乱暴である。</p>
+<ul><li>「SAQ Aでは項目が削除されたので、スクリプトの安全性を確認する必要はない」</li><li>「カード情報を非保持化しているすべての加盟店が、6.4.3と11.6.1に一律に準拠しなければならない」</li></ul>
+<p>具体的に適用すべき要件・評価方法は、その加盟店の決済構成と契約先の要求を確認して決めるべきである。FAQ 1588は、決済と無関係でカード会員データや機微な認証データの安全性にも影響できないスクリプトだけを提供する事業者について、SAQ A上の第三者サービス提供者には当たらないとしている。単に決済と無関係な機能であるだけではなく、安全性へ影響できるかという条件も確認しなければならない。[7]SHIROやDigiCertの実際のPCI DSS評価方式、準拠状況を、今回の情報だけから断定することもできない。</p>
+<h2 id="5-承認済みの外部コードを-変更後も確認する">5．承認済みの外部コードを、変更後も確認する</h2>
+<p>外部スクリプトの完全性を保護する技術の一つにSRI（Subresource Integrity）がある。MDNの実装ガイドによれば、事前に信頼できる内容のハッシュ値を指定することで、取得したファイルが指定された値に一致しない場合にブラウザーが読み込みを拒否する。外部配信元の対応条件も存在する。[10]</p>
+<p>RenCommerceの調査では、共通ライブラリーを利用していた調査対象店舗にSRIが設定されていなかったことが指摘された。Sansecは配信ファイルとキャッシュが正常化したことの確認を再開前の措置として提案している。[4]</p>
+<p>ただし、SRIを導入すればあらゆる外部サービスの変更を防げるわけではない。頻繁に内容を更新するサービスでは、固定値を前提にした運用を維持できるかという問題がある。検証用の値も正規版と照合して管理しなければならない。自動更新が必要な場合に、単純な自動承認ではなく、どの変更を誰が評価するかを定めることが重要である。</p>
+<p>コンテンツセキュリティポリシー（CSP）などのブラウザー側の制約も、多層防御を構成する手段である。だが特定の仕組みがすべての通信やプログラムの挙動を網羅することを前提にしない。近年のSansecによる研究では、従来のHTTP通信のみを対象とする監視では観測できない通信も使われた。[3][4] この報告を受けた防御側は、利用中の監視製品が実際に何を観測し、何を検知できるかをベンダーの説明や検証結果で確認するとよい。</p>
+<p>セキュリティ機能の存在を確認することと、その機能が想定したリスクを抑えられることを検証することは異なる。</p>
+<h2 id="6-監査対象は-ある一枚の画面-ではない">6．監査対象は「ある一枚の画面」ではない</h2>
+<p>SHIROの23日追記のように、購入の成功経路だけでなく、注文の途中状態やエラーが影響範囲の調査に関係する場合がある。ARGUSでは、決済ページ管理を評価するときの最小単位として「画面・操作状態・外部依存先」の組合せを提案する。</p>
+<p>例えば同じ購入画面でも、会員と非会員、新規カードと保存済みのカード、配送先編集の有無、決済の成功・失敗では表示内容や使用する機能が変わることがある。多言語展開や複数の端末向け構成も含め、代表的な利用経路を選んで確認する。</p>
+<p>ここで監査人が確認すべきものは画面の見た目ではなく、その経路における安全性の根拠である。</p>
+<div class="table-wrap"><table><thead><tr><th>確認項目</th><th>求める証拠</th></tr></thead><tbody><tr><td>外部依存関係</td><td>どの画面にどの提供元のコードが存在し、誰が管理するかを示す一覧</td></tr><tr><td>変更管理</td><td>承認済みの内容と実配信された内容の対応、変更時の評価結果</td></tr><tr><td>確認範囲</td><td>利用形態・言語・端末・主要なエラー画面を選定した理由と確認結果</td></tr><tr><td>検知能力</td><td>予定した監視対象、評価間隔、正常な検証用変更による通知確認</td></tr><tr><td>異常時の判断</td><td>決済停止の承認者、委託先への連絡経路、代替販売手段、記録の保全手順</td></tr></tbody></table></div>
+<p>すべての購入者の行動を記録すべきだという意味ではない。調査能力を高める目的でカード番号やセキュリティコードを新たにログに残すことは、守るべき情報を増やしてしまう。実際の購入者情報を収集することなく、許可された自社の検証環境とテスト用のデータで確認できる範囲を優先する。</p>
+<p>判明した変更について、ビジネス上必要なものだったのか、誰の承認で実装されたのか、利用者側にも正しく反映されたのかを事後にたどれるようにすることが、外部サービスの変更に対応する基礎となる。</p>
+<h2 id="7-停止と再開の判断を-売上だけで決めない">7．停止と再開の判断を、売上だけで決めない</h2>
+<p>国内ガイドライン6.1版では、カード情報漏えい時に契約先のカード会社（アクワイアラー）または決済代行事業者（PSP）へ速やかに連絡し、必要に応じて決済停止、調査、再発防止措置を実施することが示されている。再開の際には措置の内容を協議し、契約先カード会社の判断を求める。[9]</p>
+<p>この判断を円滑に進めるには、事態が起きる前から販売経路ごとの依存関係を調べ、停止できる範囲を決めておく必要がある。全店舗を止めるしかない構成と、問題の外部機能を切り離して安全性を確認できる構成では、事業継続への影響が大きく異なる。</p>
+<p>SHIROは、問題となった外部サービスを採用していない別システムの利用は継続可能と公表した。[2] このような切り分けは、単にサービス名称が異なることではなく、依存関係が実際に分離されていることを確認できて初めて成立する。</p>
+<p>再開時には少なくとも、改ざんの原因と影響範囲、提供元の修正だけでなく利用者向け配信結果、外部スクリプトの管理状態、未解明の事項を整理する。セキュリティ部門だけでなくEC運営者、決済事業者、経営上の判断責任者が同じ証拠を参照できるようにする。</p>
+<h2 id="8-ARGUSの見方-受け取るデータと実行できることを別-に管理する">8．ARGUSの見方：受け取るデータと実行できることを別々に管理する</h2>
+<p>委託先の評価票には「個人情報を委託しているか」「カード情報を委託しているか」という欄が設けられることがある。外部スクリプトを利用するシステムでは、それに加えて「自社サイトのどの部分を変更できるか」という問いが必要である。</p>
+<p>カード情報を委託していなくても、第三者が提供するコードが決済や注文の安全性に影響するなら、そのサービスは重要な依存先となる。逆に、実際の実行環境が業務上の機密情報と分離され、影響できる範囲が限定されているなら、その事実を評価に反映できる。</p>
+<p>これは非保持化を否定するものではない。非保持化で減らせるリスクと、外部のコードを許可することで生じるリスクは異なる。両者を同じチェック項目の中で処理するのではなく、データがどこに送られるか、ブラウザーでどのプログラムが動くか、誰が変更を管理するかという三つの視点を分けて評価する。</p>
+<p>カード情報を持たないことは、守るべきものがなくなったことを意味しない。加盟店が守るべきものには、利用者が情報を入力する画面と、そこから決済が安全に引き渡されるまでの過程も含まれる。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://hello.shiro-shiro.jp/news/2026/12/post-3.html" rel="noopener">株式会社シロ：第二報（12月21日、23日追記）</a></li><li><a href="https://hello.shiro-shiro.jp/news/2026/12/post-5.html" rel="noopener">株式会社シロ：第三報（12月22日）</a></li><li><a href="https://sansec.io/research/quickfetch-supply-chain-attacks" rel="noopener">Sansec：QuickFetchによる外部サービス経由の攻撃（12月22日公表）</a></li><li><a href="https://sansec.io/research/rencommerce-webrtc-skimmer" rel="noopener">Sansec：RenCommerceのCDNを経由した電子スキミング（12月18日、20日更新）</a></li><li><a href="https://blog.pcisecuritystandards.org/new-information-supplement-payment-page-security-and-preventing-e-skimming" rel="noopener">PCI SSC：決済ページの保護と電子スキミング対策に関する補足資料の公開</a></li><li><a href="https://blog.pcisecuritystandards.org/important-updates-announced-for-merchants-validating-to-self-assessment-questionnaire-a" rel="noopener">PCI SSC：SAQ Aの改訂（2025年1月30日）</a></li><li><a href="https://www.pcisecuritystandards.org/faqs/1588/" rel="noopener">PCI SSC：FAQ 1588（SAQ Aの適格性条件）</a></li><li><a href="https://www.pcisecuritystandards.org/wp-content/uploads/2023/11/DAY-1_05_APAC_E-commerce-Threat-Trends-and-PCI-DSS-v4.0_FINAL.pdf#page=15" rel="noopener">PCI SSC：EC向けPCI DSS v4.0要件の公式説明資料</a></li><li><a href="https://www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf" rel="noopener">クレジット取引セキュリティ対策協議会：クレジットカード・セキュリティガイドライン6.1版</a></li><li><a href="https://developer.mozilla.org/ja/docs/Web/Security/Practical_implementation_guides/SRI" rel="noopener">MDN：サブリソース完全性（SRI）の実装</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261223-007.html">SHIRO、外部のレコメンド機能改ざんでカード・配送情報流出のおそれ　対象者への通知を完了</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261224-010.html">DigiCertの決済ページでカード情報窃取コードを確認　翻訳サービス経由の改ざん、外部スクリプト管理に課題</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261224-006.html">東京ガス、入金消込サービスの侵害で約4.5万件の取引情報が流出　振込先変更などの不審な連絡に注意</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261224-001.html">豪Dicker Dataのクラウド管理基盤が侵害　委託先の管理権限を通じ57テナントへ不正アクセス</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261224-002.html">Redisの開発環境侵害、流出した認証情報による不正アクセスを追加確認　配布ソフトの改ざんは確認されず</a></div><div class="meta">2026-12-24</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Trellix HXのアプライアンスを狙ったゼロデイ攻撃が確認され、カナダのサイバーセキュリティ当局は22日に注意を呼びかけた。3件の脆弱性に対応するにはSecurity ContentやHX-DMZ用Hotfixの適用状況も確認する必要がある。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261224-014.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Trellix HXのゼロデイ悪用でカナダ当局が注意喚起　管理装置の版だけでなく修正パッケージも確認を | ARGUS">
+<meta property="og:description" content="Trellix HXのアプライアンスを狙ったゼロデイ攻撃が確認され、カナダのサイバーセキュリティ当局は22日に注意を呼びかけた。3件の脆弱性に対応するにはSecurity ContentやHX-DMZ用Hotfixの適用状況も確認する必要がある。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261224-014.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Trellix HXのゼロデイ悪用でカナダ当局が注意喚起　管理装置の版だけでなく修正パッケージも確認を | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Trellix HXのゼロデイ悪用でカナダ当局が注意喚起　管理装置の版だけでなく修正パッケージも確認を", "description": "Trellix HXのアプライアンスを狙ったゼロデイ攻撃が確認され、カナダのサイバーセキュリティ当局は22日に注意を呼びかけた。3件の脆弱性に対応するにはSecurity ContentやHX-DMZ用Hotfixの適用状況も確認する必要がある。", "datePublished": "2026-12-24T14:44:02+09:00", "dateModified": "2026-12-24T11:59:42+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261224-014.html", "url": "https://argus-jp.com/articles/20261224-014.html", "keywords": ["Trellix", "EDR", "zero-day", "CVE-2026-13403", "CVE-2026-107105", "CVE-2026-107101"], "citation": ["https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/", "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/13xxx/CVE-2026-13403.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107105.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107101.json"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Trellix HXのゼロデイ悪用でカナダ当局が注意喚起　管理装置の版だけでなく修正パッケージも確認を</h1>
+<div class="sub">2026-12-24　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#認証不要の攻撃による管理装置への影響">認証不要の攻撃による管理装置への影響</a></li><li><a href="#バージョンだけでは修正済みと判定できない">バージョンだけでは修正済みと判定できない</a></li><li><a href="#更新と侵害調査を分ける">更新と侵害調査を分ける</a></li></ul></aside><div class="article-content"><section class="article"><p>カナダのサイバーセキュリティ当局は2026年12月22日、エンドポイントの検知・調査に利用されるTrellix HXの管理アプライアンスに関する注意喚起を公開した。Trellixは5日にゼロデイ悪用を確認しており、14日に関連する3件の脆弱性を公表している。対応状況の判断には、アプライアンスのバージョン番号に加え、修正を含む配布パッケージの確認が必要となる。</p>
+<h2 id="認証不要の攻撃による管理装置への影響">認証不要の攻撃による管理装置への影響</h2>
+<p>Trellixが公表した3件はいずれもCVSS v4.0でCriticalと評価されている。</p>
+<div class="table-wrap"><table><thead><tr><th>CVE</th><th>CVSS v4.0</th><th>脆弱性の内容</th></tr></thead><tbody><tr><td>CVE-2026-13403</td><td>10.0</td><td>PDF生成機能におけるサーバー側のリクエスト処理の不備（SSRF）により、任意のコマンドを実行されるおそれ</td></tr><tr><td>CVE-2026-107105</td><td>9.2</td><td>認可制御の不備による任意ファイルのアップロード</td></tr><tr><td>CVE-2026-107101</td><td>9.2</td><td>認証回避による保護対象情報への不正アクセス</td></tr></tbody></table></div>
+<p>同社はHXコントローラーのエージェント向けWebサービスへのネットワーク到達性を攻撃の前提として挙げている。外部公開している装置では特に注意を要する。一方、どのCVEが実際のゼロデイ攻撃で悪用されたかは公式勧告で明示されていない。3件すべての悪用が確認されたと解釈すべきではない。</p>
+<h2 id="バージョンだけでは修正済みと判定できない">バージョンだけでは修正済みと判定できない</h2>
+<p>カナダ当局はHX Primaryの10.0.5未満および5.3.3未満、HX-DMZの10.0.5未満を対象として示している。一方、CVE原本にはHX Console 10.0.5以前と記載されており、Trellixの16日更新の勧告では10.0.5および5.3.3にも以下のパッケージが必要とされている。</p>
+<div class="table-wrap"><table><thead><tr><th>アプライアンスの版</th><th>必要なSecurity Content（通常／Managed Defense向け）</th></tr></thead><tbody><tr><td>HX Primary 10.0.5、10.0.4、10.0.2、10.0.1、5.3.3</td><td>999.108／999.208以上</td></tr><tr><td>HX Primary 5.3.2、5.3.1、5.3.0</td><td>999.109／999.209以上</td></tr><tr><td>HX-DMZ 10.0.5、10.0.4</td><td>999.110／999.210以上、HX-DMZ Hotfix 1の適用が必要</td></tr></tbody></table></div>
+<p>Trellixはオンライン装置への自動修正配信を12日から開始した。手動適用の選択肢も案内しており、装置の版に応じた公式勧告を確認する必要がある。</p>
+<h2 id="更新と侵害調査を分ける">更新と侵害調査を分ける</h2>
+<p>TrellixはHX-DMZについてネットワークから直ちに切り離したうえで修正を適用するよう求めている。また、過去の侵害の有無を確認するためには同社提供の侵害指標や検査手段を用い、必要に応じてオフラインで取得したディスクイメージの調査を行うよう案内している。侵害された装置上での検査結果は信頼できない可能性があるためである。同社は修正適用自体には再起動を要しないとする一方、侵害の痕跡がないと確認するには再起動後の確認が必要としている。この二つを混同しないよう注意したい。</p>
+<p>侵害指標が確認された場合は、PKIの鍵を更新し、エージェントを再配備することも推奨されている。セキュリティ監視基盤自体の侵害では、管理装置を修正できたかだけでなく、それを通じて管理している端末への影響や監視の継続性についても調査する必要がある。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/" rel="noopener">Trellix：HXアプライアンスのセキュリティ更新（14日公表、16日更新）</a></li><li><a href="https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293" rel="noopener">Canadian Centre for Cyber Security：AV26-1293（22日）</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/13xxx/CVE-2026-13403.json" rel="noopener">CVE Program：CVE-2026-13403（Trellix CNA）</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107105.json" rel="noopener">CVE Program：CVE-2026-107105（Trellix CNA）</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107101.json" rel="noopener">CVE Program：CVE-2026-107101（Trellix CNA）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261224-011.html">IBMの認証基盤に27件の脆弱性　認証回避やトークン偽造など5件が深刻、旧暫定修正版も対象</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261224-007.html">HPEのサーバー管理機能iLOに複数の脆弱性　iLO 5・6・7共通の認証関連情報漏えいにも注意</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261224-009.html">GrafanaのSQL処理に深刻な脆弱性　閲覧権限でもコード実行のおそれ、6系列で修正版公開</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261222-025.html">Hitachi Replication Managerに9件の脆弱性　認証不要で悪用可能な欠陥、最大CVSS 9.8</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="20261222-021.html">Apple、iOS 27.3.1を公開　バックアップ処理の脆弱性が標的型攻撃に悪用された可能性</a></div><div class="meta">2026-12-22</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

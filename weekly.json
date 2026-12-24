@@ -141,19 +141,19 @@
    "diff": 4
   },
   {
-   "name": "climax inc",
+   "name": "paradox",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "falcon",
-   "current": 4,
-   "previous": 1,
+   "name": "climax",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
-   "name": "paradox",
+   "name": "climax inc",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -197,15 +197,15 @@
    "diff": 8
   },
   {
-   "name": "China",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "Italy",
    "current": 8,
    "previous": 1,
+   "diff": 7
+  },
+  {
+   "name": "China",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -215,9 +215,9 @@
    "diff": 6
   },
   {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
+   "name": "ES",
+   "current": 8,
+   "previous": 3,
    "diff": 5
   }
  ],
@@ -241,27 +241,27 @@
    "diff": 10
   },
   {
-   "name": "Education",
-   "current": 14,
-   "previous": 6,
-   "diff": 8
-  },
-  {
    "name": "Hospitality",
    "current": 16,
    "previous": 8,
    "diff": 8
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 12,
-   "diff": 7
+   "name": "Education",
+   "current": 14,
+   "previous": 6,
+   "diff": 8
   },
   {
    "name": "Manufacturing",
    "current": 41,
    "previous": 34,
+   "diff": 7
+  },
+  {
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 12,
    "diff": 7
   },
   {
