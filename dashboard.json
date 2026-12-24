@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T12:27:16.584937+00:00",
+ "generated_at": "2026-12-24T13:22:07.697843+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31950,
-  "recent_30d": 2071,
+  "total": 31952,
+  "recent_30d": 2073,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 43
+    "count": 44
    },
    {
     "name": "alduin",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 627
+    "count": 628
    },
    {
     "name": "不明",
@@ -131,11 +131,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 681
+    "count": 682
    },
    {
     "name": "医療",
-    "count": 198
+    "count": 199
    },
    {
     "name": "専門サービス",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1874
+    "count": 1876
    }
   ],
   "jp_total": 214,
   "country_known_pct": 71.5,
-  "sector_known_pct": 75.5
+  "sector_known_pct": 75.4
  },
  "commercial_ok_only": {
-  "total": 16866,
-  "recent_30d": 908,
+  "total": 16867,
+  "recent_30d": 909,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 516
+    "count": 517
    },
    {
     "name": "医療",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 908
+    "count": 909
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 50.3,
-  "sector_known_pct": 47.4
+  "country_known_pct": 50.4,
+  "sector_known_pct": 47.3
  }
 }
