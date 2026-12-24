@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2105,
- "previous_total": 1235,
- "change_pct": 70.4,
+ "current_total": 2052,
+ "previous_total": 1267,
+ "change_pct": 62.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 219
+   "count": 206
   },
   {
    "name": "n0n",
@@ -24,11 +24,11 @@
   },
   {
    "name": "medusalocker",
-   "count": 101
+   "count": 99
   },
   {
    "name": "qilin",
-   "count": 97
+   "count": 94
   },
   {
    "name": "braincipher",
@@ -36,19 +36,15 @@
   },
   {
    "name": "incransom",
-   "count": 49
+   "count": 45
   },
   {
    "name": "rhysida",
-   "count": 44
+   "count": 43
   },
   {
    "name": "alduin",
    "count": 39
-  },
-  {
-   "name": "play",
-   "count": 36
   },
   {
    "name": "m3rx",
@@ -59,12 +55,16 @@
    "count": 34
   },
   {
-   "name": "silentransomgroup",
-   "count": 28
+   "name": "play",
+   "count": 31
   },
   {
    "name": "booba project",
    "count": 28
+  },
+  {
+   "name": "ven0m",
+   "count": 25
   }
  ],
  "group_contribution": [
@@ -81,22 +81,22 @@
    "diff": 147
   },
   {
+   "name": "n0n",
+   "current": 183,
+   "previous": 104,
+   "diff": 79
+  },
+  {
    "name": "thegentlemen",
-   "current": 219,
-   "previous": 120,
-   "diff": 99
+   "current": 206,
+   "previous": 133,
+   "diff": 73
   },
   {
    "name": "medusalocker",
-   "current": 101,
-   "previous": 27,
-   "diff": 74
-  },
-  {
-   "name": "n0n",
-   "current": 183,
-   "previous": 110,
-   "diff": 73
+   "current": 99,
+   "previous": 29,
+   "diff": 70
   },
   {
    "name": "alduin",
@@ -135,10 +135,10 @@
    "diff": 20
   },
   {
-   "name": "play",
-   "current": 36,
-   "previous": 18,
-   "diff": 18
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
+   "diff": 16
   },
   {
    "name": "gorgona",
@@ -148,23 +148,23 @@
   },
   {
    "name": "rhysida",
-   "current": 44,
-   "previous": 28,
-   "diff": 16
+   "current": 43,
+   "previous": 29,
+   "diff": 14
   },
   {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
+   "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 514,
-   "previous": 173,
-   "diff": 341
+   "current": 503,
+   "previous": 179,
+   "diff": 324
   },
   {
    "name": "USA",
@@ -185,28 +185,28 @@
    "diff": 65
   },
   {
-   "name": "US",
-   "current": 532,
-   "previous": 482,
-   "diff": 50
-  },
-  {
    "name": "CH",
-   "current": 45,
-   "previous": 10,
-   "diff": 35
+   "current": 43,
+   "previous": 11,
+   "diff": 32
   },
   {
    "name": "FR",
-   "current": 44,
-   "previous": 21,
-   "diff": 23
+   "current": 43,
+   "previous": 22,
+   "diff": 21
   },
   {
    "name": "BR",
    "current": 35,
    "previous": 16,
    "diff": 19
+  },
+  {
+   "name": "US",
+   "current": 512,
+   "previous": 494,
+   "diff": 18
   },
   {
    "name": "Brazil",
@@ -229,58 +229,58 @@
    "diff": 507
   },
   {
-   "name": "Not Found",
-   "current": 180,
-   "previous": 122,
-   "diff": 58
+   "name": "Retail & E-Commerce",
+   "current": 155,
+   "previous": 109,
+   "diff": 46
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 158,
-   "previous": 107,
-   "diff": 51
+   "name": "Not Found",
+   "current": 172,
+   "previous": 129,
+   "diff": 43
   },
   {
    "name": "Professional Services",
-   "current": 196,
-   "previous": 151,
-   "diff": 45
+   "current": 189,
+   "previous": 153,
+   "diff": 36
   },
   {
    "name": "Healthcare",
-   "current": 198,
+   "current": 195,
    "previous": 161,
-   "diff": 37
+   "diff": 34
   },
   {
    "name": "Technology",
-   "current": 167,
-   "previous": 144,
-   "diff": 23
-  },
-  {
-   "name": "Other",
-   "current": 114,
-   "previous": 92,
-   "diff": 22
+   "current": 164,
+   "previous": 143,
+   "diff": 21
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 40,
+   "current": 39,
    "previous": 18,
-   "diff": 22
+   "diff": 21
   },
   {
    "name": "Financial Services",
-   "current": 97,
-   "previous": 75,
-   "diff": 22
+   "current": 95,
+   "previous": 77,
+   "diff": 18
+  },
+  {
+   "name": "Transportation",
+   "current": 56,
+   "previous": 39,
+   "diff": 17
   },
   {
    "name": "Government & Defense",
-   "current": 56,
+   "current": 54,
    "previous": 37,
-   "diff": 19
+   "diff": 17
   }
  ],
  "new_groups": [
