@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 616,
+ "current_total": 624,
  "previous_total": 603,
- "change_pct": 2.2,
+ "change_pct": 3.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -43,12 +43,12 @@
    "count": 10
   },
   {
-   "name": "safepay",
+   "name": "incransom",
    "count": 9
   },
   {
-   "name": "incransom",
-   "count": 8
+   "name": "safepay",
+   "count": 9
   },
   {
    "name": "ransomhouse",
@@ -141,19 +141,19 @@
    "diff": 4
   },
   {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   },
   {
-   "name": "falcon",
+   "name": "eclipse",
    "current": 4,
    "previous": 1,
    "diff": 3
   },
   {
-   "name": "paradox",
+   "name": "climax inc",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 111,
+   "current": 112,
    "previous": 1,
-   "diff": 110
+   "diff": 111
   },
   {
    "name": "Brazil",
@@ -215,9 +215,9 @@
    "diff": 6
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 3,
+   "name": "Venezuela",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   }
  ],
@@ -241,34 +241,34 @@
    "diff": 10
   },
   {
+   "name": "Hospitality",
+   "current": 17,
+   "previous": 8,
+   "diff": 9
+  },
+  {
+   "name": "Manufacturing",
+   "current": 42,
+   "previous": 34,
+   "diff": 8
+  },
+  {
    "name": "Education",
    "current": 14,
    "previous": 6,
    "diff": 8
   },
   {
-   "name": "Hospitality",
-   "current": 16,
-   "previous": 8,
+   "name": "Government & Defense",
+   "current": 20,
+   "previous": 12,
    "diff": 8
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 12,
-   "diff": 7
-  },
-  {
-   "name": "Manufacturing",
-   "current": 41,
-   "previous": 34,
-   "diff": 7
-  },
-  {
    "name": "Other",
-   "current": 22,
+   "current": 23,
    "previous": 17,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "Construction",
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 10,
+   "name": "Healthcare",
+   "current": 46,
+   "previous": 44,
    "diff": 2
   }
  ],
