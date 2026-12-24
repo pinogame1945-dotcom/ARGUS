@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:24:08.824313+00:00",
+ "generated_at": "2026-12-24T19:22:37.169123+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-11",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-24",
-   "count": 42
+   "count": 52
   }
  ],
  "active_groups_7d": [
@@ -100,6 +100,10 @@
    "count": 9
   },
   {
+   "name": "eclipse",
+   "count": 9
+  },
+  {
    "name": "safepay",
    "count": 9
   },
@@ -113,10 +117,6 @@
   },
   {
    "name": "x corp",
-   "count": 7
-  },
-  {
-   "name": "global secret group",
    "count": 7
   }
  ]

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2094,
+ "current_total": 2104,
  "previous_total": 1267,
- "change_pct": 65.3,
+ "change_pct": 66.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,13 +135,13 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 116,
+   "current": 118,
    "previous": 0,
-   "diff": 116
+   "diff": 118
   },
   {
    "name": "GB",
@@ -186,15 +186,15 @@
   },
   {
    "name": "US",
-   "current": 524,
+   "current": 525,
    "previous": 494,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "FR",
-   "current": 43,
+   "current": 44,
    "previous": 22,
-   "diff": 21
+   "diff": 22
   },
   {
    "name": "BR",
@@ -209,24 +209,24 @@
    "diff": 18
   },
   {
-   "name": "Canada",
+   "name": "Germany",
    "current": 14,
    "previous": 0,
    "diff": 14
   },
   {
-   "name": "AU",
-   "current": 25,
-   "previous": 12,
-   "diff": 13
+   "name": "Canada",
+   "current": 14,
+   "previous": 0,
+   "diff": 14
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 510,
+   "current": 509,
    "previous": 1,
-   "diff": 509
+   "diff": 508
   },
   {
    "name": "Healthcare",
@@ -260,9 +260,9 @@
   },
   {
    "name": "Technology",
-   "current": 164,
+   "current": 166,
    "previous": 143,
-   "diff": 21
+   "diff": 23
   },
   {
    "name": "Agriculture and Food Production",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Transportation",
-   "current": 56,
+   "current": 57,
    "previous": 39,
-   "diff": 17
+   "diff": 18
   }
  ],
  "new_groups": [

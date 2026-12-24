@@ -129,7 +129,7 @@
   "top_sectors": [
    [
     "Manufacturing",
-    242
+    243
    ],
    [
     "Technology",
@@ -2730,13 +2730,13 @@
  },
  {
   "name": "interlock",
-  "total": 119,
+  "total": 120,
   "first_seen": "2024-10-25",
   "last_seen": "2026-12-24",
   "top_countries": [
    [
     "US",
-    90
+    91
    ],
    [
     "GB",
@@ -2758,7 +2758,7 @@
   "top_sectors": [
    [
     "Education",
-    30
+    31
    ],
    [
     "Professional Services",
@@ -5247,6 +5247,56 @@
   ]
  },
  {
+  "name": "eclipse",
+  "total": 42,
+  "first_seen": "2026-08-16",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "US",
+    7
+   ],
+   [
+    "SG",
+    6
+   ],
+   [
+    "IN",
+    4
+   ],
+   [
+    "IT",
+    2
+   ],
+   [
+    "JP",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    10
+   ],
+   [
+    "Transportation",
+    6
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Professional Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "revil",
   "total": 41,
   "first_seen": "2021-09-09",
@@ -5607,6 +5657,56 @@
   ]
  },
  {
+  "name": "vexy ransomware",
+  "total": 38,
+  "first_seen": "2026-09-03",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "IN",
+    6
+   ],
+   [
+    "BR",
+    5
+   ],
+   [
+    "US",
+    5
+   ],
+   [
+    "GB",
+    2
+   ],
+   [
+    "VN",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    13
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Hospitality",
+    2
+   ]
+  ]
+ },
+ {
   "name": "knight",
   "total": 37,
   "first_seen": "2023-07-09",
@@ -5686,56 +5786,6 @@
   ]
  },
  {
-  "name": "eclipse",
-  "total": 37,
-  "first_seen": "2026-08-16",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    7
-   ],
-   [
-    "SG",
-    6
-   ],
-   [
-    "IN",
-    4
-   ],
-   [
-    "IT",
-    2
-   ],
-   [
-    "JP",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Other",
-    5
-   ],
-   [
-    "Transportation",
-    5
-   ],
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Professional Services",
-    3
-   ]
-  ]
- },
- {
   "name": "nokoyawa",
   "total": 36,
   "first_seen": "2023-01-05",
@@ -5811,56 +5861,6 @@
    [
     "Not Found",
     3
-   ]
-  ]
- },
- {
-  "name": "vexy ransomware",
-  "total": 36,
-  "first_seen": "2026-09-03",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "IN",
-    6
-   ],
-   [
-    "BR",
-    5
-   ],
-   [
-    "US",
-    5
-   ],
-   [
-    "GB",
-    2
-   ],
-   [
-    "VN",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    12
-   ],
-   [
-    "Retail & E-Commerce",
-    5
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Other",
-    4
-   ],
-   [
-    "Hospitality",
-    2
    ]
   ]
  },
@@ -11017,6 +11017,48 @@
   ]
  },
  {
+  "name": "vexy",
+  "total": 4,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "South Korea",
+    1
+   ],
+   [
+    "China",
+    1
+   ],
+   [
+    "Indonesia",
+    1
+   ],
+   [
+    "France",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Other",
+    1
+   ]
+  ]
+ },
+ {
   "name": "bonacigroup",
   "total": 3,
   "first_seen": "2021-10-04",
@@ -11854,32 +11896,6 @@
    ],
    [
     "Not Found",
-    1
-   ]
-  ]
- },
- {
-  "name": "vexy",
-  "total": 2,
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "South Korea",
-    1
-   ],
-   [
-    "China",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Manufacturing",
     1
    ]
   ]
