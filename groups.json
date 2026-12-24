@@ -561,9 +561,9 @@
  },
  {
   "name": "everest",
-  "total": 470,
+  "total": 484,
   "first_seen": "2021-09-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-24",
   "top_countries": [
    [
     "US",
@@ -593,7 +593,11 @@
    ],
    [
     "Healthcare",
-    47
+    48
+   ],
+   [
+    "Professional Services",
+    37
    ],
    [
     "Manufacturing",
@@ -601,11 +605,7 @@
    ],
    [
     "Financial Services",
-    29
-   ],
-   [
-    "Professional Services",
-    29
+    32
    ]
   ]
  },

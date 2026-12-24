@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:45:45.787880+00:00",
+ "generated_at": "2026-12-24T02:25:28.464641+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-11",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-24",
-   "count": 1
+   "count": 15
   }
  ],
  "active_groups_7d": [
@@ -82,6 +82,10 @@
   {
    "name": "redwire",
    "count": 15
+  },
+  {
+   "name": "everest",
+   "count": 14
   },
   {
    "name": "rhysida",
@@ -113,10 +117,6 @@
   },
   {
    "name": "global secret group",
-   "count": 7
-  },
-  {
-   "name": "play",
    "count": 7
   }
  ]
