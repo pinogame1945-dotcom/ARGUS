@@ -99,16 +99,22 @@
    "diff": 11
   },
   {
+   "name": "safepay",
+   "current": 9,
+   "previous": 1,
+   "diff": 8
+  },
+  {
    "name": "eclipse",
    "current": 9,
    "previous": 1,
    "diff": 8
   },
   {
-   "name": "safepay",
-   "current": 9,
-   "previous": 1,
-   "diff": 8
+   "name": "x corp",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
   },
   {
    "name": "ransomhouse",
@@ -118,12 +124,6 @@
   },
   {
    "name": "global secret group",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
-   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -141,12 +141,6 @@
    "diff": 5
   },
   {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "falcon",
    "current": 5,
    "previous": 1,
@@ -156,6 +150,12 @@
    "name": "vexy",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "spacebears",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   }
  ],
@@ -215,7 +215,7 @@
    "diff": 6
   },
   {
-   "name": "NZ",
+   "name": "IT",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -247,9 +247,9 @@
    "diff": 11
   },
   {
-   "name": "Other",
-   "current": 26,
-   "previous": 17,
+   "name": "Education",
+   "current": 15,
+   "previous": 6,
    "diff": 9
   },
   {
@@ -265,9 +265,9 @@
    "diff": 9
   },
   {
-   "name": "Education",
-   "current": 15,
-   "previous": 6,
+   "name": "Other",
+   "current": 26,
+   "previous": 17,
    "diff": 9
   },
   {

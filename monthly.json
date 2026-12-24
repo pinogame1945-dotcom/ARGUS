@@ -229,15 +229,15 @@
    "diff": 509
   },
   {
-   "name": "Healthcare",
-   "current": 208,
-   "previous": 161,
-   "diff": 47
-  },
-  {
    "name": "Not Found",
    "current": 176,
    "previous": 129,
+   "diff": 47
+  },
+  {
+   "name": "Healthcare",
+   "current": 208,
+   "previous": 161,
    "diff": 47
   },
   {
