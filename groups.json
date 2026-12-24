@@ -8185,6 +8185,56 @@
   ]
  },
  {
+  "name": "falcon",
+  "total": 17,
+  "first_seen": "2026-08-30",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "US",
+    11
+   ],
+   [
+    "USA",
+    2
+   ],
+   [
+    "Switzerland",
+    2
+   ],
+   [
+    "NZ",
+    1
+   ],
+   [
+    "FI",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
   "name": "sabbath",
   "total": 16,
   "first_seen": "2021-11-22",
@@ -8272,56 +8322,6 @@
    ],
    [
     "Other",
-    2
-   ],
-   [
-    "Hospitality",
-    1
-   ]
-  ]
- },
- {
-  "name": "falcon",
-  "total": 16,
-  "first_seen": "2026-08-30",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "USA",
-    2
-   ],
-   [
-    "Switzerland",
-    2
-   ],
-   [
-    "NZ",
-    1
-   ],
-   [
-    "FI",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Professional Services",
-    4
-   ],
-   [
-    "Energy & Utilities",
     2
    ],
    [

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2093,
+ "current_total": 2094,
  "previous_total": 1267,
- "change_pct": 65.2,
+ "change_pct": 65.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 523,
+   "current": 524,
    "previous": 494,
-   "diff": 29
+   "diff": 30
   },
   {
    "name": "FR",
@@ -215,9 +215,9 @@
    "diff": 14
   },
   {
-   "name": "Germany",
-   "current": 13,
-   "previous": 0,
+   "name": "AU",
+   "current": 25,
+   "previous": 12,
    "diff": 13
   }
  ],
@@ -229,15 +229,15 @@
    "diff": 509
   },
   {
-   "name": "Healthcare",
-   "current": 208,
-   "previous": 161,
-   "diff": 47
-  },
-  {
    "name": "Not Found",
    "current": 176,
    "previous": 129,
+   "diff": 47
+  },
+  {
+   "name": "Healthcare",
+   "current": 208,
+   "previous": 161,
    "diff": 47
   },
   {
@@ -248,9 +248,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 197,
+   "current": 198,
    "previous": 153,
-   "diff": 44
+   "diff": 45
   },
   {
    "name": "Financial Services",
