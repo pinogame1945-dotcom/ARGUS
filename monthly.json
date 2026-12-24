@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2069,
+ "current_total": 2070,
  "previous_total": 1267,
- "change_pct": 63.3,
+ "change_pct": 63.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 590,
+   "current": 591,
    "previous": 179,
-   "diff": 411
+   "diff": 412
   },
   {
    "name": "USA",
@@ -215,9 +215,9 @@
    "diff": 14
   },
   {
-   "name": "Germany",
-   "current": 13,
-   "previous": 0,
+   "name": "AU",
+   "current": 25,
+   "previous": 12,
    "diff": 13
   }
  ],
@@ -248,9 +248,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 196,
+   "current": 197,
    "previous": 161,
-   "diff": 35
+   "diff": 36
   },
   {
    "name": "Financial Services",
