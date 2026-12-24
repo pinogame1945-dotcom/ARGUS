@@ -215,9 +215,9 @@
    "diff": 14
   },
   {
-   "name": "Germany",
-   "current": 13,
-   "previous": 0,
+   "name": "AU",
+   "current": 25,
+   "previous": 12,
    "diff": 13
   }
  ],
@@ -235,15 +235,15 @@
    "diff": 46
   },
   {
-   "name": "Professional Services",
-   "current": 197,
-   "previous": 153,
-   "diff": 44
-  },
-  {
    "name": "Not Found",
    "current": 173,
    "previous": 129,
+   "diff": 44
+  },
+  {
+   "name": "Professional Services",
+   "current": 197,
+   "previous": 153,
    "diff": 44
   },
   {
@@ -251,12 +251,6 @@
    "current": 196,
    "previous": 161,
    "diff": 35
-  },
-  {
-   "name": "Technology",
-   "current": 164,
-   "previous": 143,
-   "diff": 21
   },
   {
    "name": "Financial Services",
@@ -268,6 +262,12 @@
    "name": "Agriculture and Food Production",
    "current": 39,
    "previous": 18,
+   "diff": 21
+  },
+  {
+   "name": "Technology",
+   "current": 164,
+   "previous": 143,
    "diff": 21
   },
   {
