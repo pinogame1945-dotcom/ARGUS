@@ -3178,6 +3178,10 @@
    [
     "DE",
     1
+   ],
+   [
+    "USA",
+    1
    ]
   ],
   "top_sectors": [
@@ -12237,6 +12241,24 @@
   "top_sectors": [
    [
     "Agriculture and Food Production",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "abyss-data",
+  "total": 1,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
     1
    ]
   ]

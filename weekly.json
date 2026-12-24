@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 613,
+ "current_total": 614,
  "previous_total": 603,
- "change_pct": 1.7,
+ "change_pct": 1.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -105,6 +105,12 @@
    "diff": 8
   },
   {
+   "name": "ransomhouse",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
    "name": "x corp",
    "current": 7,
    "previous": 0,
@@ -117,22 +123,10 @@
    "diff": 7
   },
   {
-   "name": "ransomhouse",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "rhysida",
-   "current": 13,
-   "previous": 9,
-   "diff": 4
   },
   {
    "name": "spacebears",
@@ -141,7 +135,13 @@
    "diff": 4
   },
   {
-   "name": "falcon",
+   "name": "rhysida",
+   "current": 13,
+   "previous": 9,
+   "diff": 4
+  },
+  {
+   "name": "eclipse",
    "current": 4,
    "previous": 1,
    "diff": 3
@@ -153,18 +153,18 @@
    "diff": 3
   },
   {
-   "name": "climax",
-   "current": 3,
-   "previous": 0,
+   "name": "falcon",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 108,
+   "current": 110,
    "previous": 1,
-   "diff": 107
+   "diff": 109
   },
   {
    "name": "Brazil",
@@ -197,15 +197,15 @@
    "diff": 8
   },
   {
-   "name": "China",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "Italy",
    "current": 8,
    "previous": 1,
+   "diff": 7
+  },
+  {
+   "name": "China",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -253,15 +253,15 @@
    "diff": 8
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 12,
-   "diff": 7
-  },
-  {
    "name": "Manufacturing",
    "current": 41,
    "previous": 34,
+   "diff": 7
+  },
+  {
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 12,
    "diff": 7
   },
   {
@@ -277,13 +277,14 @@
    "diff": 3
   },
   {
-   "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 10,
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
  "new_groups": [
+  "abyss-data",
   "black nevas",
   "climax",
   "ivy glimmer",
