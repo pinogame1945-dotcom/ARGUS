@@ -1,14 +1,14 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2106,
+ "current_total": 2108,
  "previous_total": 1267,
- "change_pct": 66.2,
+ "change_pct": 66.4,
  "change_note": null,
  "group_ranking": [
   {
    "name": "bavacai",
-   "count": 246
+   "count": 247
   },
   {
    "name": "thegentlemen",
@@ -70,9 +70,9 @@
  "group_contribution": [
   {
    "name": "bavacai",
-   "current": 246,
+   "current": 247,
    "previous": 0,
-   "diff": 246
+   "diff": 247
   },
   {
    "name": "2027 dataleaks",
@@ -135,13 +135,13 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 592,
+   "current": 593,
    "previous": 179,
-   "diff": 413
+   "diff": 414
   },
   {
    "name": "USA",
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 524,
+   "current": 525,
    "previous": 494,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "FR",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 509,
+   "current": 510,
    "previous": 1,
-   "diff": 508
+   "diff": 509
   },
   {
    "name": "Healthcare",
@@ -253,15 +253,15 @@
    "diff": 45
   },
   {
-   "name": "Financial Services",
-   "current": 100,
-   "previous": 77,
-   "diff": 23
-  },
-  {
    "name": "Technology",
    "current": 166,
    "previous": 143,
+   "diff": 23
+  },
+  {
+   "name": "Financial Services",
+   "current": 100,
+   "previous": 77,
    "diff": 23
   },
   {
@@ -272,9 +272,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 57,
+   "current": 58,
    "previous": 37,
-   "diff": 20
+   "diff": 21
   },
   {
    "name": "Transportation",

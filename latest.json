@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:22:08.743892+00:00",
+ "generated_at": "2026-12-24T23:27:50.084595+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-11",
@@ -55,13 +55,13 @@
   },
   {
    "date": "2026-12-24",
-   "count": 54
+   "count": 56
   }
  ],
  "active_groups_7d": [
   {
    "name": "bavacai",
-   "count": 163
+   "count": 164
   },
   {
    "name": "medusalocker",

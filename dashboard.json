@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T22:22:08.372497+00:00",
+ "generated_at": "2026-12-24T23:27:49.676112+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31985,
-  "recent_30d": 2106,
+  "total": 31987,
+  "recent_30d": 2108,
   "by_group_30d": [
    {
     "name": "bavacai",
-    "count": 246
+    "count": 247
    },
    {
     "name": "thegentlemen",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 643
+    "count": 644
    },
    {
     "name": "不明",
-    "count": 592
+    "count": 593
    },
    {
     "name": "イギリス",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 685
+    "count": 686
    },
    {
     "name": "医療",
@@ -162,11 +162,11 @@
     "count": 100
    },
    {
-    "name": "運輸",
-    "count": 57
+    "name": "政府・防衛",
+    "count": 58
    },
    {
-    "name": "政府・防衛",
+    "name": "運輸",
     "count": 57
    },
    {
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1909
+    "count": 1911
    }
   ],
   "jp_total": 214,
@@ -509,12 +509,12 @@
   "sector_known_pct": 75.8
  },
  "commercial_ok_only": {
-  "total": 16886,
-  "recent_30d": 928,
+  "total": 16887,
+  "recent_30d": 929,
   "by_group_30d": [
    {
     "name": "bavacai",
-    "count": 246
+    "count": 247
    },
    {
     "name": "2027 dataleaks",
@@ -576,7 +576,7 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 452
+    "count": 453
    },
    {
     "name": "アメリカ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 519
+    "count": 520
    },
    {
     "name": "医療",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 928
+    "count": 929
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 51.3,
-  "sector_known_pct": 48.4
+  "country_known_pct": 51.2,
+  "sector_known_pct": 48.3
  }
 }

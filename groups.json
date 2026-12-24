@@ -1268,9 +1268,9 @@
  },
  {
   "name": "bavacai",
-  "total": 246,
+  "total": 247,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-24",
   "top_countries": [
    [
     "Brazil",
@@ -7951,6 +7951,56 @@
   ]
  },
  {
+  "name": "falcon",
+  "total": 18,
+  "first_seen": "2026-08-30",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "US",
+    11
+   ],
+   [
+    "USA",
+    3
+   ],
+   [
+    "Switzerland",
+    2
+   ],
+   [
+    "NZ",
+    1
+   ],
+   [
+    "FI",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
   "name": "endzone",
   "total": 18,
   "first_seen": "2026-09-18",
@@ -8181,56 +8231,6 @@
    [
     "Retail & E-Commerce",
     2
-   ]
-  ]
- },
- {
-  "name": "falcon",
-  "total": 17,
-  "first_seen": "2026-08-30",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "USA",
-    3
-   ],
-   [
-    "Switzerland",
-    2
-   ],
-   [
-    "NZ",
-    1
-   ],
-   [
-    "FI",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    5
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Energy & Utilities",
-    2
-   ],
-   [
-    "Hospitality",
-    1
    ]
   ]
  },
