@@ -105,12 +105,6 @@
    "diff": 8
   },
   {
-   "name": "ransomhouse",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "global secret group",
    "current": 7,
    "previous": 0,
@@ -123,21 +117,27 @@
    "diff": 7
   },
   {
+   "name": "ransomhouse",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "rhysida",
-   "current": 13,
-   "previous": 9,
-   "diff": 4
-  },
-  {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "rhysida",
+   "current": 13,
+   "previous": 9,
    "diff": 4
   },
   {
@@ -147,7 +147,7 @@
    "diff": 3
   },
   {
-   "name": "climax",
+   "name": "paradox",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -197,15 +197,15 @@
    "diff": 8
   },
   {
-   "name": "China",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "Italy",
    "current": 8,
    "previous": 1,
+   "diff": 7
+  },
+  {
+   "name": "China",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -215,9 +215,9 @@
    "diff": 6
   },
   {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
+   "name": "ES",
+   "current": 8,
+   "previous": 3,
    "diff": 5
   }
  ],
@@ -253,15 +253,15 @@
    "diff": 8
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 12,
-   "diff": 7
-  },
-  {
    "name": "Manufacturing",
    "current": 41,
    "previous": 34,
+   "diff": 7
+  },
+  {
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 12,
    "diff": 7
   },
   {
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 10,
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
