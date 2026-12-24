@@ -101,9 +101,9 @@
  },
  {
   "name": "thegentlemen",
-  "total": 1343,
+  "total": 1344,
   "first_seen": "2025-09-09",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "top_countries": [
    [
     "US",
@@ -9832,6 +9832,56 @@
   ]
  },
  {
+  "name": "booba team",
+  "total": 8,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "USA",
+    3
+   ],
+   [
+    "US",
+    2
+   ],
+   [
+    "FR",
+    1
+   ],
+   [
+    "Luxembourg",
+    1
+   ],
+   [
+    "Netherlands",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Government & Defense",
+    1
+   ]
+  ]
+ },
+ {
   "name": "karma",
   "total": 7,
   "first_seen": "2021-10-04",
@@ -11412,36 +11462,6 @@
   ]
  },
  {
-  "name": "booba team",
-  "total": 3,
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    2
-   ],
-   [
-    "FR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Not Found",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Healthcare",
-    1
-   ]
-  ]
- },
- {
   "name": "climax",
   "total": 3,
   "first_seen": "2026-12-18",
@@ -11817,6 +11837,24 @@
   ]
  },
  {
+  "name": "leakeddata",
+  "total": 2,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "vexy",
   "total": 2,
   "first_seen": "2026-12-23",
@@ -12112,24 +12150,6 @@
   "top_sectors": [
    [
     "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
-  "name": "leakeddata",
-  "total": 1,
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
     1
    ]
   ]

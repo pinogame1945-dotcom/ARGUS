@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T15:22:49.147914+00:00",
+ "generated_at": "2026-12-24T16:23:07.146037+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31960,
-  "recent_30d": 2081,
+  "total": 31967,
+  "recent_30d": 2088,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 206
+    "count": 207
    },
    {
     "name": "n0n",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 632
+    "count": 635
    },
    {
     "name": "不明",
-    "count": 590
+    "count": 591
    },
    {
     "name": "イギリス",
@@ -131,11 +131,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 683
+    "count": 685
    },
    {
     "name": "医療",
-    "count": 202
+    "count": 205
    },
    {
     "name": "専門サービス",
@@ -155,18 +155,18 @@
    },
    {
     "name": "その他",
-    "count": 110
+    "count": 111
    },
    {
     "name": "金融",
     "count": 99
    },
    {
-    "name": "運輸",
-    "count": 56
+    "name": "政府・防衛",
+    "count": 57
    },
    {
-    "name": "政府・防衛",
+    "name": "運輸",
     "count": 56
    },
    {
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1884
+    "count": 1891
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 71.6,
+  "country_known_pct": 71.7,
   "sector_known_pct": 75.5
  },
  "commercial_ok_only": {
-  "total": 16870,
-  "recent_30d": 912,
+  "total": 16876,
+  "recent_30d": 918,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 451
+    "count": 452
    },
    {
     "name": "アメリカ",
-    "count": 208
+    "count": 211
    },
    {
     "name": "ドイツ",
@@ -638,11 +638,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 518
+    "count": 519
    },
    {
     "name": "医療",
-    "count": 61
+    "count": 64
    },
    {
     "name": "専門サービス",
@@ -662,11 +662,11 @@
    },
    {
     "name": "その他",
-    "count": 23
+    "count": 24
    },
    {
     "name": "政府・防衛",
-    "count": 22
+    "count": 23
    },
    {
     "name": "小売・EC",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 912
+    "count": 918
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 50.5,
-  "sector_known_pct": 47.5
+  "country_known_pct": 50.8,
+  "sector_known_pct": 47.7
  }
 }
