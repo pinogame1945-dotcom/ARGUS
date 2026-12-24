@@ -1,7 +1,7 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2104,
+ "current_total": 2105,
  "previous_total": 1267,
  "change_pct": 66.1,
  "change_note": null,
@@ -28,7 +28,7 @@
   },
   {
    "name": "qilin",
-   "count": 95
+   "count": 96
   },
   {
    "name": "braincipher",
@@ -105,15 +105,15 @@
    "diff": 39
   },
   {
-   "name": "m3rx",
-   "current": 35,
-   "previous": 0,
-   "diff": 35
-  },
-  {
    "name": "braincipher",
    "current": 51,
    "previous": 16,
+   "diff": 35
+  },
+  {
+   "name": "m3rx",
+   "current": 35,
+   "previous": 0,
    "diff": 35
   },
   {
@@ -135,13 +135,13 @@
    "diff": 20
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 118,
+   "current": 119,
    "previous": 0,
-   "diff": 118
+   "diff": 119
   },
   {
    "name": "GB",
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 525,
+   "current": 524,
    "previous": 494,
-   "diff": 31
+   "diff": 30
   },
   {
    "name": "FR",
@@ -209,13 +209,13 @@
    "diff": 18
   },
   {
-   "name": "Germany",
-   "current": 14,
+   "name": "Canada",
+   "current": 15,
    "previous": 0,
-   "diff": 14
+   "diff": 15
   },
   {
-   "name": "Canada",
+   "name": "Germany",
    "current": 14,
    "previous": 0,
    "diff": 14
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 509,
+   "current": 510,
    "previous": 1,
-   "diff": 508
+   "diff": 509
   },
   {
    "name": "Healthcare",
@@ -253,15 +253,15 @@
    "diff": 45
   },
   {
-   "name": "Financial Services",
-   "current": 100,
-   "previous": 77,
-   "diff": 23
-  },
-  {
    "name": "Technology",
    "current": 166,
    "previous": 143,
+   "diff": 23
+  },
+  {
+   "name": "Financial Services",
+   "current": 100,
+   "previous": 77,
    "diff": 23
   },
   {

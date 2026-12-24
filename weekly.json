@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 647,
+ "current_total": 648,
  "previous_total": 603,
- "change_pct": 7.3,
+ "change_pct": 7.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "qilin",
-   "count": 10
+   "count": 11
   },
   {
    "name": "incransom",
@@ -99,22 +99,16 @@
    "diff": 11
   },
   {
-   "name": "safepay",
-   "current": 9,
-   "previous": 1,
-   "diff": 8
-  },
-  {
    "name": "eclipse",
    "current": 9,
    "previous": 1,
    "diff": 8
   },
   {
-   "name": "x corp",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
+   "name": "safepay",
+   "current": 9,
+   "previous": 1,
+   "diff": 8
   },
   {
    "name": "ransomhouse",
@@ -129,10 +123,10 @@
    "diff": 7
   },
   {
-   "name": "rhysida",
-   "current": 14,
-   "previous": 9,
-   "diff": 5
+   "name": "x corp",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
   },
   {
    "name": "kn0tt",
@@ -141,30 +135,36 @@
    "diff": 5
   },
   {
-   "name": "vexy",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "vexy ransomware",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
+   "name": "rhysida",
+   "current": 14,
+   "previous": 9,
+   "diff": 5
   },
   {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
    "diff": 4
+  },
+  {
+   "name": "falcon",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "vexy",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 117,
+   "current": 118,
    "previous": 1,
-   "diff": 116
+   "diff": 117
   },
   {
    "name": "Brazil",
@@ -173,13 +173,13 @@
    "diff": 18
   },
   {
-   "name": "Germany",
-   "current": 14,
+   "name": "Canada",
+   "current": 15,
    "previous": 0,
-   "diff": 14
+   "diff": 15
   },
   {
-   "name": "Canada",
+   "name": "Germany",
    "current": 14,
    "previous": 0,
    "diff": 14
@@ -215,9 +215,9 @@
    "diff": 6
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 3,
+   "name": "NZ",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   }
  ],
@@ -253,15 +253,15 @@
    "diff": 9
   },
   {
-   "name": "Government & Defense",
-   "current": 21,
-   "previous": 12,
-   "diff": 9
-  },
-  {
    "name": "Hospitality",
    "current": 17,
    "previous": 8,
+   "diff": 9
+  },
+  {
+   "name": "Government & Defense",
+   "current": 21,
+   "previous": 12,
    "diff": 9
   },
   {

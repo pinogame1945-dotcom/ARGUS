@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T19:22:36.903443+00:00",
+ "generated_at": "2026-12-24T20:22:35.062832+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31983,
-  "recent_30d": 2104,
+  "total": 31984,
+  "recent_30d": 2105,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -27,7 +27,7 @@
    },
    {
     "name": "qilin",
-    "count": 95
+    "count": 96
    },
    {
     "name": "braincipher",
@@ -85,7 +85,7 @@
    },
    {
     "name": "カナダ",
-    "count": 61
+    "count": 62
    },
    {
     "name": "ブラジル",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 685
+    "count": 686
    },
    {
     "name": "医療",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1907
+    "count": 1908
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 75.8
  },
  "commercial_ok_only": {
-  "total": 16884,
-  "recent_30d": 926,
+  "total": 16886,
+  "recent_30d": 928,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -534,7 +534,7 @@
    },
    {
     "name": "qilin",
-    "count": 25
+    "count": 26
    },
    {
     "name": "memory hole",
@@ -580,18 +580,18 @@
    },
    {
     "name": "アメリカ",
-    "count": 213
+    "count": 214
    },
    {
     "name": "ドイツ",
     "count": 24
    },
    {
-    "name": "ブラジル",
-    "count": 18
+    "name": "カナダ",
+    "count": 19
    },
    {
-    "name": "カナダ",
+    "name": "ブラジル",
     "count": 18
    },
    {
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 519
+    "count": 520
    },
    {
     "name": "医療",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 60
+    "count": 61
    },
    {
     "name": "テクノロジー",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 926
+    "count": 928
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 51.2,
+  "country_known_pct": 51.3,
   "sector_known_pct": 48.3
  }
 }
