@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:52:10.134220+00:00",
+ "generated_at": "2026-12-24T03:24:28.913828+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31946,
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 620
+    "count": 624
    },
    {
     "name": "不明",
-    "count": 592
+    "count": 589
    },
    {
     "name": "イギリス",
@@ -505,12 +505,12 @@
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 71.4,
+  "country_known_pct": 71.5,
   "sector_known_pct": 75.4
  },
  "commercial_ok_only": {
-  "total": 16859,
-  "recent_30d": 901,
+  "total": 16863,
+  "recent_30d": 905,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -557,6 +557,10 @@
     "count": 14
    },
    {
+    "name": "everest",
+    "count": 14
+   },
+   {
     "name": "incransom",
     "count": 13
    },
@@ -567,10 +571,6 @@
    {
     "name": "tempest",
     "count": 12
-   },
-   {
-    "name": "emperador",
-    "count": 10
    }
   ],
   "by_country_30d": [
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 200
+    "count": 204
    },
    {
     "name": "ドイツ",
@@ -638,14 +638,14 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 515
-   },
-   {
-    "name": "医療",
-    "count": 59
+    "count": 516
    },
    {
     "name": "専門サービス",
+    "count": 60
+   },
+   {
+    "name": "医療",
     "count": 59
    },
    {
@@ -658,11 +658,11 @@
    },
    {
     "name": "金融",
-    "count": 34
+    "count": 35
    },
    {
     "name": "その他",
-    "count": 22
+    "count": 23
    },
    {
     "name": "小売・EC",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 901
+    "count": 905
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 50.1,
-  "sector_known_pct": 46.9
+  "country_known_pct": 50.3,
+  "sector_known_pct": 47.2
  }
 }
