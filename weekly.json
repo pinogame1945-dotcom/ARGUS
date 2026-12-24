@@ -105,7 +105,7 @@
    "diff": 8
   },
   {
-   "name": "global secret group",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -117,16 +117,10 @@
    "diff": 7
   },
   {
-   "name": "x corp",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
-  },
-  {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
   },
   {
    "name": "rhysida",
@@ -135,10 +129,10 @@
    "diff": 5
   },
   {
-   "name": "spacebears",
+   "name": "kn0tt",
    "current": 5,
-   "previous": 1,
-   "diff": 4
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "falcon",
@@ -147,15 +141,21 @@
    "diff": 4
   },
   {
-   "name": "paradox",
-   "current": 3,
-   "previous": 0,
+   "name": "spacebears",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   },
   {
-   "name": "climax",
-   "current": 3,
-   "previous": 0,
+   "name": "eclipse",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
@@ -259,15 +259,15 @@
    "diff": 8
   },
   {
-   "name": "Education",
-   "current": 14,
-   "previous": 6,
-   "diff": 8
-  },
-  {
    "name": "Healthcare",
    "current": 52,
    "previous": 44,
+   "diff": 8
+  },
+  {
+   "name": "Education",
+   "current": 14,
+   "previous": 6,
    "diff": 8
   },
   {
