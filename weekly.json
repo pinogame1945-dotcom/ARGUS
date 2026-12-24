@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 631,
+ "current_total": 636,
  "previous_total": 603,
- "change_pct": 4.6,
+ "change_pct": 5.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -27,12 +27,12 @@
    "count": 22
   },
   {
-   "name": "everest",
-   "count": 16
+   "name": "redwire",
+   "count": 19
   },
   {
-   "name": "redwire",
-   "count": 15
+   "name": "everest",
+   "count": 16
   },
   {
    "name": "rhysida",
@@ -81,16 +81,16 @@
    "diff": 80
   },
   {
+   "name": "redwire",
+   "current": 19,
+   "previous": 3,
+   "diff": 16
+  },
+  {
    "name": "everest",
    "current": 16,
    "previous": 1,
    "diff": 15
-  },
-  {
-   "name": "redwire",
-   "current": 15,
-   "previous": 3,
-   "diff": 12
   },
   {
    "name": "thegentlemen",
@@ -105,7 +105,7 @@
    "diff": 8
   },
   {
-   "name": "ransomhouse",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -117,7 +117,7 @@
    "diff": 7
   },
   {
-   "name": "x corp",
+   "name": "ransomhouse",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -141,19 +141,19 @@
    "diff": 4
   },
   {
-   "name": "climax inc",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
    "name": "paradox",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "climax",
+   "name": "nightspire",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "climax inc",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -215,7 +215,7 @@
    "diff": 6
   },
   {
-   "name": "IT",
+   "name": "Venezuela",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -224,15 +224,15 @@
  "sector_bias": [
   {
    "name": "Not Found",
-   "current": 72,
+   "current": 74,
    "previous": 29,
-   "diff": 43
+   "diff": 45
   },
   {
    "name": "Financial Services",
-   "current": 31,
+   "current": 32,
    "previous": 20,
-   "diff": 11
+   "diff": 12
   },
   {
    "name": "Professional Services",
@@ -241,22 +241,16 @@
    "diff": 10
   },
   {
-   "name": "Hospitality",
-   "current": 17,
-   "previous": 8,
-   "diff": 9
-  },
-  {
    "name": "Government & Defense",
    "current": 21,
    "previous": 12,
    "diff": 9
   },
   {
-   "name": "Manufacturing",
-   "current": 42,
-   "previous": 34,
-   "diff": 8
+   "name": "Hospitality",
+   "current": 17,
+   "previous": 8,
+   "diff": 9
   },
   {
    "name": "Education",
@@ -265,16 +259,22 @@
    "diff": 8
   },
   {
+   "name": "Healthcare",
+   "current": 52,
+   "previous": 44,
+   "diff": 8
+  },
+  {
+   "name": "Manufacturing",
+   "current": 42,
+   "previous": 34,
+   "diff": 8
+  },
+  {
    "name": "Other",
    "current": 24,
    "previous": 17,
    "diff": 7
-  },
-  {
-   "name": "Healthcare",
-   "current": 49,
-   "previous": 44,
-   "diff": 5
   },
   {
    "name": "Construction",

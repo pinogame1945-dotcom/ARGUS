@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:23:07.496869+00:00",
+ "generated_at": "2026-12-24T17:22:05.132506+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-11",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-24",
-   "count": 36
+   "count": 41
   }
  ],
  "active_groups_7d": [
@@ -80,12 +80,12 @@
    "count": 22
   },
   {
-   "name": "everest",
-   "count": 16
+   "name": "redwire",
+   "count": 19
   },
   {
-   "name": "redwire",
-   "count": 15
+   "name": "everest",
+   "count": 16
   },
   {
    "name": "rhysida",

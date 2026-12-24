@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2088,
+ "current_total": 2093,
  "previous_total": 1267,
- "change_pct": 64.8,
+ "change_pct": 65.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -63,8 +63,8 @@
    "count": 31
   },
   {
-   "name": "everest",
-   "count": 26
+   "name": "redwire",
+   "count": 28
   }
  ],
  "group_contribution": [
@@ -105,28 +105,28 @@
    "diff": 39
   },
   {
-   "name": "braincipher",
-   "current": 51,
-   "previous": 16,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
    "diff": 35
   },
   {
+   "name": "braincipher",
+   "current": 51,
+   "previous": 16,
+   "diff": 35
+  },
+  {
+   "name": "redwire",
+   "current": 28,
+   "previous": 0,
+   "diff": 28
+  },
+  {
    "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
-  },
-  {
-   "name": "redwire",
-   "current": 24,
-   "previous": 0,
-   "diff": 24
   },
   {
    "name": "memory hole",
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 591,
+   "current": 592,
    "previous": 179,
-   "diff": 412
+   "diff": 413
   },
   {
    "name": "USA",
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 519,
+   "current": 523,
    "previous": 494,
-   "diff": 25
+   "diff": 29
   },
   {
    "name": "FR",
@@ -224,27 +224,27 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 511,
+   "current": 510,
    "previous": 1,
-   "diff": 510
+   "diff": 509
+  },
+  {
+   "name": "Not Found",
+   "current": 176,
+   "previous": 129,
+   "diff": 47
+  },
+  {
+   "name": "Healthcare",
+   "current": 208,
+   "previous": 161,
+   "diff": 47
   },
   {
    "name": "Retail & E-Commerce",
    "current": 155,
    "previous": 109,
    "diff": 46
-  },
-  {
-   "name": "Not Found",
-   "current": 174,
-   "previous": 129,
-   "diff": 45
-  },
-  {
-   "name": "Healthcare",
-   "current": 205,
-   "previous": 161,
-   "diff": 44
   },
   {
    "name": "Professional Services",
@@ -254,20 +254,20 @@
   },
   {
    "name": "Financial Services",
-   "current": 99,
+   "current": 100,
    "previous": 77,
-   "diff": 22
-  },
-  {
-   "name": "Technology",
-   "current": 164,
-   "previous": 143,
-   "diff": 21
+   "diff": 23
   },
   {
    "name": "Agriculture and Food Production",
    "current": 39,
    "previous": 18,
+   "diff": 21
+  },
+  {
+   "name": "Technology",
+   "current": 164,
+   "previous": 143,
    "diff": 21
   },
   {

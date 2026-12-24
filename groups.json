@@ -1701,6 +1701,48 @@
   ]
  },
  {
+  "name": "silentransomgroup",
+  "total": 163,
+  "first_seen": "2025-09-03",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "US",
+    76
+   ],
+   [
+    "DE",
+    4
+   ],
+   [
+    "GB",
+    3
+   ],
+   [
+    "RU",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    80
+   ],
+   [
+    "Not Found",
+    71
+   ],
+   [
+    "Financial Services",
+    11
+   ],
+   [
+    "Energy & Utilities",
+    1
+   ]
+  ]
+ },
+ {
   "name": "braincipher",
   "total": 162,
   "first_seen": "2024-11-18",
@@ -1747,48 +1789,6 @@
    [
     "Not Found",
     9
-   ]
-  ]
- },
- {
-  "name": "silentransomgroup",
-  "total": 162,
-  "first_seen": "2025-09-03",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    76
-   ],
-   [
-    "DE",
-    4
-   ],
-   [
-    "GB",
-    3
-   ],
-   [
-    "RU",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    80
-   ],
-   [
-    "Not Found",
-    70
-   ],
-   [
-    "Financial Services",
-    11
-   ],
-   [
-    "Energy & Utilities",
-    1
    ]
   ]
  },
@@ -6564,6 +6564,52 @@
   ]
  },
  {
+  "name": "redwire",
+  "total": 28,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "US",
+    25
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "CN",
+    1
+   ],
+   [
+    "IN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    15
+   ],
+   [
+    "Financial Services",
+    4
+   ],
+   [
+    "Transportation",
+    3
+   ],
+   [
+    "Manufacturing",
+    2
+   ],
+   [
+    "Professional Services",
+    2
+   ]
+  ]
+ },
+ {
   "name": "kelvinsecurity",
   "total": 26,
   "first_seen": "2022-04-01",
@@ -7187,52 +7233,6 @@
    ],
    [
     "Energy & Utilities",
-    2
-   ]
-  ]
- },
- {
-  "name": "redwire",
-  "total": 24,
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    21
-   ],
-   [
-    "AE",
-    1
-   ],
-   [
-    "CN",
-    1
-   ],
-   [
-    "IN",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    12
-   ],
-   [
-    "Financial Services",
-    3
-   ],
-   [
-    "Transportation",
-    3
-   ],
-   [
-    "Manufacturing",
-    2
-   ],
-   [
-    "Professional Services",
     2
    ]
   ]
@@ -11850,6 +11850,10 @@
   "top_sectors": [
    [
     "Professional Services",
+    1
+   ],
+   [
+    "Not Found",
     1
    ]
   ]

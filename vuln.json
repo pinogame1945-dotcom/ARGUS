@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:23:24.858469+00:00",
+ "generated_at": "2026-12-24T17:22:28.767325+00:00",
  "total": 1867,
  "recent_7d": 19,
  "items": [
@@ -13,7 +13,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
    "ransomware": "Unknown",
-   "epss": 0.00457,
+   "epss": 0.00868,
    "summary_ja": "Quantum CatDV ServerにおけるSQLコマンドで使われる特殊要素の無害化不足（SQLインジェクション）により、高い権限を持つ認証済みユーザーがネットワーク越しにアプリケーションの機密性と完全性に影響を与えられる脆弱性。"
   },
   {
@@ -26,7 +26,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
    "ransomware": "Unknown",
-   "epss": 0.00817,
+   "epss": 0.01404,
    "summary_ja": "Quantum CatDV Serverで重要な機能に認証が欠けているため、認証なしのリモート攻撃者が管理者アカウントを含むユーザーアカウントを作成し、そのアカウントでアプリケーションへの認証済みアクセスを得られる脆弱性。"
   },
   {
@@ -39,7 +39,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
    "ransomware": "Unknown",
-   "epss": 0.26413,
+   "epss": 0.74634,
    "summary_ja": "Six Apart Movable Typeのmt-wizard.cgiにおけるOSコマンドインジェクションにより、認証なしのリモート攻撃者が細工したリクエストを送って任意のOSコマンドを実行できる脆弱性。Six Apartは悪用する攻撃を観測したと公表している。"
   },
   {
@@ -52,7 +52,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
    "ransomware": "Unknown",
-   "epss": 0.00759,
+   "epss": 0.01172,
    "summary_ja": "Six Apart Movable TypeのData APIにおける観測可能な差異（Observable Discrepancy）により、認証なしのリモート攻撃者が一覧取得エンドポイントを通じて機密情報を取得できる脆弱性。"
   },
   {
@@ -234,7 +234,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
    "ransomware": "Unknown",
-   "epss": 0.01687,
+   "epss": 0.11303,
    "summary_ja": "Drupal CoreのJSON:APIにおける認可不足により、認証なしのリモート攻撃者がアクセス制限のあるデータへ到達できる脆弱性。"
   },
   {
@@ -507,7 +507,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "ransomware": "Unknown",
-   "epss": 0.75921,
+   "epss": 0.71915,
    "summary_ja": "Fortinet FortiWebのGUIにおけるパストラバーサルにより、認証なしのリモート攻撃者が認証を回避して管理者としてリクエストを実行できる脆弱性。"
   },
   {
@@ -559,7 +559,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
    "ransomware": "Unknown",
-   "epss": 0.86046,
+   "epss": 0.83586,
    "summary_ja": "Broadcom VMware vCenter ServerのVMware Directory Service（vmdir）における不適切な認証により、ネットワークアクセスを持つ認証なしのリモート攻撃者が認証を回避して特権的なディレクトリ操作を行い、管理者アカウントの作成やvCenter SSO情報へのアクセスが可能になる脆弱性。"
   },
   {
@@ -1066,7 +1066,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
    "ransomware": "Known",
-   "epss": 0.0309,
+   "epss": 0.03069,
    "summary_ja": "Synology BeeStation OS（BSM）のシステムプラグインデーモンにおける出力のエンコード・エスケープ不足により、リモート攻撃者が未特定の経路で任意のコードを実行できるおそれがある脆弱性。"
   },
   {
