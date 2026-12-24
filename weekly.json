@@ -105,13 +105,13 @@
    "diff": 8
   },
   {
-   "name": "global secret group",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "x corp",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -141,9 +141,9 @@
    "diff": 4
   },
   {
-   "name": "climax",
-   "current": 3,
-   "previous": 0,
+   "name": "falcon",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
@@ -153,9 +153,9 @@
    "diff": 3
   },
   {
-   "name": "eclipse",
-   "current": 4,
-   "previous": 1,
+   "name": "climax",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -215,9 +215,9 @@
    "diff": 6
   },
   {
-   "name": "Venezuela",
-   "current": 5,
-   "previous": 0,
+   "name": "ES",
+   "current": 8,
+   "previous": 3,
    "diff": 5
   }
  ],
@@ -241,27 +241,27 @@
    "diff": 10
   },
   {
-   "name": "Hospitality",
-   "current": 16,
-   "previous": 8,
-   "diff": 8
-  },
-  {
    "name": "Education",
    "current": 14,
    "previous": 6,
    "diff": 8
   },
   {
-   "name": "Manufacturing",
-   "current": 41,
-   "previous": 34,
-   "diff": 7
+   "name": "Hospitality",
+   "current": 16,
+   "previous": 8,
+   "diff": 8
   },
   {
    "name": "Government & Defense",
    "current": 19,
    "previous": 12,
+   "diff": 7
+  },
+  {
+   "name": "Manufacturing",
+   "current": 41,
+   "previous": 34,
    "diff": 7
   },
   {
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
+   "name": "Energy & Utilities",
+   "current": 12,
+   "previous": 10,
    "diff": 2
   }
  ],
