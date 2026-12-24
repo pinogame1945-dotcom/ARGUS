@@ -105,15 +105,15 @@
    "diff": 39
   },
   {
-   "name": "braincipher",
-   "current": 51,
-   "previous": 16,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "braincipher",
+   "current": 51,
+   "previous": 16,
    "diff": 35
   },
   {
@@ -147,15 +147,15 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 29,
-   "diff": 14
-  },
-  {
    "name": "inception",
    "current": 21,
    "previous": 7,
+   "diff": 14
+  },
+  {
+   "name": "rhysida",
+   "current": 43,
+   "previous": 29,
    "diff": 14
   }
  ],
@@ -253,15 +253,15 @@
    "diff": 34
   },
   {
-   "name": "Technology",
-   "current": 164,
-   "previous": 143,
-   "diff": 21
-  },
-  {
    "name": "Agriculture and Food Production",
    "current": 39,
    "previous": 18,
+   "diff": 21
+  },
+  {
+   "name": "Technology",
+   "current": 164,
+   "previous": 143,
    "diff": 21
   },
   {
@@ -271,15 +271,15 @@
    "diff": 18
   },
   {
-   "name": "Transportation",
-   "current": 56,
-   "previous": 39,
-   "diff": 17
-  },
-  {
    "name": "Government & Defense",
    "current": 54,
    "previous": 37,
+   "diff": 17
+  },
+  {
+   "name": "Transportation",
+   "current": 56,
+   "previous": 39,
    "diff": 17
   }
  ],
