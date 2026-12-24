@@ -105,7 +105,7 @@
    "diff": 8
   },
   {
-   "name": "global secret group",
+   "name": "ransomhouse",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -117,7 +117,7 @@
    "diff": 7
   },
   {
-   "name": "ransomhouse",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -129,33 +129,33 @@
    "diff": 5
   },
   {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "rhysida",
    "current": 13,
    "previous": 9,
    "diff": 4
   },
   {
-   "name": "falcon",
-   "current": 4,
+   "name": "spacebears",
+   "current": 5,
    "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "climax inc",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "climax",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
    "name": "paradox",
    "current": 3,
    "previous": 0,
-   "diff": 3
-  },
-  {
-   "name": "eclipse",
-   "current": 4,
-   "previous": 1,
    "diff": 3
   }
  ],
@@ -215,9 +215,9 @@
    "diff": 6
   },
   {
-   "name": "ES",
-   "current": 8,
-   "previous": 3,
+   "name": "IT",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 10
   },
   {
-   "name": "Hospitality",
-   "current": 16,
-   "previous": 8,
-   "diff": 8
-  },
-  {
    "name": "Education",
    "current": 14,
    "previous": 6,
+   "diff": 8
+  },
+  {
+   "name": "Hospitality",
+   "current": 16,
+   "previous": 8,
    "diff": 8
   },
   {
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
+   "name": "Energy & Utilities",
+   "current": 12,
+   "previous": 10,
    "diff": 2
   }
  ],
