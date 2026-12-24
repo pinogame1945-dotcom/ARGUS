@@ -14,6 +14,9 @@ ARGUSは、ランサムウェア攻撃グループの動向、悪用が確認さ
 - [このサイトについて](https://argus-jp.com/about.html)
 
 ## 記事
+- [DigiCertの決済ページでカード情報窃取コードを確認　翻訳サービス経由の改ざん、外部スクリプト管理に課題](https://argus-jp.com/articles/20261224-010.html): SansecがQuickFetchによる複数の外部サービス経由の攻撃を報告。DigiCertの購入画面で窃取コードを確認したが、実際の漏えい件数や証明書発行基盤への影響は未確認である。
+- [IBMの認証基盤に27件の脆弱性　認証回避やトークン偽造など5件が深刻、旧暫定修正版も対象](https://argus-jp.com/articles/20261224-011.html): IBM Security Verify AccessとIBM Verify Identity Accessの複数の脆弱性に対する修正版が公開された。23日公開のCVE原本には、認証不要の認証回避や任意コード実行など5件のCritical評価がある。
+- [ClickDimensions、連携先の認証情報も失効を要請　Dynamics 365に加えTeamsやGoogleなどへ調査対象拡大](https://argus-jp.com/articles/20261224-012.html): マーケティング自動化サービスClickDimensionsは23日UTC、停止中のサービスに関する調査結果を更新。Dynamics連携に限らず、各コネクタの認証情報も失効・変更するよう利用企業に求めている。
 - [HPEのサーバー管理機能iLOに複数の脆弱性　iLO 5・6・7共通の認証関連情報漏えいにも注意](https://argus-jp.com/articles/20261224-007.html): TWCERT/CCは12月22日、HPEのサーバー遠隔管理機能iLO 7に関する6件の重要な脆弱性について注意を呼びかけた。うちCVE-2026-155706はiLO 5、6にも影響する。iLO 7では1.27以降への更新が推奨されている。
 - [GrafanaのSQL処理に深刻な脆弱性　閲覧権限でもコード実行のおそれ、6系列で修正版公開](https://argus-jp.com/articles/20261224-009.html): Grafana Labsは12月22日、SQL Expressionsのメモリ破損に起因する脆弱性CVE-2026-142621を公表した。Viewer権限の利用者がサーバーを停止させたり任意コードを実行したりするおそれがある。匿名閲覧を許可する構成にも影響し、対応する6系列の修正版が公開されている。
 - [「えきねっと」で再びJRE IDが漏えい、2,022人が対象　18日公表とは異なる攻撃手法](https://argus-jp.com/articles/20261224-004.html): JR東日本は12月23日、既報とは異なる攻撃によるJRE IDの漏えいを確認したと発表した。パスワードの流出は確認されておらず、発生経緯は調査中。共通IDを利用する複数のサービスにまたがる影響調査が重要となる。

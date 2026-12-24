@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="マーケティング自動化サービスClickDimensionsは23日UTC、停止中のサービスに関する調査結果を更新。Dynamics連携に限らず、各コネクタの認証情報も失効・変更するよう利用企業に求めている。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261224-012.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="ClickDimensions、連携先の認証情報も失効を要請　Dynamics 365に加えTeamsやGoogleなどへ調査対象拡大 | ARGUS">
+<meta property="og:description" content="マーケティング自動化サービスClickDimensionsは23日UTC、停止中のサービスに関する調査結果を更新。Dynamics連携に限らず、各コネクタの認証情報も失効・変更するよう利用企業に求めている。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261224-012.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>ClickDimensions、連携先の認証情報も失効を要請　Dynamics 365に加えTeamsやGoogleなどへ調査対象拡大 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "ClickDimensions、連携先の認証情報も失効を要請　Dynamics 365に加えTeamsやGoogleなどへ調査対象拡大", "description": "マーケティング自動化サービスClickDimensionsは23日UTC、停止中のサービスに関する調査結果を更新。Dynamics連携に限らず、各コネクタの認証情報も失効・変更するよう利用企業に求めている。", "datePublished": "2026-12-24T11:43:35+09:00", "dateModified": "2026-12-24T10:59:24+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261224-012.html", "url": "https://argus-jp.com/articles/20261224-012.html", "keywords": ["ClickDimensions", "Dynamics365", "Entra-ID", "SaaS", "incident-response"], "citation": ["https://status.clickdimensions.com/incidents/ssjkfrq1f1h4", "https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments", "https://support.clickdimensions.com/hc/en-us/articles/360043544692-Application-User-Authentication", "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-service-principal-sign-ins"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ClickDimensions、連携先の認証情報も失効を要請　Dynamics 365に加えTeamsやGoogleなどへ調査対象拡大</h1>
+<div class="sub">2026-12-24　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#事象の経緯と判明している影響">事象の経緯と判明している影響</a></li><li><a href="#利用企業に求められる対応">利用企業に求められる対応</a></li><li><a href="#ARGUS分析">ARGUS分析</a></li></ul></aside><div class="article-content"><section class="article"><p>マーケティング自動化サービス「Click」を提供するClickDimensionsは2026年12月23日18時12分（UTC、日本時間24日3時12分）、サービス停止に関する調査状況を更新した。同社は顧客のCRM（顧客関係管理システム）との接続に使う認証情報だけでなく、各種外部サービスと連携するコネクタの認証情報にも影響が及ぶ可能性があるとして、利用企業に失効や変更を要請した。</p>
+<h2 id="事象の経緯と判明している影響">事象の経緯と判明している影響</h2>
+<p>同社は21日に米国、カナダ、欧州、豪州の複数地域で認証・セキュリティ関連のエラー報告を受け、サービスを予防的に停止した。22日にはCRMに接続するサービスユーザーの権限除去も進めていることを明らかにしていた。23日の更新時点でもサービスを停止し、外部専門家を交えた調査を続けている。</p>
+<p>セキュリティ事業者eSentireは、18日以降、複数の顧客環境でClickDimensions連携用の正規の認証情報が悪用される事象を観測したと21日に報告している。一部の環境ではDynamics 365からファイルが取得されたという。</p>
+<p>ClickDimensionsの導入ガイドでは、Dynamics 365のアプリケーションユーザーにシステム管理者ロールを割り当てる構成が案内されている。アプリケーション用の認証情報は人間のアカウントとは異なり、個々のログイン時に利用者の多要素認証を求める方式ではない。このため、利用者自身の多要素認証を有効にしていても、連携アプリケーションの認証情報の悪用を防げるとは限らない。個別の侵入経路や被害企業の総数は公表されていない。</p>
+<h2 id="利用企業に求められる対応">利用企業に求められる対応</h2>
+<p>23日の公式案内に基づき、利用している連携先を洗い出し、次の対応を進める必要がある。</p>
+<div class="table-wrap"><table><thead><tr><th>連携先</th><th>主な対応</th></tr></thead><tbody><tr><td>Dynamics 365 Online</td><td>Entra IDの連携用クライアントシークレットを失効・更新</td></tr><tr><td>Dynamics CRMオンプレミス</td><td>サービスアカウントのパスワード変更</td></tr><tr><td>Teams Meetings・Webinars、Google Analytics・Search Consoleなど</td><td>各提供元で連携用認証情報やアクセス権を失効</td></tr><tr><td>Shopify、Twilio、Zoom、その他対象コネクタ</td><td>提供元ごとの手順に従い連携の解除やキーの取り消し</td></tr></tbody></table></div>
+<p>対象の全コネクタと具体的な手順は公式告知を確認されたい。新しい認証情報をClickへ再登録する時期は、提供元の安全確認と復旧案内に従う。同社はOktopostとGoToWebinarのコネクタについて、現時点では対応不要としている。</p>
+<p>また、18日以降のアプリケーションのサインインや監査ログ、各コネクタの活動記録を確認し、ログを早期に保全するよう推奨している。Microsoft Entra IDでは、一般利用者のサインインとは別にサービスプリンシパルのサインインログを確認する。アプリケーション所有者のアカウントや、不審な認証情報・権限・同意の追加も調査対象である。</p>
+<h2 id="ARGUS分析">ARGUS分析</h2>
+<p>本件で重要なのは、連携サービスを停止しても、接続先のサービスが発行した認証情報が自動的に失効するとは限らないという点である。CRMだけを点検して調査を終了すると、マーケティング業務で利用するその他の連携先の影響を見落とす可能性がある。委託先が異常を公表した際には、個別の連携ごとに発行元、保有する権限、失効結果、再接続の承認者を記録することが望ましい。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://status.clickdimensions.com/incidents/ssjkfrq1f1h4" rel="noopener">ClickDimensions：障害・セキュリティ対応の更新</a></li><li><a href="https://www.esentire.com/security-advisories/clickdimensions-application-secrets-abused-to-access-microsoft-cloud-environments" rel="noopener">eSentire：顧客環境でのアプリケーション認証情報悪用の観測</a></li><li><a href="https://support.clickdimensions.com/hc/en-us/articles/360043544692-Application-User-Authentication" rel="noopener">ClickDimensions：Application User Authentication</a></li><li><a href="https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-service-principal-sign-ins" rel="noopener">Microsoft：サービスプリンシパルのサインインログ</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261224-006.html">東京ガス、入金消込サービスの侵害で約4.5万件の取引情報が流出　振込先変更などの不審な連絡に注意</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261223-024.html">シンカ、社内業務サーバー侵害で5,310件の漏えい確定　認証を分離したカイクラ本体は影響なし</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261221-002.html">「くらさぽコネクト」が不正アクセスで停止　利用する管理会社は電話などでの連絡を案内</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261224-001.html">豪Dicker Dataのクラウド管理基盤が侵害　委託先の管理権限を通じ57テナントへ不正アクセス</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261223-020.html">Ivanti侵害の続報、別アプリに追加された認証情報で再侵入を確認　Microsoftがテナント全体の調査を勧告</a></div><div class="meta">2026-12-23</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
