@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:22:07.697843+00:00",
+ "generated_at": "2026-12-24T14:22:39.118087+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31952,
@@ -506,11 +506,11 @@
   ],
   "jp_total": 214,
   "country_known_pct": 71.5,
-  "sector_known_pct": 75.4
+  "sector_known_pct": 75.5
  },
  "commercial_ok_only": {
-  "total": 16867,
-  "recent_30d": 909,
+  "total": 16868,
+  "recent_30d": 910,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -542,7 +542,7 @@
    },
    {
     "name": "rhysida",
-    "count": 18
+    "count": 19
    },
    {
     "name": "sanguis",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 206
+    "count": 207
    },
    {
     "name": "ドイツ",
@@ -642,7 +642,7 @@
    },
    {
     "name": "医療",
-    "count": 60
+    "count": 61
    },
    {
     "name": "専門サービス",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 909
+    "count": 910
    }
   ],
   "jp_total": 3,
   "country_known_pct": 50.4,
-  "sector_known_pct": 47.3
+  "sector_known_pct": 47.5
  }
 }

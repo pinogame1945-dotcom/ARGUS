@@ -105,15 +105,15 @@
    "diff": 39
   },
   {
-   "name": "braincipher",
-   "current": 51,
-   "previous": 16,
-   "diff": 35
-  },
-  {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
+   "diff": 35
+  },
+  {
+   "name": "braincipher",
+   "current": 51,
+   "previous": 16,
    "diff": 35
   },
   {
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 111,
+   "current": 112,
    "previous": 0,
-   "diff": 111
+   "diff": 112
   },
   {
    "name": "GB",
@@ -186,9 +186,9 @@
   },
   {
    "name": "US",
-   "current": 517,
+   "current": 516,
    "previous": 494,
-   "diff": 23
+   "diff": 22
   },
   {
    "name": "FR",
@@ -215,18 +215,18 @@
    "diff": 14
   },
   {
-   "name": "AU",
-   "current": 25,
-   "previous": 12,
+   "name": "Germany",
+   "current": 13,
+   "previous": 0,
    "diff": 13
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 509,
+   "current": 508,
    "previous": 1,
-   "diff": 508
+   "diff": 507
   },
   {
    "name": "Retail & E-Commerce",
@@ -235,15 +235,15 @@
    "diff": 46
   },
   {
+   "name": "Not Found",
+   "current": 174,
+   "previous": 129,
+   "diff": 45
+  },
+  {
    "name": "Professional Services",
    "current": 197,
    "previous": 153,
-   "diff": 44
-  },
-  {
-   "name": "Not Found",
-   "current": 173,
-   "previous": 129,
    "diff": 44
   },
   {
