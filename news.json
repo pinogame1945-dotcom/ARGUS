@@ -1,7 +1,102 @@
 {
- "generated_at": "2026-12-24T23:28:13.266449+00:00",
- "total": 98,
+ "generated_at": "2026-12-24T23:46:01.046537+00:00",
+ "total": 101,
  "articles": [
+  {
+   "id": "20261225-007",
+   "title": "PaperCut NG/MFにAIを利用した標的型攻撃　修正版は12月29日予定、公開サーバーは先にアクセス遮断を",
+   "category": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "PaperCut NG/MFのインターネット公開サーバーを対象に複数の脆弱性を組み合わせた攻撃が報告された。修正版は日本時間12月29日8時に公開予定で、それまでは外部からの接続遮断と侵害調査が推奨される。",
+   "tags": [
+    "PaperCut",
+    "AI",
+    "ゼロデイ",
+    "脆弱性"
+   ],
+   "sources": [
+    {
+     "name": "PaperCut：12月24日セキュリティ更新の事前告知",
+     "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    },
+    {
+     "name": "PaperCut：12月10日のセキュリティ技術情報",
+     "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    }
+   ],
+   "created_at": "2026-12-25T05:59:43+09:00",
+   "updated_at": "2026-12-25T05:59:43+09:00",
+   "published_at": "2026-12-25T08:45:15+09:00",
+   "html": "<p>印刷管理ソフトウェアを提供するPaperCutは2026年12月24日、PaperCut NG/MFのインターネット公開サーバーを狙った攻撃を把握していると発表した。AIを利用して複数の脆弱性を組み合わせる攻撃について、Anthropicのセキュリティ研究部門や外部の調査機関から情報提供を受けたという。修正版は日本時間12月29日8時に公開予定であり、それまで外部からの接続を遮断するよう推奨している。</p>\n<h2 id=\"12月10日の修正版でも追加対策が必要\">12月10日の修正版でも追加対策が必要</h2>\n<p>PaperCut NG/MFは組織内の印刷や複合機の利用を管理する製品である。今回悪用された個別の脆弱性、CVE番号、影響の詳細は、修正版公開時に開示される予定である。既に26.0.7または25.0.14へ更新した環境も追加の修正が必要となる。</p>\n<p>公開予定版は26.0.8と25.0.15である。24系以前には修正を移植できないため、同社は26系への移行を推奨している。PaperCut Hive、Pocket、Mobility Print、Print Deployは今回の対象外である。</p>\n<h2 id=\"修正版を待たずに実施する対策\">修正版を待たずに実施する対策</h2>\n<ul><li>ファイアウォールやリバースプロキシでインターネットから対象サーバーへ到達できるか確認し、公開されている場合は接続を遮断する。</li><li>遠隔管理に必要なアクセスはVPNなどの限定された経路に変更する。</li><li>身に覚えのない利用者・管理者アカウント、権限変更、未承認のプラグイン、ログの欠落、不審な外部通信を調べる。</li><li>修正版公開後に速やかに適用できるよう、年末年始の作業担当者とメンテナンス時間を確保する。</li></ul>\n<p>侵害の疑いがある場合、ベンダーは既存バックアップの保全、アプリケーションサーバーの再構築、不審な挙動が起きる前の正常なバックアップからの復旧を勧めている。</p>\n<p>修正版が公開されるまで数日あるため、インターネットからのアクセス遮断を年末休暇前に実施できるかが当面の対応判断となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/\" rel=\"noopener\">PaperCut：12月24日セキュリティ更新の事前告知</a></li><li><a href=\"https://www.papercut.com/kb/Main/security-bulletin-dec-2026/\" rel=\"noopener\">PaperCut：12月10日のセキュリティ技術情報</a></li></ul>"
+  },
+  {
+   "id": "20261225-008",
+   "title": "JVN iPediaとMyJVNがサービス再開　停止期間中の脆弱性情報を遡って確認",
+   "category": "security",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "IPAは12月24日、脆弱性情報データベースJVN iPediaとMyJVNのサービス再開を発表した。利用組織は停止前の取得時点から新規・更新情報を確認し、既存台帳と照合することが重要である。",
+   "tags": [
+    "JVN",
+    "MyJVN",
+    "脆弱性管理"
+   ],
+   "sources": [
+    {
+     "name": "JVN iPedia：サービス再開のお知らせ（2026年12月24日）",
+     "url": "https://jvndb.jvn.jp/index.html"
+    },
+    {
+     "name": "JVN iPedia：データフィード",
+     "url": "https://jvndb.jvn.jp/ja/feed/index.html"
+    },
+    {
+     "name": "JVN iPedia：JVNDB-2026-049582",
+     "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049582.html"
+    },
+    {
+     "name": "JVN iPedia：JVNDB-2026-000205",
+     "url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000205.html"
+    }
+   ],
+   "created_at": "2026-12-25T07:03:21+09:00",
+   "updated_at": "2026-12-25T07:03:21+09:00",
+   "published_at": "2026-12-25T08:45:15+09:00",
+   "html": "<p>情報処理推進機構（IPA）は12月24日、脆弱性対策情報のデータベース「JVN iPedia」と、その情報を取得するためのサービス「MyJVN」の提供を再開したと発表した。長期間の停止と再開予定の度重なる変更について謝罪している。日本語版データベースの登録数は24日時点で323,866件である。</p>\n<h2 id=\"新規登録と既存情報の更新を確認\">新規登録と既存情報の更新を確認</h2>\n<p>再開日の登録情報には、日立製品やMicrosoft製品などが含まれる。例えばWindowsの無線LANサービスにおける情報漏えいの脆弱性CVE-2026-131677は、公表日が12月8日、JVN iPediaへの登録日が24日である。また、Movable Typeの既存レコードには、任意コード実行の脆弱性などに対する悪用確認情報が追記されている。</p>\n<p>データフィードの一覧では、新着情報および新着・更新情報の最終更新が24日17時台と表示されている。</p>\n<h2 id=\"脆弱性管理への示唆\">脆弱性管理への示唆</h2>\n<p>JVN iPediaやMyJVNを定期取得している組織は、最後に正常取得できた時点を特定し、停止期間中に公表・更新・登録された情報と社内台帳を照合するとよい。新規CVEだけでなく、既に対応不要と判断した脆弱性についても、悪用状況や対象製品の追加など、判断を変える更新がないか確認する。取得漏れの補完には年別フィードも利用できるため、フィードの更新日時を確認し、ベンダーの告知と突き合わせる。</p>\n<p>IPAは別途、機能拡張を伴う新システムを2027年2月以降に開始する計画を案内している。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://jvndb.jvn.jp/index.html\" rel=\"noopener\">JVN iPedia：サービス再開のお知らせ（2026年12月24日）</a></li><li><a href=\"https://jvndb.jvn.jp/ja/feed/index.html\" rel=\"noopener\">JVN iPedia：データフィード</a></li><li><a href=\"https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-049582.html\" rel=\"noopener\">JVN iPedia：JVNDB-2026-049582</a></li><li><a href=\"https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000205.html\" rel=\"noopener\">JVN iPedia：JVNDB-2026-000205</a></li></ul>"
+  },
+  {
+   "id": "20261225-009",
+   "title": "FIXERのクラウド運用管理ツールと生成AIサービスに不正アクセス　Azure環境への不正ログインも確認",
+   "category": "incident",
+   "type": "INCIDENT",
+   "author": "ARGUS編集部",
+   "summary": "FIXERは12月24日、cloud.configの運用レポート作成ツールとクラウド版GaiXerへの不正アクセスを公表した。一部Azure環境では認証情報の不正使用も確認され、関連性を調査中である。",
+   "tags": [
+    "クラウド",
+    "Azure",
+    "生成AI",
+    "不正アクセス"
+   ],
+   "sources": [
+    {
+     "name": "FIXER：cloud.configおよびクラウド版GaiXerに関する第1報（12月24日）",
+     "url": "https://fixer.co.jp/news/2026/12/2026_1224_001_information/"
+    },
+    {
+     "name": "Microsoft Learn：Microsoft Entra IDのアクティビティログ",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-customize-filter-logs"
+    },
+    {
+     "name": "Microsoft Learn：Azure Monitorのアクティビティログ",
+     "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/activity-log"
+    }
+   ],
+   "created_at": "2026-12-25T08:01:12+09:00",
+   "updated_at": "2026-12-25T08:01:12+09:00",
+   "published_at": "2026-12-25T08:45:15+09:00",
+   "html": "<p>FIXERは12月24日、クラウドの運用管理サービス「cloud.config」で使用するレポート作成システムと、クラウド版の生成AIサービス「GaiXer」で不正アクセスが発生したと発表した。前者では顧客のクラウド構成に関する情報の流出が疑われており、別途、認証情報の不正使用によるAzure環境へのログインも判明している。</p>\n<h2 id=\"cloud-config-管理対象環境への影響を調査\">cloud.config：管理対象環境への影響を調査</h2>\n<p>運用レポート作成ツールの閲覧制御に問題があり、12月17日から21日にかけて外部の第三者がレポートを取得した痕跡が残っていた。プロジェクト情報の閲覧のほか、レポートの登録やプロジェクト情報の変更とみられる操作も記録されている。</p>\n<p>レポートには顧客のAzure構成、接続に関する情報、システムの稼働状況、担当者のメールアドレスなどが含まれ得る。同社が流出の可能性のあるレポートを調べたところ、パスワードやキーの記載は見つからなかったという。</p>\n<p>一方、18日から21日に一部のAzure環境で資格情報が不正に使われた事実が確認された。FIXERのシステムを経由し、複数顧客の環境への接続も試みられている。レポート取得と不正ログインの因果関係、および接続試行の成否は調査段階にある。</p>\n<p>同社は22日にレポート作成ツールを止め、顧客別に発行していたキー付き閲覧用URLを失効させた。</p>\n<h2 id=\"GaiXer-開発環境の情報流出\">GaiXer：開発環境の情報流出</h2>\n<p>GaiXerでは、第三者が新規登録したアカウントで本番環境にログインしたが、顧客データに対するアクセス要求は権限制御により拒否された。開発環境では従業員のメールアドレスを含む利用者情報とテスト用問い合わせデータが取得された。本番の顧客情報が取得された事実は現時点で確認されていない。</p>\n<p>FIXERは開発環境の設定を変更し、共通認証基盤で該当アカウントを無効化した。影響件数は未確定であり、25日に続報を予定している。</p>\n<h2 id=\"利用組織が確認すべき点\">利用組織が確認すべき点</h2>\n<p>cloud.configの利用組織では、運用委託先に付与しているAzureの管理権限と実際の利用履歴を確認することが重要である。Microsoft Entraのサインインログでは認証主体、利用したサービス、接続元情報などを確認できる。委託先の人間用アカウントだけでなく、サービスプリンシパルなどのアプリケーション用IDも確認対象とする。Azureのアクティビティログを併せて確認し、委託先の作業記録と設定・権限の変更履歴を照合する。侵害の疑いがある資格情報は、業務影響を踏まえて速やかに無効化または更新を検討する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://fixer.co.jp/news/2026/12/2026_1224_001_information/\" rel=\"noopener\">FIXER：cloud.configおよびクラウド版GaiXerに関する第1報（12月24日）</a></li><li><a href=\"https://learn.microsoft.com/en-us/entra/identity/monitoring-health/howto-customize-filter-logs\" rel=\"noopener\">Microsoft Learn：Microsoft Entra IDのアクティビティログ</a></li><li><a href=\"https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/activity-log\" rel=\"noopener\">Microsoft Learn：Azure Monitorのアクティビティログ</a></li></ul>"
+  },
   {
    "id": "20261225-004",
    "title": "Movable Type、任意コード実行の脆弱性も悪用を確認　JPCERT/CCが注意喚起を更新",

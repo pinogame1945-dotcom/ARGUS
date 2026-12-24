@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T23:27:49.676112+00:00",
+ "generated_at": "2026-12-24T23:45:43.341681+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31987,
-  "recent_30d": 2108,
+  "total": 31988,
+  "recent_30d": 2109,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "medusalocker",
-    "count": 99
+    "count": 100
    },
    {
     "name": "qilin",
@@ -73,7 +73,7 @@
    },
    {
     "name": "不明",
-    "count": 593
+    "count": 594
    },
    {
     "name": "イギリス",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 686
+    "count": 687
    },
    {
     "name": "医療",
@@ -501,11 +501,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1911
+    "count": 1912
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 71.9,
+  "country_known_pct": 71.8,
   "sector_known_pct": 75.8
  },
  "commercial_ok_only": {

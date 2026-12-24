@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2108,
+ "current_total": 2109,
  "previous_total": 1267,
- "change_pct": 66.4,
+ "change_pct": 66.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "medusalocker",
-   "count": 99
+   "count": 100
   },
   {
    "name": "qilin",
@@ -94,9 +94,9 @@
   },
   {
    "name": "medusalocker",
-   "current": 99,
+   "current": 100,
    "previous": 29,
-   "diff": 70
+   "diff": 71
   },
   {
    "name": "alduin",
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 593,
+   "current": 594,
    "previous": 179,
-   "diff": 414
+   "diff": 415
   },
   {
    "name": "USA",
@@ -224,20 +224,20 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 510,
+   "current": 511,
    "previous": 1,
-   "diff": 509
-  },
-  {
-   "name": "Healthcare",
-   "current": 208,
-   "previous": 161,
-   "diff": 47
+   "diff": 510
   },
   {
    "name": "Retail & E-Commerce",
    "current": 156,
    "previous": 109,
+   "diff": 47
+  },
+  {
+   "name": "Healthcare",
+   "current": 208,
+   "previous": 161,
    "diff": 47
   },
   {

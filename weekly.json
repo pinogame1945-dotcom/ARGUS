@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 651,
+ "current_total": 652,
  "previous_total": 603,
- "change_pct": 8.0,
+ "change_pct": 8.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "medusalocker",
-   "count": 90
+   "count": 91
   },
   {
    "name": "thegentlemen",
@@ -70,9 +70,9 @@
  "group_contribution": [
   {
    "name": "medusalocker",
-   "current": 90,
+   "current": 91,
    "previous": 6,
-   "diff": 84
+   "diff": 85
   },
   {
    "name": "bavacai",
@@ -111,13 +111,13 @@
    "diff": 8
   },
   {
-   "name": "global secret group",
+   "name": "ransomhouse",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "ransomhouse",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -129,15 +129,15 @@
    "diff": 7
   },
   {
-   "name": "rhysida",
-   "current": 14,
-   "previous": 9,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "rhysida",
+   "current": 14,
+   "previous": 9,
    "diff": 5
   },
   {
@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "vexy",
-   "current": 4,
-   "previous": 0,
+   "name": "spacebears",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -215,7 +215,7 @@
    "diff": 6
   },
   {
-   "name": "France",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
