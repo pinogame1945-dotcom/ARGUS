@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:43:58.849201+00:00",
+ "generated_at": "2026-12-24T02:52:10.134220+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31946,
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 616
+    "count": 620
    },
    {
     "name": "不明",
-    "count": 596
+    "count": 592
    },
    {
     "name": "イギリス",
@@ -505,7 +505,7 @@
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 75.5,
+  "country_known_pct": 71.4,
   "sector_known_pct": 75.4
  },
  "commercial_ok_only": {
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 453
+    "count": 450
    },
    {
     "name": "アメリカ",
-    "count": 197
+    "count": 200
    },
    {
     "name": "ドイツ",
@@ -944,7 +944,7 @@
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 55.2,
+  "country_known_pct": 50.1,
   "sector_known_pct": 46.9
  }
 }

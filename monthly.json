@@ -105,15 +105,15 @@
    "diff": 39
   },
   {
-   "name": "m3rx",
-   "current": 35,
-   "previous": 0,
-   "diff": 35
-  },
-  {
    "name": "braincipher",
    "current": 51,
    "previous": 16,
+   "diff": 35
+  },
+  {
+   "name": "m3rx",
+   "current": 35,
+   "previous": 0,
    "diff": 35
   },
   {
@@ -135,48 +135,42 @@
    "diff": 20
   },
   {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
-   "diff": 14
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
+   "diff": 16
   },
   {
    "name": "rhysida",
    "current": 43,
    "previous": 29,
    "diff": 14
+  },
+  {
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
+   "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 506,
+   "current": 592,
    "previous": 179,
-   "diff": 327
+   "diff": 413
   },
   {
    "name": "USA",
    "current": 104,
    "previous": 0,
    "diff": 104
-  },
-  {
-   "name": "Non Disponibile",
-   "current": 90,
-   "previous": 0,
-   "diff": 90
   },
   {
    "name": "GB",
@@ -189,6 +183,12 @@
    "current": 43,
    "previous": 11,
    "diff": 32
+  },
+  {
+   "name": "US",
+   "current": 516,
+   "previous": 494,
+   "diff": 22
   },
   {
    "name": "FR",
@@ -209,16 +209,16 @@
    "diff": 18
   },
   {
-   "name": "US",
-   "current": 512,
-   "previous": 494,
-   "diff": 18
-  },
-  {
    "name": "Canada",
    "current": 14,
    "previous": 0,
    "diff": 14
+  },
+  {
+   "name": "AU",
+   "current": 25,
+   "previous": 12,
+   "diff": 13
   }
  ],
  "sector_bias": [
@@ -253,9 +253,9 @@
    "diff": 35
   },
   {
-   "name": "Financial Services",
-   "current": 98,
-   "previous": 77,
+   "name": "Agriculture and Food Production",
+   "current": 39,
+   "previous": 18,
    "diff": 21
   },
   {
@@ -265,9 +265,9 @@
    "diff": 21
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 39,
-   "previous": 18,
+   "name": "Financial Services",
+   "current": 98,
+   "previous": 77,
    "diff": 21
   },
   {

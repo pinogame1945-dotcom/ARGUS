@@ -1273,10 +1273,6 @@
   "last_seen": "2026-12-19",
   "top_countries": [
    [
-    "Non Disponibile",
-    41
-   ],
-   [
     "Brazil",
     8
    ],
@@ -1291,6 +1287,10 @@
    [
     "USA",
     4
+   ],
+   [
+    "Italy",
+    3
    ]
   ],
   "top_sectors": [
@@ -1440,12 +1440,8 @@
   "last_seen": "2026-12-19",
   "top_countries": [
    [
-    "Non Disponibile",
-    41
-   ],
-   [
     "US",
-    12
+    13
    ],
    [
     "BR",
@@ -1457,6 +1453,10 @@
    ],
    [
     "CA",
+    5
+   ],
+   [
+    "GB",
     5
    ]
   ],
@@ -8339,10 +8339,6 @@
    [
     "JP",
     1
-   ],
-   [
-    "Non Disponibile",
-    1
    ]
   ],
   "top_sectors": [
@@ -9995,7 +9991,7 @@
     4
    ],
    [
-    "Non Disponibile",
+    "US",
     1
    ]
   ],
@@ -10765,7 +10761,7 @@
     3
    ],
    [
-    "Non Disponibile",
+    "US",
     1
    ]
   ],
@@ -11398,10 +11394,6 @@
    [
     "AE",
     1
-   ],
-   [
-    "Non Disponibile",
-    1
    ]
   ],
   "top_sectors": [
@@ -11487,10 +11479,6 @@
   "top_countries": [
    [
     "USA",
-    1
-   ],
-   [
-    "Non Disponibile",
     1
    ],
    [
