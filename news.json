@@ -1,7 +1,70 @@
 {
- "generated_at": "2026-12-24T17:22:29.093928+00:00",
- "total": 92,
+ "generated_at": "2026-12-24T17:50:23.566443+00:00",
+ "total": 94,
  "articles": [
+  {
+   "id": "20261225-001",
+   "title": "お名前.comの共用サーバーSDとお名前メールに不正アクセス　管理者・FTP・メールの認証情報に流出のおそれ",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "共用サーバーSDプランなどで不正アクセスが判明し、対象アカウントのパスワードを無効化。Web表示とメール配送は再開したが、FTPやWebメールなどの停止が続いている。",
+   "tags": [
+    "不正アクセス",
+    "レンタルサーバー",
+    "認証情報"
+   ],
+   "sources": [
+    {
+     "name": "GMOインターネット：12月23日公表",
+     "url": "https://internet.gmo/info/news/9/"
+    },
+    {
+     "name": "お名前.com：対象サービスと稼働状況",
+     "url": "https://www.onamae.com/news/article/11743"
+    }
+   ],
+   "created_at": "2026-12-25T00:02:10+09:00",
+   "updated_at": "2026-12-25T00:02:10+09:00",
+   "published_at": "2026-12-25T02:49:34+09:00",
+   "html": "<p>GMOインターネットは2026年12月23日、お名前.comの共用サーバーSDプラン、ホームページエディター、お名前メール（ライト・スタンダード）で21〜22日に第三者による不正アクセスを確認したと公表した。一部の利用者の管理者、FTP、メールの認証情報が取得された可能性がある。これを受け、同社は対象のパスワードを無効化した。</p>\n<h2 id=\"メール配送とWeb表示は再開-管理機能は停止\">メール配送とWeb表示は再開、管理機能は停止</h2>\n<p>21日にWebサーバーで不審なアクセスを検知し、対象環境を停止した。翌22日から対象者へ通知し、23日には追加の調査結果を踏まえて停止範囲と認証情報の無効化対象を拡大した。</p>\n<p>23日19時時点ではWebサイトの表示とメールの送受信は復旧しているが、FTP、Webメール、ファイルマネージャー、アクセス解析は停止している。認証情報のうちパスワードは暗号化して保管されていたと同社は説明している。契約管理画面「お名前.com Navi」のログイン情報や登録済みの会員情報は影響を受けていないという。侵入経路や被害アカウント数は公表されていない。</p>\n<h2 id=\"利用者が確認すべき事項\">利用者が確認すべき事項</h2>\n<p>個別通知を受けた利用者は、お名前.com Naviから対象のパスワードを変更する。同じパスワードを別のサービスで使用していた場合も、それぞれ固有のものへ変更する必要がある。</p>\n<p>企業では、Web制作会社や運用委託先が保有しているFTP・管理用アカウントも含めて対象契約を確認したい。メール配送が再開していてもWebメールの利用者は業務に影響を受けるため、利用可能なメールクライアントへの切り替えや、停止中のWeb更新作業の扱いも関係者間で整理する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://internet.gmo/info/news/9/\" rel=\"noopener\">GMOインターネット：12月23日公表</a></li><li><a href=\"https://www.onamae.com/news/article/11743\" rel=\"noopener\">お名前.com：対象サービスと稼働状況</a></li></ul>"
+  },
+  {
+   "id": "20261225-003",
+   "title": "Barracudaのメール防御装置で認証不要のコマンド実行　root権限取得とログ削除を確認、11月の更新とは別に対応を",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "Barracuda Email Security GatewayのWeb機能に認証不要のOSコマンドインジェクションが存在する。実機でroot権限取得や不正ファイルの設置が確認され、MyCERTも12月24日に注意喚起した。",
+   "tags": [
+    "CVE-2026-151754",
+    "Barracuda",
+    "メールセキュリティ",
+    "KEV"
+   ],
+   "sources": [
+    {
+     "name": "Barracuda Networks：CVE-2026-151754のセキュリティ勧告（12月18日更新）",
+     "url": "https://trust.barracuda.com/security/cve-2026-151754"
+    },
+    {
+     "name": "MyCERT：12月24日注意喚起 MA-1525.122026",
+     "url": "https://mycert.org.my/portal/details?id=5d351b1c-ce61-4fea-bb35-24b4dce283ab&menu=431fab9c-d24c-4a27-ba93-e92edafdefa5"
+    },
+    {
+     "name": "Canadian Centre for Cyber Security：AV26-1275",
+     "url": "https://www.cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275"
+    },
+    {
+     "name": "CISA：KEVカタログ公式データ",
+     "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+    }
+   ],
+   "created_at": "2026-12-25T02:04:46+09:00",
+   "updated_at": "2026-12-25T02:04:46+09:00",
+   "published_at": "2026-12-25T02:49:34+09:00",
+   "html": "<p>マレーシアのインシデント対応機関MyCERTは2026年12月24日、Barracuda Email Security Gateway（ESG）で悪用が確認されているCVE-2026-151754について注意喚起した。Barracudaは16日に修正情報を公開し、18日には侵害調査に利用できる指標を追加している。11月に公表された別の脆弱性とは修正が異なるため、当時更新した装置でも対応が必要である。</p>\n<h2 id=\"メール防御装置のWeb機能に認証の欠如\">メール防御装置のWeb機能に認証の欠如</h2>\n<p>ESGはメールの検査やフィルタリングを行うアプライアンスである。今回の脆弱性は装置内部のログを処理するWeb機能にあり、認証が要求されず、ログ由来のデータが適切に処理されないことによってOSコマンドの実行につながる。Webインターフェースに到達できる第三者が、正規の管理者資格情報なしに装置上で任意のコマンドを実行するおそれがある。ベンダーの評価はCVSS 9.2である。</p>\n<p>Barracudaは限られた台数の装置で悪用を確認した。調査した事例ではroot権限が取得され、不正なファイルが残され、ログの一部も削除されていた。CISAも17日に悪用確認済み脆弱性カタログ（KEV）に登録し、侵害の初動調査を求めている。</p>\n<h2 id=\"ファームウェアの更新と修正適用の確認\">ファームウェアの更新と修正適用の確認</h2>\n<p>対象製品はESGであり、利用者は次の対応を取る。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>ファームウェア系列</th><th>対応</th></tr></thead><tbody><tr><td>9.4.x、9.3.x、9.2.x</td><td>セキュリティパッチBNSF-40690の適用を確認し、最新ファームウェアに更新</td></tr><tr><td>9.1.x以前</td><td>当該系列向けの修正は提供されないため、9.4.0.033へ更新</td></tr></tbody></table></div>\n<p>BNSF-40690は自動配信されているが、未適用の場合は手動で適用する。11月に公開されたCVE-2026-116606、CVE-2026-111560向けの修正とは別に確認する必要がある。</p>\n<h2 id=\"装置の公開範囲を確認し-侵害調査を行う\">装置の公開範囲を確認し、侵害調査を行う</h2>\n<p>Webインターフェースをインターネットに公開している装置を優先し、アクセス元を信頼済みネットワークに制限する。メール配送用の通信を受け付けることと、Web管理機能への接続を許すことは分けて考えるべきである。</p>\n<p>侵害の確認では、18日付のベンダー勧告に記載された通信先指標を用い、装置のログだけでなく、ファイアウォールや外部のログ収集基盤に記録された通信履歴も確認する。ログ削除が実際に観測されているためである。異常が見つかった場合は証拠を保全し、ベンダーサポートと連携して装置の調査・復旧を進める。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://trust.barracuda.com/security/cve-2026-151754\" rel=\"noopener\">Barracuda Networks：CVE-2026-151754のセキュリティ勧告（12月18日更新）</a></li><li><a href=\"https://mycert.org.my/portal/details?id=5d351b1c-ce61-4fea-bb35-24b4dce283ab&amp;menu=431fab9c-d24c-4a27-ba93-e92edafdefa5\" rel=\"noopener\">MyCERT：12月24日注意喚起 MA-1525.122026</a></li><li><a href=\"https://www.cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275\" rel=\"noopener\">Canadian Centre for Cyber Security：AV26-1275</a></li><li><a href=\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\" rel=\"noopener\">CISA：KEVカタログ公式データ</a></li></ul>"
+  },
   {
    "id": "20261224-023",
    "title": "ForgejoのCI/CD機能で悪用を確認　リポジトリの機密情報が取得されるおそれ、修正版公開",

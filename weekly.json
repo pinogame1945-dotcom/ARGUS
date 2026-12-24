@@ -105,6 +105,12 @@
    "diff": 8
   },
   {
+   "name": "ransomhouse",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
    "name": "x corp",
    "current": 7,
    "previous": 0,
@@ -117,21 +123,15 @@
    "diff": 7
   },
   {
-   "name": "ransomhouse",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
+   "name": "rhysida",
+   "current": 14,
+   "previous": 9,
+   "diff": 5
   },
   {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "rhysida",
-   "current": 14,
-   "previous": 9,
    "diff": 5
   },
   {
@@ -141,19 +141,19 @@
    "diff": 4
   },
   {
+   "name": "eclipse",
+   "current": 4,
+   "previous": 1,
+   "diff": 3
+  },
+  {
    "name": "paradox",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "nightspire",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
-   "name": "climax inc",
+   "name": "climax",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -215,7 +215,7 @@
    "diff": 6
   },
   {
-   "name": "Venezuela",
+   "name": "IT",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -241,27 +241,27 @@
    "diff": 10
   },
   {
-   "name": "Government & Defense",
-   "current": 21,
-   "previous": 12,
-   "diff": 9
-  },
-  {
    "name": "Hospitality",
    "current": 17,
    "previous": 8,
    "diff": 9
   },
   {
-   "name": "Education",
-   "current": 14,
-   "previous": 6,
-   "diff": 8
+   "name": "Government & Defense",
+   "current": 21,
+   "previous": 12,
+   "diff": 9
   },
   {
    "name": "Healthcare",
    "current": 52,
    "previous": 44,
+   "diff": 8
+  },
+  {
+   "name": "Education",
+   "current": 14,
+   "previous": 6,
    "diff": 8
   },
   {
