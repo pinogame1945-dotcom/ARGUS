@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2105,
+ "current_total": 2106,
  "previous_total": 1267,
- "change_pct": 66.1,
+ "change_pct": 66.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 510,
+   "current": 509,
    "previous": 1,
-   "diff": 509
+   "diff": 508
   },
   {
    "name": "Not Found",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 155,
+   "current": 156,
    "previous": 109,
-   "diff": 46
+   "diff": 47
   },
   {
    "name": "Professional Services",
@@ -253,22 +253,22 @@
    "diff": 45
   },
   {
-   "name": "Technology",
-   "current": 166,
-   "previous": 143,
-   "diff": 23
-  },
-  {
    "name": "Financial Services",
    "current": 100,
    "previous": 77,
    "diff": 23
   },
   {
+   "name": "Technology",
+   "current": 166,
+   "previous": 143,
+   "diff": 23
+  },
+  {
    "name": "Agriculture and Food Production",
-   "current": 39,
+   "current": 40,
    "previous": 18,
-   "diff": 21
+   "diff": 22
   },
   {
    "name": "Government & Defense",

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T20:43:48.756400+00:00",
+ "generated_at": "2026-12-24T21:21:54.977726+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31984,
-  "recent_30d": 2105,
+  "total": 31985,
+  "recent_30d": 2106,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 686
+    "count": 685
    },
    {
     "name": "医療",
@@ -151,7 +151,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 155
+    "count": 156
    },
    {
     "name": "その他",
@@ -183,7 +183,7 @@
    },
    {
     "name": "農業・食品",
-    "count": 39
+    "count": 40
    },
    {
     "name": "建設",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1908
+    "count": 1909
    }
   ],
   "jp_total": 214,
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 520
+    "count": 519
    },
    {
     "name": "医療",
@@ -690,7 +690,7 @@
    },
    {
     "name": "農業・食品",
-    "count": 10
+    "count": 11
    },
    {
     "name": "建設",
@@ -945,6 +945,6 @@
   ],
   "jp_total": 3,
   "country_known_pct": 51.3,
-  "sector_known_pct": 48.3
+  "sector_known_pct": 48.4
  }
 }
