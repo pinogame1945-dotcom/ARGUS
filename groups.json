@@ -561,7 +561,7 @@
  },
  {
   "name": "everest",
-  "total": 484,
+  "total": 486,
   "first_seen": "2021-09-09",
   "last_seen": "2026-12-24",
   "top_countries": [
@@ -574,11 +574,11 @@
     14
    ],
    [
-    "IT",
-    13
+    "USA",
+    14
    ],
    [
-    "USA",
+    "IT",
     13
    ],
    [
@@ -605,7 +605,7 @@
    ],
    [
     "Financial Services",
-    32
+    33
    ]
   ]
  },

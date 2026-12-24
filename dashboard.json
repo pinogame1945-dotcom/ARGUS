@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T03:34:39.984164+00:00",
+ "generated_at": "2026-12-24T04:24:24.223831+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31946,
-  "recent_30d": 2067,
+  "total": 31948,
+  "recent_30d": 2069,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -62,18 +62,18 @@
     "count": 28
    },
    {
-    "name": "ven0m",
-    "count": 25
+    "name": "everest",
+    "count": 26
    }
   ],
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 624
+    "count": 625
    },
    {
     "name": "不明",
-    "count": 589
+    "count": 590
    },
    {
     "name": "イギリス",
@@ -159,7 +159,7 @@
    },
    {
     "name": "金融",
-    "count": 98
+    "count": 99
    },
    {
     "name": "運輸",
@@ -167,7 +167,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 54
+    "count": 55
    },
    {
     "name": "教育",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1870
+    "count": 1872
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 75.4
  },
  "commercial_ok_only": {
-  "total": 16863,
-  "recent_30d": 905,
+  "total": 16865,
+  "recent_30d": 907,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -553,11 +553,11 @@
     "count": 16
    },
    {
-    "name": "gorgona",
-    "count": 14
+    "name": "everest",
+    "count": 16
    },
    {
-    "name": "everest",
+    "name": "gorgona",
     "count": 14
    },
    {
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 450
+    "count": 451
    },
    {
     "name": "アメリカ",
-    "count": 204
+    "count": 205
    },
    {
     "name": "ドイツ",
@@ -658,19 +658,19 @@
    },
    {
     "name": "金融",
-    "count": 35
+    "count": 36
    },
    {
     "name": "その他",
     "count": 23
    },
    {
-    "name": "小売・EC",
+    "name": "政府・防衛",
     "count": 22
    },
    {
-    "name": "政府・防衛",
-    "count": 21
+    "name": "小売・EC",
+    "count": 22
    },
    {
     "name": "運輸",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 905
+    "count": 907
    }
   ],
   "jp_total": 3,
   "country_known_pct": 50.3,
-  "sector_known_pct": 47.2
+  "sector_known_pct": 47.3
  }
 }

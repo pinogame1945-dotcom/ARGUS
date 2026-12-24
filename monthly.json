@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2067,
+ "current_total": 2069,
  "previous_total": 1267,
- "change_pct": 63.1,
+ "change_pct": 63.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -63,8 +63,8 @@
    "count": 28
   },
   {
-   "name": "ven0m",
-   "count": 25
+   "name": "everest",
+   "count": 26
   }
  ],
  "group_contribution": [
@@ -147,30 +147,30 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 29,
-   "diff": 14
-  },
-  {
    "name": "inception",
    "current": 21,
    "previous": 7,
+   "diff": 14
+  },
+  {
+   "name": "rhysida",
+   "current": 43,
+   "previous": 29,
    "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 589,
+   "current": 590,
    "previous": 179,
-   "diff": 410
+   "diff": 411
   },
   {
    "name": "USA",
-   "current": 108,
+   "current": 109,
    "previous": 0,
-   "diff": 108
+   "diff": 109
   },
   {
    "name": "GB",
@@ -235,15 +235,15 @@
    "diff": 46
   },
   {
-   "name": "Not Found",
-   "current": 173,
-   "previous": 129,
-   "diff": 44
-  },
-  {
    "name": "Professional Services",
    "current": 197,
    "previous": 153,
+   "diff": 44
+  },
+  {
+   "name": "Not Found",
+   "current": 173,
+   "previous": 129,
    "diff": 44
   },
   {
@@ -254,8 +254,14 @@
   },
   {
    "name": "Financial Services",
-   "current": 98,
+   "current": 99,
    "previous": 77,
+   "diff": 22
+  },
+  {
+   "name": "Technology",
+   "current": 164,
+   "previous": 143,
    "diff": 21
   },
   {
@@ -265,16 +271,10 @@
    "diff": 21
   },
   {
-   "name": "Technology",
-   "current": 164,
-   "previous": 143,
-   "diff": 21
-  },
-  {
    "name": "Government & Defense",
-   "current": 54,
+   "current": 55,
    "previous": 37,
-   "diff": 17
+   "diff": 18
   },
   {
    "name": "Transportation",
