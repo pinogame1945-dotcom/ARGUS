@@ -1,7 +1,110 @@
 {
- "generated_at": "2026-12-25T11:22:29.827202+00:00",
- "total": 112,
+ "generated_at": "2026-12-25T11:44:59.406362+00:00",
+ "total": 115,
  "articles": [
+  {
+   "id": "20261225-020",
+   "title": "太陽有限責任監査法人、外部ID連携基盤の侵害で監査先6社の情報流出　給与情報も",
+   "category": "incident",
+   "type": "INCIDENT",
+   "author": "ARGUS編集部",
+   "summary": "太陽有限責任監査法人は12月25日、外部組織のID連携基盤で取得された認証情報を悪用され、監査先6社に関係するファイルが流出したと発表した。",
+   "tags": [
+    "\"監査法人\"",
+    "\"ID連携\"",
+    "\"クラウド\"",
+    "\"情報漏えい\""
+   ],
+   "sources": [
+    {
+     "name": "太陽有限責任監査法人：不正アクセスによる情報漏えいの発表（12月25日）",
+     "url": "https://www.grantthornton.jp/news-topics/assurance/20261225/"
+    },
+    {
+     "name": "NIST SP 800-63C-4：ID連携の概要",
+     "url": "https://pages.nist.gov/800-63-4/sp800-63c/introduction/"
+    },
+    {
+     "name": "NIST SP 800-63B-4：セッション管理",
+     "url": "https://pages.nist.gov/800-63-4/sp800-63b/session/"
+    }
+   ],
+   "created_at": "2026-12-25T17:59:10+09:00",
+   "updated_at": "2026-12-25T17:59:10+09:00",
+   "published_at": "2026-12-25T20:44:21+09:00",
+   "html": "<p>太陽有限責任監査法人は12月25日、監査で使用する外部クラウドサービスが不正アクセスを受け、被監査会社6社の情報が流出したと発表した。クラウドサービスにログインするための外部組織のID連携基盤が侵害の起点となり、給与情報などを含む監査資料が第三者に取得された。</p>\n<h2 id=\"外部の認証基盤からクラウドへ被害が波及\">外部の認証基盤からクラウドへ被害が波及</h2>\n<p>不正アクセスは12月12日から13日にかけて発生した。外部組織が運用するID連携基盤への侵害により、クラウドにアクセス可能な認証情報が取得され、保存ファイルの一部がダウンロードされたことを同法人は確認している。</p>\n<p>流出したデータは同法人が監査を行う際に受領していたもので、従業員などの氏名、住所、給与に関する情報が含まれる。企業の会計・財務資料やその他の業務情報が含まれる可能性もある。被監査会社6社以外については、現時点で漏えいを確認していない。流出したファイル数と個人情報の対象人数は公表されておらず、インターネット上での公開も確認されていない。</p>\n<p>同法人は不正に使用された認証情報を無効化し、アクセスを遮断した。外部専門家によるログ調査を進め、影響のある企業への説明と個人情報保護委員会などへの報告を行った。個人への通知は関係企業と協議する方針である。</p>\n<h2 id=\"ARGUS分析-認証基盤の管理と監査証跡\">ARGUS分析：認証基盤の管理と監査証跡</h2>\n<p>ID連携では、サービスが別の認証基盤による本人確認の結果を信頼して利用者のアクセスを許可する。今回の事案は、機密資料の保存先だけでなく、その認証を担う組織も情報管理上の重要な依存先になることを示している。利用サービス名や不正取得された認証情報の具体的な種類は公表されていない。</p>\n<p>NIST SP 800-63B-4は、認証基盤と連携先サービスがそれぞれ独立したログインセッションを管理することを説明している。一般に認証基盤での利用停止と、クラウド上で既に成立したセッションの停止は別の操作になり得る。組織をまたいでID連携する環境では、誰がどちらを失効させる権限を持つのかを事前に定め、緊急時に双方の操作を確認できる体制を整える必要がある。</p>\n<p>監査先の企業では、経理・人事部門が監査人へ提出した資料の一覧をもとに、流出が確認された資料と調査中の資料を照合することが重要となる。給与明細や取引資料などは経理部門が保有していてもIT部門の資産台帳に記載されていない場合がある。提出時の記録を残しておけば、外部で管理する情報が侵害された際にも対象者や業務への影響を速やかに評価できる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.grantthornton.jp/news-topics/assurance/20261225/\" rel=\"noopener\">太陽有限責任監査法人：不正アクセスによる情報漏えいの発表（12月25日）</a></li><li><a href=\"https://pages.nist.gov/800-63-4/sp800-63c/introduction/\" rel=\"noopener\">NIST SP 800-63C-4：ID連携の概要</a></li><li><a href=\"https://pages.nist.gov/800-63-4/sp800-63b/session/\" rel=\"noopener\">NIST SP 800-63B-4：セッション管理</a></li></ul>"
+  },
+  {
+   "id": "20261225-021",
+   "title": "Adobe Experience ManagerとFormsにCVSS 9.9の脆弱性　基盤とフォーム機能の更新を個別に確認",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "Adobeは12月22日、AEM 6.5およびAEM Forms OSGiのセキュリティ更新を公開した。低権限の利用者がサーバー上で任意のコードを実行できる脆弱性が含まれ、AEM本体とFormsには別の修正が必要となる。",
+   "tags": [
+    "\"Adobe\"",
+    "\"AEM\"",
+    "\"AEM Forms\"",
+    "\"CVE-2026-121278\"",
+    "\"CVE-2026-119015\"",
+    "\"CVE-2026-119016\""
+   ],
+   "sources": [
+    {
+     "name": "Adobe：AEMのセキュリティ勧告 APSB26-199",
+     "url": "https://www.adobe.com/trust/security/products/experience-manager/apsb26-199.html"
+    },
+    {
+     "name": "Adobe：AEM Forms OSGiのセキュリティ勧告 APSB26-240",
+     "url": "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html"
+    },
+    {
+     "name": "Adobe Experience League：AEM Forms 6.5 LTS Hotfixes",
+     "url": "https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes"
+    },
+    {
+     "name": "Adobe Experience League：AEM 6.5 リリースノート",
+     "url": "https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/release-notes"
+    }
+   ],
+   "created_at": "2026-12-25T19:03:54+09:00",
+   "updated_at": "2026-12-25T19:03:54+09:00",
+   "published_at": "2026-12-25T20:44:21+09:00",
+   "html": "<p>Adobeは12月22日、企業のWebサイトやデジタルコンテンツを管理するAdobe Experience Manager（AEM）と、電子フォームを作成・処理するAEM Formsのセキュリティ更新を公開した。CVSS 3.1で9.9と評価された脆弱性が3件含まれ、低い権限しか持たない利用者であっても悪用できるおそれがある。Adobeは公表時点で実際の悪用を把握していない。</p>\n<h2 id=\"AEM本体-ディレクトリ制限を回避してコード実行\">AEM本体：ディレクトリ制限を回避してコード実行</h2>\n<p>AEM 6.5の脆弱性CVE-2026-121278は、ファイルの参照先を本来許されたディレクトリに限定する処理の不備（パストラバーサル）である。Adobeは、認証済みの低権限の第三者がネットワーク経由で悪用した場合、任意のコード実行につながり得ると評価している。別の利用者が操作する必要はない。</p>\n<p>対象と修正版は以下のとおりである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>対象</th><th>修正</th></tr></thead><tbody><tr><td>AEM 6.5 SP26以前</td><td>SP26用Hotfix（GRANITE-77606）</td></tr><tr><td>AEM 6.5 LTS SP3以前</td><td>SP3用の累積Hotfix（GRANITE-77606）、SP2・SP1向け個別Hotfixも提供</td></tr></tbody></table></div>\n<h2 id=\"Forms-サーバー処理へのコード注入と信頼できないデータの復元\">Forms：サーバー処理へのコード注入と信頼できないデータの復元</h2>\n<p>AEM Forms OSGiでは、以下の不備が修正された。</p>\n<ul><li>CVE-2026-119015（9.9）：入力データと実行されるコードの区別が適切でなく、意図しないコードを実行させられる。</li><li>CVE-2026-119016（9.9）：外部から受け取ったデータをオブジェクトへ復元する際の安全性確認が不十分で、任意のコード実行につながる。</li></ul>\n<p>いずれも低権限の認証済み利用者からの攻撃が想定される。これらに加え、認証を要求しないサーバー側リクエスト偽造（SSRF、CVE-2026-71358、8.6）による権限昇格、許可範囲外のファイル読み取り（CVE-2026-132867、7.7）なども修正対象となった。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>対象</th><th>修正</th></tr></thead><tbody><tr><td>AEM 6.5 Forms OSGi SP25以前</td><td>6.5.26.0</td></tr><tr><td>AEM 6.5 LTS Forms OSGi SP3以前</td><td>LTS SP3 HF（AEMForms-6.1.298）</td></tr><tr><td>AEM Forms Cloud Service 2026.7.0以前</td><td>2026.10.0</td></tr></tbody></table></div>\n<h2 id=\"AEM本体と追加機能の修正状況を分けて管理\">AEM本体と追加機能の修正状況を分けて管理</h2>\n<p>AEM 6.5のSP26はForms側の修正版となる一方、AEM本体のCVE-2026-121278についてはSP26でも追加のHotfixが必要である。保守を外部に委託している場合も、適用済みのサービスパックとHotfixをそれぞれ確認したい。</p>\n<p>Formsを利用する組織では、実際の構成がOSGiかどうか、フォーム受付機能と管理機能にどの利用者がアクセスできるかを確認する。更新まで時間を要する場合には、業務に不要な外部アクセスを制限し、管理・編集権限を点検することが望ましい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.adobe.com/trust/security/products/experience-manager/apsb26-199.html\" rel=\"noopener\">Adobe：AEMのセキュリティ勧告 APSB26-199</a></li><li><a href=\"https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html\" rel=\"noopener\">Adobe：AEM Forms OSGiのセキュリティ勧告 APSB26-240</a></li><li><a href=\"https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes\" rel=\"noopener\">Adobe Experience League：AEM Forms 6.5 LTS Hotfixes</a></li><li><a href=\"https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/release-notes\" rel=\"noopener\">Adobe Experience League：AEM 6.5 リリースノート</a></li></ul>"
+  },
+  {
+   "id": "20261225-022",
+   "title": "藤田医科大学で再び不正アクセス、患者・教職員約4万3000人の情報流出　研究データ管理も被害",
+   "category": "incident",
+   "type": "INCIDENT",
+   "author": "ARGUS編集部",
+   "summary": "藤田医科大学は12月24日、7つの情報システムが侵害され、患者約1万3000人と教職員約3万人の情報が漏えいしたと発表した。学生や家族約2万人の情報にも漏えいのおそれがある。",
+   "tags": [
+    "\"藤田医科大学\"",
+    "\"不正アクセス\"",
+    "\"医療\"",
+    "\"研究データ\"",
+    "\"個人情報漏えい\""
+   ],
+   "sources": [
+    {
+     "name": "藤田医科大学：不正アクセスによる個人情報漏えい 第1報（12月24日）",
+     "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html"
+    },
+    {
+     "name": "藤田医科大学：学務情報システムに関する発表（12月17日）",
+     "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html"
+    },
+    {
+     "name": "藤田医科大学：11月発生事案の詳細報告（PDF）",
+     "url": "https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1"
+    }
+   ],
+   "created_at": "2026-12-25T20:01:43+09:00",
+   "updated_at": "2026-12-25T20:01:43+09:00",
+   "published_at": "2026-12-25T20:44:21+09:00",
+   "html": "<p>藤田医科大学は12月24日、学内の複数の情報システムが不正アクセスを受け、患者約1万3000人と教職員約3万人の個人情報が漏えいしたことを発表した。学生およびその家族約2万人の情報にも流出のおそれがある。同大学では11月にも学務情報システムへの不正アクセスが発生しており、両事案の関連性を調査している。</p>\n<h2 id=\"研究・教育・事務の7システムに被害\">研究・教育・事務の7システムに被害</h2>\n<p>大学は12月14日、研究データを扱うREDCapで第三者による操作を確認し、システムを停止した。調査により13日に不正アクセスが発生していたことが分かり、学事・学務システム、教職員の情報共有基盤、事務基幹、文書管理、教職員向け教育システムを含む計7システムが被害を受けたと判明した。</p>\n<p>主な影響は次のとおりである。</p>\n<ul><li>患者・研究対象者：研究活動で取得した氏名、生年月日、識別用IDなど。</li><li>教職員：職員番号、所属、役職、メールアドレスなど。退職者や出向者も対象。</li><li>学生・家族：学籍や成績、出欠、健康状態、登録された口座情報、システムの認証情報など。</li></ul>\n<p>また、学生のワクチン接種等に関する研究で、未成年者の同意手続きに伴い取得した家族の本人確認書類の表面画像も影響範囲に含まれる。大学は本人確認書類や口座情報の漏えいが確認された対象者に個別連絡を予定している。</p>\n<h2 id=\"11月の侵害との関係は調査中\">11月の侵害との関係は調査中</h2>\n<p>大学が12月17日に公表した先行事案では、11月24日ごろから学務関連サーバーが異常停止し、脆弱性を悪用されて約2万件の個人情報が漏えいした可能性が指摘されていた。入試管理、保護者ポータル、聴講生の掲示板が対象で、保護者ポータルではパスワードが平文で保存されていた。先行事案ではカードや銀行口座情報への不正アクセスは確認されなかったが、今回の発表では銀行口座情報も影響範囲に入っている。</p>\n<p>12月の事案については侵入経路や原因が調査中であり、先行事案との関係は確定していない。大学は被害を受けたシステムの停止・隔離を進め、個人情報保護委員会や文部科学省、厚生労働省に報告した。利用者には他サービスで使い回しているパスワードの変更を求めている。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>医療機関の情報管理では、診療システムに加えて、研究データや研究参加者の同意書類を保管する環境も対象となる。研究用の情報には、患者本人だけでなく家族の本人確認書類などが含まれる場合がある。研究プロジェクト単位で取得した情報の種類と保管場所を特定し、研究終了後の保存要件、アクセス権限、保管期限を管理することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.fujita-hu.ac.jp/admission/vsfo8q000002ngnr.html\" rel=\"noopener\">藤田医科大学：不正アクセスによる個人情報漏えい 第1報（12月24日）</a></li><li><a href=\"https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q.html\" rel=\"noopener\">藤田医科大学：学務情報システムに関する発表（12月17日）</a></li><li><a href=\"https://www.fujita-hu.ac.jp/admission/vsfo8q000002m76q-att/vsfo8q000002m79q.pdf#page=1\" rel=\"noopener\">藤田医科大学：11月発生事案の詳細報告（PDF）</a></li></ul>"
+  },
   {
    "id": "20261225-017",
    "title": "Joshinの不正アクセス、14システムで計38万8005件の漏えいを確認　従業員の認証情報も対象",

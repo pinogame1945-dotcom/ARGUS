@@ -75,15 +75,15 @@
    "diff": 30
   },
   {
-   "name": "redwire",
-   "current": 19,
-   "previous": 3,
-   "diff": 16
-  },
-  {
    "name": "everest",
    "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "redwire",
+   "current": 19,
+   "previous": 3,
    "diff": 16
   },
   {
@@ -117,7 +117,7 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "dark project",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -129,7 +129,7 @@
    "diff": 5
   },
   {
-   "name": "dark project",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,15 +147,15 @@
    "diff": 4
   },
   {
-   "name": "interlock",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
    "name": "paradox",
    "current": 3,
    "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "ransomhouse",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -191,22 +191,16 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "Indonesia",
-   "current": 4,
+   "name": "Netherlands",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "Thailand",
@@ -218,6 +212,12 @@
    "name": "DE",
    "current": 9,
    "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "Indonesia",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -259,12 +259,6 @@
    "diff": 2
   },
   {
-   "name": "Manufacturing",
-   "current": 39,
-   "previous": 38,
-   "diff": 1
-  },
-  {
    "name": "Healthcare",
    "current": 46,
    "previous": 45,
@@ -274,6 +268,12 @@
    "name": "Software Development",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Manufacturing",
+   "current": 39,
+   "previous": 38,
    "diff": 1
   },
   {

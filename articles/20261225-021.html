@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adobeは12月22日、AEM 6.5およびAEM Forms OSGiのセキュリティ更新を公開した。低権限の利用者がサーバー上で任意のコードを実行できる脆弱性が含まれ、AEM本体とFormsには別の修正が必要となる。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261225-021.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Adobe Experience ManagerとFormsにCVSS 9.9の脆弱性　基盤とフォーム機能の更新を個別に確認 | ARGUS">
+<meta property="og:description" content="Adobeは12月22日、AEM 6.5およびAEM Forms OSGiのセキュリティ更新を公開した。低権限の利用者がサーバー上で任意のコードを実行できる脆弱性が含まれ、AEM本体とFormsには別の修正が必要となる。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261225-021.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Adobe Experience ManagerとFormsにCVSS 9.9の脆弱性　基盤とフォーム機能の更新を個別に確認 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Adobe Experience ManagerとFormsにCVSS 9.9の脆弱性　基盤とフォーム機能の更新を個別に確認", "description": "Adobeは12月22日、AEM 6.5およびAEM Forms OSGiのセキュリティ更新を公開した。低権限の利用者がサーバー上で任意のコードを実行できる脆弱性が含まれ、AEM本体とFormsには別の修正が必要となる。", "datePublished": "2026-12-25T20:44:21+09:00", "dateModified": "2026-12-25T19:03:54+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261225-021.html", "url": "https://argus-jp.com/articles/20261225-021.html", "keywords": ["\"Adobe\"", "\"AEM\"", "\"AEM Forms\"", "\"CVE-2026-121278\"", "\"CVE-2026-119015\"", "\"CVE-2026-119016\""], "citation": ["https://www.adobe.com/trust/security/products/experience-manager/apsb26-199.html", "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html", "https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes", "https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/release-notes"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>Adobe Experience ManagerとFormsにCVSS 9.9の脆弱性　基盤とフォーム機能の更新を個別に確認</h1>
+<div class="sub">2026-12-25　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#AEM本体-ディレクトリ制限を回避してコード実行">AEM本体：ディレクトリ制限を回避してコード実行</a></li><li><a href="#Forms-サーバー処理へのコード注入と信頼できないデータの復元">Forms：サーバー処理へのコード注入と信頼できないデータの復元</a></li><li><a href="#AEM本体と追加機能の修正状況を分けて管理">AEM本体と追加機能の修正状況を分けて管理</a></li></ul></aside><div class="article-content"><section class="article"><p>Adobeは12月22日、企業のWebサイトやデジタルコンテンツを管理するAdobe Experience Manager（AEM）と、電子フォームを作成・処理するAEM Formsのセキュリティ更新を公開した。CVSS 3.1で9.9と評価された脆弱性が3件含まれ、低い権限しか持たない利用者であっても悪用できるおそれがある。Adobeは公表時点で実際の悪用を把握していない。</p>
+<h2 id="AEM本体-ディレクトリ制限を回避してコード実行">AEM本体：ディレクトリ制限を回避してコード実行</h2>
+<p>AEM 6.5の脆弱性CVE-2026-121278は、ファイルの参照先を本来許されたディレクトリに限定する処理の不備（パストラバーサル）である。Adobeは、認証済みの低権限の第三者がネットワーク経由で悪用した場合、任意のコード実行につながり得ると評価している。別の利用者が操作する必要はない。</p>
+<p>対象と修正版は以下のとおりである。</p>
+<div class="table-wrap"><table><thead><tr><th>対象</th><th>修正</th></tr></thead><tbody><tr><td>AEM 6.5 SP26以前</td><td>SP26用Hotfix（GRANITE-77606）</td></tr><tr><td>AEM 6.5 LTS SP3以前</td><td>SP3用の累積Hotfix（GRANITE-77606）、SP2・SP1向け個別Hotfixも提供</td></tr></tbody></table></div>
+<h2 id="Forms-サーバー処理へのコード注入と信頼できないデータの復元">Forms：サーバー処理へのコード注入と信頼できないデータの復元</h2>
+<p>AEM Forms OSGiでは、以下の不備が修正された。</p>
+<ul><li>CVE-2026-119015（9.9）：入力データと実行されるコードの区別が適切でなく、意図しないコードを実行させられる。</li><li>CVE-2026-119016（9.9）：外部から受け取ったデータをオブジェクトへ復元する際の安全性確認が不十分で、任意のコード実行につながる。</li></ul>
+<p>いずれも低権限の認証済み利用者からの攻撃が想定される。これらに加え、認証を要求しないサーバー側リクエスト偽造（SSRF、CVE-2026-71358、8.6）による権限昇格、許可範囲外のファイル読み取り（CVE-2026-132867、7.7）なども修正対象となった。</p>
+<div class="table-wrap"><table><thead><tr><th>対象</th><th>修正</th></tr></thead><tbody><tr><td>AEM 6.5 Forms OSGi SP25以前</td><td>6.5.26.0</td></tr><tr><td>AEM 6.5 LTS Forms OSGi SP3以前</td><td>LTS SP3 HF（AEMForms-6.1.298）</td></tr><tr><td>AEM Forms Cloud Service 2026.7.0以前</td><td>2026.10.0</td></tr></tbody></table></div>
+<h2 id="AEM本体と追加機能の修正状況を分けて管理">AEM本体と追加機能の修正状況を分けて管理</h2>
+<p>AEM 6.5のSP26はForms側の修正版となる一方、AEM本体のCVE-2026-121278についてはSP26でも追加のHotfixが必要である。保守を外部に委託している場合も、適用済みのサービスパックとHotfixをそれぞれ確認したい。</p>
+<p>Formsを利用する組織では、実際の構成がOSGiかどうか、フォーム受付機能と管理機能にどの利用者がアクセスできるかを確認する。更新まで時間を要する場合には、業務に不要な外部アクセスを制限し、管理・編集権限を点検することが望ましい。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://www.adobe.com/trust/security/products/experience-manager/apsb26-199.html" rel="noopener">Adobe：AEMのセキュリティ勧告 APSB26-199</a></li><li><a href="https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html" rel="noopener">Adobe：AEM Forms OSGiのセキュリティ勧告 APSB26-240</a></li><li><a href="https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes" rel="noopener">Adobe Experience League：AEM Forms 6.5 LTS Hotfixes</a></li><li><a href="https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/release-notes" rel="noopener">Adobe Experience League：AEM 6.5 リリースノート</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261225-012.html">WindowsのSMB署名に脆弱性、Microsoftが修正版提供前の緩和策を案内　RDMA使用環境は暗号化を必須に</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261225-013.html">ファイル共有だけではないSMBの脆弱性　仮想基盤とNASの通信を止めずに守るには</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261225-007.html">PaperCut NG/MFにAIを利用した標的型攻撃　修正版は12月29日予定、公開サーバーは先にアクセス遮断を</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261225-004.html">Movable Type、任意コード実行の脆弱性も悪用を確認　JPCERT/CCが注意喚起を更新</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261225-003.html">Barracudaのメール防御装置で認証不要のコマンド実行　root権限取得とログ削除を確認、11月の更新とは別に対応を</a></div><div class="meta">2026-12-25</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
