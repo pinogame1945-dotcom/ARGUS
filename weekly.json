@@ -111,15 +111,15 @@
    "diff": 7
   },
   {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "falcon",
    "current": 6,
    "previous": 1,
+   "diff": 5
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
@@ -191,7 +191,7 @@
    "diff": 6
   },
   {
-   "name": "NZ",
+   "name": "Thailand",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -203,7 +203,7 @@
    "diff": 5
   },
   {
-   "name": "Thailand",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -241,15 +241,15 @@
    "diff": 11
   },
   {
-   "name": "Other",
-   "current": 25,
-   "previous": 16,
-   "diff": 9
-  },
-  {
    "name": "Healthcare",
    "current": 54,
    "previous": 45,
+   "diff": 9
+  },
+  {
+   "name": "Other",
+   "current": 25,
+   "previous": 16,
    "diff": 9
   },
   {
@@ -265,9 +265,9 @@
    "diff": 6
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
+   "name": "Energy & Utilities",
+   "current": 13,
+   "previous": 11,
    "diff": 2
   },
   {
@@ -277,9 +277,9 @@
    "diff": 2
   },
   {
-   "name": "Energy & Utilities",
-   "current": 13,
-   "previous": 11,
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],

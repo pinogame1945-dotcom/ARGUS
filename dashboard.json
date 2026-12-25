@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:16:29.617065+00:00",
+ "generated_at": "2026-12-25T16:22:30.001036+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32017,
@@ -509,8 +509,8 @@
   "sector_known_pct": 77.5
  },
  "commercial_ok_only": {
-  "total": 16912,
-  "recent_30d": 954,
+  "total": 16913,
+  "recent_30d": 955,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -545,6 +545,10 @@
     "count": 20
    },
    {
+    "name": "incransom",
+    "count": 16
+   },
+   {
     "name": "sanguis",
     "count": 16
    },
@@ -555,10 +559,6 @@
    {
     "name": "everest",
     "count": 16
-   },
-   {
-    "name": "incransom",
-    "count": 15
    },
    {
     "name": "gorgona",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 231
+    "count": 232
    },
    {
     "name": "ドイツ",
@@ -650,7 +650,7 @@
    },
    {
     "name": "製造業",
-    "count": 58
+    "count": 59
    },
    {
     "name": "テクノロジー",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 954
+    "count": 955
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 52.5,
-  "sector_known_pct": 54.5
+  "country_known_pct": 52.6,
+  "sector_known_pct": 54.6
  }
 }
