@@ -111,6 +111,24 @@
    "diff": 7
   },
   {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "falcon",
+   "current": 6,
+   "previous": 1,
+   "diff": 5
+  },
+  {
    "name": "dark project",
    "current": 5,
    "previous": 0,
@@ -123,39 +141,21 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "falcon",
-   "current": 6,
-   "previous": 1,
-   "diff": 5
-  },
-  {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "interlock",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
    "name": "paradox",
    "current": 3,
    "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "ransomhouse",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -203,12 +203,6 @@
    "diff": 5
   },
   {
-   "name": "DE",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
    "name": "Indonesia",
    "current": 4,
    "previous": 0,
@@ -218,6 +212,12 @@
    "name": "Thailand",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "DE",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   }
  ],
@@ -265,15 +265,15 @@
    "diff": 1
   },
   {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Healthcare",
    "current": 46,
    "previous": 45,
+   "diff": 1
+  },
+  {
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
