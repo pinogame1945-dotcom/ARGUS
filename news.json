@@ -1,7 +1,93 @@
 {
- "generated_at": "2026-12-25T18:24:27.185704+00:00",
- "total": 121,
+ "generated_at": "2026-12-25T19:22:23.384722+00:00",
+ "total": 122,
  "articles": [
+  {
+   "id": "INS-20261226-001",
+   "title": "PQC対応、結局何をすればいいのか？ ― 過去の暗号移行から考える企業の実践的な対応",
+   "category": "other",
+   "category_label": "脅威・対策動向",
+   "category_raw": "cryptography",
+   "type": "INSIGHT",
+   "author": "ARGUS編集部",
+   "summary": "CRYPTREC暗号リスト改定でML-DSAとSLH-DSAが追加されたPQC移行について、暗号技術ではなく製品・サービスを起点に考える。対応を事業者対応型・更新型・設定変更型・更改・改修型の4種類に分類し、IT資産台帳から始める企業の実践的な対応を整理する。",
+   "tags": [
+    "pqc",
+    "cryptography",
+    "cryptrec",
+    "security-management"
+   ],
+   "sources": [
+    {
+     "name": "CRYPTREC暗号リスト（2026年12月25日改定版）",
+     "url": "https://www.cryptrec.go.jp/list/cryptrec-ls-0001-2026.pdf"
+    },
+    {
+     "name": "CRYPTREC暗号リスト（2026年3月30日版）",
+     "url": "https://www.cryptrec.go.jp/list/cryptrec-ls-0001-2022r2.pdf"
+    },
+    {
+     "name": "CRYPTREC暗号の仕様書",
+     "url": "https://www.cryptrec.go.jp/method.html"
+    },
+    {
+     "name": "政府機関等におけるPQC移行に関する中間とりまとめの概要",
+     "url": "https://www.cas.go.jp/jp/seisaku/pqc/kanjikai/dai5/sankou1.pdf"
+    },
+    {
+     "name": "デジタル庁：PQC移行タスクフォース",
+     "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d"
+    },
+    {
+     "name": "政府機関のSHA-1及びRSA1024に係る移行指針（2008年）",
+     "url": "https://www.cyber.go.jp/policy/group/general/res_niscrypt.html"
+    },
+    {
+     "name": "サイバーセキュリティ2014の実施状況・政府機関における暗号移行（PDF83ページ）",
+     "url": "https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2014.pdf#page=83"
+    },
+    {
+     "name": "政府機関の暗号移行指針・設計要件及び移行スケジュール",
+     "url": "https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2014.pdf#page=142"
+    },
+    {
+     "name": "Microsoft：Windows及びWSUSのSHA-2コード署名のサポート要件",
+     "url": "https://support.microsoft.com/ja-jp/servicing/os/windows/2020/09/2019-sha-2-code-signing-support-requirement-for-windows-and-wsus"
+    },
+    {
+     "name": "Chromium Security：Quarterly Updates",
+     "url": "https://new.chromium.org/Home/chromium-security/quarterly-updates/"
+    },
+    {
+     "name": "Chromium Security：Building a Deployable Post-quantum Web PKI",
+     "url": "https://www.chromium.org/Home/chromium-security/post-quantum-pki-design/"
+    },
+    {
+     "name": "OpenSSL 3.5 Release Notes",
+     "url": "https://openssl-library.org/news/openssl-3.5-notes/index.html"
+    },
+    {
+     "name": "Fortinet：Post-Quantum Cryptography for IPsec key exchange",
+     "url": "https://docs.fortinet.com/document/fortigate/latest/administration-guide/229631/post-quantum-cryptography-for-ipsec-key-exchange"
+    },
+    {
+     "name": "AWS：Enabling hybrid post-quantum TLS",
+     "url": "https://docs.aws.amazon.com/sdkref/latest/guide/pqtls-details.html"
+    },
+    {
+     "name": "Cloudflare：Project Quantum Leap",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+     "name": "Microsoft：PQC対応Secure Bootの要件",
+     "url": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices"
+    }
+   ],
+   "created_at": "2026-12-26T04:19:00+09:00",
+   "updated_at": "2026-12-26T04:19:00+09:00",
+   "published_at": "2026-12-26T04:19:00+09:00",
+   "html": "<h2 id=\"はじめに\">はじめに</h2>\n<p>2026年12月25日、CRYPTREC暗号リストの改定版が公表された。今回の改定では、従来の鍵共有方式であるML-KEMに加え、電子署名方式であるML-DSAとSLH-DSAが電子政府推奨暗号リストの耐量子計算機暗号（PQC）リストに追加された。</p>\n<p>PQCへの移行は、企業の情報セキュリティ対策においても重要な課題となっている。</p>\n<p>しかし、PQCへの対応を求められた企業の担当者は、次のような疑問を抱くのではないだろうか。</p>\n<ul><li>そもそも、どこで暗号技術が使われているのか。</li><li>自社は何を調べればよいのか。</li><li>現在使用している製品は買い替える必要があるのか。</li><li>具体的に何から始めればよいのか。</li></ul>\n<p>「暗号資産を棚卸しし、移行計画を策定する」という説明だけでは、具体的な行動に移すことは難しい。</p>\n<p>そこで本記事では、暗号技術ではなく、企業が使用している製品・サービスを起点としてPQC対応を考える。</p>\n<h2 id=\"1-なぜPQCへの移行が必要なのか\">1. なぜPQCへの移行が必要なのか</h2>\n<p>現在、インターネット通信や電子証明書、本人認証などでは、RSAや楕円曲線暗号といった公開鍵暗号技術が広く利用されている。</p>\n<p>将来、十分な計算能力を持つ量子コンピュータが実現すると、これらの暗号技術の安全性が失われるおそれがある。</p>\n<p>これに備え、量子コンピュータによる攻撃にも耐えられると考えられている新しい暗号技術へ移行する。これがPQC対応である。</p>\n<p>特に問題となるのが、現在の暗号化通信を盗み、将来の量子コンピュータで解読する攻撃だ。</p>\n<p>長期間にわたって秘密を保持する必要がある情報については、量子コンピュータが実用化されてからでは対策が間に合わない。</p>\n<h3 id=\"鍵共有と電子署名は分けて考える\">鍵共有と電子署名は分けて考える</h3>\n<p>PQCへの移行では、通信に使用する鍵共有と、本人性やデータの正当性を確認する電子署名を分けて考える必要がある。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>用途</th><th>守るもの</th><th>主な移行作業</th></tr></thead><tbody><tr><td>鍵共有</td><td>通信内容の秘密</td><td>ソフトウェア更新、通信設定変更</td></tr><tr><td>電子署名</td><td>本人性、データの正当性</td><td>署名方式の変更、認証局や電子証明書の移行</td></tr></tbody></table></div>\n<p>鍵共有では、現在取得された通信が将来解読されるリスクへの対応が重要となる。</p>\n<p>一方、電子署名では、将来のなりすましや署名の偽造に備える必要があり、認証局、電子証明書、署名を検証するシステムなどの対応も求められる。</p>\n<p>通信の鍵共有がPQCに対応しただけでは、システム全体のPQC対応が完了したことにはならない。</p>\n<p>なお、移行の中心となるのは公開鍵暗号である。共通鍵暗号やハッシュ関数については、必要な安全性に応じて方式や鍵長、出力長などを見直す。</p>\n<h2 id=\"2-暗号技術はどこで使われているのか\">2. 暗号技術はどこで使われているのか</h2>\n<p>暗号技術は、ファイアウォールやVPNなどのセキュリティ製品だけに使われているわけではない。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>製品・サービス</th><th>暗号技術の主な用途</th></tr></thead><tbody><tr><td>Windows・macOS</td><td>ソフトウェア署名、認証、通信</td></tr><tr><td>Android・iPhone</td><td>アプリの署名、認証、通信</td></tr><tr><td>Webブラウザ</td><td>HTTPS通信、電子証明書の検証</td></tr><tr><td>VPN・ファイアウォール</td><td>鍵共有、通信の暗号化、認証</td></tr><tr><td>Webサーバー</td><td>HTTPS通信、電子証明書</td></tr><tr><td>クラウドサービス</td><td>通信、認証、データ保護</td></tr><tr><td>電子契約サービス</td><td>電子署名</td></tr><tr><td>ICカード</td><td>本人認証、電子署名</td></tr><tr><td>IoT・産業用機器</td><td>通信、認証、ファームウェア署名</td></tr></tbody></table></div>\n<p>普段使用しているPC、スマートフォン、業務システム、クラウドサービス。その多くに暗号技術が組み込まれている。</p>\n<p>つまり、PQC対応は現代のIT環境全体に関係する問題である。</p>\n<p>しかし、これらすべての暗号技術を企業の担当者が自力で交換するわけではない。</p>\n<h2 id=\"3-暗号技術の移行は初めてではない\">3. 暗号技術の移行は初めてではない</h2>\n<p>暗号技術の安全性が低下し、新しい方式への移行が必要となった事例は、過去にも存在する。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>従来の技術</th><th>移行先の例</th></tr></thead><tbody><tr><td>DES・3DES</td><td>AES</td></tr><tr><td>SHA-1</td><td>SHA-256</td></tr><tr><td>RSA 1024bit</td><td>RSA 2048bit以上</td></tr><tr><td>SSL・初期のTLS</td><td>TLS 1.2以降</td></tr></tbody></table></div>\n<h3 id=\"日本政府の暗号移行\">日本政府の暗号移行</h3>\n<p>2008年、日本政府はSHA-1及びRSA1024からの移行指針を策定した。</p>\n<p>当時の指針では、以下のような対応が求められていた。</p>\n<ul><li>複数の暗号方式を選択可能にする。</li><li>暗号方式を適切な時期に切り替えられるようにする。</li><li>暗号機能を交換可能な構成にする。</li><li>新規構築・システム更改時に対応要件を組み込む。</li><li>電子証明書の再発行に備える。</li><li>システム間の互換性を検証する。</li></ul>\n<p>2014年度には、政府認証基盤や各府省庁の対象となる電子署名関連の暗号移行がおおむね完了したことが確認されている。</p>\n<p>現在注目されている、暗号技術を柔軟に交換できる仕組み、いわゆるクリプト・アジリティに相当する考え方は、既にこの時代から存在していた。</p>\n<h3 id=\"Windowsの暗号移行\">Windowsの暗号移行</h3>\n<p>2019年、MicrosoftはWindowsの更新プログラムに使用する電子署名をSHA-1からSHA-2へ移行した。</p>\n<p>一部の古いWindows環境では、利用企業に求められた対応は、必要な更新プログラムの適用と再起動だった。</p>\n<p>暗号アルゴリズムを自社で実装する必要はなかった。</p>\n<p>暗号技術の移行が、利用企業にとっては通常のパッチ適用作業になっていたのである。</p>\n<p>一方、必要な更新プログラムを適用しなかった対象端末では、移行後のWindows更新プログラムを適用できなくなった。</p>\n<p>作業自体は通常の更新業務であっても、対応を怠ればセキュリティの維持に支障が生じる。</p>\n<p>今回のPQC対応は過去の移行よりも広範囲に及ぶが、企業が対応を考えるうえで、この役割分担は参考になる。</p>\n<h2 id=\"4-ベンダーが対応し-利用企業が導入する\">4. ベンダーが対応し、利用企業が導入する</h2>\n<p>企業が購入した製品や契約しているサービスでは、基本的に提供元が新しい暗号技術を実装する。</p>\n<p>利用企業は、提供された機能を導入する。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>段階</th><th>製品ベンダー・事業者</th><th>利用企業</th></tr></thead><tbody><tr><td>準備</td><td>対応方針の公表</td><td>対応予定の確認</td></tr><tr><td>機能提供</td><td>対応版や設定機能の提供</td><td>更新・設定変更の検討</td></tr><tr><td>移行</td><td>新旧方式の併存への対応</td><td>動作確認・段階的な切り替え</td></tr><tr><td>廃止</td><td>旧方式のサポート終了</td><td>未移行システムの解消</td></tr></tbody></table></div>\n<p>既存製品に対応機能が提供されなければ、買い替えや改修を検討する。</p>\n<p>独自開発システムの場合は、企業自身が製品ベンダーとしての役割も担う。</p>\n<p>この考え方を出発点とすると、企業が行うべき作業を大きく4種類に分類できる。</p>\n<h2 id=\"5-PQC対応を4種類に分類する\">5. PQC対応を4種類に分類する</h2>\n<h3 id=\"サービス提供事業者が対応するもの\">① サービス提供事業者が対応するもの</h3>\n<p>主な対象</p>\n<ul><li>業務用SaaS</li><li>クラウド型メールサービス</li><li>クラウド型会計システム</li><li>マネージドサービス</li></ul>\n<p>暗号機能をサービス提供事業者が管理している場合、対応が事業者側で完結し、利用企業による特別な設定変更が不要となることがある。</p>\n<p>実際、CloudflareはPQC対応を標準機能として提供していく方針を公表している。</p>\n<p>利用企業が行うべきことは、事業者の対応方針と対応範囲の確認である。</p>\n<p>ただし、自社側の端末や外部システムとの連携部分は別途確認する必要がある。</p>\n<h3 id=\"ソフトウェアの更新で対応するもの\">② ソフトウェアの更新で対応するもの</h3>\n<p>主な対象</p>\n<ul><li>Windows・Linux</li><li>Android・iOS</li><li>Webブラウザ</li><li>OpenSSL・OpenSSH</li><li>各種業務アプリケーション</li></ul>\n<p>対応機能が標準で有効となる製品では、必要なバージョンへの更新が主な作業となる。</p>\n<p>既に具体的な対応も進んでいる。</p>\n<p>Chromeではバージョン131からML-KEMを利用した鍵共有が標準で有効化されている。</p>\n<p>OpenSSL 3.5ではPQCアルゴリズムが実装され、TLS通信においてもPQCと従来方式を組み合わせた鍵共有が優先される。</p>\n<p>これらの対応には、既存のバージョン管理やパッチ管理の仕組みを活用できる。</p>\n<h3 id=\"更新と設定変更によって対応するもの\">③ 更新と設定変更によって対応するもの</h3>\n<p>主な対象</p>\n<div class=\"table-wrap\"><table><thead><tr><th>製品群</th><th>製品例</th><th>主な対応</th></tr></thead><tbody><tr><td>ファイアウォール</td><td>FortiGate、Cisco製品</td><td>VPN設定変更</td></tr><tr><td>VPN装置</td><td>各社VPN製品</td><td>鍵共有方式の変更</td></tr><tr><td>ロードバランサー</td><td>F5製品等</td><td>TLS設定変更</td></tr><tr><td>Webサーバー</td><td>Apache、Nginx、IIS</td><td>TLS・証明書設定変更</td></tr><tr><td>認証基盤</td><td>Microsoft AD CS</td><td>認証局・証明書の変更</td></tr><tr><td>クラウド鍵管理</td><td>AWS KMS</td><td>SDK更新・接続設定変更</td></tr></tbody></table></div>\n<p>対応機能を利用できるようにするだけではなく、実際に有効化する作業が必要となる製品群である。</p>\n<p>例えばFortiGateでは、PQCを利用したIPsec VPNの鍵共有機能が提供されており、公式ドキュメントには設定方法が掲載されている。</p>\n<p>AWS KMSでもPQC対応のTLS接続が提供されている。利用するSDKや実行環境によって、更新だけで対応できるものと、設定変更が必要なものがある。</p>\n<p>企業側では、対応版への更新、設定変更、通信相手との互換性確認、動作試験を行う。</p>\n<p>これは既存のシステム変更管理業務の延長線上にある。</p>\n<h3 id=\"買い替えやシステム改修によって対応するもの\">④ 買い替えやシステム改修によって対応するもの</h3>\n<p>主な対象</p>\n<ul><li>サポート終了済みのネットワーク機器</li><li>古い業務システム</li><li>独自開発アプリケーション</li><li>HSMなどの暗号専用機器</li><li>ICカード</li><li>IoT機器</li><li>工場の制御システム</li></ul>\n<p>PQCに対応する更新プログラムが提供されない製品や、処理能力・記憶容量などに制約がある機器では、更改や改修が必要となる場合がある。</p>\n<p>この分類で重要なのは、対応の必要性だけでなく、対応に要する時間である。</p>\n<p>長期間使用する製品や、容易に停止できないシステムについては、早期に対応可能性を確認し、更改計画に反映する必要がある。</p>\n<p>---</p>\n<p>4種類の対応をまとめると、以下のようになる。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>分類</th><th>利用企業が行うこと</th></tr></thead><tbody><tr><td>事業者対応型</td><td>対応状況と対応範囲の確認</td></tr><tr><td>更新型</td><td>ソフトウェア更新</td></tr><tr><td>設定変更型</td><td>更新・設定変更・動作試験</td></tr><tr><td>更改・改修型</td><td>製品更改・システム改修</td></tr></tbody></table></div>\n<p>この分類は最初の整理に使用するものである。具体的な移行方法は製品の機能単位で判断する。同じWindowsでも、TLS通信とSecure Bootでは対応方法が異なるためだ。</p>\n<h2 id=\"6-暗号資産の棚卸しは-IT資産台帳から始める\">6. 暗号資産の棚卸しは、IT資産台帳から始める</h2>\n<p>暗号技術の利用状況を把握することは重要である。</p>\n<p>しかし、企業の担当者が初めからすべてのシステムに組み込まれている暗号技術を調査することは難しい。</p>\n<p>そこで、まず既存のIT資産台帳を利用する。</p>\n<p>利用している製品・サービスに対して、先ほどの4分類を適用し、対応状況を整理する。</p>\n<h3 id=\"PQC対応管理のイメージ\">PQC対応管理のイメージ</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>管理対象</th><th>対応方法</th><th>対応状況</th><th>担当部門</th></tr></thead><tbody><tr><td>業務用SaaS</td><td>事業者対応</td><td>方針確認中</td><td>サービス管理部門</td></tr><tr><td>社員PC</td><td>更新</td><td>対応版調査中</td><td>IT運用部門</td></tr><tr><td>VPN装置</td><td>更新・設定変更</td><td>検証予定</td><td>インフラ部門</td></tr><tr><td>Webサーバー</td><td>更新・設定変更</td><td>調査中</td><td>システム管理部門</td></tr><tr><td>旧型機器</td><td>更改</td><td>ベンダー回答待ち</td><td>資産管理部門</td></tr><tr><td>独自開発システム</td><td>改修</td><td>影響調査中</td><td>開発部門</td></tr></tbody></table></div>\n<p>この段階で重要なのは、どの暗号アルゴリズムを使用しているかをすべて明らかにすることではない。</p>\n<ul><li>何を利用しているのか。</li><li>誰が対応するのか。</li><li>どのような対応が必要なのか。</li><li>いつ対応できるのか。</li></ul>\n<p>まずは、移行に向けた全体像を把握する。</p>\n<p>その後、設計書、構成情報、電子証明書、ソフトウェア依存関係、通信情報などを用いて、機能単位の暗号利用状況を調査する。</p>\n<p>IT資産台帳を暗号調査の入口として利用し、段階的に詳細化するのである。</p>\n<h2 id=\"7-すべてのシステムを同時に移行する必要はない\">7. すべてのシステムを同時に移行する必要はない</h2>\n<p>PQCへの移行には優先順位が必要である。</p>\n<p>特に以下のシステムは、早期に対応を検討する必要がある。</p>\n<ul><li>長期間保護する必要がある情報を取り扱うシステム</li><li>重要な情報を外部と送受信するシステム</li><li>複数のシステムに影響する認証基盤</li><li>長期間使用する予定の機器</li><li>更改や改修に長期間を要するシステム</li></ul>\n<p>日本政府は、政府機関等の対象システムについて、原則2035年を目途にPQCへ移行する方向性を示している。</p>\n<p>これは民間企業すべてに適用される一律の期限ではない。</p>\n<p>自社の情報資産やシステムの利用期間、規制・契約条件などを踏まえ、必要な移行時期を判断することが重要である。</p>\n<h2 id=\"8-企業が今から始めるべきこと\">8. 企業が今から始めるべきこと</h2>\n<p>ここまでの内容を整理すると、企業が今から取り組むべきことは以下の7項目となる。</p>\n<ol><li>PQC対応を管理する責任者を決める。</li><li>既存のIT資産台帳を確認する。</li><li>ベンダーやサービス事業者の対応方針を確認する。</li><li>対応主体と対応方法を4種類に分類する。</li><li>優先的に移行すべき情報・システムを特定する。</li><li>新規調達時にPQCへの対応予定を確認する。</li><li>システム更改・変更管理計画にPQC対応を組み込む。</li></ol>\n<p>特に、新規調達時の確認は今から実施できる。</p>\n<p>例えば、今後10年間使用する予定の機器を購入した後で、PQCに対応できないことが判明すれば、予定より早い更改が必要になる。</p>\n<p>対応予定を調達時に確認しておくことで、将来の追加費用や移行負担を抑えることにつながる。</p>\n<h3 id=\"まず実施するなら-この2つ\">まず実施するなら、この2つ</h3>\n<p>すべての取り組みを一度に始める必要はない。</p>\n<p>具体的な第一歩として、以下の2つを提案する。</p>\n<ul><li>現在使用している主要製品について、ベンダーのPQC対応方針を確認する。</li><li>これから購入する製品について、PQC対応予定を確認する。</li></ul>\n<p>これだけでも、自社がどのような対応を必要とするのか、将来どのような課題が発生するのかが見え始める。</p>\n<h2 id=\"おわりに\">おわりに</h2>\n<p>PQC対応は、新しい暗号技術を導入する技術的な課題であると同時に、企業のIT資産管理、調達管理、変更管理、リスク管理の課題でもある。</p>\n<p>多くの企業にとって、実際の対応はソフトウェア更新、設定変更、電子証明書の交換、機器更改、システム改修といった既存のIT運用業務の延長線上にある。</p>\n<p>最初からすべての暗号技術を理解する必要はない。</p>\n<p>まず、現在使用している製品・サービスを確認する。</p>\n<p>次に、誰が対応し、どのような作業が必要になるのかを整理する。</p>\n<p>そのうえで詳細な暗号調査を進め、移行計画を具体化する。</p>\n<p>PQC対応の第一歩は、未知の暗号技術を学ぶことではなく、今使っているIT資産を知ることである。</p>\n<p>---</p>\n<h2 id=\"参考資料\">参考資料</h2>\n<h3 id=\"政府・公的機関\">政府・公的機関</h3>\n<ul><li><a href=\"https://www.cryptrec.go.jp/list/cryptrec-ls-0001-2026.pdf\" rel=\"noopener\">CRYPTREC暗号リスト（2026年12月25日改定版）</a></li><li><a href=\"https://www.cryptrec.go.jp/list/cryptrec-ls-0001-2022r2.pdf\" rel=\"noopener\">CRYPTREC暗号リスト（2026年3月30日版）</a></li><li><a href=\"https://www.cryptrec.go.jp/method.html\" rel=\"noopener\">CRYPTREC暗号の仕様書</a></li><li><a href=\"https://www.cas.go.jp/jp/seisaku/pqc/kanjikai/dai5/sankou1.pdf\" rel=\"noopener\">政府機関等におけるPQC移行に関する中間とりまとめの概要</a></li><li><a href=\"https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d\" rel=\"noopener\">デジタル庁：PQC移行タスクフォース</a></li><li><a href=\"https://www.cyber.go.jp/policy/group/general/res_niscrypt.html\" rel=\"noopener\">政府機関のSHA-1及びRSA1024に係る移行指針（2008年）</a></li><li><a href=\"https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2014.pdf#page=83\" rel=\"noopener\">サイバーセキュリティ2014の実施状況・政府機関における暗号移行（PDF83ページ）</a></li><li><a href=\"https://www.cyber.go.jp/pdf/policy/kihon-s/jseval_2014.pdf#page=142\" rel=\"noopener\">政府機関の暗号移行指針・設計要件及び移行スケジュール</a></li></ul>\n<h3 id=\"製品ベンダー・技術資料\">製品ベンダー・技術資料</h3>\n<ul><li><a href=\"https://support.microsoft.com/ja-jp/servicing/os/windows/2020/09/2019-sha-2-code-signing-support-requirement-for-windows-and-wsus\" rel=\"noopener\">Microsoft：Windows及びWSUSのSHA-2コード署名のサポート要件</a></li><li><a href=\"https://new.chromium.org/Home/chromium-security/quarterly-updates/\" rel=\"noopener\">Chromium Security：Quarterly Updates</a></li><li><a href=\"https://www.chromium.org/Home/chromium-security/post-quantum-pki-design/\" rel=\"noopener\">Chromium Security：Building a Deployable Post-quantum Web PKI</a></li><li><a href=\"https://openssl-library.org/news/openssl-3.5-notes/index.html\" rel=\"noopener\">OpenSSL 3.5 Release Notes</a></li><li><a href=\"https://docs.fortinet.com/document/fortigate/latest/administration-guide/229631/post-quantum-cryptography-for-ipsec-key-exchange\" rel=\"noopener\">Fortinet：Post-Quantum Cryptography for IPsec key exchange</a></li><li><a href=\"https://docs.aws.amazon.com/sdkref/latest/guide/pqtls-details.html\" rel=\"noopener\">AWS：Enabling hybrid post-quantum TLS</a></li><li><a href=\"https://blog.cloudflare.com/project-quantum-leap/\" rel=\"noopener\">Cloudflare：Project Quantum Leap</a></li><li><a href=\"https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices\" rel=\"noopener\">Microsoft：PQC対応Secure Bootの要件</a></li></ul>\n<p>※本記事の4分類および実践手順はARGUS独自の提案である。製品対応状況の参照時点は2026年12月26日。</p>"
+  },
   {
    "id": "20261226-001",
    "title": "受発注システム「MOS」で情報漏えい確認　実在の注文情報を含む偽の支払い案内も",

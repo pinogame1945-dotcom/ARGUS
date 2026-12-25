@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2099,
+ "current_total": 2102,
  "previous_total": 1284,
- "change_pct": 63.5,
+ "change_pct": 63.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -36,11 +36,11 @@
   },
   {
    "name": "incransom",
-   "count": 48
+   "count": 49
   },
   {
    "name": "rhysida",
-   "count": 45
+   "count": 46
   },
   {
    "name": "alduin",
@@ -123,13 +123,13 @@
    "diff": 28
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -141,10 +141,10 @@
    "diff": 17
   },
   {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
+   "name": "rhysida",
+   "current": 46,
+   "previous": 29,
+   "diff": 17
   },
   {
    "name": "gorgona",
@@ -153,9 +153,9 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 45,
-   "previous": 29,
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
    "diff": 16
   }
  ],
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 135,
+   "current": 137,
    "previous": 0,
-   "diff": 135
+   "diff": 137
   },
   {
    "name": "GB",
@@ -186,20 +186,20 @@
   },
   {
    "name": "FR",
-   "current": 46,
+   "current": 45,
    "previous": 21,
-   "diff": 25
-  },
-  {
-   "name": "BR",
-   "current": 35,
-   "previous": 16,
-   "diff": 19
+   "diff": 24
   },
   {
    "name": "Brazil",
    "current": 19,
    "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "BR",
+   "current": 35,
+   "previous": 16,
    "diff": 19
   },
   {
@@ -229,15 +229,15 @@
    "diff": 480
   },
   {
+   "name": "Professional Services",
+   "current": 205,
+   "previous": 151,
+   "diff": 54
+  },
+  {
    "name": "Healthcare",
    "current": 214,
    "previous": 161,
-   "diff": 53
-  },
-  {
-   "name": "Professional Services",
-   "current": 204,
-   "previous": 151,
    "diff": 53
   },
   {
@@ -266,9 +266,9 @@
   },
   {
    "name": "Transportation",
-   "current": 61,
+   "current": 62,
    "previous": 40,
-   "diff": 21
+   "diff": 22
   },
   {
    "name": "Agriculture and Food Production",

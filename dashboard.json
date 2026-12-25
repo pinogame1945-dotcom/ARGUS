@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T18:24:02.381900+00:00",
+ "generated_at": "2026-12-25T19:22:02.906417+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32030,
-  "recent_30d": 2099,
+  "total": 32033,
+  "recent_30d": 2102,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -35,11 +35,11 @@
    },
    {
     "name": "incransom",
-    "count": 48
+    "count": 49
    },
    {
     "name": "rhysida",
-    "count": 45
+    "count": 46
    },
    {
     "name": "alduin",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 643
+    "count": 645
    },
    {
     "name": "不明",
@@ -113,7 +113,7 @@
    },
    {
     "name": "スペイン",
-    "count": 25
+    "count": 26
    },
    {
     "name": "フィリピン",
@@ -139,11 +139,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 204
+    "count": 205
    },
    {
     "name": "製造業",
-    "count": 186
+    "count": 187
    },
    {
     "name": "テクノロジー",
@@ -167,7 +167,7 @@
    },
    {
     "name": "運輸",
-    "count": 61
+    "count": 62
    },
    {
     "name": "宿泊・観光",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1954
+    "count": 1957
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.1,
+  "country_known_pct": 72.2,
   "sector_known_pct": 77.1
  },
  "commercial_ok_only": {
-  "total": 16925,
-  "recent_30d": 967,
+  "total": 16937,
+  "recent_30d": 979,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -526,7 +526,7 @@
    },
    {
     "name": "n0n",
-    "count": 47
+    "count": 48
    },
    {
     "name": "qilin",
@@ -537,16 +537,16 @@
     "count": 27
    },
    {
-    "name": "rhysida",
-    "count": 21
+    "name": "memory hole",
+    "count": 25
    },
    {
-    "name": "memory hole",
-    "count": 20
+    "name": "rhysida",
+    "count": 22
    },
    {
     "name": "incransom",
-    "count": 16
+    "count": 17
    },
    {
     "name": "sanguis",
@@ -580,23 +580,31 @@
    },
    {
     "name": "アメリカ",
-    "count": 239
+    "count": 242
    },
    {
     "name": "ドイツ",
     "count": 25
    },
    {
+    "name": "ブラジル",
+    "count": 19
+   },
+   {
     "name": "カナダ",
     "count": 19
    },
    {
-    "name": "ブラジル",
-    "count": 18
-   },
-   {
     "name": "イギリス",
     "count": 17
+   },
+   {
+    "name": "ロシア",
+    "count": 12
+   },
+   {
+    "name": "イタリア",
+    "count": 11
    },
    {
     "name": "インド",
@@ -607,7 +615,11 @@
     "count": 11
    },
    {
-    "name": "ロシア",
+    "name": "フランス",
+    "count": 10
+   },
+   {
+    "name": "スペイン",
     "count": 10
    },
    {
@@ -619,18 +631,6 @@
     "count": 10
    },
    {
-    "name": "フランス",
-    "count": 9
-   },
-   {
-    "name": "スペイン",
-    "count": 9
-   },
-   {
-    "name": "イタリア",
-    "count": 9
-   },
-   {
     "name": "中国",
     "count": 8
    }
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 486
+    "count": 492
    },
    {
     "name": "医療",
@@ -646,11 +646,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 69
+    "count": 71
    },
    {
     "name": "製造業",
-    "count": 59
+    "count": 60
    },
    {
     "name": "テクノロジー",
@@ -673,12 +673,12 @@
     "count": 26
    },
    {
-    "name": "宿泊・観光",
-    "count": 22
+    "name": "運輸",
+    "count": 24
    },
    {
-    "name": "運輸",
-    "count": 21
+    "name": "宿泊・観光",
+    "count": 22
    },
    {
     "name": "エネルギー・公益",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 967
+    "count": 979
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 53.3,
-  "sector_known_pct": 54.1
+  "country_known_pct": 53.8,
+  "sector_known_pct": 54.0
  }
 }
