@@ -98,12 +98,46 @@ body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;
 body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
 body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
 @media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+
+/* ARGUS design Phase 3: top page hierarchy + chart tokens (2026-12-26) */
+.hero-stats{display:grid;grid-template-columns:1.4fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0 0}
+.sub-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-top:0;margin:0 0 12px}
+.tile{background:var(--panel);padding:16px;min-width:0}
+.tile .label{font-size:11px;letter-spacing:.14em;color:var(--muted);margin:0 0 8px}
+.tile .value{font-size:44px;line-height:1.1;font-weight:650;font-variant-numeric:tabular-nums}
+.tile .detail{color:var(--muted);font-size:12.5px;margin-top:8px;font-variant-numeric:tabular-nums}
+.tile.japan{border-left:3px solid var(--red)}
+.sub-stats .tile{padding:12px 16px}
+.sub-stats .value{font-size:24px}
+.sub-stats .tile.wide{grid-column:span 2}
+.tile .spark{height:28px;margin-top:10px}
+.delta{font-size:13px}
+.up{color:var(--red)}
+.bar{margin:4px 0;font-variant-numeric:tabular-nums}
+.bar .name{color:var(--text)}
+.bar .count{text-align:right;color:var(--muted)}
+.track{background:var(--surface2);height:10px}
+.fill{background:#5f7d9c;height:10px}
+.bar.jp .name{color:var(--text);font-weight:700}
+.bar.jp .fill{background:var(--red)}
+.row{padding:10px 0;font-variant-numeric:tabular-nums}
+.row .meta{font-variant-numeric:tabular-nums;line-height:1.55}
+#vuln>.sub,#news .sub{margin-top:2px}
+section{margin:36px 0}
+section h2{letter-spacing:.06em}
+@media(max-width:640px){
+.hero-stats{grid-template-columns:1fr 1fr}
+.tile{padding:12px}.tile .value{font-size:30px}
+.sub-stats{grid-template-columns:1fr 1fr}
+.sub-stats .value{font-size:21px}
+.bar{grid-template-columns:92px 1fr 40px}
+}
 </style><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ARGUS","url":"https://argus-jp.com/","description":"最新の脆弱性情報を15分間隔で収集。CVSS・EPSS・CISA KEV・独自警戒モデルMCSSによる脆弱性評価、技術解説、ランサムウェア被害動向を日本語で提供するセキュリティ情報サイト。","inLanguage":"ja"}</script>
 </head><body><main>
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ARGUS — ランサムウェア動向</h1><div class="tabs"><a href="index.html" class="active">ランサムウェア動向</a><a href="/vuln/" class="">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="news.html" class="">セキュリティニュース</a><a href="feature.html">特集</a></div>
 <div class="sub" id="updated"></div>
 <nav class="nav"><a href="scs/">SCS CENTER</a><a href="search.html">企業名検索</a><a href="japan.html">日本関連</a><a href="report.html">週間レポート</a></nav>
-<div class="kpi" id="kpi"></div><div class="cards" id="cards"></div>
+<div class="hero-stats" id="kpi"></div><div class="sub-stats" id="cards"></div>
 <section><h2>最新掲載</h2><div id="latest"></div></section>
 <section><h2>脆弱性情報（KEV新規追加）</h2><div id="vuln">読み込み中…</div></section>
 <section><h2>セキュリティニュース</h2><div id="news">読み込み中…</div></section>
@@ -116,10 +150,10 @@ body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);bo
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 function bars(el,items){const max=Math.max(...items.map(i=>i.count),1);
- el.innerHTML=items.map(i=>`<div class="bar"><span class="name">${esc(i.name??i.month)}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span>${i.count}</span></div>`).join("");}
+ el.innerHTML=items.map(i=>`<div class="bar${String(i.name??"").includes("日本")?" jp":""}"><span class="name">${esc(i.name??i.month)}</span><span class="track"><span class="fill" style="display:block;width:${i.count/max*100}%"></span></span><span class="count">${i.count.toLocaleString()}</span></div>`).join("");}
 
-function spark(vals){const max=Math.max(...vals,1);const pts=vals.map((v,i)=>`${i/(vals.length-1)*100},${34-v/max*30}`).join(" ");
- return `<svg class="spark" viewBox="0 0 100 36" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="#8a8578" stroke-width="2"/></svg>`;}
+function spark(vals,hero){const max=Math.max(...vals,1);const pts=vals.map((v,i)=>`${i/(vals.length-1)*100},${34-v/max*30}`).join(" ");
+ return `<svg class="spark" viewBox="0 0 100 36" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${hero?"#d21f3c":"#7d8ea3"}" stroke-width="2"/></svg>`;}
 function delta(cur,prev){if(!prev||prev<50)return '<span class="delta flat">参考値</span>';
  const p=Math.round((cur-prev)/prev*100);const cls=p>0?"up":p<0?"down":"flat";
  return `<span class="delta ${cls}">${p>0?"+":""}${p}%</span>`;}
@@ -136,18 +170,18 @@ Promise.all(["dashboard.json","japan.json","search-recent.json"].map(u=>fetch(u+
  const since30=new Date(Date.now()-30*86400000).toISOString().slice(0,10);
  const active=new Set(search.filter(x=>x.date>=since30).map(x=>x.group)).size;
  const countries=new Set(search.filter(x=>x.date>=since30&&x.country&&x.country!=="不明").map(x=>x.country)).size;
- document.getElementById("kpi").innerHTML=[
-  ["過去24時間",sum(d1),sum(d1p),daily(search,14)],
-  ["過去7日間",sum(d7),sum(d7p),d7],
-  ["過去30日間",sum(d30),sum(d30p),d30],
-  ["アクティブグループ（30日）",active,null,daily(search,30)],
-  ["被害国数（30日・判明分）",countries,null,daily(search,30)]
- ].map(([l,n,p,vals])=>`<div class="card"><div class="label">${l}</div><div class="num">${n.toLocaleString()}${p===null?"":delta(n,p)}</div><div class="sub">${p===null?"": "前期間 "+p.toLocaleString()+"件"}</div>${spark(vals)}</div>`).join("");
+ document.getElementById("kpi").innerHTML=
+  `<div class="tile"><div class="label">過去30日間</div><div class="value">${sum(d30).toLocaleString()}${delta(sum(d30),sum(d30p))}</div><div class="detail">前期間 ${sum(d30p).toLocaleString()}件</div>${spark(d30,true)}</div>`+
+  `<div class="tile japan"><div class="label">日本関連（推定）</div><div class="value">${jp.japan_related.toLocaleString()}</div><div class="detail"><a href="japan.html">日本関連の一覧へ</a></div></div>`;
  document.getElementById("cards").innerHTML=[
-  [a.total,"統合事案（累計）"],[jp.japan_related,"日本関連（推定）"],
-  [a.country_known_pct+"%","国 判明率（30日）"],
-  [a.sector_known_pct+"%","業種 判明率（30日）"]
- ].map(([n,l])=>`<div class="card"><div class="num">${typeof n==="number"?n.toLocaleString():n}</div><div class="sub">${l}</div></div>`).join("");
+  ["過去24時間",sum(d1).toLocaleString()+delta(sum(d1),sum(d1p)),"前期間 "+sum(d1p).toLocaleString()+"件",spark(daily(search,14)),""],
+  ["過去7日間",sum(d7).toLocaleString()+delta(sum(d7),sum(d7p)),"前期間 "+sum(d7p).toLocaleString()+"件",spark(d7),""],
+  ["アクティブグループ（30日）",active.toLocaleString(),"","",""],
+  ["被害国数（30日・判明分）",countries.toLocaleString(),"","",""],
+  ["統合事案（累計）",a.total.toLocaleString(),"",""," wide"],
+  ["国 判明率（30日）",a.country_known_pct+"%","","",""],
+  ["業種 判明率（30日）",a.sector_known_pct+"%","","",""]
+ ].map(([l,v,detail,sp,cls])=>`<div class="tile${cls}"><div class="label">${l}</div><div class="value">${v}</div>${detail?`<div class="detail">${detail}</div>`:""}${sp}</div>`).join("");
  document.getElementById("latest").innerHTML=search.slice(0,15).map(x=>`<div class="row"><div><a href="victim.html?name=${encodeURIComponent(x.victim)}">${esc(x.victim_ja||x.victim)}</a>${x.country&&x.country!=="不明"?`<span class="badge">${esc(x.country)}</span>`:""}${x.sector&&x.sector!=="不明"?`<span class="badge">${esc(x.sector)}${x.sector_inferred?"（推定）":""}</span>`:""}${x.grade==="複数ソース一致"?`<span class="badge">${esc(x.grade)}</span>`:""}</div><div class="meta">${esc(x.date)}<br><a href="group.html?name=${encodeURIComponent(x.group)}">${esc(x.group)}</a></div></div>`).join("");
  bars(document.getElementById("months"),a.by_month.slice(-24));
  bars(document.getElementById("groups"),a.by_group_30d);
