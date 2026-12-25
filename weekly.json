@@ -1,14 +1,14 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 448,
+ "current_total": 453,
  "previous_total": 781,
- "change_pct": -42.6,
+ "change_pct": -42.0,
  "change_note": null,
  "group_ranking": [
   {
    "name": "thegentlemen",
-   "count": 68
+   "count": 73
   },
   {
    "name": "bavacai",
@@ -70,20 +70,20 @@
  "group_contribution": [
   {
    "name": "thegentlemen",
-   "current": 68,
+   "current": 73,
    "previous": 31,
-   "diff": 37
-  },
-  {
-   "name": "everest",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
+   "diff": 42
   },
   {
    "name": "redwire",
    "current": 19,
    "previous": 3,
+   "diff": 16
+  },
+  {
+   "name": "everest",
+   "current": 16,
+   "previous": 0,
    "diff": 16
   },
   {
@@ -123,6 +123,12 @@
    "diff": 5
   },
   {
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
@@ -130,12 +136,6 @@
   },
   {
    "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -153,24 +153,24 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
-   "current": 5,
-   "previous": 2,
+   "name": "paradox",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 122,
+   "current": 123,
    "previous": 10,
-   "diff": 112
+   "diff": 113
   },
   {
    "name": "Germany",
-   "current": 12,
+   "current": 13,
    "previous": 2,
-   "diff": 10
+   "diff": 11
   },
   {
    "name": "UK",
@@ -191,19 +191,13 @@
    "diff": 6
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "Netherlands",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "Thailand",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -215,7 +209,13 @@
    "diff": 5
   },
   {
-   "name": "Indonesia",
+   "name": "NZ",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "Australia",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -241,15 +241,15 @@
    "diff": 11
   },
   {
-   "name": "Healthcare",
-   "current": 54,
-   "previous": 45,
-   "diff": 9
-  },
-  {
    "name": "Other",
    "current": 25,
    "previous": 16,
+   "diff": 9
+  },
+  {
+   "name": "Healthcare",
+   "current": 54,
+   "previous": 45,
    "diff": 9
   },
   {
@@ -265,12 +265,6 @@
    "diff": 6
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 10,
-   "previous": 8,
-   "diff": 2
-  },
-  {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
@@ -280,6 +274,12 @@
    "name": "Energy & Utilities",
    "current": 13,
    "previous": 11,
+   "diff": 2
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 10,
+   "previous": 8,
    "diff": 2
   }
  ],

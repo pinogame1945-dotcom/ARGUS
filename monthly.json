@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2086,
+ "current_total": 2091,
  "previous_total": 1284,
- "change_pct": 62.5,
+ "change_pct": 62.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 214
+   "count": 219
   },
   {
    "name": "n0n",
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 214,
+   "current": 219,
    "previous": 133,
-   "diff": 81
+   "diff": 86
   },
   {
    "name": "medusalocker",
@@ -141,12 +141,6 @@
    "diff": 17
   },
   {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
@@ -156,6 +150,12 @@
    "name": "rhysida",
    "current": 45,
    "previous": 29,
+   "diff": 16
+  },
+  {
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
    "diff": 16
   }
  ],
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 132,
+   "current": 133,
    "previous": 0,
-   "diff": 132
+   "diff": 133
   },
   {
    "name": "GB",
@@ -210,9 +210,9 @@
   },
   {
    "name": "Germany",
-   "current": 14,
+   "current": 15,
    "previous": 0,
-   "diff": 14
+   "diff": 15
   },
   {
    "name": "AU",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 470,
+   "current": 475,
    "previous": 1,
-   "diff": 469
+   "diff": 474
   },
   {
    "name": "Healthcare",
@@ -265,15 +265,15 @@
    "diff": 24
   },
   {
-   "name": "Transportation",
-   "current": 60,
-   "previous": 40,
-   "diff": 20
-  },
-  {
    "name": "Agriculture and Food Production",
    "current": 40,
    "previous": 20,
+   "diff": 20
+  },
+  {
+   "name": "Transportation",
+   "current": 60,
+   "previous": 40,
    "diff": 20
   },
   {
