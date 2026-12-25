@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2079,
+ "current_total": 2086,
  "previous_total": 1284,
- "change_pct": 61.9,
+ "change_pct": 62.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 207
+   "count": 214
   },
   {
    "name": "n0n",
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 207,
+   "current": 214,
    "previous": 133,
-   "diff": 74
+   "diff": 81
   },
   {
    "name": "medusalocker",
@@ -141,9 +141,9 @@
    "diff": 17
   },
   {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
+   "name": "rhysida",
+   "current": 45,
+   "previous": 29,
    "diff": 16
   },
   {
@@ -153,9 +153,9 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 45,
-   "previous": 29,
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
    "diff": 16
   }
  ],
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 126,
+   "current": 132,
    "previous": 0,
-   "diff": 126
+   "diff": 132
   },
   {
    "name": "GB",
@@ -224,20 +224,20 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 466,
+   "current": 470,
    "previous": 1,
-   "diff": 465
+   "diff": 469
+  },
+  {
+   "name": "Healthcare",
+   "current": 214,
+   "previous": 161,
+   "diff": 53
   },
   {
    "name": "Professional Services",
    "current": 203,
    "previous": 151,
-   "diff": 52
-  },
-  {
-   "name": "Healthcare",
-   "current": 213,
-   "previous": 161,
    "diff": 52
   },
   {
@@ -253,22 +253,16 @@
    "diff": 33
   },
   {
-   "name": "Technology",
-   "current": 168,
-   "previous": 143,
+   "name": "Government & Defense",
+   "current": 62,
+   "previous": 37,
    "diff": 25
   },
   {
-   "name": "Government & Defense",
-   "current": 61,
-   "previous": 37,
+   "name": "Technology",
+   "current": 167,
+   "previous": 143,
    "diff": 24
-  },
-  {
-   "name": "Agriculture and Food Production",
-   "current": 40,
-   "previous": 20,
-   "diff": 20
   },
   {
    "name": "Transportation",
@@ -277,10 +271,16 @@
    "diff": 20
   },
   {
+   "name": "Agriculture and Food Production",
+   "current": 40,
+   "previous": 20,
+   "diff": 20
+  },
+  {
    "name": "Hospitality",
-   "current": 48,
+   "current": 49,
    "previous": 30,
-   "diff": 18
+   "diff": 19
   }
  ],
  "new_groups": [

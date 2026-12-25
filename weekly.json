@@ -1,14 +1,14 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 441,
+ "current_total": 448,
  "previous_total": 781,
- "change_pct": -43.5,
+ "change_pct": -42.6,
  "change_note": null,
  "group_ranking": [
   {
    "name": "thegentlemen",
-   "count": 61
+   "count": 68
   },
   {
    "name": "bavacai",
@@ -70,20 +70,20 @@
  "group_contribution": [
   {
    "name": "thegentlemen",
-   "current": 61,
+   "current": 68,
    "previous": 31,
-   "diff": 30
-  },
-  {
-   "name": "redwire",
-   "current": 19,
-   "previous": 3,
-   "diff": 16
+   "diff": 37
   },
   {
    "name": "everest",
    "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "redwire",
+   "current": 19,
+   "previous": 3,
    "diff": 16
   },
   {
@@ -99,27 +99,27 @@
    "diff": 8
   },
   {
-   "name": "global secret group",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "falcon",
-   "current": 6,
-   "previous": 1,
+   "name": "global secret group",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
+   "name": "falcon",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
@@ -135,7 +135,7 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 116,
+   "current": 122,
    "previous": 10,
-   "diff": 106
+   "diff": 112
   },
   {
    "name": "Germany",
@@ -191,12 +191,6 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "NZ",
    "current": 5,
    "previous": 0,
@@ -209,13 +203,19 @@
    "diff": 5
   },
   {
-   "name": "Indonesia",
-   "current": 4,
+   "name": "Thailand",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   },
   {
-   "name": "Thailand",
+   "name": "Netherlands",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "Indonesia",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -236,14 +236,20 @@
   },
   {
    "name": "Hospitality",
-   "current": 20,
+   "current": 21,
    "previous": 10,
-   "diff": 10
+   "diff": 11
   },
   {
    "name": "Other",
    "current": 25,
    "previous": 16,
+   "diff": 9
+  },
+  {
+   "name": "Healthcare",
+   "current": 54,
+   "previous": 45,
    "diff": 9
   },
   {
@@ -253,27 +259,21 @@
    "diff": 8
   },
   {
-   "name": "Healthcare",
-   "current": 53,
-   "previous": 45,
-   "diff": 8
-  },
-  {
    "name": "Education",
-   "current": 14,
+   "current": 15,
    "previous": 9,
-   "diff": 5
-  },
-  {
-   "name": "Agriculture and Food Production",
-   "current": 10,
-   "previous": 8,
-   "diff": 2
+   "diff": 6
   },
   {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 10,
+   "previous": 8,
    "diff": 2
   },
   {
