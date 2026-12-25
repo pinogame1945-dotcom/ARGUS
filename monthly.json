@@ -141,15 +141,15 @@
    "diff": 16
   },
   {
-   "name": "qilin",
-   "current": 98,
-   "previous": 82,
-   "diff": 16
-  },
-  {
    "name": "sanguis",
    "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "qilin",
+   "current": 98,
+   "previous": 82,
    "diff": 16
   },
   {
@@ -215,9 +215,9 @@
    "diff": 14
   },
   {
-   "name": "US",
-   "current": 511,
-   "previous": 499,
+   "name": "AU",
+   "current": 24,
+   "previous": 12,
    "diff": 12
   }
  ],
@@ -229,15 +229,15 @@
    "diff": 464
   },
   {
-   "name": "Healthcare",
-   "current": 213,
-   "previous": 161,
-   "diff": 52
-  },
-  {
    "name": "Professional Services",
    "current": 203,
    "previous": 151,
+   "diff": 52
+  },
+  {
+   "name": "Healthcare",
+   "current": 213,
+   "previous": 161,
    "diff": 52
   },
   {
@@ -253,27 +253,27 @@
    "diff": 33
   },
   {
-   "name": "Technology",
-   "current": 167,
-   "previous": 143,
-   "diff": 24
-  },
-  {
    "name": "Government & Defense",
    "current": 61,
    "previous": 37,
    "diff": 24
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 40,
-   "previous": 20,
-   "diff": 20
+   "name": "Technology",
+   "current": 167,
+   "previous": 143,
+   "diff": 24
   },
   {
    "name": "Transportation",
    "current": 60,
    "previous": 40,
+   "diff": 20
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 40,
+   "previous": 20,
    "diff": 20
   },
   {
