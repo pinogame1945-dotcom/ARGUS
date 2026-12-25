@@ -75,15 +75,15 @@
    "diff": 42
   },
   {
-   "name": "everest",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "redwire",
    "current": 19,
    "previous": 3,
+   "diff": 16
+  },
+  {
+   "name": "everest",
+   "current": 16,
+   "previous": 0,
    "diff": 16
   },
   {
@@ -111,7 +111,19 @@
    "diff": 7
   },
   {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -129,27 +141,15 @@
    "diff": 5
   },
   {
-   "name": "vexy",
+   "name": "spacebears",
    "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
+   "previous": 1,
+   "diff": 4
   },
   {
    "name": "majinahanashi",
    "current": 4,
    "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 1,
    "diff": 4
   },
   {
@@ -191,7 +191,19 @@
    "diff": 6
   },
   {
+   "name": "Netherlands",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "Thailand",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -206,18 +218,6 @@
    "name": "Italy",
    "current": 8,
    "previous": 3,
-   "diff": 5
-  },
-  {
-   "name": "Netherlands",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
    "diff": 5
   }
  ],
@@ -247,15 +247,15 @@
    "diff": 10
   },
   {
-   "name": "Other",
-   "current": 25,
-   "previous": 16,
-   "diff": 9
-  },
-  {
    "name": "Healthcare",
    "current": 54,
    "previous": 45,
+   "diff": 9
+  },
+  {
+   "name": "Other",
+   "current": 25,
+   "previous": 16,
    "diff": 9
   },
   {
@@ -265,15 +265,15 @@
    "diff": 7
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 10,
-   "previous": 8,
-   "diff": 2
-  },
-  {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 10,
+   "previous": 8,
    "diff": 2
   },
   {
