@@ -112,6 +112,13 @@ h1{font-size:26px;line-height:1.35;margin:0 0 8px}
 .nav:not(#filter):not(#catfilter){gap:6px 16px;margin:10px 0 14px;font-size:12.5px}
 .nav:not(#filter):not(#catfilter) a{border:0;background:none;padding:2px 0;color:var(--muted)}
 @media(max-width:640px){.argusnav{gap:2px 14px;font-size:13.5px;margin-bottom:20px}.argusnav a.logo{font-size:21px;width:100%;margin-right:0}h1{font-size:22px}}
+/* ARGUS design fix 2026-12-26: collapsible explanation */
+.about{margin:12px 0}
+.about>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 14px;border:1px solid var(--line-strong,#3d4957);background:var(--panel);font-size:13.5px;font-weight:700;letter-spacing:.04em}
+.about>summary::-webkit-details-marker{display:none}
+.about>summary::after{content:"＋";color:var(--muted);font-weight:400}
+.about[open]>summary::after{content:"−"}
+.about .sub{margin:10px 2px;line-height:1.8}
 </style><style>.article p{margin:14px 0}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}</style>
 <style>
 /* ARGUS design Phase 4: list polish, Carbon principles + ARGUS face (2026-12-26) */
@@ -152,7 +159,7 @@ input[type=checkbox]{min-height:0}
 </style>
 </head><body><main>
 <header class="argusnav"><a class="logo" href="index.html">ARGUS</a><a href="index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="news.html" class="on">セキュリティニュース</a><a href="feature.html">特集</a></header><h1>セキュリティニュース</h1>
-<div class="sub">IPA・国家サイバー統括室・CISAなどの一次情報をもとに、論点を1つに絞って解説します。各記事に「ARGUSの見方」を付けています。</div>
+<details class="about"><summary>このページについて</summary><div class="sub">IPA・国家サイバー統括室・CISAなどの一次情報をもとに、論点を1つに絞って解説します。各記事に「ARGUSの見方」を付けています。</div></details>
 <nav class="nav"><a href="scs/">SCS CENTER</a></nav>
 <nav class="nav" id="filter"><span class="nav-label">種別</span><a href="#" data-filter="ALL">すべて</a><a href="#" data-filter="NEWS">通常ニュース</a><a href="#" data-filter="DEEP_DIVE">深掘りニュース</a><a href="#" data-filter="INSIGHT">INSIGHT（独自論考）</a></nav>
 <nav class="nav" id="catfilter"><span class="nav-label">カテゴリ</span></nav>
