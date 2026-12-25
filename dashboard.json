@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T19:23:44.770767+00:00",
+ "generated_at": "2026-12-25T20:22:35.205764+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32033,
-  "recent_30d": 2102,
+  "total": 32034,
+  "recent_30d": 2103,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 99
+    "count": 100
    },
    {
     "name": "medusalocker",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 650
+    "count": 651
    },
    {
     "name": "医療",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1957
+    "count": 1958
    }
   ],
   "jp_total": 214,
@@ -509,8 +509,8 @@
   "sector_known_pct": 77.1
  },
  "commercial_ok_only": {
-  "total": 16937,
-  "recent_30d": 979,
+  "total": 16938,
+  "recent_30d": 980,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -530,7 +530,7 @@
    },
    {
     "name": "qilin",
-    "count": 32
+    "count": 33
    },
    {
     "name": "braincipher",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 492
+    "count": 493
    },
    {
     "name": "医療",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 979
+    "count": 980
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 53.8,
+  "country_known_pct": 53.9,
   "sector_known_pct": 54.0
  }
 }

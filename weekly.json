@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 464,
+ "current_total": 465,
  "previous_total": 781,
- "change_pct": -40.6,
+ "change_pct": -40.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "qilin",
-   "count": 17
+   "count": 18
   },
   {
    "name": "everest",
@@ -99,13 +99,13 @@
    "diff": 8
   },
   {
-   "name": "x corp",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "global secret group",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -123,7 +123,7 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -135,7 +135,7 @@
    "diff": 5
   },
   {
-   "name": "vexy",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -153,7 +153,7 @@
    "diff": 4
   },
   {
-   "name": "interlock",
+   "name": "ransomhouse",
    "current": 5,
    "previous": 2,
    "diff": 3
@@ -197,18 +197,6 @@
    "diff": 5
   },
   {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "Italy",
-   "current": 8,
-   "previous": 3,
-   "diff": 5
-  },
-  {
    "name": "Netherlands",
    "current": 5,
    "previous": 0,
@@ -218,6 +206,18 @@
    "name": "DE",
    "current": 10,
    "previous": 5,
+   "diff": 5
+  },
+  {
+   "name": "NZ",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "Italy",
+   "current": 8,
+   "previous": 3,
    "diff": 5
   }
  ],
