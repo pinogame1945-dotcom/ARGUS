@@ -75,15 +75,15 @@
    "diff": 30
   },
   {
-   "name": "redwire",
-   "current": 19,
-   "previous": 3,
-   "diff": 16
-  },
-  {
    "name": "everest",
    "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "redwire",
+   "current": 19,
+   "previous": 3,
    "diff": 16
   },
   {
@@ -99,16 +99,22 @@
    "diff": 8
   },
   {
+   "name": "x corp",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
    "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "x corp",
-   "current": 7,
+   "name": "kn0tt",
+   "current": 5,
    "previous": 0,
-   "diff": 7
+   "diff": 5
   },
   {
    "name": "falcon",
@@ -135,12 +141,6 @@
    "diff": 5
   },
   {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
@@ -153,7 +153,7 @@
    "diff": 3
   },
   {
-   "name": "interlock",
+   "name": "ransomhouse",
    "current": 5,
    "previous": 2,
    "diff": 3
@@ -259,6 +259,12 @@
    "diff": 2
   },
   {
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
    "name": "Manufacturing",
    "current": 39,
    "previous": 38,
@@ -268,12 +274,6 @@
    "name": "Healthcare",
    "current": 46,
    "previous": 45,
-   "diff": 1
-  },
-  {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
    "diff": 1
   },
   {
