@@ -75,15 +75,15 @@
    "diff": 42
   },
   {
-   "name": "redwire",
-   "current": 19,
-   "previous": 3,
-   "diff": 16
-  },
-  {
    "name": "everest",
    "current": 16,
    "previous": 0,
+   "diff": 16
+  },
+  {
+   "name": "redwire",
+   "current": 19,
+   "previous": 3,
    "diff": 16
   },
   {
@@ -111,21 +111,15 @@
    "diff": 7
   },
   {
-   "name": "falcon",
-   "current": 6,
-   "previous": 1,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
+   "name": "falcon",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
@@ -141,10 +135,10 @@
    "diff": 5
   },
   {
-   "name": "majinahanashi",
-   "current": 4,
+   "name": "dark project",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "spacebears",
@@ -153,9 +147,15 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
-   "current": 5,
-   "previous": 2,
+   "name": "majinahanashi",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "paradox",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -191,13 +191,13 @@
    "diff": 6
   },
   {
-   "name": "NZ",
+   "name": "Thailand",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "Thailand",
+   "name": "Netherlands",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -209,13 +209,13 @@
    "diff": 5
   },
   {
-   "name": "Netherlands",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "Australia",
+   "name": "Indonesia",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -265,12 +265,6 @@
    "diff": 6
   },
   {
-   "name": "Energy & Utilities",
-   "current": 13,
-   "previous": 11,
-   "diff": 2
-  },
-  {
    "name": "Automotive",
    "current": 2,
    "previous": 0,
@@ -280,6 +274,12 @@
    "name": "Agriculture and Food Production",
    "current": 10,
    "previous": 8,
+   "diff": 2
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 13,
+   "previous": 11,
    "diff": 2
   }
  ],
