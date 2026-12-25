@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:22:30.001036+00:00",
+ "generated_at": "2026-12-25T17:01:34.666578+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32017,
@@ -509,8 +509,8 @@
   "sector_known_pct": 77.5
  },
  "commercial_ok_only": {
-  "total": 16913,
-  "recent_30d": 955,
+  "total": 16920,
+  "recent_30d": 962,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -522,7 +522,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 87
+    "count": 94
    },
    {
     "name": "n0n",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 232
+    "count": 237
    },
    {
     "name": "ドイツ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 476
+    "count": 481
    },
    {
     "name": "医療",
@@ -673,11 +673,11 @@
     "count": 26
    },
    {
-    "name": "運輸",
-    "count": 21
+    "name": "宿泊・観光",
+    "count": 22
    },
    {
-    "name": "宿泊・観光",
+    "name": "運輸",
     "count": 21
    },
    {
@@ -686,7 +686,7 @@
    },
    {
     "name": "教育",
-    "count": 15
+    "count": 16
    },
    {
     "name": "農業・食品",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 955
+    "count": 962
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 52.6,
-  "sector_known_pct": 54.6
+  "country_known_pct": 52.9,
+  "sector_known_pct": 54.4
  }
 }

@@ -117,18 +117,6 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "dark project",
    "current": 5,
    "previous": 0,
@@ -136,6 +124,18 @@
   },
   {
    "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -153,9 +153,9 @@
    "diff": 4
   },
   {
-   "name": "paradox",
-   "current": 3,
-   "previous": 0,
+   "name": "ransomhouse",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -197,12 +197,6 @@
    "diff": 5
   },
   {
-   "name": "DE",
-   "current": 10,
-   "previous": 5,
-   "diff": 5
-  },
-  {
    "name": "NZ",
    "current": 5,
    "previous": 0,
@@ -212,6 +206,12 @@
    "name": "Netherlands",
    "current": 5,
    "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "DE",
+   "current": 10,
+   "previous": 5,
    "diff": 5
   },
   {
@@ -265,12 +265,6 @@
    "diff": 6
   },
   {
-   "name": "Energy & Utilities",
-   "current": 13,
-   "previous": 11,
-   "diff": 2
-  },
-  {
    "name": "Agriculture and Food Production",
    "current": 10,
    "previous": 8,
@@ -280,6 +274,12 @@
    "name": "Automotive",
    "current": 2,
    "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 13,
+   "previous": 11,
    "diff": 2
   }
  ],
