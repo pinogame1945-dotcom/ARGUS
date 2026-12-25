@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2060,
+ "current_total": 2061,
  "previous_total": 1284,
- "change_pct": 60.4,
+ "change_pct": 60.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,27 +135,27 @@
    "diff": 20
   },
   {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
-   "diff": 14
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
+   "diff": 16
   },
   {
    "name": "rhysida",
    "current": 43,
    "previous": 29,
+   "diff": 14
+  },
+  {
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
    "diff": 14
   }
  ],
@@ -242,9 +242,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 148,
+   "current": 149,
    "previous": 112,
-   "diff": 36
+   "diff": 37
   },
   {
    "name": "Not Found",
@@ -277,9 +277,9 @@
    "diff": 16
   },
   {
-   "name": "Financial Services",
-   "current": 94,
-   "previous": 82,
+   "name": "Hospitality",
+   "current": 42,
+   "previous": 30,
    "diff": 12
   }
  ],

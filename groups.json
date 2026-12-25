@@ -3509,13 +3509,13 @@
  },
  {
   "name": "emperador",
-  "total": 81,
+  "total": 82,
   "first_seen": "2026-08-12",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-25",
   "top_countries": [
    [
     "US",
-    15
+    16
    ],
    [
     "BR",
@@ -3548,11 +3548,11 @@
     8
    ],
    [
-    "Government & Defense",
-    7
+    "Retail & E-Commerce",
+    8
    ],
    [
-    "Retail & E-Commerce",
+    "Government & Defense",
     7
    ]
   ]

@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 422,
+ "current_total": 423,
  "previous_total": 781,
- "change_pct": -46.0,
+ "change_pct": -45.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,6 +111,18 @@
    "diff": 7
   },
   {
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "falcon",
+   "current": 6,
+   "previous": 1,
+   "diff": 5
+  },
+  {
    "name": "dark project",
    "current": 5,
    "previous": 0,
@@ -123,19 +135,7 @@
    "diff": 5
   },
   {
-   "name": "falcon",
-   "current": 6,
-   "previous": 1,
-   "diff": 5
-  },
-  {
    "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -153,9 +153,9 @@
    "diff": 3
   },
   {
-   "name": "paradox",
-   "current": 3,
-   "previous": 0,
+   "name": "interlock",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -203,6 +203,12 @@
    "diff": 5
   },
   {
+   "name": "Indonesia",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
    "name": "DE",
    "current": 9,
    "previous": 5,
@@ -210,12 +216,6 @@
   },
   {
    "name": "Thailand",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "Indonesia",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -235,6 +235,12 @@
    "diff": 8
   },
   {
+   "name": "Hospitality",
+   "current": 14,
+   "previous": 10,
+   "diff": 4
+  },
+  {
    "name": "Transportation",
    "current": 15,
    "previous": 11,
@@ -244,12 +250,6 @@
    "name": "Education",
    "current": 13,
    "previous": 9,
-   "diff": 4
-  },
-  {
-   "name": "Hospitality",
-   "current": 14,
-   "previous": 10,
    "diff": 4
   },
   {
@@ -271,15 +271,15 @@
    "diff": 1
   },
   {
-   "name": "Manufacturing",
-   "current": 38,
-   "previous": 38,
-   "diff": 0
-  },
-  {
    "name": "Agriculture and Food Production",
    "current": 8,
    "previous": 8,
+   "diff": 0
+  },
+  {
+   "name": "Manufacturing",
+   "current": 38,
+   "previous": 38,
    "diff": 0
   }
  ],
