@@ -5297,6 +5297,56 @@
   ]
  },
  {
+  "name": "whitearmor",
+  "total": 42,
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "CO",
+    4
+   ],
+   [
+    "BR",
+    3
+   ],
+   [
+    "CN",
+    2
+   ],
+   [
+    "AR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    9
+   ],
+   [
+    "Healthcare",
+    7
+   ],
+   [
+    "Transportation",
+    5
+   ],
+   [
+    "Manufacturing",
+    5
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ]
+  ]
+ },
+ {
   "name": "revil",
   "total": 41,
   "first_seen": "2021-09-09",
@@ -5369,56 +5419,6 @@
    [
     "Technology",
     4
-   ]
-  ]
- },
- {
-  "name": "whitearmor",
-  "total": 41,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "CO",
-    4
-   ],
-   [
-    "BR",
-    3
-   ],
-   [
-    "CN",
-    2
-   ],
-   [
-    "AR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    9
-   ],
-   [
-    "Healthcare",
-    7
-   ],
-   [
-    "Transportation",
-    5
-   ],
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Retail & E-Commerce",
-    5
    ]
   ]
  },

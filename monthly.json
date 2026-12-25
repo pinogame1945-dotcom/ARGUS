@@ -1,7 +1,7 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2059,
+ "current_total": 2060,
  "previous_total": 1284,
  "change_pct": 60.4,
  "change_note": null,
@@ -135,13 +135,13 @@
    "diff": 20
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 119,
+   "current": 120,
    "previous": 0,
-   "diff": 119
+   "diff": 120
   },
   {
    "name": "GB",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 511,
+   "current": 512,
    "previous": 1,
-   "diff": 510
+   "diff": 511
   },
   {
    "name": "Healthcare",
@@ -277,9 +277,9 @@
    "diff": 15
   },
   {
-   "name": "Financial Services",
-   "current": 94,
-   "previous": 82,
+   "name": "Hospitality",
+   "current": 42,
+   "previous": 30,
    "diff": 12
   }
  ],
