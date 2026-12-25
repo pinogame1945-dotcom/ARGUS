@@ -57,6 +57,50 @@ h1{font-size:21px;margin:18px 0 2px}
 .tabs a{flex:0 0 auto;padding:12px 18px}
 .cards,.kpi{margin:12px 0}.card{padding:10px 14px}
 .track{background:#232a33}.fill{background:#a7a294}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
 </style><style>.article p{margin:14px 0}.article h2{margin-top:30px}.article h3{font-size:15px;margin:24px 0 8px}.article ul,.article ol{margin:10px 0;padding-left:22px}.article li{margin:4px 0}.table-wrap{overflow-x:auto;margin:14px 0}.article table{border-collapse:collapse;width:100%;font-size:14px}.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.article th{background:var(--panel)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}</style></head><body><main>
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>SCS評価制度を要求の押し付けにしない｜発注企業と受注企業が共にセキュリティを高めるために</h1>
 <div class="tabs"><a href="../../../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="../../../news.html">セキュリティニュース</a><a href="../../../feature.html">特集</a></div>
