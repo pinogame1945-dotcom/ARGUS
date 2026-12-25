@@ -95,6 +95,17 @@ body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;
 body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
 body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
 @media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+main{padding-top:20px}
+.argusnav{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;border-bottom:3px double var(--line-strong,#3d4957);padding:0 0 12px;margin:0 0 24px;font-size:14px}
+.argusnav a{color:var(--muted);text-decoration:none;padding:4px 0;border:0;background:none}
+.argusnav a:hover{color:var(--text)}
+.argusnav a.logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;font-size:24px;letter-spacing:.14em;color:var(--text);margin-right:12px}
+.argusnav a.on{color:var(--text);font-weight:700;border-bottom:2px solid var(--red,#d21f3c);padding-bottom:2px}
+h1{font-size:26px;line-height:1.35;margin:0 0 8px}
+.nav:not(#filter):not(#catfilter){gap:6px 16px;margin:10px 0 14px;font-size:12.5px}
+.nav:not(#filter):not(#catfilter) a{border:0;background:none;padding:2px 0;color:var(--muted)}
+@media(max-width:640px){.argusnav{gap:2px 14px;font-size:13.5px;margin-bottom:20px}.argusnav a.logo{font-size:21px;width:100%;margin-right:0}h1{font-size:22px}}
 </style><style>.article p{margin:14px 0}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}</style>
 <style>
 /* ARGUS design Phase 4: list polish, Carbon principles + ARGUS face (2026-12-26) */
@@ -134,7 +145,7 @@ input[type=checkbox]{min-height:0}
 }
 </style>
 </head><body><main>
-<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ARGUS — 特集</h1><div class="tabs"><a href="index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="news.html">セキュリティニュース</a><a href="feature.html" class="active">特集</a></div>
+<header class="argusnav"><a class="logo" href="index.html">ARGUS</a><a href="index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="news.html">セキュリティニュース</a><a href="feature.html" class="on">特集</a></header><h1>特集</h1>
 <div class="sub">制度やテーマを掘り下げて解説する特集コンテンツです。</div>
 <section><h2>特集一覧</h2>
 <div class="feature-row"><div class="ftitle"><a href="articles/INT-20261222-001.html">INTELLIGENCE — ランサムウェア被害はなぜ減らないのか</a></div><div class="fdesc">警察庁を中心に日本と世界の公式統計1,555レコード・136系列を分析。中小企業の被害増加、二重恐喝型の定着、侵入経路の集中、導入と実効性の乖離から企業防衛の再設計を論じます（2026-12-22）。</div></div>
