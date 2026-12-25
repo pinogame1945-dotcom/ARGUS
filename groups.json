@@ -5515,6 +5515,56 @@
   ]
  },
  {
+  "name": "vexy ransomware",
+  "total": 39,
+  "first_seen": "2026-09-03",
+  "last_seen": "2026-12-24",
+  "top_countries": [
+   [
+    "IN",
+    6
+   ],
+   [
+    "BR",
+    5
+   ],
+   [
+    "US",
+    5
+   ],
+   [
+    "GB",
+    2
+   ],
+   [
+    "VN",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    13
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Education",
+    3
+   ]
+  ]
+ },
+ {
   "name": "alduin",
   "total": 39,
   "first_seen": "2026-12-04",
@@ -5653,56 +5703,6 @@
    [
     "Not Found",
     4
-   ]
-  ]
- },
- {
-  "name": "vexy ransomware",
-  "total": 38,
-  "first_seen": "2026-09-03",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "IN",
-    6
-   ],
-   [
-    "BR",
-    5
-   ],
-   [
-    "US",
-    5
-   ],
-   [
-    "GB",
-    2
-   ],
-   [
-    "VN",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    13
-   ],
-   [
-    "Retail & E-Commerce",
-    5
-   ],
-   [
-    "Other",
-    5
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Hospitality",
-    2
    ]
   ]
  },
@@ -10839,6 +10839,56 @@
   ]
  },
  {
+  "name": "vexy",
+  "total": 5,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "South Korea",
+    1
+   ],
+   [
+    "China",
+    1
+   ],
+   [
+    "Indonesia",
+    1
+   ],
+   [
+    "France",
+    1
+   ],
+   [
+    "Thailand",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
   "name": "shaoleaks",
   "total": 4,
   "first_seen": "2022-10-31",
@@ -11012,48 +11062,6 @@
    ],
    [
     "Energy & Utilities",
-    1
-   ]
-  ]
- },
- {
-  "name": "vexy",
-  "total": 4,
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "South Korea",
-    1
-   ],
-   [
-    "China",
-    1
-   ],
-   [
-    "Indonesia",
-    1
-   ],
-   [
-    "France",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Manufacturing",
-    1
-   ],
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Other",
     1
    ]
   ]

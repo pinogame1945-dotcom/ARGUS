@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-24T23:45:43.708137+00:00",
+ "generated_at": "2026-12-25T00:39:21.650571+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-11",
-   "count": 55
-  },
   {
    "date": "2026-12-12",
    "count": 52
@@ -55,25 +51,29 @@
   },
   {
    "date": "2026-12-24",
-   "count": 57
+   "count": 58
+  },
+  {
+   "date": "2026-12-25",
+   "count": 1
   }
  ],
  "active_groups_7d": [
-  {
-   "name": "bavacai",
-   "count": 164
-  },
-  {
-   "name": "medusalocker",
-   "count": 91
-  },
   {
    "name": "thegentlemen",
    "count": 61
   },
   {
+   "name": "bavacai",
+   "count": 35
+  },
+  {
    "name": "2027 dataleaks",
-   "count": 33
+   "count": 30
+  },
+  {
+   "name": "medusalocker",
+   "count": 24
   },
   {
    "name": "n0n",
@@ -88,16 +88,12 @@
    "count": 16
   },
   {
-   "name": "rhysida",
-   "count": 14
-  },
-  {
    "name": "qilin",
    "count": 11
   },
   {
-   "name": "incransom",
-   "count": 9
+   "name": "rhysida",
+   "count": 10
   },
   {
    "name": "eclipse",
@@ -108,15 +104,19 @@
    "count": 9
   },
   {
-   "name": "ransomhouse",
-   "count": 7
-  },
-  {
    "name": "ven0m",
    "count": 7
   },
   {
    "name": "x corp",
+   "count": 7
+  },
+  {
+   "name": "global secret group",
+   "count": 7
+  },
+  {
+   "name": "play",
    "count": 7
   }
  ]

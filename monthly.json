@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2109,
- "previous_total": 1267,
- "change_pct": 66.5,
+ "current_total": 2059,
+ "previous_total": 1284,
+ "change_pct": 60.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "n0n",
-   "count": 183
+   "count": 162
   },
   {
    "name": "2027 dataleaks",
@@ -24,15 +24,15 @@
   },
   {
    "name": "medusalocker",
-   "count": 100
+   "count": 99
   },
   {
    "name": "qilin",
-   "count": 96
+   "count": 93
   },
   {
    "name": "braincipher",
-   "count": 51
+   "count": 50
   },
   {
    "name": "incransom",
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 44
+   "count": 43
   },
   {
    "name": "alduin",
@@ -81,12 +81,6 @@
    "diff": 147
   },
   {
-   "name": "n0n",
-   "current": 183,
-   "previous": 104,
-   "diff": 79
-  },
-  {
    "name": "thegentlemen",
    "current": 207,
    "previous": 133,
@@ -94,9 +88,9 @@
   },
   {
    "name": "medusalocker",
-   "current": 100,
-   "previous": 29,
-   "diff": 71
+   "current": 99,
+   "previous": 30,
+   "diff": 69
   },
   {
    "name": "alduin",
@@ -105,16 +99,22 @@
    "diff": 39
   },
   {
-   "name": "braincipher",
-   "current": 51,
-   "previous": 16,
-   "diff": 35
+   "name": "n0n",
+   "current": 162,
+   "previous": 124,
+   "diff": 38
   },
   {
    "name": "m3rx",
    "current": 35,
    "previous": 0,
    "diff": 35
+  },
+  {
+   "name": "braincipher",
+   "current": 50,
+   "previous": 17,
+   "diff": 33
   },
   {
    "name": "redwire",
@@ -135,22 +135,22 @@
    "diff": 20
   },
   {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
+   "diff": 16
+  },
+  {
    "name": "rhysida",
-   "current": 44,
+   "current": 43,
    "previous": 29,
-   "diff": 15
+   "diff": 14
   },
   {
    "name": "inception",
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 594,
-   "previous": 179,
-   "diff": 415
+   "current": 585,
+   "previous": 187,
+   "diff": 398
   },
   {
    "name": "USA",
@@ -174,9 +174,9 @@
   },
   {
    "name": "GB",
-   "current": 105,
-   "previous": 39,
-   "diff": 66
+   "current": 99,
+   "previous": 42,
+   "diff": 57
   },
   {
    "name": "CH",
@@ -185,16 +185,10 @@
    "diff": 32
   },
   {
-   "name": "US",
-   "current": 525,
-   "previous": 494,
-   "diff": 31
-  },
-  {
    "name": "FR",
    "current": 44,
-   "previous": 22,
-   "diff": 22
+   "previous": 21,
+   "diff": 23
   },
   {
    "name": "BR",
@@ -219,6 +213,12 @@
    "current": 14,
    "previous": 0,
    "diff": 14
+  },
+  {
+   "name": "AU",
+   "current": 24,
+   "previous": 12,
+   "diff": 12
   }
  ],
  "sector_bias": [
@@ -229,46 +229,28 @@
    "diff": 510
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 156,
-   "previous": 109,
-   "diff": 47
-  },
-  {
    "name": "Healthcare",
-   "current": 208,
+   "current": 206,
    "previous": 161,
-   "diff": 47
-  },
-  {
-   "name": "Not Found",
-   "current": 176,
-   "previous": 129,
-   "diff": 47
-  },
-  {
-   "name": "Professional Services",
-   "current": 198,
-   "previous": 153,
    "diff": 45
   },
   {
-   "name": "Technology",
-   "current": 166,
-   "previous": 143,
-   "diff": 23
+   "name": "Professional Services",
+   "current": 195,
+   "previous": 151,
+   "diff": 44
   },
   {
-   "name": "Financial Services",
-   "current": 100,
-   "previous": 77,
-   "diff": 23
+   "name": "Retail & E-Commerce",
+   "current": 148,
+   "previous": 112,
+   "diff": 36
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 40,
-   "previous": 18,
-   "diff": 22
+   "name": "Not Found",
+   "current": 167,
+   "previous": 136,
+   "diff": 31
   },
   {
    "name": "Government & Defense",
@@ -277,10 +259,28 @@
    "diff": 21
   },
   {
-   "name": "Transportation",
-   "current": 57,
-   "previous": 39,
+   "name": "Technology",
+   "current": 163,
+   "previous": 143,
+   "diff": 20
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 38,
+   "previous": 20,
    "diff": 18
+  },
+  {
+   "name": "Transportation",
+   "current": 55,
+   "previous": 40,
+   "diff": 15
+  },
+  {
+   "name": "Hospitality",
+   "current": 42,
+   "previous": 30,
+   "diff": 12
   }
  ],
  "new_groups": [
