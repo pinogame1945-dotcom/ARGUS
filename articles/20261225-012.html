@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SMB 3.1.1でAES-GMAC署名を利用する通信に署名偽造のおそれがある。Microsoftは修正プログラムの提供に先立って対策を案内。SMB over RDMA環境では暗号化の必須化を選択する。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261225-012.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="WindowsのSMB署名に脆弱性、Microsoftが修正版提供前の緩和策を案内　RDMA使用環境は暗号化を必須に | ARGUS">
+<meta property="og:description" content="SMB 3.1.1でAES-GMAC署名を利用する通信に署名偽造のおそれがある。Microsoftは修正プログラムの提供に先立って対策を案内。SMB over RDMA環境では暗号化の必須化を選択する。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261225-012.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>WindowsのSMB署名に脆弱性、Microsoftが修正版提供前の緩和策を案内　RDMA使用環境は暗号化を必須に | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "WindowsのSMB署名に脆弱性、Microsoftが修正版提供前の緩和策を案内　RDMA使用環境は暗号化を必須に", "description": "SMB 3.1.1でAES-GMAC署名を利用する通信に署名偽造のおそれがある。Microsoftは修正プログラムの提供に先立って対策を案内。SMB over RDMA環境では暗号化の必須化を選択する。", "datePublished": "2026-12-25T11:44:01+09:00", "dateModified": "2026-12-25T11:04:51+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261225-012.html", "url": "https://argus-jp.com/articles/20261225-012.html", "keywords": ["CVE-2026-126983", "Windows", "SMB", "Samba"], "citation": ["https://digital.nhs.uk/cyber-alerts/2026/cc-4929", "https://www.samba.org/samba/security/CVE-2026-126983.html", "https://tdgsupport.com/microsoft-security-advisories/", "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>WindowsのSMB署名に脆弱性、Microsoftが修正版提供前の緩和策を案内　RDMA使用環境は暗号化を必須に</h1>
+<div class="sub">2026-12-25　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#脆弱性の概要">脆弱性の概要</a></li><li><a href="#Windowsの暫定対策">Windowsの暫定対策</a></li><li><a href="#Sambaも対象">Sambaも対象</a></li></ul></aside><div class="article-content"><section class="article"><p>Microsoftは12月23日（現地時間）、ファイル共有などに使われるプロトコルSMBの脆弱性CVE-2026-126983についてアドバイザリ「<a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003" rel="noopener">ADV260003</a>」を発表した。Windows向け修正プログラムは開発中であり、暫定的な対策を提示している。英国NHS Englandも24日に注意を呼びかけた。</p>
+<h2 id="脆弱性の概要">脆弱性の概要</h2>
+<p>SMB署名は通信相手の確認とメッセージの改ざん防止に用いられる。今回の問題はSMB 3.1.1におけるAES-GMAC署名の処理にあり、通信を中継・傍受できる第三者によって正規の利用者から送信されたように見えるメッセージが作られるおそれがある。攻撃者自身がファイルサーバーのアカウントを持っていなくても、悪用が成立した場合には、既に接続しているユーザーの権限内でファイルの閲覧、変更、削除が可能となり得る。</p>
+<p>問題となる署名方式を使用するSMB通信が対象となる。NHS Englandは、Windows 11の23H2、24H2、25H2、26H1、26H2およびWindows Server 2022、2025（Server Coreを含む）を影響製品として挙げている。CVSS v3.1は7.4と報告されている。概念実証に関する報告はあるが、実環境での悪用は同機関の発表では確認されていない。</p>
+<h2 id="Windowsの暫定対策">Windowsの暫定対策</h2>
+<p>Microsoftの配信情報で示された緩和策は次の3つである。</p>
+<div class="table-wrap"><table><thead><tr><th>緩和策</th><th>運用への影響</th></tr></thead><tbody><tr><td>SMB暗号化を必須にする</td><td>SMB 3.0未満など暗号化非対応の機器は接続できなくなる</td></tr><tr><td>AES-GMACを署名方式の候補から除外する</td><td>AES-CMACなどが用いられ、署名処理の性能が低下する可能性がある</td></tr><tr><td>SMB Multichannelを無効にする</td><td>複数のネットワーク接続を用いる通信の性能が低下し、SMB Directが利用できなくなる</td></tr></tbody></table></div>
+<p>SMB over RDMA（リモートDMAによる高速転送）を使用する環境では、署名方式の変更によりWindowsが異常停止する既知の問題がある。このためMicrosoftは、RDMA利用環境には暗号化必須化のみを案内している。</p>
+<p>管理者はまず実際に利用されている署名方式とRDMAの利用有無を確認し、旧式のNASや業務機器との互換性を検証したうえで暫定対策を選択する。SMB通信は必要な端末・ネットワーク間に限定し、Windows向け修正版の提供後に適用する。</p>
+<h2 id="Sambaも対象">Sambaも対象</h2>
+<p>問題はWindowsだけに限らず、Samba 4.15.0以降にも存在する。Sambaは4.23.14、4.24.10、4.25.3で修正を提供し、問題の署名方式を利用しないように変更した。Sambaを使うファイルサーバーやNASでは製品ベンダーの更新情報を確認する。署名方式をAES-GMACのみに限定した独自設定がある場合は、更新後に通信できなくなるため設定の見直しも必要である。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://digital.nhs.uk/cyber-alerts/2026/cc-4929" rel="noopener">NHS England：MicrosoftのSMB脆弱性に関する警報（12月24日、ADV260003へのリンク）</a></li><li><a href="https://www.samba.org/samba/security/CVE-2026-126983.html" rel="noopener">Samba：CVE-2026-126983 セキュリティ告知</a></li><li><a href="https://tdgsupport.com/microsoft-security-advisories/" rel="noopener">TDG：Microsoft Security Response Center配信情報（ADV260003）</a></li><li><a href="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/" rel="noopener">BleepingComputer：Microsoftの暫定対策に関する報道（12月24日）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261225-013.html">ファイル共有だけではないSMBの脆弱性　仮想基盤とNASの通信を止めずに守るには</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261225-007.html">PaperCut NG/MFにAIを利用した標的型攻撃　修正版は12月29日予定、公開サーバーは先にアクセス遮断を</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261225-004.html">Movable Type、任意コード実行の脆弱性も悪用を確認　JPCERT/CCが注意喚起を更新</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261225-003.html">Barracudaのメール防御装置で認証不要のコマンド実行　root権限取得とログ削除を確認、11月の更新とは別に対応を</a></div><div class="meta">2026-12-25</div></div><div class="row"><div><a href="20261224-023.html">ForgejoのCI/CD機能で悪用を確認　リポジトリの機密情報が取得されるおそれ、修正版公開</a></div><div class="meta">2026-12-24</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

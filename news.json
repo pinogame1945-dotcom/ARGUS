@@ -1,7 +1,180 @@
 {
- "generated_at": "2026-12-25T02:25:55.412394+00:00",
- "total": 101,
+ "generated_at": "2026-12-25T02:44:39.793436+00:00",
+ "total": 105,
  "articles": [
+  {
+   "id": "20261225-010",
+   "title": "商業施設向けPICTONAへの不正アクセス、最大約41万件の漏えいのおそれが新たに判明　入館申請情報も対象",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "J.フロント リテイリングは、子会社の商業施設向けシステムPICTONAの不正アクセスに関し、新たに最大409,257件の情報が流出した可能性を公表した。対象にはログイン情報や入館申請情報が含まれる。",
+   "tags": [
+    "PICTONA",
+    "不正アクセス",
+    "委託先"
+   ],
+   "sources": [
+    {
+     "name": "J.フロント リテイリング：パルコデジタルマーケティングの不正アクセス第2報（12月24日）",
+     "url": "https://www.release.tdnet.info/inbs/140120261224502760.pdf"
+    },
+    {
+     "name": "パルコデジタルマーケティング：不正アクセスとサービス停止の詳細（12月8日）",
+     "url": "https://www.parco-digital.co.jp/detail/261208.html"
+    }
+   ],
+   "created_at": "2026-12-25T08:59:58+09:00",
+   "updated_at": "2026-12-25T08:59:58+09:00",
+   "published_at": "2026-12-25T11:44:01+09:00",
+   "html": "<p>J.フロント リテイリングは12月24日、連結子会社のパルコデジタルマーケティング（PDM）が提供する商業施設向けシステム「PICTONA」の侵害について、新たに最大409,257件の情報が流出した可能性があると発表した。PICTONAは店舗間の業務連絡や各種申請、Webサイトの管理に使われる。</p>\n<h2 id=\"影響範囲\">影響範囲</h2>\n<p>今回判明したのはPDMの取引先と、その取引先に関係する情報である。氏名・メールアドレス・パスワードといったアカウント情報に加え、入館などの申請内容やアンケートの回答も含まれる。件数はこれらを合わせた上限である。</p>\n<p>12月8日に発表された大丸松坂屋百貨店の顧客情報3,567件（うちカード番号等を含むもの25件）、取引先情報最大135,810件については、今回の発表で件数の変更はない。</p>\n<p>11月28日のPICTONA、30日のSCコンシェルジュ（SCC）への不正アクセス検知後、両サービスを停止して調査を進めてきた。今回、PICTONAを利用する32のサイト・システムに漏えいのおそれが判明した。SCCでは情報の流出を示す痕跡は見つかっていない。</p>\n<h2 id=\"対応と利用組織への示唆\">対応と利用組織への示唆</h2>\n<p>PICTONAは安全性を確認できたサービスから順次再開している。利用企業は、自社従業員だけでなく、施設で働く委託先の利用状況も確認する必要がある。対象アカウントのパスワード変更は公式の案内に従い、他のサービスで同じパスワードを使っている場合はそちらも変更する。入館・作業申請を扱う施設では、不審な申請変更の依頼を正式な記録と照合するとよい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.release.tdnet.info/inbs/140120261224502760.pdf\" rel=\"noopener\">J.フロント リテイリング：パルコデジタルマーケティングの不正アクセス第2報（12月24日）</a></li><li><a href=\"https://www.parco-digital.co.jp/detail/261208.html\" rel=\"noopener\">パルコデジタルマーケティング：不正アクセスとサービス停止の詳細（12月8日）</a></li></ul>"
+  },
+  {
+   "id": "20261225-011",
+   "title": "ferret One侵害、連携用認証情報110サイト分に拡大　ベーシック自社CRMから1万4507人の情報を読み出される",
+   "category": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ベーシックはferret One侵害の調査結果を更新し、認証情報が取得された顧客サイトを106から110に修正した。自社Salesforceから読み出された情報は14,507人分と判明した。",
+   "tags": [
+    "ferret One",
+    "Salesforce",
+    "外部連携",
+    "不正アクセス"
+   ],
+   "sources": [
+    {
+     "name": "ベーシック：不正アクセス第2報（12月24日）",
+     "url": "https://www.release.tdnet.info/inbs/140120261224503078.pdf"
+    },
+    {
+     "name": "ベーシック：不正アクセス第1報（12月21日）",
+     "url": "https://ferret-one.com/notice/20261221"
+    },
+    {
+     "name": "SB C&S：ferret Oneへの不正アクセスの影響（12月23日）",
+     "url": "https://cas.softbank.jp/information/261223/"
+    }
+   ],
+   "created_at": "2026-12-25T10:02:45+09:00",
+   "updated_at": "2026-12-25T10:02:45+09:00",
+   "published_at": "2026-12-25T11:44:01+09:00",
+   "html": "<p>ベーシックは12月24日、マーケティング支援サービス「ferret One」の不正アクセスに関する第2報を発表した。外部サービスとの接続に使う認証情報を取得された顧客サイトは、21日の第一報の106から110に増えた。不正取得した認証情報による接続先への侵害も確認されている。</p>\n<h2 id=\"影響範囲の更新\">影響範囲の更新</h2>\n<p>新たに、チャット通知等の外部連携設定23サイト分と、Salesforce接続の設定に使用された担当者27人の情報が取得されたことが判明した。</p>\n<p>ベーシック自身のSalesforce環境では、12月17日の不正アクセスによって14,507人に関するデータが読み出された。内訳は次のとおりである。</p>\n<ul><li>メールアドレスや電話番号を含む情報：7,237人</li><li>氏名のみ：588人</li><li>単独では個人を識別できないユーザーID等のみ：6,682人</li></ul>\n<p>メール、活動履歴、問い合わせの記録、見込み客情報などが対象である。データの改変や削除は確認されていない。ferret One内に保存された顧客企業の見込み客情報については、今回公表された範囲以外の漏えいは確認されていない。</p>\n<h2 id=\"接続先の企業にも影響\">接続先の企業にも影響</h2>\n<p>SB C&amp;Sは23日、自社の営業支援システムに影響が出たとしてクラウド導入支援事業のサイト公開を一時停止した。個人情報への影響は調査中であり、通常の顧客対応や業務は継続している。</p>\n<p>Salesforce側では17日に連携アプリを停止した。ベーシックは18日に侵入経路を遮断して修正版を公開し、対象顧客に対して外部サービス側での認証情報の失効や設定のやり直しを求めている。</p>\n<p>利用企業は、連携用認証情報が影響を受けた場合、接続先での無効化を実施し、11月27日以降の関連するログを調べる。連携ごとに実際の権限とアクセスされたデータの範囲を整理し、影響を受けた顧客への通知要否を判断することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.release.tdnet.info/inbs/140120261224503078.pdf\" rel=\"noopener\">ベーシック：不正アクセス第2報（12月24日）</a></li><li><a href=\"https://ferret-one.com/notice/20261221\" rel=\"noopener\">ベーシック：不正アクセス第1報（12月21日）</a></li><li><a href=\"https://cas.softbank.jp/information/261223/\" rel=\"noopener\">SB C&amp;S：ferret Oneへの不正アクセスの影響（12月23日）</a></li></ul>"
+  },
+  {
+   "id": "20261225-012",
+   "title": "WindowsのSMB署名に脆弱性、Microsoftが修正版提供前の緩和策を案内　RDMA使用環境は暗号化を必須に",
+   "category": "vulnerability",
+   "type": "VULNERABILITY",
+   "author": "ARGUS編集部",
+   "summary": "SMB 3.1.1でAES-GMAC署名を利用する通信に署名偽造のおそれがある。Microsoftは修正プログラムの提供に先立って対策を案内。SMB over RDMA環境では暗号化の必須化を選択する。",
+   "tags": [
+    "CVE-2026-126983",
+    "Windows",
+    "SMB",
+    "Samba"
+   ],
+   "sources": [
+    {
+     "name": "NHS England：MicrosoftのSMB脆弱性に関する警報（12月24日、ADV260003へのリンク）",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+    },
+    {
+     "name": "Samba：CVE-2026-126983 セキュリティ告知",
+     "url": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+    },
+    {
+     "name": "TDG：Microsoft Security Response Center配信情報（ADV260003）",
+     "url": "https://tdgsupport.com/microsoft-security-advisories/"
+    },
+    {
+     "name": "BleepingComputer：Microsoftの暫定対策に関する報道（12月24日）",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    }
+   ],
+   "created_at": "2026-12-25T11:04:51+09:00",
+   "updated_at": "2026-12-25T11:04:51+09:00",
+   "published_at": "2026-12-25T11:44:01+09:00",
+   "html": "<p>Microsoftは12月23日（現地時間）、ファイル共有などに使われるプロトコルSMBの脆弱性CVE-2026-126983についてアドバイザリ「<a href=\"https://msrc.microsoft.com/update-guide/vulnerability/ADV260003\" rel=\"noopener\">ADV260003</a>」を発表した。Windows向け修正プログラムは開発中であり、暫定的な対策を提示している。英国NHS Englandも24日に注意を呼びかけた。</p>\n<h2 id=\"脆弱性の概要\">脆弱性の概要</h2>\n<p>SMB署名は通信相手の確認とメッセージの改ざん防止に用いられる。今回の問題はSMB 3.1.1におけるAES-GMAC署名の処理にあり、通信を中継・傍受できる第三者によって正規の利用者から送信されたように見えるメッセージが作られるおそれがある。攻撃者自身がファイルサーバーのアカウントを持っていなくても、悪用が成立した場合には、既に接続しているユーザーの権限内でファイルの閲覧、変更、削除が可能となり得る。</p>\n<p>問題となる署名方式を使用するSMB通信が対象となる。NHS Englandは、Windows 11の23H2、24H2、25H2、26H1、26H2およびWindows Server 2022、2025（Server Coreを含む）を影響製品として挙げている。CVSS v3.1は7.4と報告されている。概念実証に関する報告はあるが、実環境での悪用は同機関の発表では確認されていない。</p>\n<h2 id=\"Windowsの暫定対策\">Windowsの暫定対策</h2>\n<p>Microsoftの配信情報で示された緩和策は次の3つである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>緩和策</th><th>運用への影響</th></tr></thead><tbody><tr><td>SMB暗号化を必須にする</td><td>SMB 3.0未満など暗号化非対応の機器は接続できなくなる</td></tr><tr><td>AES-GMACを署名方式の候補から除外する</td><td>AES-CMACなどが用いられ、署名処理の性能が低下する可能性がある</td></tr><tr><td>SMB Multichannelを無効にする</td><td>複数のネットワーク接続を用いる通信の性能が低下し、SMB Directが利用できなくなる</td></tr></tbody></table></div>\n<p>SMB over RDMA（リモートDMAによる高速転送）を使用する環境では、署名方式の変更によりWindowsが異常停止する既知の問題がある。このためMicrosoftは、RDMA利用環境には暗号化必須化のみを案内している。</p>\n<p>管理者はまず実際に利用されている署名方式とRDMAの利用有無を確認し、旧式のNASや業務機器との互換性を検証したうえで暫定対策を選択する。SMB通信は必要な端末・ネットワーク間に限定し、Windows向け修正版の提供後に適用する。</p>\n<h2 id=\"Sambaも対象\">Sambaも対象</h2>\n<p>問題はWindowsだけに限らず、Samba 4.15.0以降にも存在する。Sambaは4.23.14、4.24.10、4.25.3で修正を提供し、問題の署名方式を利用しないように変更した。Sambaを使うファイルサーバーやNASでは製品ベンダーの更新情報を確認する。署名方式をAES-GMACのみに限定した独自設定がある場合は、更新後に通信できなくなるため設定の見直しも必要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://digital.nhs.uk/cyber-alerts/2026/cc-4929\" rel=\"noopener\">NHS England：MicrosoftのSMB脆弱性に関する警報（12月24日、ADV260003へのリンク）</a></li><li><a href=\"https://www.samba.org/samba/security/CVE-2026-126983.html\" rel=\"noopener\">Samba：CVE-2026-126983 セキュリティ告知</a></li><li><a href=\"https://tdgsupport.com/microsoft-security-advisories/\" rel=\"noopener\">TDG：Microsoft Security Response Center配信情報（ADV260003）</a></li><li><a href=\"https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/\" rel=\"noopener\">BleepingComputer：Microsoftの暫定対策に関する報道（12月24日）</a></li></ul>"
+  },
+  {
+   "id": "20261225-013",
+   "title": "ファイル共有だけではないSMBの脆弱性　仮想基盤とNASの通信を止めずに守るには",
+   "category": "vulnerability",
+   "type": "DEEP_DIVE",
+   "author": "ARGUS編集部",
+   "summary": "SMB署名の脆弱性CVE-2026-126983に対するWindowsとSambaの対応の違いを整理し、RDMAを用いる仮想化・ストレージ基盤やNASで、暗号化、互換性、稼働中の接続をどのように確認するかを解説する。",
+   "tags": [
+    "\"SMB\"",
+    "\"CVE-2026-126983\"",
+    "\"Samba\"",
+    "\"RDMA\"",
+    "\"脆弱性管理\"",
+    "\"仮想基盤\""
+   ],
+   "sources": [
+    {
+     "name": "NHS England Digital：Microsoft SMB脆弱性に関する注意喚起（12月24日）",
+     "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+    },
+    {
+     "name": "TDG：Microsoft ADV260003配信内容（12月23日付勧告）",
+     "url": "https://tdgsupport.com/microsoft-security-advisories/"
+    },
+    {
+     "name": "Samba：4.25.3リリースノート（12月10日）",
+     "url": "https://www.samba.org/samba/history/samba-4.25.3.html"
+    },
+    {
+     "name": "Red Hat：CVE-2026-126983製品別情報",
+     "url": "https://access.redhat.com/security/cve/cve-2026-126983"
+    },
+    {
+     "name": "TrueNAS：12月Sambaセキュリティ更新の影響評価",
+     "url": "https://security.truenas.com/scale/impact-statements/samba-2026-december-security-release/"
+    },
+    {
+     "name": "TrueNAS：25.10リリースノート",
+     "url": "https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/"
+    },
+    {
+     "name": "Microsoft Learn：SMB署名の概要と監査",
+     "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing-overview"
+    },
+    {
+     "name": "Microsoft Learn：SMBクライアントの暗号化必須化",
+     "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/configure-smb-client-require-encryption"
+    },
+    {
+     "name": "Microsoft Learn：SMB Direct",
+     "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-direct"
+    },
+    {
+     "name": "Microsoft Learn：SMB Multichannelの管理",
+     "url": "https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/manage-smb-multichannel"
+    },
+    {
+     "name": "Microsoft Learn：WindowsのSMBファイル共有概要",
+     "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview"
+    },
+    {
+     "name": "Microsoft Learn：Get-SmbConnection",
+     "url": "https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbconnection?view=windowsserver2022-ps"
+    },
+    {
+     "name": "Microsoft Learn：Get-SmbMultichannelConnection",
+     "url": "https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbmultichannelconnection?view=windowsserver2025-ps"
+    },
+    {
+     "name": "Microsoft Learn：Get-SmbSession",
+     "url": "https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbsession"
+    }
+   ],
+   "created_at": "2026-12-25T11:41:37+09:00",
+   "updated_at": "2026-12-25T11:41:37+09:00",
+   "published_at": "2026-12-25T11:44:01+09:00",
+   "html": "<p>Microsoftは2026年12月23日、SMB 3.1.1の署名に関する脆弱性CVE-2026-126983について、Windowsの修正版が完成するまでの緩和策を案内した。同じ問題に対しSambaは12月10日に修正版を公開し、ストレージ製品への修正取り込みも始まっている。今回の対応で重要なのは、SMBが社員のファイル共有だけではなく、仮想マシンやデータベースの稼働に関わる通信にも使われる点だ。機密性、完全性を守るための設定変更を、可用性の低下につなげないようにする必要がある。[1][2][3]</p>\n<h2 id=\"1-署名が有効でも-通信の完全性が損なわれる\">1．署名が有効でも、通信の完全性が損なわれる</h2>\n<p>SMBはネットワーク越しにファイルなどを扱うプロトコルである。認証により利用者を確認し、ファイルや共有フォルダーに設定されたアクセス権で操作を制御する。さらにSMB署名を使えば、通信内容が改変されていないかを受信側で検証できる。</p>\n<p>今回の問題は、この署名の処理にある。SMB 3.1.1のAES-GMAC署名において、安全性に必要な条件が特定の通信処理で満たされなくなる。通信を途中で介入・改変できる第三者が、正規利用者のセッションに属するように見える通信を偽造できるおそれがある。正規利用者の権限で閲覧できるファイルや変更できるファイルが影響を受ける。</p>\n<p>ここでいう署名は、ファイルを保存する際に付ける電子署名ではない。通信の相手と内容の正当性を確かめるための仕組みである。このため、ファイルサーバー上のアクセス権が適切に設定されていたとしても、署名の信頼性が失われれば、本来その権限を持つ利用者の操作として扱われる危険がある。通常のファイル操作ログを調べる際にも、記録された利用者名だけで正規操作と判断することはできない。</p>\n<p>英NHSのサイバーセキュリティ部門は12月24日、概念実証の報告を認識しており、今後の悪用を現実的な可能性として評価するとした。実環境での悪用を確認したとの発表ではない。Windows 11の23H2、24H2、25H2、26H1、26H2と、Windows Server 2022、2025が対象として示されている。[1] Sambaについては、ネットワーク上の介入が前提で、サーバーのアカウントを攻撃者が保有している必要はないとRed Hatが評価している。[4]</p>\n<h2 id=\"2-同じCVEでも修正する場所が異なる\">2．同じCVEでも修正する場所が異なる</h2>\n<p>SambaはLinuxやUNIX系システムでSMBを利用できるようにする実装であり、NASなどにも組み込まれている。12月10日のセキュリティリリースでは、4.25.3、4.24.10、4.23.14で問題に対応した。4.15以降で利用できたAES-128-GMAC署名のサポートを廃止し、他の署名方式で保護する設計に変更している。[3][4]</p>\n<p>一方、Windowsは12月23日時点で修正版を開発中とされている。Windowsの修正予定を待つ間にも、Sambaを利用する製品では先に更新できる場合がある。両者は別々に進捗を管理すべきである。</p>\n<p>ストレージ製品はさらにもう一段階確認が必要だ。TrueNASは25.10.9を12月15日に公開し、Samba 4.22をベースとした自社製品向けに修正を取り込んだ。上流のSambaプロジェクトが4.22系の修正版を公開していなくても、製品ベンダーがその版へ修正を移植することはある。[5][6] 逆に、Sambaの新版が公開された日に、そのソフトウェアを組み込んだ全NASのファームウェアが同時に更新されるわけではない。</p>\n<p>自社の管理台帳で、Windows ServerのOS版と導入パッチ、Linuxの配布元とパッケージ版、NASの製品ファームウェア版をそれぞれ持っておく意味がここにある。Sambaのバージョン番号を一覧で検索するだけでは、移植済みの修正を含む製品を正しく判定できない。同じCVEであっても、構成部品の修正と、利用企業が導入できる製品版の修正を区別する必要がある。</p>\n<h2 id=\"3-暗号化を必須にする際の判断\">3．暗号化を必須にする際の判断</h2>\n<p>SMB署名に求める役割は通信相手と内容の正当性、SMB暗号化に求める役割はそれに加えて転送中の情報を第三者に読まれないようにすることだ。今回の脆弱性に対し、暗号化されたSMB通信は問題のある署名処理に依存せずに保護できるため、Microsoftも暗号化を緩和策の第一候補としている。[2][8]</p>\n<p>ただし、暗号化が「設定できる」と「必須である」は異なる。例えば業務サーバー側で暗号化に対応していても、接続のたびに強制される設計でなければ、実際の通信で保護されているかは別途確認することになる。Windowsでは共有単位やファイルサーバー全体で必須化でき、新しいクライアントOSでは全接続先への暗号化要求も管理できる。[8]</p>\n<p>暗号化の必須化では、非対応機器の接続が拒否される。典型的には長期間使っている複合機のスキャン保存、古いNASへのバックアップ、工場の設備端末が影響する可能性がある。これらを実際に使っているか、接続元を変更できるかを先に確認する。</p>\n<p>暗号化に対応しない機器を維持しなければならない場合、全社の署名や暗号化を緩めるのではなく、その機器の更新、代替機器への切り替え、アクセス可能な業務ネットワークの限定を個別に検討する。重要なのは、一つの古い機器への配慮が、必要のない範囲まで広がらない設計である。</p>\n<p>RDMAを利用しないWindows環境については、Microsoftは問題のある署名方式を対象から外し、他の対応する署名方式を選ぶ緩和策も示している。これは署名そのものを無効化する対策ではない。暗号化を必須化できない機器との互換性が必要な場合は、対応する方式、再起動の要否、転送性能を製品ごとに確認する。[2]</p>\n<h2 id=\"4-RDMAを使うシステムでは別の判断が必要になる\">4．RDMAを使うシステムでは別の判断が必要になる</h2>\n<p>SMBにはMultichannelという機能があり、一つのセッションで複数のネットワーク接続を使って帯域の活用や通信の継続性を高める。さらにSMB DirectはRDMA（Remote Direct Memory Access）対応のネットワークアダプターを利用し、高い転送速度と低い遅延を得る。CPUへの負荷も抑えやすい。Hyper-Vの仮想ディスクやSQL ServerのデータベースファイルをSMBで提供するような構成で意味を持つ。[9][10][11]</p>\n<p>通常の共有フォルダーで設定を変更しても、影響は利用者のファイル転送速度などに限られることがある。しかし、同じ変更を仮想基盤に適用すると、複数の業務システムが利用するストレージの応答時間を一度に悪化させる可能性がある。仮想マシンの起動や停止、データベースの更新、ストレージの同期にも影響し得る。</p>\n<p>Microsoftの勧告は、RDMAを使う環境ではSMB暗号化の必須化だけを対応策としている。署名方式の変更はWindowsの停止エラーを起こす可能性があり、Multichannelを無効にするとSMB Directを利用できなくなるためである。[2] したがって、一般のファイル共有サーバーで成功した設定を、そのまま仮想基盤全体へ展開すべきではない。</p>\n<p>暗号化の性能についても、使用している世代により評価が変わる。従来のSMB Directでは暗号化により高速なデータ転送処理を活用できない場合があった。Windows Server 2022とWindows 11から、暗号化とRDMAを両立する仕組みが導入されている。Microsoftは、この変更で以前に比べ性能への影響を抑えたとしている。[9] 実際の影響はストレージ、ネットワークアダプター、CPU、負荷の特性に応じて評価する。</p>\n<p>例えば業務で許容できるI/O応答時間が決まっている仮想化基盤では、暗号化後にファイルコピーが成功したことだけでは合格としない。通常時のI/O遅延、最大負荷時のCPU使用率、片系停止時の転送性能などを、保守環境で既定の合格条件と比較する。暗号化に対応した接続先と、それを実際に使ったときに業務を維持できる構成を確認するのである。</p>\n<h2 id=\"5-資産一覧を-通信の一覧に変える\">5．資産一覧を、通信の一覧に変える</h2>\n<p>今回のCVEに対する対象調査を「ファイルサーバー何台」という集計で終わらせると、ファイルサーバー以外の利用を見落とす。ARGUSでは、棚卸しを次の三つの単位に分けることを提案する。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>単位</th><th>調査する内容</th><th>記録する例</th></tr></thead><tbody><tr><td>装置・ソフトウェア</td><td>OS、製品版、修正の提供状況</td><td>Windows Server、Samba、NASのファームウェア</td></tr><tr><td>接続</td><td>クライアント、接続先、共有、プロトコル版、暗号化の有無、利用中のネットワーク</td><td>業務端末からファイル共有、Hyper-Vホストから仮想ディスク</td></tr><tr><td>業務</td><td>その接続が途切れたときに影響する業務、許容停止時間、代替手段</td><td>夜間バックアップ、仮想基盤、複合機のスキャン保存</td></tr></tbody></table></div>\n<p>特に同じサーバーがクライアントとして別の共有に接続している場合、受信側の設定変更だけでは対応範囲が足りない。接続元と接続先の双方を台帳に持つことで、暗号化要求をどちらで実施でき、どちらに別途更新が必要かが分かる。</p>\n<p>Windowsで現在の接続を確認するには、接続元からGet-SmbConnectionを利用し、接続先、共有、利用者、Dialect（プロトコルの版）、Encrypted（暗号化状態）などを確認できる。[12] 接続先ではGet-SmbSessionにより現存するセッションを把握できる。[14] Get-SmbMultichannelConnectionは、通信に選択されたネットワークインターフェースの組み合わせやRDMA対応能力を確認するための情報を返す。[13]</p>\n<p>これらは稼働中の接続に関する情報である。調査時に起動していない設備や夜間だけ接続するジョブは結果に現れないため、予定されたジョブの一覧、ネットワーク構成図、ファイル共有の利用申請も照合する。全接続が暗号化されるよう設定されている場合でも、強制が効いている状態と確認時点を記録に残す。</p>\n<p>Windows 11 24H2およびWindows Server 2025ではSMB署名・暗号化に対応しない相手機器の監査機能が利用できる。[7][11] Microsoftの資料では、SMBClientのAuditログにイベントID 31998、31999、SMBServerのAuditログに3021、3022が示されている。これらは今回の脆弱性が悪用されたことを示す検知指標ではなく、設定強制により接続できなくなる可能性のある機器を探す手掛かりである。</p>\n<h2 id=\"6-設定した日と-防御できた日を分けて記録する\">6．設定した日と、防御できた日を分けて記録する</h2>\n<p>緩和策の展開では、設定変更前から接続を続けているセッションにも注意する。Microsoftの勧告では、暗号化の設定変更後、既存セッションを保護するために再起動を推奨している。[2] TrueNASの暫定策の説明でも、既存接続は新たな接続が確立されるまで従来の署名方式を使用するとされている。[5] 稼働中のストレージについては、再接続や再起動を伴う保守作業を業務側と調整する必要がある。</p>\n<p>例えば12月25日に設定を変更し、12月26日に計画停止を実施する場合、台帳では「設定変更済み」と「保護状態確認済み」の二段階で管理する。作業の終了確認には、対象版、構成変更の結果、実セッションの保護状態、業務側の動作確認を結び付ける。例外として残した機器についても、代替措置と解消予定を明確にする。</p>\n<p>侵害が疑われる場合は、ファイル操作の時刻を端末側のログや業務側の更新記録と照合する。通常の業務で行われない大量の読み書きや削除が確認された場合、アクセス元の端末とネットワークの記録を保全する。過去の変更履歴やバックアップとの差分は、どのファイルに影響が生じたかを確認する材料になる。対象となり得る期間は修正日だけで決めず、当該構成の稼働期間やログの保存範囲から設定する。</p>\n<h2 id=\"7-ARGUSの見方\">7．ARGUSの見方</h2>\n<p>この脆弱性は暗号方式の名称だけを台帳に記録する管理では不十分であることを示している。SMB 3.1.1に対応し、署名を必須とし、社内に限定したネットワークで運用していても、製品側の問題が見つかれば対策が必要になる。反対に、同じ脆弱性を持つ版でも、接続の保護状態や業務の依存関係に応じて優先すべき緩和手段は異なる。</p>\n<p>今回のように修正版がまだ提供されていない場合は、セキュリティ担当者が脆弱性情報を伝えるだけでなく、基盤担当者と業務担当者が安全な変更を選べるところまで情報を整理することが必要だ。変更が難しいのであれば、対象通信の隔離や停止も含めた選択肢を検討し、いつまでにどの状態にするかを決める。修正提供後は暫定策の継続必要性を評価し、対応結果を資産管理と変更管理の両方に反映する。</p>\n<p>次回の同種の問題を短時間で判断するには、SMBの利用実態と許容できる性能・停止条件が平時から分かっていることが重要となる。脆弱性が公表されてから、その条件を一から調べる運用を減らしていきたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<p>[1] <a href=\"https://digital.nhs.uk/cyber-alerts/2026/cc-4929\" rel=\"noopener\">NHS England Digital：Microsoft SMB脆弱性に関する注意喚起（12月24日）</a></p>\n<p>[2] <a href=\"https://tdgsupport.com/microsoft-security-advisories/\" rel=\"noopener\">TDG：Microsoft ADV260003配信内容（12月23日付勧告）</a></p>\n<p>[3] <a href=\"https://www.samba.org/samba/history/samba-4.25.3.html\" rel=\"noopener\">Samba：4.25.3リリースノート（12月10日）</a></p>\n<p>[4] <a href=\"https://access.redhat.com/security/cve/cve-2026-126983\" rel=\"noopener\">Red Hat：CVE-2026-126983製品別情報</a></p>\n<p>[5] <a href=\"https://security.truenas.com/scale/impact-statements/samba-2026-december-security-release/\" rel=\"noopener\">TrueNAS：12月Sambaセキュリティ更新の影響評価</a></p>\n<p>[6] <a href=\"https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/\" rel=\"noopener\">TrueNAS：25.10リリースノート</a></p>\n<p>[7] <a href=\"https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing-overview\" rel=\"noopener\">Microsoft Learn：SMB署名の概要と監査</a></p>\n<p>[8] <a href=\"https://learn.microsoft.com/en-us/windows-server/storage/file-server/configure-smb-client-require-encryption\" rel=\"noopener\">Microsoft Learn：SMBクライアントの暗号化必須化</a></p>\n<p>[9] <a href=\"https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-direct\" rel=\"noopener\">Microsoft Learn：SMB Direct</a></p>\n<p>[10] <a href=\"https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/manage-smb-multichannel\" rel=\"noopener\">Microsoft Learn：SMB Multichannelの管理</a></p>\n<p>[11] <a href=\"https://learn.microsoft.com/en-us/windows-server/storage/file-server/file-server-smb-overview\" rel=\"noopener\">Microsoft Learn：WindowsのSMBファイル共有概要</a></p>\n<p>[12] <a href=\"https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbconnection?view=windowsserver2022-ps\" rel=\"noopener\">Microsoft Learn：Get-SmbConnection</a></p>\n<p>[13] <a href=\"https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbmultichannelconnection?view=windowsserver2025-ps\" rel=\"noopener\">Microsoft Learn：Get-SmbMultichannelConnection</a></p>\n<p>[14] <a href=\"https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbsession\" rel=\"noopener\">Microsoft Learn：Get-SmbSession</a></p>"
+  },
   {
    "id": "20261225-007",
    "title": "PaperCut NG/MFにAIを利用した標的型攻撃　修正版は12月29日予定、公開サーバーは先にアクセス遮断を",
