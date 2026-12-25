@@ -19,6 +19,10 @@ a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-dec
 .nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
 .nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
 .nav a:hover{color:var(--text);border-bottom-color:var(--accent)}
+.nav a.active{color:var(--text);font-weight:700;border-bottom:2px solid var(--accent)}
+.nav .nav-label{color:var(--muted);font-size:12px;letter-spacing:.08em}
+.month{font-size:15px;font-weight:700;margin:26px 0 2px;padding-bottom:5px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+.month .sub{font-weight:400;margin-left:8px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:18px 0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .card{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 16px;margin:0}
 section{margin:34px 0}
@@ -51,20 +55,44 @@ h1{font-size:21px;margin:18px 0 2px}
 <div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ARGUS — セキュリティニュース</h1><div class="tabs"><a href="index.html" class="">ランサムウェア動向</a><a href="/vuln/" class="">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="news.html" class="active">セキュリティニュース</a><a href="feature.html">特集</a></div>
 <div class="sub">IPA・国家サイバー統括室・CISAなどの一次情報をもとに、論点を1つに絞って解説します。各記事に「ARGUSの見方」を付けています。</div>
 <nav class="nav"><a href="scs/">SCS CENTER</a></nav>
-<nav class="nav" id="filter"><a href="#" data-filter="ALL">すべて</a><a href="#" data-filter="NEWS">通常ニュース</a><a href="#" data-filter="DEEP_DIVE">深掘りニュース</a><a href="#" data-filter="INSIGHT">INSIGHT（独自論考）</a></nav>
+<nav class="nav" id="filter"><span class="nav-label">種別</span><a href="#" data-filter="ALL">すべて</a><a href="#" data-filter="NEWS">通常ニュース</a><a href="#" data-filter="DEEP_DIVE">深掘りニュース</a><a href="#" data-filter="INSIGHT">INSIGHT（独自論考）</a></nav>
+<nav class="nav" id="catfilter"><span class="nav-label">カテゴリ</span></nav>
 <section><h2>最新記事</h2><div id="list">読み込み中…</div></section>
 <footer>記事は一次情報の公表内容に基づきます。詳細は各記事の参考情報を確認してください。　<a href="about.html">このサイトについて</a></footer>
 </main><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let ALL=[];
-function render(f){
- const arts=ALL.filter(a=>f==="ALL"||(a.type||"NEWS")===f);
- if(!arts.length){document.getElementById("list").textContent="該当する記事はありません。";return;}
- document.getElementById("list").innerHTML=arts.map(a=>
-  `<div class="row"><div><a href="articles/${encodeURIComponent(a.id)}.html">${esc(a.title)}${a.type==="DEEP_DIVE"?'<span class="badge">深堀り</span>':a.type==="INSIGHT"?'<span class="badge">INSIGHT</span>':""}</a><div class="sub">${esc(a.summary||"")}</div></div>`+
-  `<div class="meta">${esc((a.published_at||a.created_at||"").slice(0,10))}<br>${esc(a.author||"")}</div></div>`).join("");
+const CATS=[["ALL","すべて"],["incident","不正アクセス・情報漏えい"],["vulnerability","脆弱性・悪用"],["ransomware","ランサムウェア"],["policy","制度・政策・規制"],["other","脅威・対策動向"]];
+let ALL=[],typeF="ALL",catF="ALL";
+const typeOf=a=>["DEEP_DIVE","INSIGHT","INTELLIGENCE"].includes(a.type)?a.type:"NEWS";
+const catOf=a=>CATS.some(c=>c[0]===a.category)?a.category:"other";
+function counts(keyFn,base){const m={};base.forEach(a=>{const k=keyFn(a);m[k]=(m[k]||0)+1;});return m;}
+function renderNavs(){
+ const byType=counts(typeOf,ALL.filter(a=>catF==="ALL"||catOf(a)===catF));
+ document.querySelectorAll("#filter a").forEach(el=>{
+  const f=el.dataset.filter,n=f==="ALL"?Object.values(byType).reduce((x,y)=>x+y,0):(byType[f]||0);
+  el.textContent=el.textContent.replace(/（\d+）$/,"")+`（${n}）`;
+  el.classList.toggle("active",f===typeF);});
+ const byCat=counts(catOf,ALL.filter(a=>typeF==="ALL"||typeOf(a)===typeF));
+ document.getElementById("catfilter").innerHTML='<span class="nav-label">カテゴリ</span>'+CATS.map(([k,label])=>{
+  const n=k==="ALL"?Object.values(byCat).reduce((x,y)=>x+y,0):(byCat[k]||0);
+  return `<a href="#" data-cat="${k}" class="${k===catF?"active":""}">${esc(label)}（${n}）</a>`;}).join("");
+ document.querySelectorAll("#catfilter a").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();catF=el.dataset.cat;render();}));
 }
-document.querySelectorAll("#filter a").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();render(el.dataset.filter);}));
-fetch("news.json?v="+Date.now()).then(r=>r.json()).then(d=>{ALL=d.articles;render("ALL");
+function render(){
+ renderNavs();
+ const arts=ALL.filter(a=>(typeF==="ALL"||typeOf(a)===typeF)&&(catF==="ALL"||catOf(a)===catF));
+ if(!arts.length){document.getElementById("list").textContent="該当する記事はありません。";return;}
+ let html="",curMonth="";
+ const monthCount={};arts.forEach(a=>{const m=(a.published_at||a.created_at||"").slice(0,7);monthCount[m]=(monthCount[m]||0)+1;});
+ arts.forEach(a=>{
+  const m=(a.published_at||a.created_at||"").slice(0,7);
+  if(m!==curMonth){curMonth=m;const label=m?`${m.slice(0,4)}年${Number(m.slice(5,7))}月`:"日付不明";
+   html+=`<div class="month">${esc(label)}<span class="sub">${monthCount[m]}件</span></div>`;}
+  html+=`<div class="row"><div><a href="articles/${encodeURIComponent(a.id)}.html">${esc(a.title)}${a.type==="DEEP_DIVE"?'<span class="badge">深堀り</span>':a.type==="INSIGHT"?'<span class="badge">INSIGHT</span>':""}</a><div class="sub">${esc(a.summary||"")}</div></div>`+
+   `<div class="meta">${esc((a.published_at||a.created_at||"").slice(0,10))}<br>${esc(a.category_label||"")}<br>${esc(a.author||"")}</div></div>`;});
+ document.getElementById("list").innerHTML=html;
+}
+document.querySelectorAll("#filter a").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();typeF=el.dataset.filter;render();}));
+fetch("news.json?v="+Date.now()).then(r=>r.json()).then(d=>{ALL=d.articles;render();
 }).catch(e=>{document.getElementById("list").textContent="データ取得に失敗しました";});
 </script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
