@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2103,
+ "current_total": 2104,
  "previous_total": 1284,
- "change_pct": 63.8,
+ "change_pct": 63.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "alduin",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
-  },
-  {
    "name": "n0n",
    "current": 163,
    "previous": 124,
+   "diff": 39
+  },
+  {
+   "name": "alduin",
+   "current": 39,
+   "previous": 0,
    "diff": 39
   },
   {
@@ -147,13 +147,13 @@
    "diff": 17
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -215,9 +215,9 @@
    "diff": 15
   },
   {
-   "name": "AU",
-   "current": 24,
-   "previous": 12,
+   "name": "India",
+   "current": 12,
+   "previous": 0,
    "diff": 12
   }
  ],
