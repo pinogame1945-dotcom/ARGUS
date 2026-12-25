@@ -92,6 +92,9 @@ body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;
 body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
 body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
 @media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: checkbox/input sizing */
+input[type=checkbox]{width:18px;height:18px;min-height:0;padding:0;margin:0 4px 0 0;vertical-align:-3px;accent-color:var(--red-deep,#8f1226)}
+input:not([type=checkbox]){height:48px}
 </style><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ARGUS","url":"https://argus-jp.com/","description":"最新の脆弱性情報を15分間隔で収集。CVSS・EPSS・CISA KEV・独自警戒モデルMCSSによる脆弱性評価、技術解説、ランサムウェア被害動向を日本語で提供するセキュリティ情報サイト。","inLanguage":"ja"}</script>
 
 <style>

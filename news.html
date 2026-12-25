@@ -95,6 +95,12 @@ body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;
 body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
 body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
 @media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: compact filter rows */
+#filter,#catfilter{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:8px 0 0;padding-bottom:2px}
+#filter::-webkit-scrollbar,#catfilter::-webkit-scrollbar{display:none}
+#filter .nav-label,#catfilter .nav-label{flex:0 0 auto;font-size:11px;letter-spacing:.12em;color:var(--faint,#6b7885);margin-right:2px}
+#filter a,#catfilter a{flex:0 0 auto;white-space:nowrap;font-size:12.5px;line-height:1.4;padding:5px 9px;border:1px solid var(--line);background:var(--panel);color:var(--muted)}
+#filter a.active,#catfilter a.active{background:var(--red-deep,#8f1226);border-color:var(--red,#d21f3c);color:#fff;font-weight:700}
 </style><style>.article p{margin:14px 0}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}</style>
 <style>
 /* ARGUS design Phase 4: list polish, Carbon principles + ARGUS face (2026-12-26) */
