@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 423,
+ "current_total": 424,
  "previous_total": 781,
- "change_pct": -45.8,
+ "change_pct": -45.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -55,15 +55,15 @@
    "count": 7
   },
   {
+   "name": "incransom",
+   "count": 7
+  },
+  {
    "name": "x corp",
    "count": 7
   },
   {
    "name": "global secret group",
-   "count": 7
-  },
-  {
-   "name": "play",
    "count": 7
   }
  ],
@@ -99,22 +99,16 @@
    "diff": 8
   },
   {
-   "name": "x corp",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "vexy",
-   "current": 5,
+   "name": "x corp",
+   "current": 7,
    "previous": 0,
-   "diff": 5
+   "diff": 7
   },
   {
    "name": "falcon",
@@ -129,13 +123,19 @@
    "diff": 5
   },
   {
-   "name": "kn0tt",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,9 +147,9 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
-   "current": 5,
-   "previous": 2,
+   "name": "paradox",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 110,
+   "current": 111,
    "previous": 10,
-   "diff": 100
+   "diff": 101
   },
   {
    "name": "Germany",
@@ -186,9 +186,9 @@
   },
   {
    "name": "AU",
-   "current": 6,
+   "current": 7,
    "previous": 0,
-   "diff": 6
+   "diff": 7
   },
   {
    "name": "NZ",
@@ -203,7 +203,7 @@
    "diff": 5
   },
   {
-   "name": "Indonesia",
+   "name": "Thailand",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -215,7 +215,7 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
+   "name": "Indonesia",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -259,6 +259,12 @@
    "diff": 2
   },
   {
+   "name": "Manufacturing",
+   "current": 39,
+   "previous": 38,
+   "diff": 1
+  },
+  {
    "name": "Healthcare",
    "current": 46,
    "previous": 45,
@@ -274,12 +280,6 @@
    "name": "Agriculture and Food Production",
    "current": 8,
    "previous": 8,
-   "diff": 0
-  },
-  {
-   "name": "Manufacturing",
-   "current": 38,
-   "previous": 38,
    "diff": 0
   }
  ],

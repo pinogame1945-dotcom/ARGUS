@@ -251,9 +251,9 @@
  },
  {
   "name": "incransom",
-  "total": 1017,
+  "total": 1018,
   "first_seen": "2023-08-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "top_countries": [
    [
     "US",
@@ -269,7 +269,7 @@
    ],
    [
     "AU",
-    17
+    18
    ],
    [
     "GB",
@@ -283,7 +283,7 @@
    ],
    [
     "Manufacturing",
-    112
+    113
    ],
    [
     "Healthcare",
@@ -3515,7 +3515,7 @@
   "top_countries": [
    [
     "US",
-    16
+    15
    ],
    [
     "BR",

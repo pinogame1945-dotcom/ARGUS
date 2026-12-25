@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2061,
+ "current_total": 2062,
  "previous_total": 1284,
- "change_pct": 60.5,
+ "change_pct": 60.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -36,7 +36,7 @@
   },
   {
    "name": "incransom",
-   "count": 46
+   "count": 47
   },
   {
    "name": "rhysida",
@@ -135,13 +135,13 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 120,
+   "current": 121,
    "previous": 0,
-   "diff": 120
+   "diff": 121
   },
   {
    "name": "GB",
@@ -216,9 +216,9 @@
   },
   {
    "name": "AU",
-   "current": 24,
+   "current": 25,
    "previous": 12,
-   "diff": 12
+   "diff": 13
   }
  ],
  "sector_bias": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:23:02.335156+00:00",
+ "generated_at": "2026-12-25T08:24:48.808355+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-12",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 3
+   "count": 4
   }
  ],
  "active_groups_7d": [
@@ -108,15 +108,15 @@
    "count": 7
   },
   {
+   "name": "incransom",
+   "count": 7
+  },
+  {
    "name": "x corp",
    "count": 7
   },
   {
    "name": "global secret group",
-   "count": 7
-  },
-  {
-   "name": "play",
    "count": 7
   }
  ]
