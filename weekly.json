@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 424,
+ "current_total": 429,
  "previous_total": 781,
- "change_pct": -45.7,
+ "change_pct": -45.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 10
+   "count": 11
   },
   {
    "name": "eclipse",
@@ -111,6 +111,24 @@
    "diff": 7
   },
   {
+   "name": "dark project",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
@@ -123,48 +141,30 @@
    "diff": 5
   },
   {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "paradox",
-   "current": 3,
-   "previous": 0,
+   "name": "interlock",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   },
   {
-   "name": "ransomhouse",
-   "current": 5,
-   "previous": 2,
+   "name": "paradox",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 111,
+   "current": 112,
    "previous": 10,
-   "diff": 101
+   "diff": 102
   },
   {
    "name": "Germany",
@@ -186,15 +186,9 @@
   },
   {
    "name": "AU",
-   "current": 7,
+   "current": 6,
    "previous": 0,
-   "diff": 7
-  },
-  {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "Netherlands",
@@ -203,10 +197,10 @@
    "diff": 5
   },
   {
-   "name": "Thailand",
-   "current": 4,
+   "name": "NZ",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "DE",
@@ -216,6 +210,12 @@
   },
   {
    "name": "Indonesia",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "Thailand",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -236,9 +236,9 @@
   },
   {
    "name": "Hospitality",
-   "current": 14,
+   "current": 15,
    "previous": 10,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "Transportation",
@@ -259,15 +259,15 @@
    "diff": 2
   },
   {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Manufacturing",
    "current": 39,
    "previous": 38,
+   "diff": 1
+  },
+  {
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {

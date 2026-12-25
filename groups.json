@@ -269,7 +269,7 @@
    ],
    [
     "AU",
-    18
+    17
    ],
    [
     "GB",
@@ -883,9 +883,9 @@
  },
  {
   "name": "rhysida",
-  "total": 375,
+  "total": 376,
   "first_seen": "2023-06-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "top_countries": [
    [
     "US",
@@ -6920,6 +6920,56 @@
   ]
  },
  {
+  "name": "doommageddon",
+  "total": 25,
+  "first_seen": "2026-07-06",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "TR",
+    9
+   ],
+   [
+    "IN",
+    3
+   ],
+   [
+    "BR",
+    2
+   ],
+   [
+    "PY",
+    1
+   ],
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Not Found",
+    4
+   ],
+   [
+    "Other",
+    3
+   ],
+   [
+    "Technology",
+    2
+   ],
+   [
+    "Healthcare",
+    2
+   ]
+  ]
+ },
+ {
   "name": "zawoo",
   "total": 25,
   "first_seen": "2026-08-30",
@@ -7244,56 +7294,6 @@
   "last_seen": "2024-02-21",
   "top_countries": [],
   "top_sectors": []
- },
- {
-  "name": "doommageddon",
-  "total": 23,
-  "first_seen": "2026-07-06",
-  "last_seen": "2026-12-04",
-  "top_countries": [
-   [
-    "TR",
-    9
-   ],
-   [
-    "IN",
-    3
-   ],
-   [
-    "BR",
-    2
-   ],
-   [
-    "PY",
-    1
-   ],
-   [
-    "US",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Other",
-    3
-   ],
-   [
-    "Not Found",
-    3
-   ],
-   [
-    "Technology",
-    2
-   ],
-   [
-    "Healthcare",
-    2
-   ]
-  ]
  },
  {
   "name": "byod",
@@ -10231,6 +10231,52 @@
   ]
  },
  {
+  "name": "thecabal",
+  "total": 6,
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "US",
+    2
+   ],
+   [
+    "CA",
+    1
+   ],
+   [
+    "JP",
+    1
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "GB",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Retail & E-Commerce",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Agriculture and Food Production",
+    1
+   ]
+  ]
+ },
+ {
   "name": "aoqin leaks",
   "total": 6,
   "first_seen": "2026-12-16",
@@ -10694,52 +10740,6 @@
    ],
    [
     "Energy & Utilities",
-    1
-   ]
-  ]
- },
- {
-  "name": "thecabal",
-  "total": 5,
-  "first_seen": "2026-12-07",
-  "last_seen": "2026-12-11",
-  "top_countries": [
-   [
-    "CA",
-    1
-   ],
-   [
-    "US",
-    1
-   ],
-   [
-    "JP",
-    1
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "GB",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    2
-   ],
-   [
-    "Retail & E-Commerce",
-    1
-   ],
-   [
-    "Manufacturing",
-    1
-   ],
-   [
-    "Agriculture and Food Production",
     1
    ]
   ]
@@ -11909,6 +11909,28 @@
   ]
  },
  {
+  "name": "the cabal",
+  "total": 2,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "USA",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
   "name": "rooklocker",
   "total": 2,
   "first_seen": "2026-12-23",
@@ -12196,24 +12218,6 @@
   "top_sectors": [
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "the cabal",
-  "total": 1,
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "USA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
     1
    ]
   ]

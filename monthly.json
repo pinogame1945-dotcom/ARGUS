@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2062,
+ "current_total": 2067,
  "previous_total": 1284,
- "change_pct": 60.6,
+ "change_pct": 61.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 43
+   "count": 44
   },
   {
    "name": "alduin",
@@ -147,30 +147,30 @@
    "diff": 16
   },
   {
+   "name": "rhysida",
+   "current": 44,
+   "previous": 29,
+   "diff": 15
+  },
+  {
    "name": "inception",
    "current": 21,
    "previous": 7,
-   "diff": 14
-  },
-  {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 29,
    "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 583,
+   "current": 585,
    "previous": 187,
-   "diff": 396
+   "diff": 398
   },
   {
    "name": "USA",
-   "current": 121,
+   "current": 122,
    "previous": 0,
-   "diff": 121
+   "diff": 122
   },
   {
    "name": "GB",
@@ -216,17 +216,17 @@
   },
   {
    "name": "AU",
-   "current": 25,
+   "current": 24,
    "previous": 12,
-   "diff": 13
+   "diff": 12
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 511,
+   "current": 512,
    "previous": 1,
-   "diff": 510
+   "diff": 511
   },
   {
    "name": "Healthcare",
@@ -248,21 +248,21 @@
   },
   {
    "name": "Not Found",
-   "current": 167,
+   "current": 168,
    "previous": 136,
-   "diff": 31
+   "diff": 32
+  },
+  {
+   "name": "Technology",
+   "current": 165,
+   "previous": 143,
+   "diff": 22
   },
   {
    "name": "Government & Defense",
    "current": 58,
    "previous": 37,
    "diff": 21
-  },
-  {
-   "name": "Technology",
-   "current": 163,
-   "previous": 143,
-   "diff": 20
   },
   {
    "name": "Agriculture and Food Production",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Hospitality",
-   "current": 42,
+   "current": 43,
    "previous": 30,
-   "diff": 12
+   "diff": 13
   }
  ],
  "new_groups": [
