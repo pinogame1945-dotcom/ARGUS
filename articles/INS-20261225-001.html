@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KPIや目標値を設定することと、リスクを管理することは同義ではない。定量化の位置づけを改めて考え、目的から目標・施策・評価方法を導出するセキュリティ管理の本質を考察する。">
+<link rel="canonical" href="https://argus-jp.com/articles/INS-20261225-001.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="数字を管理する組織、リスクを管理する組織 ― セキュリティにおける目標設定と定量化の本質 ― | ARGUS">
+<meta property="og:description" content="KPIや目標値を設定することと、リスクを管理することは同義ではない。定量化の位置づけを改めて考え、目的から目標・施策・評価方法を導出するセキュリティ管理の本質を考察する。">
+<meta property="og:url" content="https://argus-jp.com/articles/INS-20261225-001.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>数字を管理する組織、リスクを管理する組織 ― セキュリティにおける目標設定と定量化の本質 ― | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "数字を管理する組織、リスクを管理する組織 ― セキュリティにおける目標設定と定量化の本質 ―", "description": "KPIや目標値を設定することと、リスクを管理することは同義ではない。定量化の位置づけを改めて考え、目的から目標・施策・評価方法を導出するセキュリティ管理の本質を考察する。", "datePublished": "2026-12-25T14:30:00+09:00", "dateModified": "2026-12-25T14:30:00+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/INS-20261225-001.html", "url": "https://argus-jp.com/articles/INS-20261225-001.html", "keywords": ["kpi", "risk-management", "security-management", "governance"], "citation": ["https://doi.org/10.6028/NIST.CSWP.29", "https://www.nist.gov/cyberframework", "https://doi.org/10.6028/NIST.SP.800-55v1", "https://doi.org/10.6028/NIST.IR.8286r1"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>数字を管理する組織、リスクを管理する組織 ― セキュリティにおける目標設定と定量化の本質 ―<span class="badge">INSIGHT</span></h1>
+<div class="sub">2026-12-25　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#1-数値を設定することはマネジメントなのか">1. 数値を設定することはマネジメントなのか</a></li><li><a href="#2-目標を達成した-その結果-何が変わったのか">2. 目標を達成した。その結果、何が変わったのか</a></li><li><a href="#3-数値の出典と数値の妥当性は異なる">3. 数値の出典と数値の妥当性は異なる</a></li><li><a href="#4-判断を支援する基準と-判断を代替する基準">4. 判断を支援する基準と、判断を代替する基準</a></li><li><a href="#5-管理に必要なのは数値化ではなく-評価可能性である">5. 管理に必要なのは数値化ではなく、評価可能性である</a></li><li><a href="#6-フレームワークは本当に数値化を求めているのか">6. フレームワークは本当に数値化を求めているのか</a></li><li><a href="#7-なりたい姿から逆算する">7. なりたい姿から逆算する</a></li><li><a href="#8-目標を設定する側にも責任がある">8. 目標を設定する側にも責任がある</a></li><li><a href="#9-コンサルタントは何を提供すべきなのか">9. コンサルタントは何を提供すべきなのか</a></li><li><a href="#10-監査人は何を評価すべきなのか">10. 監査人は何を評価すべきなのか</a></li><li><a href="#11-数値化という手段を-本来あるべき位置に戻す">11. 数値化という手段を、本来あるべき位置に戻す</a></li><li><a href="#参考資料">参考資料</a></li></ul></aside><div class="article-content"><section class="article"><p>セキュリティ管理態勢の整備を支援する中で、しばしば次のような相談を受ける。</p>
+<p>「どのようなKPIを設定すればよいのか」「目標値は何％にすればよいのか」「他社ではどのような指標を使用しているのか」</p>
+<p>セキュリティ活動の状況を可視化し、経営層への説明や継続的な改善につなげたいという意図は理解できる。</p>
+<p>しかし、こうした相談に対して、既存のKPI一覧や一般的な目標値を提示することが、本当に組織のセキュリティ向上につながるのだろうか。</p>
+<p>そもそも、セキュリティを管理するためには、あらゆる活動を数値化しなければならないのだろうか。</p>
+<p>本稿では、セキュリティ管理における定量化の位置づけを改めて考え、目標設定とマネジメントの本質について考察する。</p>
+<h2 id="1-数値を設定することはマネジメントなのか">1. 数値を設定することはマネジメントなのか</h2>
+<p>セキュリティに関するKPIの例として、以下のような指標が提示されることがある。</p>
+<ul><li>情報資産の棚卸率</li><li>セキュリティ教育の受講率</li><li>脆弱性対応の平均所要時間</li><li>セキュリティ部門の人員比率</li><li>IT予算に占めるセキュリティ予算の割合</li><li>インシデント対応訓練の実施回数</li></ul>
+<p>これらは、組織の活動状況を把握するための情報として活用できる。</p>
+<p>しかし、指標を設定することと、リスクを適切に管理することは同義ではない。</p>
+<p>例えば、情報資産の棚卸率を95%以上とする目標を設定したとする。</p>
+<p>なぜ95%なのか。残りの5%に重要な情報資産が含まれていた場合、その状態を許容できるのか。95%を達成した結果として、組織はどのようなリスクを低減できるのか。</p>
+<p>こうした問いに答えられなければ、目標値の妥当性は説明できない。</p>
+<p>数値が設定されているという事実だけで、管理が合理的になるわけではない。</p>
+<p>数値によって客観性が生まれるのではなく、その数値を採用する根拠を説明できることによって、判断の合理性が生まれるのである。</p>
+<h2 id="2-目標を達成した-その結果-何が変わったのか">2. 目標を達成した。その結果、何が変わったのか</h2>
+<p>2019年4月にJCICが作成した「サイバーセキュリティに関するKPIの例」では、47項目の指標について、算出方法や目的、期待する効果などが整理されている。</p>
+<p>こうした資料は、管理指標を検討する際の参考情報として有用である。</p>
+<p>一方、そのまま自社の管理目標として採用することには慎重であるべきだと考える。</p>
+<p>JCIC自身も、KPIの達成を目的化せず、自社に合わせて自由に変えるよう求めている。問題は資料ではなく、一覧だけを独り歩きさせてしまう使い方にある。</p>
+<p>例えば、同資料ではセキュリティ予算の消化率について95%以上という目安が示されている。</p>
+<p>しかし、必要なセキュリティ施策を効率的に実施した結果、予算が余った場合、その組織の管理は不十分だったと評価すべきなのだろうか。</p>
+<p>経営層との打合せ回数についても同様である。</p>
+<p>毎月経営層との打合せを実施したとしても、必要な意思決定が行われず、リスク対応に必要な資源が確保されなければ、経営層の関与という本来の目的は達成されていない。</p>
+<div class="table-wrap"><table><thead><tr><th>活動の実績</th><th>本来確認すべき成果</th></tr></thead><tbody><tr><td>セキュリティ教育受講率95%</td><td>社員が適切なセキュリティ行動を取れること</td></tr><tr><td>経営層との打合せを定期的に実施</td><td>経営層がリスクを理解し、必要な意思決定を行うこと</td></tr><tr><td>セキュリティ予算消化率95%</td><td>必要なセキュリティ施策が実現されること</td></tr><tr><td>BCP策定完了率100%</td><td>事業中断時に重要業務を継続・復旧できること</td></tr><tr><td>インシデント対応訓練を年2回実施</td><td>インシデント対応能力が向上すること</td></tr></tbody></table></div>
+<p>活動の実績は、成果を評価するための情報の一つである。しかし、それ自体が成果を保証するものではない。</p>
+<p>指標の達成が目的化すれば、組織は本来実現すべき成果よりも、指標を改善するための活動を優先するようになる可能性がある。</p>
+<p>教育の質を高めるよりも受講率を上げることに注力し、必要な対策を実現するよりも予算を消化することを優先する。</p>
+<p>こうした状態は、セキュリティの向上ではなく、管理指標の向上である。</p>
+<p>目標を達成したという事実と、目標を達成する価値があったという事実は別である。</p>
+<h2 id="3-数値の出典と数値の妥当性は異なる">3. 数値の出典と数値の妥当性は異なる</h2>
+<p>目標値を設定する際には、他社の事例や業界平均、外部機関が提示する推奨値が参照されることがある。</p>
+<p>前述のJCICの資料でも、セキュリティ部門の人員比率や予算比率について、海外の調査結果や金融機関に適用される規制が参考情報として紹介されている。</p>
+<p>しかし、外部に数値の出典が存在することは、その数値が自社にとって妥当であることを意味しない。</p>
+<p>例えば、ある調査でIT部門の人員に占めるセキュリティ担当者の割合が平均5%程度だったとする。</p>
+<p>それは調査対象となった組織の実態を示す情報であり、自社に必要なセキュリティ担当者の割合が5%であることを証明するものではない。</p>
+<p>必要な人員数は、事業規模、保有する情報資産、システム構成、脅威環境、外部委託の範囲、求められる対応能力などによって異なる。</p>
+<p>予算についても同様である。</p>
+<p>本来は、組織が実施すべき施策を特定し、その実現に必要な資源を検討した結果として予算が導出されるべきである。</p>
+<p>外部の数値は、その検討結果を比較・検証するための材料として活用できる。しかし、組織固有の検討を代替するものではない。</p>
+<p>リスクマネジメントとは、組織固有の事情を踏まえて判断する活動である。</p>
+<p>その活動において、組織固有の事情を考慮せずに使用できる答えを求めることには、根本的な矛盾がある。</p>
+<h2 id="4-判断を支援する基準と-判断を代替する基準">4. 判断を支援する基準と、判断を代替する基準</h2>
+<p>定量化への過度な依存は、活動の評価だけでなく、意思決定の場面にも現れる。</p>
+<p>例えば、インシデント発生時のシステム停止判断について、複数の評価項目に点数を設定し、合計点が一定の基準を超えた場合に停止するという仕組みを考える。</p>
+<p>このような仕組みは、判断の迅速化や一貫性の確保に役立つ可能性がある。</p>
+<p>しかし、各項目の配点や停止基準は、何を根拠として設定されたのだろうか。</p>
+<p>合計点が基準を下回っていたとしても、単独で停止を検討すべき重大な事象が発生している可能性はないのだろうか。</p>
+<p>数値化によって判断の仕組みを構築するのであれば、その数値がどのような前提に基づき、どのような状況で有効であり、どのような例外が存在するのかを理解する必要がある。</p>
+<p>脆弱性管理においても、CVSSなどのスコアは重要な判断材料となるが、スコアだけで自社における対応優先度が決まるわけではない。</p>
+<p>対象システムの重要性、外部公開の有無、悪用状況、既存の防御策、業務への影響などを考慮する必要がある。</p>
+<p>判断基準は、本来、組織の判断を支援するために存在する。</p>
+<p>しかし、基準の根拠を理解しないまま運用すれば、判断することを避けるための仕組みに変質する可能性がある。</p>
+<p>判断を効率化することと、判断の根拠や責任を外部に委ねることは区別しなければならない。</p>
+<p>判断基準を持つことと、判断能力を持つことは違う。</p>
+<h2 id="5-管理に必要なのは数値化ではなく-評価可能性である">5. 管理に必要なのは数値化ではなく、評価可能性である</h2>
+<p>ここで、極めて単純なセキュリティ施策を考えてみたい。</p>
+<p>外部からの不要な通信が適切に制御されていない企業が、ファイアウォールを導入するという施策である。</p>
+<p>この施策は、以下のように管理できる。</p>
+<div class="table-wrap"><table><thead><tr><th>管理要素</th><th>内容</th></tr></thead><tbody><tr><td>目的</td><td>外部からの不正な通信によるリスクを低減する</td></tr><tr><td>目標</td><td>必要な通信のみが許可される状態を実現する</td></tr><tr><td>現状の課題</td><td>ネットワーク境界で十分な通信制御が行われていない</td></tr><tr><td>改善施策</td><td>ファイアウォールの導入と通信制御ルールの整備</td></tr><tr><td>進捗管理</td><td>設計、構築、試験、運用移行の各工程を管理する</td></tr><tr><td>効果検証</td><td>不要な通信が遮断され、必要な通信が維持されることを確認する</td></tr></tbody></table></div>
+<p>ここには、百分率によるセキュリティ目標も、独自の成熟度スコアも存在しない。</p>
+<p>しかし、目的と施策の関係は明確であり、実施状況を管理でき、施策の有効性も検証できる。</p>
+<p>もちろん、ファイアウォールを導入すること自体が目的となってはならない。導入の必要性や設計の妥当性、運用開始後の有効性を確認することが前提である。</p>
+<p>同様に、CSIRTの構築であれば、役割や責任分界を明確にし、対応手順を整備し、訓練によって実効性を確認するという方法がある。</p>
+<p>バックアップ対策であれば、必要なデータが復元できることを試験によって確認する方法がある。</p>
+<p>管理対象の性質によって、適切な評価方法は異なる。</p>
+<p>数値による測定、達成条件の確認、機能試験、定性的な評価など、目的に適した方法を選択すればよい。</p>
+<p>管理に必要なのは、あらゆる活動を数値化することではない。</p>
+<p>目標に向かって進んでいること、そして目標を達成したことを、合理的な方法で評価できることである。</p>
+<h2 id="6-フレームワークは本当に数値化を求めているのか">6. フレームワークは本当に数値化を求めているのか</h2>
+<p>こうした考え方は、既存のセキュリティフレームワークやマネジメントシステムの考え方と対立するものではない。</p>
+<h3 id="NIST-CSF-2-0">NIST CSF 2.0</h3>
+<p>NIST CSF 2.0のGV.OV-03では、組織のサイバーセキュリティリスク管理のパフォーマンスを評価し、必要な調整のためにレビューすることが示されている。</p>
+<p>その実装例にはKPIやKRIのレビューが含まれている。</p>
+<p>重要なのは、評価とレビューが求められる成果であり、KPIやKRIはその成果を実現するための方法として例示されているという点である。</p>
+<p>また、Organizational Profilesでは、現状を表すCurrent Profileと目指す成果を表すTarget Profileを用いてギャップを把握し、行動計画を策定する考え方が示されている。</p>
+<p>これは、指標を先に設定するのではなく、実現すべき状態を定め、そこに向かう活動を管理するという考え方である。</p>
+<h3 id="NIST-SP-800-55-Vol-1">NIST SP 800-55 Vol.1</h3>
+<p>情報セキュリティ測定に関するNIST SP 800-55 Vol.1では、評価と測定を区別している。</p>
+<p>評価は測定よりも広い概念であり、定量的、半定量的、定性的な方法が取り上げられている。</p>
+<p>評価の目的や対象の性質に応じて、適切な方法を選択することが重要である。</p>
+<h3 id="ISO-IEC-27001-2022">ISO/IEC 27001:2022</h3>
+<p>ISO/IEC 27001:2022の箇条6.2では、情報セキュリティ目的について、実行可能な場合に測定可能であることを求めている。</p>
+<p>さらに、目的を達成するための計画として、実施事項、必要な資源、責任者、完了時期、結果の評価方法を決定することが求められる。</p>
+<p>目的を設定するだけでなく、その実現に向けた活動と評価方法を定めることが重要なのである。</p>
+<h3 id="定量化の価値">定量化の価値</h3>
+<p>一方、NIST IR 8286r1では、リスク分析における定量的手法の有用性が示されている。</p>
+<p>財務的影響の比較や投資判断、リスク対応の優先順位付けなど、定量化が合理的な意思決定に寄与する場面は存在する。</p>
+<p>したがって、定量化そのものを否定することも適切ではない。</p>
+<p>問題は、定量化が有効な場面と、他の評価方法が適切な場面を区別せず、数値を設定すること自体を目的としてしまうことである。</p>
+<p>個別の法令や規制、契約等によって具体的な数値基準が要求される場合は、当然ながらその要求を考慮する必要がある。</p>
+<h2 id="7-なりたい姿から逆算する">7. なりたい姿から逆算する</h2>
+<p>セキュリティ管理における目標設定は、何を数値化するかという問いから始めるべきではない。</p>
+<p>まず、組織がどのような状態を実現したいのかを明確にする必要がある。</p>
+<p>例えば、セキュリティ教育の目的を考える。</p>
+<p>教育受講率100%という目標を設定する前に、社員にどのような行動を取れるようになってほしいのかを考えるべきである。</p>
+<p>不審なメールを識別できること、異常を認識した際に適切な初動対応を取れること、必要な情報を速やかに報告できることなどが考えられる。</p>
+<p>その状態を実現するために必要な能力を特定し、現状とのギャップを把握し、教育や訓練、報告体制の整備といった施策を選択する。</p>
+<p>そして、施策の進捗や効果を確認するために適切な評価方法を定める。</p>
+<p>本稿では、管理を成立させるための要素を以下のように整理する。</p>
+<ol><li>目的：なぜ取り組むのか。</li><li>目標：どのような状態を実現するのか。</li><li>論理：なぜその施策が目標達成につながるのか。</li><li>実行：誰が、何を、いつまでに実施するのか。</li><li>進捗管理：目標に向かって進んでいるか。</li><li>効果検証：目標を達成し、目的の実現に寄与したか。</li></ol>
+<p>数値による指標は、この中で必要に応じて使用すればよい。</p>
+<p>また、評価結果を踏まえ、施策や目標そのものの妥当性を継続的に見直す必要がある。</p>
+<p>目標値を達成するために組織を変えるのではなく、組織を望ましい姿に変えるために目標を設定するのである。</p>
+<h2 id="8-目標を設定する側にも責任がある">8. 目標を設定する側にも責任がある</h2>
+<p>この問題は、セキュリティに限ったものではない。</p>
+<p>例えば、企業が営業部門に対して前年比120%の売上目標を設定したとする。</p>
+<p>その目標を達成するための戦略は何か。新規顧客を獲得するのか。既存顧客との取引を拡大するのか。新たな商品やサービスを提供するのか。</p>
+<p>必要な人員や予算は確保されているのか。</p>
+<p>目標の根拠も達成に向けた施策も示さず、結果だけを求めるのであれば、それは十分なマネジメントとはいえない。</p>
+<p>セキュリティにおいても同様である。</p>
+<p>脆弱性対応率を高めるのであれば、対応を妨げている要因を把握し、必要な人員や検証環境、保守体制、業務部門との調整の仕組みなどを整備する必要がある。</p>
+<p>目標を設定することは、現場に責任を負わせることだけを意味しない。</p>
+<p>目標の達成に必要な環境を整備することも、管理者の責任である。</p>
+<p>目標達成の責任を負わせるのであれば、目標設定者には、その達成を可能にする環境を整備する責任がある。</p>
+<p>セキュリティ管理上の問題として認識されているものの一部は、実際にはセキュリティ以前の、組織のマネジメント能力に関する問題なのかもしれない。</p>
+<h2 id="9-コンサルタントは何を提供すべきなのか">9. コンサルタントは何を提供すべきなのか</h2>
+<p>顧客からKPIの設定例を求められた場合、既存の資料を参照し、一般的な指標や目標値を提示することは比較的容易である。</p>
+<p>筆者自身も、こうした相談に対して、一般的な指標の例を提示するにとどまった経験がある。</p>
+<p>しかし、改めて考えると、それだけで顧客の課題を解決したといえるのだろうか。</p>
+<p>本来、顧客が必要としているのは、自社にとって何を管理すべきなのか、なぜそれを管理する必要があるのか、どのような方法で評価すべきなのかという判断の根拠である。</p>
+<p>既存のKPI一覧は、その検討を支援するための参考資料にはなる。しかし、一覧から指標を選択し、目標値を転記するだけでは、組織固有の管理方法を導出したことにはならない。</p>
+<p>数学の証明問題では、答えだけでなく、その答えに至る過程が重要である。</p>
+<p>リスクマネジメントには数学のような唯一の正解が存在しない場合も多い。だからこそ、前提条件や判断の過程を説明することには大きな価値がある。</p>
+<p>なぜその指標を選択したのか。なぜその目標値なのか。どのような条件が変化すれば、目標値を見直す必要があるのか。</p>
+<p>これらを顧客自身が理解できなければ、将来的に環境が変化した際、適切に管理方法を見直すことが難しくなる。</p>
+<p>判断基準は納品された。しかし、判断能力は移転されなかった。</p>
+<p>そのようなコンサルティングでは、組織の自律的なリスク管理能力を十分に高められない可能性がある。</p>
+<p>コンサルタントが提供すべきなのは、答えだけではなく、答えを導出するための考え方である。</p>
+<p>少なくとも、自ら合理性を説明できない指標や目標値を、専門家という立場で推奨することには慎重であるべきだと考える。</p>
+<h2 id="10-監査人は何を評価すべきなのか">10. 監査人は何を評価すべきなのか</h2>
+<p>この議論は、監査人にも向けられる。</p>
+<p>被監査組織が数値によるKPIを設定していない場合、その事実だけをもって管理が不十分であると評価できるのだろうか。</p>
+<p>例えば、ある組織が以下のように説明したとする。</p>
+<p>「当社では、実現すべき状態を定義したうえで、対象の性質に応じた評価方法を選択しています。定量的な指標が適切な場合には数値を用い、機能試験や達成条件の確認、定性的評価が適切な場合には、それらを採用しています」</p>
+<p>この説明に対して、KPIが存在しないという理由だけで指摘を行うのであれば、監査人にもその判断の根拠を説明する責任がある。</p>
+<p>適用される監査基準に具体的な要求がある場合は、その要求に照らして評価する必要がある。</p>
+<p>しかし、実装例や一般的な管理方法を唯一の適合手段として扱うことには慎重であるべきだ。</p>
+<p>確認すべきなのは、目的が明確であるか、施策が目的に対して妥当であるか、進捗が管理されているか、評価結果を裏付ける証拠があるか、そして改善につながっているかという点である。</p>
+<p>監査チェックリストを満たしていることと、管理態勢が有効に機能していることは違う。</p>
+<p>監査人自身も、評価基準の目的を理解し、判断の合理性を説明できなければならない。</p>
+<h2 id="11-数値化という手段を-本来あるべき位置に戻す">11. 数値化という手段を、本来あるべき位置に戻す</h2>
+<p>本稿は、KPIや定量化を否定するものではない。</p>
+<p>対応時間の推移を把握すること、施策の実施状況を可視化すること、リスクの財務的影響を推定することなど、数値による管理が有効な場面は多い。</p>
+<p>しかし、数値化はマネジメントの成立条件そのものではない。</p>
+<p>本稿で述べてきた考え方は、次の原則に集約できる。</p>
+<ul><li>目的から目標を導出する。</li><li>目標から施策と評価方法を導出する。</li><li>合理的な評価方法として必要な場合に数値を用いる。</li><li>評価結果を施策や目標の改善につなげる。</li></ul>
+<p>管理方法は、管理の必要性から導出されるべきである。</p>
+<p>高度な計算式や複雑な評価モデルを使用することが、高度なマネジメントを意味するわけではない。</p>
+<p>単純な目標であっても、その必要性を理解し、合理的な施策を実行し、結果を検証できる組織の方が、根拠の曖昧な数値を管理する組織よりも、実効性のあるリスク管理を行える場合がある。</p>
+<p>管理の高度さは、指標の複雑さではなく、目的を実現する能力によって評価されるべきである。</p>
+<p>セキュリティを高めるために管理していたはずが、いつの間にか管理するための仕事を増やしていないだろうか。</p>
+<p>目標値を達成したという報告を受けたとき、改めて問う必要がある。</p>
+<p>その結果、組織は何ができるようになったのか。</p>
+<p>どのようなリスクが低減されたのか。</p>
+<p>そして、事業はどのように守られるようになったのか。</p>
+<p>我々が管理すべきものは、数字ではない。数字の向こう側に存在するリスクである。</p>
+<h2 id="参考資料">参考資料</h2>
+<ul><li>JCIC「サイバーセキュリティに関するKPIの例」（2019年4月）</li><li>NIST, The Cybersecurity Framework (CSF) 2.0 <a href="https://doi.org/10.6028/NIST.CSWP.29" rel="noopener">https://doi.org/10.6028/NIST.CSWP.29</a></li><li>NIST, CSF 2.0 Implementation Examples <a href="https://www.nist.gov/cyberframework" rel="noopener">https://www.nist.gov/cyberframework</a></li><li>NIST SP 800-55 Vol. 1, Measurement Guide for Information Security: Volume 1 — Identifying and Selecting Measures <a href="https://doi.org/10.6028/NIST.SP.800-55v1" rel="noopener">https://doi.org/10.6028/NIST.SP.800-55v1</a></li><li>NIST IR 8286r1, Integrating Cybersecurity and Enterprise Risk Management (ERM) <a href="https://doi.org/10.6028/NIST.IR.8286r1" rel="noopener">https://doi.org/10.6028/NIST.IR.8286r1</a></li><li>ISO/IEC 27001:2022, Information security management systems — Requirements</li></ul></section>
+<section><h2>出典</h2><ul><li><a href="https://doi.org/10.6028/NIST.CSWP.29" rel="noopener">NIST, The Cybersecurity Framework (CSF) 2.0</a></li><li><a href="https://www.nist.gov/cyberframework" rel="noopener">NIST, CSF 2.0 Implementation Examples</a></li><li><a href="https://doi.org/10.6028/NIST.SP.800-55v1" rel="noopener">NIST SP 800-55 Vol. 1, Measurement Guide for Information Security: Volume 1 — Identifying and Selecting Measures</a></li><li><a href="https://doi.org/10.6028/NIST.IR.8286r1" rel="noopener">NIST IR 8286r1, Integrating Cybersecurity and Enterprise Risk Management (ERM)</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="INS-20261221-002.html">企業は本当にシステムを止められるのか――能動的停止が問うセキュリティ管理態勢の総合力</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="INT-20261222-001.html">ランサムウェア被害はなぜ減らないのか</a></div><div class="meta">2026-12-22</div></div><div class="row"><div><a href="INS-20261221-001.html">AI利用規程は何を守るために存在するのか――禁止事項の羅列から脱却する</a></div><div class="meta">2026-12-21</div></div><div class="row"><div><a href="20261221-003.html">モデルを替えていなくても、AIの判断は変わる　NIST予測AI草案から読む変更管理</a></div><div class="meta">2026-12-21</div></div></section>
+</div></div>
+<footer>本稿はARGUS編集部の独自分析です。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

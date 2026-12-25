@@ -135,27 +135,27 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
-  },
-  {
    "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 29,
-   "diff": 14
+   "name": "gorgona",
+   "current": 16,
+   "previous": 0,
+   "diff": 16
   },
   {
    "name": "inception",
    "current": 21,
    "previous": 7,
+   "diff": 14
+  },
+  {
+   "name": "rhysida",
+   "current": 43,
+   "previous": 29,
    "diff": 14
   }
  ],
@@ -277,9 +277,9 @@
    "diff": 16
   },
   {
-   "name": "Hospitality",
-   "current": 42,
-   "previous": 30,
+   "name": "Financial Services",
+   "current": 94,
+   "previous": 82,
    "diff": 12
   }
  ],
