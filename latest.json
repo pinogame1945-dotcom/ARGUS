@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:22:07.470736+00:00",
+ "generated_at": "2026-12-25T14:22:16.497685+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-12",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 9
+   "count": 18
   }
  ],
  "active_groups_7d": [
@@ -84,12 +84,12 @@
    "count": 19
   },
   {
-   "name": "everest",
+   "name": "qilin",
    "count": 16
   },
   {
-   "name": "qilin",
-   "count": 11
+   "name": "everest",
+   "count": 16
   },
   {
    "name": "rhysida",

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T13:22:07.154618+00:00",
+ "generated_at": "2026-12-25T14:22:16.159022+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 31998,
-  "recent_30d": 2067,
+  "total": 32007,
+  "recent_30d": 2076,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -27,7 +27,7 @@
    },
    {
     "name": "qilin",
-    "count": 93
+    "count": 98
    },
    {
     "name": "braincipher",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 629
+    "count": 633
    },
    {
     "name": "不明",
-    "count": 585
+    "count": 586
    },
    {
     "name": "イギリス",
@@ -81,7 +81,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 71
+    "count": 72
    },
    {
     "name": "カナダ",
@@ -93,7 +93,7 @@
    },
    {
     "name": "フランス",
-    "count": 49
+    "count": 50
    },
    {
     "name": "スイス",
@@ -131,63 +131,63 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 680
+    "count": 634
    },
    {
     "name": "医療",
-    "count": 206
+    "count": 213
    },
    {
     "name": "専門サービス",
-    "count": 195
+    "count": 203
    },
    {
     "name": "製造業",
-    "count": 175
+    "count": 185
    },
    {
     "name": "テクノロジー",
-    "count": 165
+    "count": 167
    },
    {
     "name": "小売・EC",
-    "count": 149
+    "count": 154
    },
    {
     "name": "その他",
-    "count": 110
+    "count": 111
    },
    {
     "name": "金融",
-    "count": 94
+    "count": 99
    },
    {
     "name": "政府・防衛",
-    "count": 58
+    "count": 61
    },
    {
     "name": "運輸",
-    "count": 56
-   },
-   {
-    "name": "教育",
-    "count": 47
+    "count": 60
    },
    {
     "name": "宿泊・観光",
-    "count": 43
+    "count": 48
+   },
+   {
+    "name": "教育",
+    "count": 48
    },
    {
     "name": "エネルギー・公益",
-    "count": 39
+    "count": 42
    },
    {
     "name": "農業・食品",
-    "count": 38
+    "count": 40
    },
    {
     "name": "建設",
-    "count": 5
+    "count": 4
    }
   ],
   "by_month": [
@@ -501,12 +501,12 @@
    },
    {
     "month": "2026-12",
-    "count": 1922
+    "count": 1931
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 71.7,
-  "sector_known_pct": 75.2
+  "country_known_pct": 71.8,
+  "sector_known_pct": 77.6
  },
  "commercial_ok_only": {
   "total": 16905,
@@ -638,63 +638,63 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 522
+    "count": 475
    },
    {
     "name": "医療",
-    "count": 68
+    "count": 74
    },
    {
     "name": "専門サービス",
-    "count": 62
-   },
-   {
-    "name": "テクノロジー",
-    "count": 51
+    "count": 69
    },
    {
     "name": "製造業",
-    "count": 49
+    "count": 57
+   },
+   {
+    "name": "テクノロジー",
+    "count": 53
    },
    {
     "name": "金融",
-    "count": 38
-   },
-   {
-    "name": "その他",
-    "count": 25
-   },
-   {
-    "name": "政府・防衛",
-    "count": 24
+    "count": 43
    },
    {
     "name": "小売・EC",
-    "count": 24
+    "count": 28
    },
    {
-    "name": "運輸",
-    "count": 17
+    "name": "その他",
+    "count": 26
+   },
+   {
+    "name": "政府・防衛",
+    "count": 26
    },
    {
     "name": "宿泊・観光",
-    "count": 16
+    "count": 21
    },
    {
-    "name": "教育",
-    "count": 14
+    "name": "運輸",
+    "count": 20
    },
    {
     "name": "エネルギー・公益",
-    "count": 14
+    "count": 17
+   },
+   {
+    "name": "教育",
+    "count": 15
    },
    {
     "name": "農業・食品",
-    "count": 11
+    "count": 12
    },
    {
     "name": "建設",
-    "count": 5
+    "count": 4
    }
   ],
   "by_month": [
@@ -945,6 +945,6 @@
   ],
   "jp_total": 3,
   "country_known_pct": 52.2,
-  "sector_known_pct": 49.2
+  "sector_known_pct": 54.2
  }
 }

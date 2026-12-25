@@ -1,13 +1,13 @@
 [
  {
   "name": "qilin",
-  "total": 2356,
+  "total": 2361,
   "first_seen": "2022-10-08",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "top_countries": [
    [
     "US",
-    849
+    852
    ],
    [
     "GB",
@@ -29,7 +29,7 @@
   "top_sectors": [
    [
     "Manufacturing",
-    457
+    458
    ],
    [
     "Professional Services",
@@ -41,11 +41,11 @@
    ],
    [
     "Retail & E-Commerce",
-    165
+    166
    ],
    [
     "Healthcare",
-    149
+    150
    ]
   ]
  },
@@ -129,23 +129,23 @@
   "top_sectors": [
    [
     "Manufacturing",
-    243
+    251
    ],
    [
     "Technology",
-    170
+    172
    ],
    [
     "Professional Services",
-    149
+    156
    ],
    [
     "Healthcare",
-    136
+    142
    ],
    [
     "Retail & E-Commerce",
-    95
+    99
    ]
   ]
  },
@@ -5423,6 +5423,56 @@
   ]
  },
  {
+  "name": "majinahanashi",
+  "total": 40,
+  "first_seen": "2026-08-12",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "IT",
+    6
+   ],
+   [
+    "US",
+    4
+   ],
+   [
+    "DE",
+    3
+   ],
+   [
+    "FR",
+    3
+   ],
+   [
+    "GB",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    13
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ],
+   [
+    "Hospitality",
+    4
+   ],
+   [
+    "Not Found",
+    3
+   ]
+  ]
+ },
+ {
   "name": "arvinclub",
   "total": 39,
   "first_seen": "2021-09-09",
@@ -5811,56 +5861,6 @@
    [
     "Government & Defense",
     1
-   ]
-  ]
- },
- {
-  "name": "majinahanashi",
-  "total": 36,
-  "first_seen": "2026-08-12",
-  "last_seen": "2026-12-04",
-  "top_countries": [
-   [
-    "IT",
-    6
-   ],
-   [
-    "GB",
-    3
-   ],
-   [
-    "US",
-    3
-   ],
-   [
-    "CO",
-    2
-   ],
-   [
-    "DE",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    12
-   ],
-   [
-    "Other",
-    5
-   ],
-   [
-    "Retail & E-Commerce",
-    5
-   ],
-   [
-    "Hospitality",
-    4
-   ],
-   [
-    "Not Found",
-    3
    ]
   ]
  },

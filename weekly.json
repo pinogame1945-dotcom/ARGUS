@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 429,
+ "current_total": 438,
  "previous_total": 781,
- "change_pct": -45.1,
+ "change_pct": -43.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -31,12 +31,12 @@
    "count": 19
   },
   {
-   "name": "everest",
+   "name": "qilin",
    "count": 16
   },
   {
-   "name": "qilin",
-   "count": 11
+   "name": "everest",
+   "count": 16
   },
   {
    "name": "rhysida",
@@ -99,21 +99,27 @@
    "diff": 8
   },
   {
-   "name": "global secret group",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "falcon",
-   "current": 6,
-   "previous": 1,
+   "name": "global secret group",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
@@ -129,28 +135,22 @@
    "diff": 5
   },
   {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
+   "name": "falcon",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
-   "current": 5,
+   "name": "majinahanashi",
+   "current": 4,
    "previous": 0,
-   "diff": 5
+   "diff": 4
   },
   {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
    "diff": 4
-  },
-  {
-   "name": "paradox",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
   },
   {
    "name": "ransomhouse",
@@ -203,19 +203,19 @@
    "diff": 5
   },
   {
-   "name": "Indonesia",
+   "name": "DE",
+   "current": 10,
+   "previous": 5,
+   "diff": 5
+  },
+  {
+   "name": "Thailand",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "DE",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
-   "name": "Thailand",
+   "name": "Indonesia",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -224,33 +224,45 @@
  "sector_bias": [
   {
    "name": "Professional Services",
-   "current": 43,
+   "current": 51,
    "previous": 34,
-   "diff": 9
+   "diff": 17
   },
   {
-   "name": "Other",
-   "current": 24,
-   "previous": 16,
-   "diff": 8
+   "name": "Manufacturing",
+   "current": 49,
+   "previous": 38,
+   "diff": 11
   },
   {
    "name": "Hospitality",
-   "current": 15,
+   "current": 20,
    "previous": 10,
-   "diff": 5
+   "diff": 10
+  },
+  {
+   "name": "Other",
+   "current": 25,
+   "previous": 16,
+   "diff": 9
+  },
+  {
+   "name": "Healthcare",
+   "current": 53,
+   "previous": 45,
+   "diff": 8
   },
   {
    "name": "Transportation",
-   "current": 15,
+   "current": 19,
    "previous": 11,
-   "diff": 4
+   "diff": 8
   },
   {
    "name": "Education",
-   "current": 13,
+   "current": 14,
    "previous": 9,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "Automotive",
@@ -259,28 +271,16 @@
    "diff": 2
   },
   {
-   "name": "Healthcare",
-   "current": 46,
-   "previous": 45,
-   "diff": 1
-  },
-  {
-   "name": "Manufacturing",
-   "current": 39,
-   "previous": 38,
-   "diff": 1
-  },
-  {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Agriculture and Food Production",
-   "current": 8,
+   "current": 10,
    "previous": 8,
-   "diff": 0
+   "diff": 2
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 13,
+   "previous": 11,
+   "diff": 2
   }
  ],
  "new_groups": [
