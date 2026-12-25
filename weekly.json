@@ -117,19 +117,13 @@
    "diff": 5
   },
   {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "dark project",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -141,10 +135,10 @@
    "diff": 5
   },
   {
-   "name": "spacebears",
+   "name": "vexy",
    "current": 5,
-   "previous": 1,
-   "diff": 4
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "majinahanashi",
@@ -153,9 +147,15 @@
    "diff": 4
   },
   {
-   "name": "paradox",
-   "current": 3,
-   "previous": 0,
+   "name": "spacebears",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "ransomhouse",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
@@ -191,7 +191,7 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -209,7 +209,7 @@
    "diff": 5
   },
   {
-   "name": "NZ",
+   "name": "Netherlands",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -265,15 +265,15 @@
    "diff": 6
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
    "name": "Energy & Utilities",
    "current": 13,
    "previous": 11,
+   "diff": 2
+  },
+  {
+   "name": "Automotive",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {

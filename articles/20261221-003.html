@@ -107,10 +107,20 @@ body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;
 body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
 body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
 @media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
 </style></head><body>
 <header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
 <main>
-<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>モデルを替えていなくても、AIの判断は変わる　NIST予測AI草案から読む変更管理<span class="badge">深堀り</span></h1>
+<h1>モデルを替えていなくても、AIの判断は変わる　NIST予測AI草案から読む変更管理<span class="badge">深堀り</span></h1>
 <div class="sub">2026-12-21　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
 <div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#何が公表されたのか">何が公表されたのか</a></li><li><a href="#モデル本体を版管理するだけでは足りない">モデル本体を版管理するだけでは足りない</a></li><li><a href="#稼働監視が正常でも-調査を始める条件を決める">稼働監視が正常でも、調査を始める条件を決める</a></li><li><a href="#表8を監査票へ転記すると-責任者と管理対象が混ざる">表8を監査票へ転記すると、責任者と管理対象が混ざる</a></li><li><a href="#国内企業が始めるなら-一件の変更を逆向きにたどる">国内企業が始めるなら、一件の変更を逆向きにたどる</a></li><li><a href="#ARGUSの見方">ARGUSの見方</a></li></ul></aside><div class="article-content"><section class="article"><p>サーバは稼働し、モデルも同じ版なのに、審査や検知の結果だけが変わる。予測AIでは、入力データの加工や判定閾値が変わるだけでも起こり得る。米国立標準技術研究所（NIST）が2026年12月11日に公表した初期草案は、既存の変更管理をこうした箇所まで広げる案を示す。既存の評価手順と突き合わせると、監査票にそのまま転記できない点も見えてくる。[1][3][4]</p>

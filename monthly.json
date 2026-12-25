@@ -141,6 +141,12 @@
    "diff": 17
   },
   {
+   "name": "sanguis",
+   "current": 16,
+   "previous": 0,
+   "diff": 16
+  },
+  {
    "name": "gorgona",
    "current": 16,
    "previous": 0,
@@ -150,12 +156,6 @@
    "name": "rhysida",
    "current": 45,
    "previous": 29,
-   "diff": 16
-  },
-  {
-   "name": "sanguis",
-   "current": 16,
-   "previous": 0,
    "diff": 16
   }
  ],
@@ -265,15 +265,15 @@
    "diff": 24
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 40,
-   "previous": 20,
-   "diff": 20
-  },
-  {
    "name": "Transportation",
    "current": 60,
    "previous": 40,
+   "diff": 20
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 40,
+   "previous": 20,
    "diff": 20
   },
   {

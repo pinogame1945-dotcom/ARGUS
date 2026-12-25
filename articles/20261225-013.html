@@ -107,10 +107,20 @@ body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;
 body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
 body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
 @media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
 </style></head><body>
 <header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
 <main>
-<div class="masthead"><div class="kicker">CYBERSECURITY INTELLIGENCE &amp; ANALYSIS — JAPAN</div><div class="logo">ARGUS</div><div class="tagline">セキュリティの動向を追い、脅威を読み解く。</div><div class="rule"></div></div><h1>ファイル共有だけではないSMBの脆弱性　仮想基盤とNASの通信を止めずに守るには<span class="badge">深堀り</span></h1>
+<h1>ファイル共有だけではないSMBの脆弱性　仮想基盤とNASの通信を止めずに守るには<span class="badge">深堀り</span></h1>
 <div class="sub">2026-12-25　ARGUS編集部</div>
 <nav class="nav"><a href="../news.html">記事一覧</a></nav>
 <div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#1-署名が有効でも-通信の完全性が損なわれる">1．署名が有効でも、通信の完全性が損なわれる</a></li><li><a href="#2-同じCVEでも修正する場所が異なる">2．同じCVEでも修正する場所が異なる</a></li><li><a href="#3-暗号化を必須にする際の判断">3．暗号化を必須にする際の判断</a></li><li><a href="#4-RDMAを使うシステムでは別の判断が必要になる">4．RDMAを使うシステムでは別の判断が必要になる</a></li><li><a href="#5-資産一覧を-通信の一覧に変える">5．資産一覧を、通信の一覧に変える</a></li><li><a href="#6-設定した日と-防御できた日を分けて記録する">6．設定した日と、防御できた日を分けて記録する</a></li><li><a href="#7-ARGUSの見方">7．ARGUSの見方</a></li></ul></aside><div class="article-content"><section class="article"><p>Microsoftは2026年12月23日、SMB 3.1.1の署名に関する脆弱性CVE-2026-126983について、Windowsの修正版が完成するまでの緩和策を案内した。同じ問題に対しSambaは12月10日に修正版を公開し、ストレージ製品への修正取り込みも始まっている。今回の対応で重要なのは、SMBが社員のファイル共有だけではなく、仮想マシンやデータベースの稼働に関わる通信にも使われる点だ。機密性、完全性を守るための設定変更を、可用性の低下につなげないようにする必要がある。[1][2][3]</p>
