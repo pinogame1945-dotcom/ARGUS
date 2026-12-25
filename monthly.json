@@ -147,24 +147,24 @@
    "diff": 16
   },
   {
-   "name": "rhysida",
-   "current": 43,
-   "previous": 29,
-   "diff": 14
-  },
-  {
    "name": "inception",
    "current": 21,
    "previous": 7,
+   "diff": 14
+  },
+  {
+   "name": "rhysida",
+   "current": 43,
+   "previous": 29,
    "diff": 14
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 585,
+   "current": 583,
    "previous": 187,
-   "diff": 398
+   "diff": 396
   },
   {
    "name": "USA",
@@ -277,9 +277,9 @@
    "diff": 15
   },
   {
-   "name": "Financial Services",
-   "current": 94,
-   "previous": 82,
+   "name": "Hospitality",
+   "current": 42,
+   "previous": 30,
    "diff": 12
   }
  ],
