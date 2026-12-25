@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:45:21.155198+00:00",
+ "generated_at": "2026-12-25T02:25:32.446466+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31990,
@@ -509,8 +509,8 @@
   "sector_known_pct": 75.2
  },
  "commercial_ok_only": {
-  "total": 16897,
-  "recent_30d": 939,
+  "total": 16898,
+  "recent_30d": 940,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 223
+    "count": 224
    },
    {
     "name": "ドイツ",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 61
+    "count": 62
    },
    {
     "name": "テクノロジー",
@@ -940,7 +940,7 @@
    },
    {
     "month": "2026-12",
-    "count": 939
+    "count": 940
    }
   ],
   "jp_total": 3,
