@@ -135,13 +135,13 @@
    "diff": 20
   },
   {
-   "name": "gorgona",
+   "name": "sanguis",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "sanguis",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -277,9 +277,9 @@
    "diff": 15
   },
   {
-   "name": "Hospitality",
-   "current": 42,
-   "previous": 30,
+   "name": "Financial Services",
+   "current": 94,
+   "previous": 82,
    "diff": 12
   }
  ],
