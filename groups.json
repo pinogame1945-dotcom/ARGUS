@@ -1,13 +1,13 @@
 [
  {
   "name": "qilin",
-  "total": 2361,
+  "total": 2362,
   "first_seen": "2022-10-08",
   "last_seen": "2026-12-25",
   "top_countries": [
    [
     "US",
-    852
+    849
    ],
    [
     "GB",
@@ -251,13 +251,13 @@
  },
  {
   "name": "incransom",
-  "total": 1018,
+  "total": 1019,
   "first_seen": "2023-08-11",
   "last_seen": "2026-12-25",
   "top_countries": [
    [
     "US",
-    427
+    428
    ],
    [
     "CA",
@@ -283,7 +283,7 @@
    ],
    [
     "Manufacturing",
-    113
+    114
    ],
    [
     "Healthcare",
@@ -883,7 +883,7 @@
  },
  {
   "name": "rhysida",
-  "total": 376,
+  "total": 377,
   "first_seen": "2023-06-17",
   "last_seen": "2026-12-25",
   "top_countries": [
@@ -904,8 +904,8 @@
     5
    ],
    [
-    "CH",
-    3
+    "USA",
+    4
    ]
   ],
   "top_sectors": [

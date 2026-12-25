@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:50:22.439432+00:00",
+ "generated_at": "2026-12-25T15:22:19.137823+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-12",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 18
+   "count": 21
   }
  ],
  "active_groups_7d": [
@@ -85,7 +85,7 @@
   },
   {
    "name": "qilin",
-   "count": 16
+   "count": 17
   },
   {
    "name": "everest",
@@ -93,7 +93,7 @@
   },
   {
    "name": "rhysida",
-   "count": 11
+   "count": 12
   },
   {
    "name": "eclipse",
@@ -104,11 +104,11 @@
    "count": 9
   },
   {
-   "name": "ven0m",
-   "count": 7
+   "name": "incransom",
+   "count": 8
   },
   {
-   "name": "incransom",
+   "name": "ven0m",
    "count": 7
   },
   {

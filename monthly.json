@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2076,
+ "current_total": 2079,
  "previous_total": 1284,
- "change_pct": 61.7,
+ "change_pct": 61.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -23,12 +23,12 @@
    "count": 147
   },
   {
-   "name": "medusalocker",
+   "name": "qilin",
    "count": 99
   },
   {
-   "name": "qilin",
-   "count": 98
+   "name": "medusalocker",
+   "count": 99
   },
   {
    "name": "braincipher",
@@ -36,11 +36,11 @@
   },
   {
    "name": "incransom",
-   "count": 47
+   "count": 48
   },
   {
    "name": "rhysida",
-   "count": 44
+   "count": 45
   },
   {
    "name": "alduin",
@@ -136,9 +136,9 @@
   },
   {
    "name": "qilin",
-   "current": 98,
+   "current": 99,
    "previous": 82,
-   "diff": 16
+   "diff": 17
   },
   {
    "name": "sanguis",
@@ -154,9 +154,9 @@
   },
   {
    "name": "rhysida",
-   "current": 44,
+   "current": 45,
    "previous": 29,
-   "diff": 15
+   "diff": 16
   }
  ],
  "country_bias": [
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 122,
+   "current": 126,
    "previous": 0,
-   "diff": 122
+   "diff": 126
   },
   {
    "name": "GB",
@@ -224,20 +224,20 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 465,
+   "current": 466,
    "previous": 1,
-   "diff": 464
-  },
-  {
-   "name": "Healthcare",
-   "current": 213,
-   "previous": 161,
-   "diff": 52
+   "diff": 465
   },
   {
    "name": "Professional Services",
    "current": 203,
    "previous": 151,
+   "diff": 52
+  },
+  {
+   "name": "Healthcare",
+   "current": 213,
+   "previous": 161,
    "diff": 52
   },
   {
@@ -253,15 +253,15 @@
    "diff": 33
   },
   {
+   "name": "Technology",
+   "current": 168,
+   "previous": 143,
+   "diff": 25
+  },
+  {
    "name": "Government & Defense",
    "current": 61,
    "previous": 37,
-   "diff": 24
-  },
-  {
-   "name": "Technology",
-   "current": 167,
-   "previous": 143,
    "diff": 24
   },
   {
