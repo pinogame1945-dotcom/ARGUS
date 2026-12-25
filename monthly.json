@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2091,
+ "current_total": 2099,
  "previous_total": 1284,
- "change_pct": 62.9,
+ "change_pct": 63.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "n0n",
-   "count": 162
+   "count": 163
   },
   {
    "name": "2027 dataleaks",
@@ -93,16 +93,16 @@
    "diff": 69
   },
   {
+   "name": "n0n",
+   "current": 163,
+   "previous": 124,
+   "diff": 39
+  },
+  {
    "name": "alduin",
    "current": 39,
    "previous": 0,
    "diff": 39
-  },
-  {
-   "name": "n0n",
-   "current": 162,
-   "previous": 124,
-   "diff": 38
   },
   {
    "name": "m3rx",
@@ -130,21 +130,15 @@
   },
   {
    "name": "memory hole",
-   "current": 20,
+   "current": 25,
    "previous": 0,
-   "diff": 20
+   "diff": 25
   },
   {
    "name": "qilin",
    "current": 99,
    "previous": 82,
    "diff": 17
-  },
-  {
-   "name": "rhysida",
-   "current": 45,
-   "previous": 29,
-   "diff": 16
   },
   {
    "name": "sanguis",
@@ -157,20 +151,26 @@
    "current": 16,
    "previous": 0,
    "diff": 16
+  },
+  {
+   "name": "rhysida",
+   "current": 45,
+   "previous": 29,
+   "diff": 16
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 586,
+   "current": 585,
    "previous": 187,
-   "diff": 399
+   "diff": 398
   },
   {
    "name": "USA",
-   "current": 133,
+   "current": 135,
    "previous": 0,
-   "diff": 133
+   "diff": 135
   },
   {
    "name": "GB",
@@ -186,9 +186,9 @@
   },
   {
    "name": "FR",
-   "current": 45,
+   "current": 46,
    "previous": 21,
-   "diff": 24
+   "diff": 25
   },
   {
    "name": "BR",
@@ -198,9 +198,9 @@
   },
   {
    "name": "Brazil",
-   "current": 18,
+   "current": 19,
    "previous": 0,
-   "diff": 18
+   "diff": 19
   },
   {
    "name": "Germany",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 475,
+   "current": 481,
    "previous": 1,
-   "diff": 474
+   "diff": 480
   },
   {
    "name": "Healthcare",
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 203,
+   "current": 204,
    "previous": 151,
-   "diff": 52
+   "diff": 53
   },
   {
    "name": "Retail & E-Commerce",
@@ -265,15 +265,15 @@
    "diff": 24
   },
   {
+   "name": "Transportation",
+   "current": 61,
+   "previous": 40,
+   "diff": 21
+  },
+  {
    "name": "Agriculture and Food Production",
    "current": 40,
    "previous": 20,
-   "diff": 20
-  },
-  {
-   "name": "Transportation",
-   "current": 60,
-   "previous": 40,
    "diff": 20
   },
   {
@@ -287,6 +287,7 @@
   "2027 dataleaks",
   "abyss-data",
   "alduin",
+  "ammit",
   "aoqin leaks",
   "azur",
   "azur group",

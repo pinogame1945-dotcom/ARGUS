@@ -833,9 +833,9 @@
  },
  {
   "name": "n0n",
-  "total": 386,
+  "total": 387,
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "top_countries": [
    [
     "US",
@@ -7112,6 +7112,40 @@
   ]
  },
  {
+  "name": "memory hole",
+  "total": 25,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "Italy",
+    2
+   ],
+   [
+    "USA",
+    1
+   ],
+   [
+    "Czech Republic",
+    1
+   ],
+   [
+    "Brazil",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    3
+   ],
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
   "name": "underground",
   "total": 24,
   "first_seen": "2024-05-04",
@@ -7641,23 +7675,6 @@
    [
     "Energy & Utilities",
     2
-   ]
-  ]
- },
- {
-  "name": "memory hole",
-  "total": 20,
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Healthcare",
-    3
-   ],
-   [
-    "Technology",
-    1
    ]
   ]
  },
@@ -10042,7 +10059,7 @@
   "top_countries": [
    [
     "USA",
-    4
+    5
    ],
    [
     "US",
@@ -11572,6 +11589,28 @@
   ]
  },
  {
+  "name": "rooklocker",
+  "total": 3,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "RU",
+    2
+   ],
+   [
+    "Russia",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Transportation",
+    3
+   ]
+  ]
+ },
+ {
   "name": "ragnarok",
   "total": 2,
   "first_seen": "2021-09-09",
@@ -11927,24 +11966,6 @@
    [
     "Technology",
     1
-   ]
-  ]
- },
- {
-  "name": "rooklocker",
-  "total": 2,
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "RU",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Transportation",
-    2
    ]
   ]
  },
@@ -12314,5 +12335,18 @@
     1
    ]
   ]
+ },
+ {
+  "name": "ammit",
+  "total": 1,
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "top_countries": [
+   [
+    "Chile",
+    1
+   ]
+  ],
+  "top_sectors": []
  }
 ]
