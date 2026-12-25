@@ -147,15 +147,15 @@
    "diff": 16
   },
   {
-   "name": "inception",
-   "current": 21,
-   "previous": 7,
-   "diff": 14
-  },
-  {
    "name": "rhysida",
    "current": 43,
    "previous": 29,
+   "diff": 14
+  },
+  {
+   "name": "inception",
+   "current": 21,
+   "previous": 7,
    "diff": 14
   }
  ],
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 512,
+   "current": 511,
    "previous": 1,
-   "diff": 511
+   "diff": 510
   },
   {
    "name": "Healthcare",
@@ -272,9 +272,9 @@
   },
   {
    "name": "Transportation",
-   "current": 55,
+   "current": 56,
    "previous": 40,
-   "diff": 15
+   "diff": 16
   },
   {
    "name": "Hospitality",

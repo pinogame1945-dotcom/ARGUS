@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T04:24:43.935921+00:00",
+ "generated_at": "2026-12-25T05:22:59.439447+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 31991,
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 679
+    "count": 678
    },
    {
     "name": "医療",
@@ -167,7 +167,7 @@
    },
    {
     "name": "運輸",
-    "count": 55
+    "count": 56
    },
    {
     "name": "教育",
@@ -506,7 +506,7 @@
   ],
   "jp_total": 214,
   "country_known_pct": 71.7,
-  "sector_known_pct": 75.1
+  "sector_known_pct": 75.2
  },
  "commercial_ok_only": {
   "total": 16899,
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 521
+    "count": 520
    },
    {
     "name": "医療",
@@ -674,7 +674,7 @@
    },
    {
     "name": "運輸",
-    "count": 16
+    "count": 17
    },
    {
     "name": "宿泊・観光",
@@ -945,6 +945,6 @@
   ],
   "jp_total": 3,
   "country_known_pct": 52.1,
-  "sector_known_pct": 48.9
+  "sector_known_pct": 49.0
  }
 }
