@@ -8252,6 +8252,56 @@
   ]
  },
  {
+  "name": "sanguis",
+  "total": 17,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "JO",
+    2
+   ],
+   [
+    "Saudi Arabia",
+    2
+   ],
+   [
+    "ES",
+    1
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "DE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "sabbath",
   "total": 16,
   "first_seen": "2021-11-22",
@@ -8411,52 +8461,6 @@
    ],
    [
     "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
-  "name": "sanguis",
-  "total": 16,
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "JO",
-    2
-   ],
-   [
-    "Saudi Arabia",
-    2
-   ],
-   [
-    "ES",
-    1
-   ],
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    2
-   ],
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Other",
-    1
-   ],
-   [
-    "Not Found",
     1
    ]
   ]
