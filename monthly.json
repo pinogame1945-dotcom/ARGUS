@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2120,
+ "current_total": 2138,
  "previous_total": 1274,
- "change_pct": 66.4,
+ "change_pct": 67.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 100
+   "count": 107
   },
   {
    "name": "medusalocker",
@@ -63,8 +63,8 @@
    "count": 31
   },
   {
-   "name": "redwire",
-   "count": 28
+   "name": "safepay",
+   "count": 29
   }
  ],
  "group_contribution": [
@@ -123,6 +123,12 @@
    "diff": 28
   },
   {
+   "name": "qilin",
+   "current": 107,
+   "previous": 81,
+   "diff": 26
+  },
+  {
    "name": "ven0m",
    "current": 25,
    "previous": 0,
@@ -133,12 +139,6 @@
    "current": 25,
    "previous": 0,
    "diff": 25
-  },
-  {
-   "name": "qilin",
-   "current": 100,
-   "previous": 81,
-   "diff": 19
   },
   {
    "name": "sanguis",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 152,
+   "current": 156,
    "previous": 0,
-   "diff": 152
+   "diff": 156
   },
   {
    "name": "GB",
@@ -191,10 +191,10 @@
    "diff": 24
   },
   {
-   "name": "Brazil",
-   "current": 19,
+   "name": "Germany",
+   "current": 22,
    "previous": 0,
-   "diff": 19
+   "diff": 22
   },
   {
    "name": "BR",
@@ -203,16 +203,16 @@
    "diff": 19
   },
   {
-   "name": "Germany",
-   "current": 18,
+   "name": "Brazil",
+   "current": 19,
    "previous": 0,
-   "diff": 18
+   "diff": 19
   },
   {
    "name": "Canada",
-   "current": 15,
+   "current": 16,
    "previous": 0,
-   "diff": 15
+   "diff": 16
   },
   {
    "name": "India",
@@ -224,27 +224,27 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 491,
+   "current": 494,
    "previous": 1,
-   "diff": 490
+   "diff": 493
   },
   {
    "name": "Healthcare",
-   "current": 217,
+   "current": 218,
    "previous": 155,
-   "diff": 62
+   "diff": 63
   },
   {
    "name": "Professional Services",
-   "current": 204,
+   "current": 206,
    "previous": 152,
-   "diff": 52
+   "diff": 54
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 156,
+   "current": 160,
    "previous": 113,
-   "diff": 43
+   "diff": 47
   },
   {
    "name": "Not Found",
@@ -259,22 +259,22 @@
    "diff": 27
   },
   {
+   "name": "Technology",
+   "current": 165,
+   "previous": 141,
+   "diff": 24
+  },
+  {
    "name": "Transportation",
    "current": 63,
    "previous": 39,
    "diff": 24
   },
   {
-   "name": "Technology",
-   "current": 163,
-   "previous": 141,
-   "diff": 22
-  },
-  {
    "name": "Agriculture and Food Production",
-   "current": 40,
+   "current": 42,
    "previous": 21,
-   "diff": 19
+   "diff": 21
   },
   {
    "name": "Financial Services",
@@ -328,5 +328,5 @@
   "vexy",
   "x corp"
  ],
- "jp_current": 13
+ "jp_current": 14
 }

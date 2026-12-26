@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:22:09.745533+00:00",
+ "generated_at": "2026-12-26T17:21:37.601510+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-13",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 47
+   "count": 65
   }
  ],
  "active_groups_7d": [
@@ -68,16 +68,20 @@
    "count": 30
   },
   {
+   "name": "qilin",
+   "count": 24
+  },
+  {
    "name": "n0n",
    "count": 23
   },
   {
-   "name": "redwire",
+   "name": "safepay",
    "count": 19
   },
   {
-   "name": "qilin",
-   "count": 17
+   "name": "redwire",
+   "count": 19
   },
   {
    "name": "everest",
@@ -101,10 +105,6 @@
   },
   {
    "name": "eclipse",
-   "count": 9
-  },
-  {
-   "name": "safepay",
    "count": 9
   },
   {

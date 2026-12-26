@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 426,
+ "current_total": 444,
  "previous_total": 816,
- "change_pct": -47.8,
+ "change_pct": -45.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -15,16 +15,20 @@
    "count": 30
   },
   {
+   "name": "qilin",
+   "count": 24
+  },
+  {
    "name": "n0n",
    "count": 23
   },
   {
-   "name": "redwire",
+   "name": "safepay",
    "count": 19
   },
   {
-   "name": "qilin",
-   "count": 17
+   "name": "redwire",
+   "count": 19
   },
   {
    "name": "everest",
@@ -48,10 +52,6 @@
   },
   {
    "name": "eclipse",
-   "count": 9
-  },
-  {
-   "name": "safepay",
    "count": 9
   },
   {
@@ -81,6 +81,12 @@
    "diff": 18
   },
   {
+   "name": "safepay",
+   "current": 19,
+   "previous": 1,
+   "diff": 18
+  },
+  {
    "name": "everest",
    "current": 17,
    "previous": 0,
@@ -105,10 +111,10 @@
    "diff": 9
   },
   {
-   "name": "safepay",
-   "current": 9,
-   "previous": 1,
-   "diff": 8
+   "name": "exodus",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
   },
   {
    "name": "global secret group",
@@ -123,13 +129,19 @@
    "diff": 7
   },
   {
-   "name": "exodus",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
+   "name": "qilin",
+   "current": 24,
+   "previous": 18,
+   "diff": 6
   },
   {
-   "name": "interlock",
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -145,32 +157,26 @@
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 131,
+   "current": 135,
    "previous": 20,
-   "diff": 111
+   "diff": 115
   },
   {
    "name": "Germany",
-   "current": 14,
+   "current": 18,
    "previous": 4,
-   "diff": 10
+   "diff": 14
+  },
+  {
+   "name": "Netherlands",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
   },
   {
    "name": "Taiwan",
@@ -185,10 +191,10 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
+   "name": "DE",
+   "current": 10,
+   "previous": 5,
+   "diff": 5
   },
   {
    "name": "South Korea",
@@ -203,9 +209,9 @@
    "diff": 5
   },
   {
-   "name": "DE",
-   "current": 9,
-   "previous": 5,
+   "name": "Canada",
+   "current": 10,
+   "previous": 6,
    "diff": 4
   },
   {
@@ -213,38 +219,32 @@
    "current": 6,
    "previous": 2,
    "diff": 4
-  },
-  {
-   "name": "IT",
-   "current": 4,
-   "previous": 1,
-   "diff": 3
   }
  ],
  "sector_bias": [
   {
    "name": "Professional Services",
-   "current": 53,
+   "current": 55,
    "previous": 30,
-   "diff": 23
+   "diff": 25
   },
   {
    "name": "Manufacturing",
-   "current": 51,
+   "current": 54,
    "previous": 35,
-   "diff": 16
+   "diff": 19
   },
   {
    "name": "Healthcare",
-   "current": 55,
+   "current": 56,
    "previous": 43,
-   "diff": 12
+   "diff": 13
   },
   {
-   "name": "Transportation",
-   "current": 20,
-   "previous": 12,
-   "diff": 8
+   "name": "Retail & E-Commerce",
+   "current": 28,
+   "previous": 17,
+   "diff": 11
   },
   {
    "name": "Other",
@@ -253,16 +253,16 @@
    "diff": 8
   },
   {
+   "name": "Transportation",
+   "current": 20,
+   "previous": 12,
+   "diff": 8
+  },
+  {
    "name": "Education",
    "current": 17,
    "previous": 9,
    "diff": 8
-  },
-  {
-   "name": "Retail & E-Commerce",
-   "current": 24,
-   "previous": 17,
-   "diff": 7
   },
   {
    "name": "Hospitality",
@@ -277,10 +277,10 @@
    "diff": 5
   },
   {
-   "name": "Energy & Utilities",
-   "current": 14,
-   "previous": 12,
-   "diff": 2
+   "name": "Agriculture and Food Production",
+   "current": 12,
+   "previous": 9,
+   "diff": 3
   }
  ],
  "new_groups": [
@@ -297,5 +297,5 @@
   "vexy",
   "x corp"
  ],
- "jp_current": 0
+ "jp_current": 1
 }

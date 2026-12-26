@@ -1,7 +1,7 @@
 [
  {
   "name": "qilin",
-  "total": 2364,
+  "total": 2371,
   "first_seen": "2022-10-08",
   "last_seen": "2026-12-26",
   "top_countries": [
@@ -15,7 +15,7 @@
    ],
    [
     "DE",
-    100
+    101
    ],
    [
     "FR",
@@ -33,11 +33,11 @@
    ],
    [
     "Professional Services",
-    319
+    320
    ],
    [
     "Technology",
-    229
+    230
    ],
    [
     "Retail & E-Commerce",
@@ -141,7 +141,7 @@
    ],
    [
     "Healthcare",
-    142
+    143
    ],
    [
     "Retail & E-Commerce",
@@ -699,9 +699,9 @@
  },
  {
   "name": "safepay",
-  "total": 418,
+  "total": 428,
   "first_seen": "2025-07-01",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-26",
   "top_countries": [
    [
     "US",
@@ -727,19 +727,19 @@
   "top_sectors": [
    [
     "Manufacturing",
-    71
+    74
    ],
    [
     "Professional Services",
-    67
+    68
    ],
    [
     "Retail & E-Commerce",
-    50
+    54
    ],
    [
     "Technology",
-    48
+    49
    ],
    [
     "Healthcare",
@@ -11108,6 +11108,36 @@
   ]
  },
  {
+  "name": "obsoft",
+  "total": 4,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "AE",
+    1
+   ],
+   [
+    "UAE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Real Estate",
+    1
+   ]
+  ]
+ },
+ {
   "name": "osiris2026",
   "total": 4,
   "first_seen": "2026-12-15",
@@ -11598,28 +11628,6 @@
    ],
    [
     "Professional Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "obsoft",
-  "total": 3,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "AE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
-    1
-   ],
-   [
-    "Not Found",
     1
    ]
   ]
