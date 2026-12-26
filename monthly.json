@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 488,
+   "current": 487,
    "previous": 1,
-   "diff": 487
+   "diff": 486
   },
   {
    "name": "Healthcare",
@@ -253,16 +253,16 @@
    "diff": 35
   },
   {
+   "name": "Technology",
+   "current": 168,
+   "previous": 141,
+   "diff": 27
+  },
+  {
    "name": "Government & Defense",
    "current": 62,
    "previous": 35,
    "diff": 27
-  },
-  {
-   "name": "Technology",
-   "current": 167,
-   "previous": 141,
-   "diff": 26
   },
   {
    "name": "Transportation",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:22:48.799919+00:00",
+ "generated_at": "2026-12-26T19:21:38.551571+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32105,
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 656
+    "count": 655
    },
    {
     "name": "医療",
@@ -147,7 +147,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 167
+    "count": 168
    },
    {
     "name": "小売・EC",
@@ -506,7 +506,7 @@
   ],
   "jp_total": 215,
   "country_known_pct": 73.1,
-  "sector_known_pct": 77.2
+  "sector_known_pct": 77.3
  },
  "commercial_ok_only": {
   "total": 17015,
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 499
+    "count": 498
    },
    {
     "name": "医療",
@@ -654,7 +654,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 59
+    "count": 60
    },
    {
     "name": "金融",
@@ -945,6 +945,6 @@
   ],
   "jp_total": 5,
   "country_known_pct": 57.2,
-  "sector_known_pct": 56.8
+  "sector_known_pct": 56.9
  }
 }
