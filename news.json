@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-26T23:22:03.286341+00:00",
- "total": 150,
+ "generated_at": "2026-12-26T23:45:27.901831+00:00",
+ "total": 152,
  "articles": [
+  {
+   "id": "20261227-008",
+   "title": "HAProxyのクライアント証明書検証にサービス停止の脆弱性　HTTP/2・QUIC関連の修正も確認を",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "HAProxy 3.5系のクライアント証明書失効確認処理に脆弱性が公表された。12月23日公開の3.5.2には、別のHTTP/2・QUIC関連修正も含まれる。稼働版と利用機能を確認する必要がある。",
+   "tags": [
+    "HAProxy",
+    "CVE-2026-159626",
+    "TLS",
+    "QUIC"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：CVE-2026-159626（VulnCheck CNA）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159626.json"
+    },
+    {
+     "name": "HAProxy：3.5系変更履歴",
+     "url": "https://www.haproxy.org/download/3.5/src/CHANGELOG"
+    },
+    {
+     "name": "HAProxy：3.5設定マニュアル",
+     "url": "https://docs.haproxy.org/3.5/configuration.html"
+    },
+    {
+     "name": "HAProxy Technologies：12月セキュリティ勧告第2報",
+     "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+    }
+   ],
+   "created_at": "2026-12-27T06:57:13+09:00",
+   "updated_at": "2026-12-27T06:57:13+09:00",
+   "published_at": "2026-12-27T08:44:37+09:00",
+   "html": "<p>HAProxy 3.5系のクライアント証明書失効確認処理に脆弱性が公表された。12月23日公開の3.5.2には、別のHTTP/2・QUIC関連修正も含まれる。稼働版と利用機能を確認する必要がある。</p>\n<h2 id=\"証明書の失効を確認する処理で異常終了\">証明書の失効を確認する処理で異常終了</h2>\n<p>2026年12月25日に公開されたCVE-2026-159626は、ロードバランサーHAProxy 3.5.0および3.5.1のクライアント証明書検証に関する脆弱性である。証明書の失効状況を照会するOCSP（Online Certificate Status Protocol）の要求を作成する際、データの長さの検証が不足している。細工された証明書を処理するとメモリが破損し、通信を処理するワーカープロセスが停止するおそれがある。</p>\n<p>対象はクライアント証明書を受け取るTLSフロントエンドで、失効確認を行う設定（do-ocsp-request）を利用している環境である。CNAはネットワーク経由で事前の認証を必要としない脆弱性として評価した。修正版は12月23日に公開された3.5.2である。</p>\n<h2 id=\"HTTP-2とQUICにも別の脆弱性\">HTTP/2とQUICにも別の脆弱性</h2>\n<p>HAProxy Technologiesは12月23日付の勧告で、別に4件の脆弱性を公表した。HTTP/2の高速転送処理の不備（CVE-2026-158615）では、攻撃者が通信の送信元と転送先サーバーの両方を制御できる共有ホスティング環境などで、プロセス停止や条件によってメモリ内情報の参照が生じる可能性がある。同社はARM64環境の検証でTLSに関連する秘密情報が読み取れたとしている。</p>\n<p>HTTP/3で使われるQUICの3件（CVE-2026-158614、CVE-2026-158573、CVE-2026-158572）は、接続状態の管理に不備がありサービス停止につながる。QUICを受け付ける構成が対象である。同社はセキュリティ更新後のQUICの安定性に関する修正を受け、勧告の推奨バージョンも更新した。</p>\n<h2 id=\"稼働版と設定を照合する\">稼働版と設定を照合する</h2>\n<p>Community EditionのHTTP/2・QUIC双方に対する推奨版は3.2.31、3.3.21、3.4.11、3.5.2。QUICの対象となる2.8系、3.0系はそれぞれ2.8.35、3.0.35以降へ更新する。サポート終了の2.9系、3.1系は保守されている系列へ移行する。Enterprise、ALOHA、Kubernetes向け製品は勧告の製品別修正版を確認する。</p>\n<p>直ちに更新できない場合、同社はHTTP/2の高速転送を無効にする方法、QUICの待受を停止してTCPベースのHTTPへ切り替える方法を案内している。前者はCPU使用率への影響を確認する必要がある。OCSPの脆弱性については3.5.2への更新を優先し、失効確認を無計画に無効化しない。冗長構成では全台の稼働版と証明書検証・接続状況を確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159626.json\" rel=\"noopener\">CVE Program：CVE-2026-159626（VulnCheck CNA）</a></li><li><a href=\"https://www.haproxy.org/download/3.5/src/CHANGELOG\" rel=\"noopener\">HAProxy：3.5系変更履歴</a></li><li><a href=\"https://docs.haproxy.org/3.5/configuration.html\" rel=\"noopener\">HAProxy：3.5設定マニュアル</a></li><li><a href=\"https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2\" rel=\"noopener\">HAProxy Technologies：12月セキュリティ勧告第2報</a></li></ul>"
+  },
+  {
+   "id": "20261227-009",
+   "title": "東京大学の共同研究基盤mdx Iに不正アクセス　15プロジェクトの研究データが漏えいまたはそのおそれ",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "東京大学は12月25日、研究用クラウド基盤mdx Iへの不正アクセスを公表した。利用者情報や認証情報に加え、224件中15件の研究プロジェクトのデータが影響を受けた。管理ポータルのアクセス制限とオブジェクトストレージの停止が続いている。",
+   "tags": [
+    "東京大学",
+    "mdx",
+    "不正アクセス",
+    "研究データ"
+   ],
+   "sources": [
+    {
+     "name": "東京大学：データ活用社会創成プラットフォームにおける情報漏洩について",
+     "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html"
+    },
+    {
+     "name": "mdx I：12月24日 運用再開と継続制限",
+     "url": "https://mdx.jp/mdx1/news/10777"
+    },
+    {
+     "name": "mdx I：ユーザポータルの限定運用再開、アクセス制限解除申請",
+     "url": "https://mdx.jp/mdx1/news/10990"
+    },
+    {
+     "name": "mdx I：年末年始のサービス運用",
+     "url": "https://mdx.jp/mdx1/news/10952"
+    },
+    {
+     "name": "東京大学 utelecon：mdxの概要",
+     "url": "https://utelecon.adm.u-tokyo.ac.jp/research_computing/mdx/"
+    }
+   ],
+   "created_at": "2026-12-27T07:57:05+09:00",
+   "updated_at": "2026-12-27T07:57:05+09:00",
+   "published_at": "2026-12-27T08:44:37+09:00",
+   "html": "<p>東京大学は2026年12月25日、情報基盤センターが運用する学術研究クラウド「mdx I」が8日に外部から不正アクセスを受けたと発表した。システムの脆弱性が悪用され、複数の研究プロジェクトのデータやシステム認証情報が流出した、または流出した可能性がある。</p>\n<h2 id=\"研究データと認証情報が調査対象\">研究データと認証情報が調査対象</h2>\n<p>mdx Iは、仮想サーバーやGPU、ストレージを研究プロジェクト単位で利用できる基盤である。大学・研究機関に加えて民間企業にも提供されている。</p>\n<p>12月22日までの調査で、流出または流出の可能性が確認された情報は次の通りである。</p>\n<ul><li>プロジェクト管理者に関する利用者情報：888人分</li><li>氏名・連絡先・所属などの個人情報：454人分</li><li>サービスへのアクセスに使用する認証情報：53件</li><li>研究データ：224プロジェクト中15プロジェクト</li></ul>\n<p>東京大学によると、機密性の高い情報の流出や研究データの改ざんは25日の発表時点で確認されていない。流出情報の公開や具体的な二次被害も確認されていない。悪用された脆弱性の詳細は発表されていない。</p>\n<p>同大は9日に認証情報を無効化し、10日以降に脆弱性への対応、アクセス権限の再検討、AIを利用したログ分析を進めた。個人情報保護委員会への報告と警察への相談も行っている。</p>\n<h2 id=\"年末年始の新規アクセス解除申請は28日17時まで\">年末年始の新規アクセス解除申請は28日17時まで</h2>\n<p>12月24日の緊急保守を経て同日20時に運用が再開されたが、ユーザポータルを利用できるのは接続元IPアドレスの制限が解除された利用者に限られる。オブジェクトストレージは引き続き停止している。</p>\n<p>年末年始に仮想マシンを起動するため新たにアクセス制限の解除が必要な場合は、プロジェクト代表者を通じて12月28日17時までに申請する必要がある。12月29日から1月3日の休業期間中に提出した申請への対応は1月4日以降となる。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>共同研究基盤の侵害では、所属機関が異なる研究者のデータや認証情報に影響が及び得る。情報システム部門だけでなく、各プロジェクトの責任者も調査に参加する必要がある。</p>\n<p>影響対象となった利用者は通知内容に従い認証情報を再発行する。研究責任者は共有先や外部連携を把握し、流出の可能性があるデータの機密性と共同研究先への報告の要否を判断する。年末年始の実験や計算処理にmdx Iを使用する場合は、管理ポータルの接続制限とストレージの利用可否を個別に確認しておきたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html\" rel=\"noopener\">東京大学：データ活用社会創成プラットフォームにおける情報漏洩について</a></li><li><a href=\"https://mdx.jp/mdx1/news/10777\" rel=\"noopener\">mdx I：12月24日 運用再開と継続制限</a></li><li><a href=\"https://mdx.jp/mdx1/news/10990\" rel=\"noopener\">mdx I：ユーザポータルの限定運用再開、アクセス制限解除申請</a></li><li><a href=\"https://mdx.jp/mdx1/news/10952\" rel=\"noopener\">mdx I：年末年始のサービス運用</a></li><li><a href=\"https://utelecon.adm.u-tokyo.ac.jp/research_computing/mdx/\" rel=\"noopener\">東京大学 utelecon：mdxの概要</a></li></ul>"
+  },
   {
    "id": "20261227-004",
    "title": "Go言語向けPostgreSQLドライバーpgxにサーバーなりすましの脆弱性　TLS設定と接続先名を確認",
