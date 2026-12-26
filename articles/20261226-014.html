@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="政府がサイバー被害企業からの証拠提供を促進するなか、シンガポールの医療機関では数カ月前のログが不正アクセスの調査に役立った。一方、国内のECではログに残ったカード情報が漏えいした。二つの事例とクラウドの標準仕様から、取得すべき記録、保存期間、委託先との役割分担を検討する。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261226-014.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="警察に出せるログは残っているか　クラウド時代の証拠保全と記録設計 | ARGUS">
+<meta property="og:description" content="政府がサイバー被害企業からの証拠提供を促進するなか、シンガポールの医療機関では数カ月前のログが不正アクセスの調査に役立った。一方、国内のECではログに残ったカード情報が漏えいした。二つの事例とクラウドの標準仕様から、取得すべき記録、保存期間、委託先との役割分担を検討する。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261226-014.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>警察に出せるログは残っているか　クラウド時代の証拠保全と記録設計 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "警察に出せるログは残っているか　クラウド時代の証拠保全と記録設計", "description": "政府がサイバー被害企業からの証拠提供を促進するなか、シンガポールの医療機関では数カ月前のログが不正アクセスの調査に役立った。一方、国内のECではログに残ったカード情報が漏えいした。二つの事例とクラウドの標準仕様から、取得すべき記録、保存期間、委託先との役割分担を検討する。", "datePublished": "2026-12-26T14:45:18+09:00", "dateModified": "2026-12-26T12:17:01+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261226-014.html", "url": "https://argus-jp.com/articles/20261226-014.html", "keywords": ["ログ管理", "インシデント対応", "証拠保全", "クラウドセキュリティ", "SIEM"], "citation": ["https://www.cyber.go.jp/pdf/council/cs/n08/08document1.pdf#page=7", "https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.25cpal.pdf#page=1", "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem", "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503545.pdf#page=1", "https://www.pcisecuritystandards.org/faqs/1319/", "https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection", "https://www.cyber.gov.au/publication/implementing-siem-and-soar-platforms-practitioner-guidance", "https://docs.aws.amazon.com/en_en/awscloudtrail/latest/userguide/cloudtrail-concepts.html", "https://docs.aws.amazon.com/AmazonS3/latest/userguide/cloudtrail-logging-s3-info.html", "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention", "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html", "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf#page=37"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>警察に出せるログは残っているか　クラウド時代の証拠保全と記録設計<span class="badge">深堀り</span></h1>
+<div class="sub">2026-12-26　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#1-警察が求めているのは-セキュリティ製品の警報だけではない">1．警察が求めているのは、セキュリティ製品の警報だけではない</a></li><li><a href="#2-過去のログが調査を助けた事案と-過去のログが被害を拡大させた事案">2．過去のログが調査を助けた事案と、過去のログが被害を拡大させた事案</a></li><li><a href="#3-クラウドの標準ログで-どこまで説明できるか">3．クラウドの標準ログで、どこまで説明できるか</a></li><li><a href="#4-何を記録するかは-調査で答えるべき問いから決める">4．何を記録するかは、調査で答えるべき問いから決める</a></li><li><a href="#5-保存期間は-設定値-ではなく-過去に実際に遡れる期間で確認する">5．保存期間は「設定値」ではなく、過去に実際に遡れる期間で確認する</a></li><li><a href="#6-ログ取得を委託先の責任として終わらせない">6．ログ取得を委託先の責任として終わらせない</a></li><li><a href="#7-調査で取得した証拠と-日常の分析用ログを区別する">7．調査で取得した証拠と、日常の分析用ログを区別する</a></li><li><a href="#8-ARGUSの見方-ログ監査で問うべきなのは-説明できるか">8．ARGUSの見方：ログ監査で問うべきなのは「説明できるか」</a></li></ul></aside><div class="article-content"><section class="article"><p>2026年12月25日のサイバーセキュリティ戦略本部では、被害企業からログなどの証拠を確実に収集する取り組みの進捗が報告された。23日に警察庁と国家サイバー統括室（NCO）が関係省庁へ連名で協力を要請しており、今後は各省庁を通じて所管企業に働き掛ける。[1]</p>
+<p>被害の通報先を決めている企業は多いだろう。しかし、通報した後に提供できるログが残っているかは別の問題である。クラウドサービスに保管されている記録は、種類によって保存期間も取得方法も異なる。さらに、長期保存したログ自体が情報漏えいの対象になる事案も起きている。</p>
+<h2 id="1-警察が求めているのは-セキュリティ製品の警報だけではない">1．警察が求めているのは、セキュリティ製品の警報だけではない</h2>
+<p>警察庁が12月に公表した「サイバー警察局便り」Vol.25では、捜査に役立つ情報を大きく四つに分類している。[2]</p>
+<ul><li>WebアクセスやVPN、ファイアウォール、DNSなどの通信記録。</li><li>認証基盤やドメインコントローラーのアカウント関連記録。</li><li>アプリケーション、データベース、EDRなどの稼働・監査・検知記録。</li><li>サーバーや端末のOSイベント。</li></ul>
+<p>通信については、接続時刻とIPアドレスに加え、ポート番号も保持するよう呼び掛けている。</p>
+<p>これは、あるIPアドレスが警報に現れたことだけでは、事件の全体像を説明できないためである。例えば、企業ネットワークを通じた外部通信を調べる場合、NAT（アドレス変換）により複数端末が同じグローバルIPアドレスを利用することがある。通信の時刻と変換前後のアドレス・ポートを照合できれば、当該通信を行った内部端末の絞り込みに役立つ。</p>
+<p>さらに認証記録や端末の稼働記録を組み合わせることで、どのアカウントが利用され、どの資産にアクセスが及んだかを調べられる。警察への証拠提供に限らず、自社が被害範囲を公表したり、顧客に通知したりする際にも必要になる情報である。</p>
+<h2 id="2-過去のログが調査を助けた事案と-過去のログが被害を拡大させた事案">2．過去のログが調査を助けた事案と、過去のログが被害を拡大させた事案</h2>
+<h3 id="シンガポールの医療機関-数カ月前の異常を追跡">シンガポールの医療機関：数カ月前の異常を追跡</h3>
+<p>シンガポールのNHG Healthと医療ITを担うSynapxeは12月24日、顧客関係管理システム（CRM）への不正アクセスについて発表した。[3]</p>
+<p>同月22日の脅威点検で異常なアクセスパターンが発見され、過去のシステム記録を調べた結果、8月から9月にかけて3回の不正アクセスがあったことが分かった。速報段階の調査では、外部事業者の顧客アンケート関連機能の弱点と、セッションキーの不正利用が関係したとみられている。正規利用に見えるアクセスも含まれるため、通常の認証成否だけでは判断しにくい事象だった。</p>
+<p>約110万人の氏名、連絡先、国民登録番号、年齢、慢性疾患に関する事務処理用コードなどが不正にアクセスされた。CRMは外部クラウドに置かれており、物理的に分離された別系統の診療記録、決済カード、銀行情報にはアクセスされていないという。両組織は該当アカウントを無効化し、アンケート機能を停止した。</p>
+<p>この事例では、侵害の発見と実際に不審な操作が行われていた時期に数カ月の差がある。過去の活動を調査できたことは、発表された影響範囲の判断にとって重要である。ログの保存期間を、検知した日の前後だけで考えてはならない。</p>
+<h3 id="セカンドストリート-入力されたカード情報が半年分のログに残存">セカンドストリート：入力されたカード情報が半年分のログに残存</h3>
+<p>12月25日、セカンドリテイリングは通販サイトの不正アクセスにより、注文時に入力された5万4059件の情報が漏えいしたと発表した。2026年6月22日から12月21日までのデータが対象で、カード番号の全桁やセキュリティコードも含まれた。[4]</p>
+<p>同社は会員情報のマスキングを実施していたが、注文処理の入力内容が別途システムログに6カ月分残る設計だったと説明している。PCI DSSの要件3.3.1.2は、承認後のカードのセキュリティコードの保持を暗号化している場合も認めていない。[5]</p>
+<p>二つの事例は保存すべき時間の長さだけを比較するものではない。必要なのは、操作の記録を長期にわたり追跡できる一方、取引に使用した機密情報を何度も保存しない設計である。</p>
+<h2 id="3-クラウドの標準ログで-どこまで説明できるか">3．クラウドの標準ログで、どこまで説明できるか</h2>
+<p>豪州ASD ACSCなどの各国機関が2024年にまとめたイベントログの指針は、クラウドのサービス形態に応じて事業者と利用企業の記録責任が変わることを指摘している。[6] SaaSでは利用者側が参照できないアプリ内部の処理も多い。IaaSでは仮想サーバーやクラウド上の設定、データへの操作をそれぞれ管理する必要がある。</p>
+<p>実際の標準仕様を見ると、「ログ機能が標準で有効」という説明だけで導入の可否を判断することの危うさが分かる。</p>
+<div class="table-wrap"><table><thead><tr><th>サービス・記録</th><th>標準の保存・取得範囲</th><th>追加確認事項</th></tr></thead><tbody><tr><td>AWS CloudTrailイベント履歴</td><td>リージョンごとの管理イベントを過去90日分</td><td>長期の調査用に証跡やイベントデータストア等を構成する</td></tr><tr><td>Amazon S3データイベント</td><td>オブジェクト操作は標準のイベント履歴に含まれない</td><td>機密データ保管先の取得・書き込み・削除等を記録する設定</td></tr><tr><td>Microsoft Entra IDの監査・サインインログ</td><td>Freeは7日、P1/P2は30日</td><td>エクスポートおよび保存先の設定、他の監査ログとの相互参照</td></tr><tr><td>Entra IDのMicrosoft Graph活動ログ</td><td>P1/P2で利用可能。保存・分析先との連携が必要</td><td>対象ログカテゴリの設定と実際の出力</td></tr></tbody></table></div>
+<p>出典：[8][9][10]。Microsoft 365の統合監査ログはEntra IDのこれらの記録とは別の仕組みである。</p>
+<p>例えばAmazon S3でアクセス権が変更された疑いが生じた場合、管理イベントからバケットの設定変更を調べることができる。一方、個々のファイルが取得されたかを知りたい場合は、オブジェクト単位の操作記録が必要になる。管理イベントだけで「誰もファイルを読んでいない」と判断することはできない。</p>
+<p>NHG Healthの事例で使用された製品や保存設定の詳細は公表されていないが、仮に上記の90日、30日の履歴しかなかった場合、12月22日の発見時点で8月分は確認できない。9月分についても90日より前の記録は残らない。Microsoftは、すでに保存期限を過ぎた記録はライセンスをアップグレードしても復元できないと説明している。[10]</p>
+<h2 id="4-何を記録するかは-調査で答えるべき問いから決める">4．何を記録するかは、調査で答えるべき問いから決める</h2>
+<p>ログ取得の設計を、製品のチェックリストから始めると漏れが生じやすい。ARGUSでは、想定する被害を調査する際の問いと、回答に必要な情報を対応付けることを提案する。</p>
+<div class="table-wrap"><table><thead><tr><th>調査で答えるべき問い</th><th>記録の例</th><th>記録だけでは説明できない場合</th></tr></thead><tbody><tr><td>外部からどの入口に接続したか</td><td>VPN、プロキシ、Webアクセス、通信時刻、接続元・宛先、ポート</td><td>NATや中継サービスの記録との照合</td></tr><tr><td>どの権限で操作したか</td><td>認証結果、権限変更、認証方式、アカウント識別子</td><td>アプリ内部の認可結果</td></tr><tr><td>どのデータが参照・変更されたか</td><td>アプリの操作記録、DB監査、ストレージのオブジェクト操作、対象件数</td><td>業務上の意味、対象データの分類</td></tr><tr><td>どの範囲に影響したか</td><td>EDR、通信量、操作対象、資産間の接続関係</td><td>未監視資産、別クラウド、委託先の調査</td></tr><tr><td>封じ込め後に異常が続いているか</td><td>アカウント無効化、設定変更、遮断記録、追加の認証・操作記録</td><td>他の連携先やセッションの確認</td></tr></tbody></table></div>
+<p>例えば顧客情報の一括エクスポート機能について、WebサーバーのアクセスログにHTTPの成功応答があったとしても、顧客全員のデータが取得されたとは限らない。アプリ側で、処理主体、対象の範囲、実行結果、件数、処理を追跡するための識別子を記録しておけば、調査時に実際の出力範囲を検証できる。</p>
+<p>利用者を追跡するために、パスワードや認証用トークンそのものを記録する必要はない。OWASPはセッション値の代わりに対応付け可能なハッシュを使用する例を示し、認証の秘密情報や機密性の高い入力内容を直接記録しないよう推奨している。[11] 処理の識別子を認証に使える秘密情報と分離して設計すれば、複数の機器やサービスを横断した調査とデータ最小化を両立しやすくなる。</p>
+<h2 id="5-保存期間は-設定値-ではなく-過去に実際に遡れる期間で確認する">5．保存期間は「設定値」ではなく、過去に実際に遡れる期間で確認する</h2>
+<p>各国機関の2025年のSIEM（ログの相関分析・検知を行う基盤）導入指針では、新たに検知体制を整える組織の出発点として、管理・セキュリティ関連記録を最低1年、補助的な情報記録を90日とする例が挙げられている。[7] 自社のリスク、調査期間、適用される規制に応じて調整する考え方だ。</p>
+<p>保存期間を設計する場合は、対象事象の発生から検知までの時間に、調査開始後に証拠を確保するまでの余裕を加える必要がある。例えば数カ月単位の遡及調査が必要な環境で、すべてのログを90日で消去する設定は見直しの対象となる。</p>
+<p>しかし、1年保存の設定を画面で確認するだけでは十分ではない。機器側のログ容量が先に尽きる、転送が途中で止まる、収集側の項目変換で必要な情報が落ちるといった障害も考慮する。記録の生成時刻と収集時刻を区別し、異なる時刻系を使うサービスはUTC等の共通基準に正規化する。元の時刻・タイムゾーンも保存しておけば、時刻のずれが疑われた際に検証できる。</p>
+<p>ログのすべてを高価な検索・分析基盤に送る必要はない。検知に使う重要な記録を高速に検索できる領域へ送り、長期調査に必要な残りの記録を安価な保管領域へ移す構成もある。[6][7] ただし、保管した記録を調査時に検索・抽出できるかを実際に試す。ストレージにファイルが存在するだけでは、緊急時に利用できるとは限らないためである。</p>
+<h2 id="6-ログ取得を委託先の責任として終わらせない">6．ログ取得を委託先の責任として終わらせない</h2>
+<p>外部サービスの利用企業が、インシデントを知った時点ですぐ全ての記録を取得できるとは限らない。委託先が必要な情報を管理している場合、契約・運用の双方で以下を具体化しておきたい。</p>
+<ul><li>認証、管理操作、データアクセス等のどの記録を委託先が生成・保管するか。</li><li>利用企業が直接取得可能な記録と、委託先への依頼を必要とする記録は何か。</li><li>夜間・休日の緊急連絡先、保全依頼の受付と対応手順、保全開始・受け渡しまでの目標時間。</li><li>他社テナントに関する情報を分離したうえで提供できる範囲、形式、保存期間、追加費用。</li><li>契約終了・システム移行時のログ引継ぎ、保全済みデータの廃棄時期。</li></ul>
+<p>契約に「ログを提供する」と書くだけでは、具体的な対象項目や期間は明らかにならない。利用企業側の監査担当が検証したい場合、実際のインシデントではなく、試験用の操作を行い、その識別子を指定して委託先に記録の抽出を依頼する方法がある。委託先が応答できる時間と、どの範囲まで説明できるかを確認する。</p>
+<h2 id="7-調査で取得した証拠と-日常の分析用ログを区別する">7．調査で取得した証拠と、日常の分析用ログを区別する</h2>
+<p>NIST SP 800-61 Rev.3では、RS.AN-06で調査中に行った作業の記録とその完全性・由来の維持、RS.AN-07でインシデントに関するデータとメタデータの収集・保全、RS.AN-08で被害規模の推定・検証を扱っている。[12]</p>
+<p>インシデント発生時には、ログを検索した結果だけでなく、取得元、対象期間、取得時刻、担当者、ファイルのハッシュ値、抽出条件と受け渡しの記録を関連付けて保全する。原本の保全用コピーと分析用コピーを分け、被害に関係する可能性のある記録への削除・上書きを止める。ハッシュは取得後の変化の確認に使えるが、取得前に生成元で改変されていないことまで示すものではない。別系統の記録との照合や、それまでのログ管理基盤への操作履歴も調査材料となる。</p>
+<p>一方、事故調査とは関係なく、通常のアプリログにカード情報やパスワードを残すことは避けるべきである。万一、既存記録に保存禁止の情報が含まれていた場合は、追加出力を抑止し、アクセス範囲を制限する。すでに発生した事案に関する証拠の取り扱いは法務・調査担当・関係当局等と調整し、必要な証拠まで独断で消去しない。</p>
+<h2 id="8-ARGUSの見方-ログ監査で問うべきなのは-説明できるか">8．ARGUSの見方：ログ監査で問うべきなのは「説明できるか」</h2>
+<p>次のインシデント対応訓練では、担当者が用意されたシナリオに回答するだけでなく、管理対象のサービスで試験用アカウントによる許可された操作を行い、後から誰が何をしたかをログのみで再構成するところまで試したい。例えば事前に用意したテストデータの参照・更新を行い、同じ処理を認証基盤、アプリ、保存先の記録から確認できるかを検証する。正常な操作と失敗した操作の双方を対象とし、ログに試験用の秘密情報が出力されていないことも確認する。</p>
+<p>訓練の成果は、ログ容量や取得項目の数ではなく、①調査上の問いに答えられた割合、②保全・抽出にかかった時間、③不足していた記録とその管理者、④追加収集や設定変更に必要な判断者として記録する。未回答の問いは「被害なし」ではなく、調査範囲の制約として扱う。</p>
+<p>警察への通報に必要な記録は、被害が発生してから過去に遡って生成することはできない。企業には、記録を持つことに加え、何を説明できる記録なのかを平時のうちに確認することが求められる。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://www.cyber.go.jp/pdf/council/cs/n08/08document1.pdf#page=7" rel="noopener">国家サイバー統括室：緊急対策パッケージの進捗状況（2026年12月25日、第8回戦略本部資料1）</a></li><li><a href="https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.25cpal.pdf#page=1" rel="noopener">警察庁：サイバー警察局便り2026 Vol.25</a></li><li><a href="https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem" rel="noopener">NHG Health・Synapxe：CRMに関するセキュリティ事案（2026年12月24日）</a></li><li><a href="https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503545.pdf#page=1" rel="noopener">セカンドリテイリング：個人情報漏えいに関する適時開示（2026年12月25日）</a></li><li><a href="https://www.pcisecuritystandards.org/faqs/1319/" rel="noopener">PCI SSC：FAQ 1319（決済用セキュリティコード）</a></li><li><a href="https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection" rel="noopener">豪州ASD ACSCほか：Best practices for event logging and threat detection（2024年）</a></li><li><a href="https://www.cyber.gov.au/publication/implementing-siem-and-soar-platforms-practitioner-guidance" rel="noopener">豪州ASD ACSCほか：Implementing SIEM and SOAR platforms: Practitioner guidance（2025年）</a></li><li><a href="https://docs.aws.amazon.com/en_en/awscloudtrail/latest/userguide/cloudtrail-concepts.html" rel="noopener">AWS：CloudTrail concepts</a></li><li><a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/cloudtrail-logging-s3-info.html" rel="noopener">AWS：Amazon S3 CloudTrail events</a></li><li><a href="https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention" rel="noopener">Microsoft：Microsoft Entra data retention</a></li><li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html" rel="noopener">OWASP：Logging Cheat Sheet</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf#page=37" rel="noopener">NIST：SP 800-61 Rev.3（RS.AN-06、RS.AN-07、RS.AN-08）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="INS-20261226-001.html">PQC対応、結局何をすればいいのか？ ― 過去の暗号移行から考える企業の実践的な対応</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261226-011.html">政府、サイバー被害企業のログ提供を促進　SCS取得企業からの情報集約も検討</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261226-002.html">セカンドストリート通販で5万4059件の情報漏えい　カード情報をログに6カ月間保存</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261223-014.html">AIによる攻撃は検知を待たない　ARTEXの観測とMicrosoftの新防御機能から考える対応時間の設計</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261223-020.html">Ivanti侵害の続報、別アプリに追加された認証情報で再侵入を確認　Microsoftがテナント全体の調査を勧告</a></div><div class="meta">2026-12-23</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
