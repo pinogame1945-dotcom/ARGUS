@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:22:13.995127+00:00",
+ "generated_at": "2026-12-26T23:21:49.073230+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32132,
@@ -509,8 +509,8 @@
   "sector_known_pct": 76.6
  },
  "commercial_ok_only": {
-  "total": 17020,
-  "recent_30d": 1062,
+  "total": 17048,
+  "recent_30d": 1090,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 273
+    "count": 275
    },
    {
     "name": "ドイツ",
@@ -592,22 +592,30 @@
    },
    {
     "name": "ブラジル",
-    "count": 19
+    "count": 20
    },
    {
     "name": "イギリス",
     "count": 19
    },
    {
+    "name": "ロシア",
+    "count": 18
+   },
+   {
     "name": "インド",
-    "count": 15
+    "count": 16
+   },
+   {
+    "name": "メキシコ",
+    "count": 14
    },
    {
     "name": "スペイン",
     "count": 13
    },
    {
-    "name": "ロシア",
+    "name": "中国",
     "count": 12
    },
    {
@@ -625,20 +633,12 @@
    {
     "name": "フランス",
     "count": 10
-   },
-   {
-    "name": "オーストラリア",
-    "count": 10
-   },
-   {
-    "name": "中国",
-    "count": 9
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 498
+    "count": 518
    },
    {
     "name": "医療",
@@ -658,7 +658,7 @@
    },
    {
     "name": "金融",
-    "count": 47
+    "count": 51
    },
    {
     "name": "小売・EC",
@@ -670,7 +670,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 27
+    "count": 28
    },
    {
     "name": "運輸",
@@ -678,14 +678,14 @@
    },
    {
     "name": "教育",
-    "count": 23
-   },
-   {
-    "name": "宿泊・観光",
-    "count": 22
+    "count": 24
    },
    {
     "name": "エネルギー・公益",
+    "count": 24
+   },
+   {
+    "name": "宿泊・観光",
     "count": 22
    },
    {
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1062
+    "count": 1090
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 57.4,
-  "sector_known_pct": 57.1
+  "country_known_pct": 58.5,
+  "sector_known_pct": 56.3
  }
 }

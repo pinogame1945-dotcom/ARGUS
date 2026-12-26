@@ -105,13 +105,13 @@
    "diff": 10
   },
   {
-   "name": "eclipse",
+   "name": "silentvault",
    "current": 9,
    "previous": 0,
    "diff": 9
   },
   {
-   "name": "silentvault",
+   "name": "eclipse",
    "current": 9,
    "previous": 0,
    "diff": 9
@@ -129,13 +129,13 @@
    "diff": 7
   },
   {
-   "name": "x corp",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "global secret group",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "interlock",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -168,21 +168,15 @@
   },
   {
    "name": "Germany",
-   "current": 18,
+   "current": 21,
    "previous": 4,
-   "diff": 14
+   "diff": 17
   },
   {
    "name": "Mexico",
    "current": 11,
    "previous": 1,
    "diff": 10
-  },
-  {
-   "name": "DE",
-   "current": 13,
-   "previous": 5,
-   "diff": 8
   },
   {
    "name": "South Korea",
@@ -197,6 +191,12 @@
    "diff": 7
   },
   {
+   "name": "Netherlands",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
    "name": "AU",
    "current": 6,
    "previous": 0,
@@ -209,10 +209,10 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
+   "name": "DE",
+   "current": 10,
+   "previous": 5,
+   "diff": 5
   },
   {
    "name": "NZ",
@@ -265,21 +265,21 @@
    "diff": 8
   },
   {
-   "name": "Financial Services",
-   "current": 33,
-   "previous": 26,
-   "diff": 7
-  },
-  {
    "name": "Hospitality",
    "current": 18,
    "previous": 11,
    "diff": 7
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 12,
-   "previous": 9,
+   "name": "Financial Services",
+   "current": 33,
+   "previous": 26,
+   "diff": 7
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 15,
+   "previous": 12,
    "diff": 3
   }
  ],

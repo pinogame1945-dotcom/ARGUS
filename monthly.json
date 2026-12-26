@@ -185,16 +185,16 @@
    "diff": 32
   },
   {
+   "name": "Germany",
+   "current": 25,
+   "previous": 0,
+   "diff": 25
+  },
+  {
    "name": "FR",
    "current": 45,
    "previous": 21,
    "diff": 24
-  },
-  {
-   "name": "Germany",
-   "current": 22,
-   "previous": 0,
-   "diff": 22
   },
   {
    "name": "Brazil",
@@ -253,15 +253,15 @@
    "diff": 35
   },
   {
-   "name": "Technology",
-   "current": 168,
-   "previous": 141,
-   "diff": 27
-  },
-  {
    "name": "Government & Defense",
    "current": 62,
    "previous": 35,
+   "diff": 27
+  },
+  {
+   "name": "Technology",
+   "current": 168,
+   "previous": 141,
    "diff": 27
   },
   {
