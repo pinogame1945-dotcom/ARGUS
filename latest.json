@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:51:25.178222+00:00",
+ "generated_at": "2026-12-26T21:21:49.635454+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-13",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 70
+   "count": 75
   }
  ],
  "active_groups_7d": [
@@ -76,11 +76,11 @@
    "count": 23
   },
   {
-   "name": "safepay",
-   "count": 19
+   "name": "redwire",
+   "count": 22
   },
   {
-   "name": "redwire",
+   "name": "safepay",
    "count": 19
   },
   {

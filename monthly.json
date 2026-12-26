@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2143,
+ "current_total": 2148,
  "previous_total": 1274,
- "change_pct": 68.2,
+ "change_pct": 68.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -63,8 +63,8 @@
    "count": 31
   },
   {
-   "name": "safepay",
-   "count": 29
+   "name": "redwire",
+   "count": 31
   }
  ],
  "group_contribution": [
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "alduin",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
-  },
-  {
    "name": "n0n",
    "current": 163,
    "previous": 124,
+   "diff": 39
+  },
+  {
+   "name": "alduin",
+   "current": 39,
+   "previous": 0,
    "diff": 39
   },
   {
@@ -118,9 +118,9 @@
   },
   {
    "name": "redwire",
-   "current": 28,
+   "current": 31,
    "previous": 0,
-   "diff": 28
+   "diff": 31
   },
   {
    "name": "qilin",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 158,
+   "current": 161,
    "previous": 0,
-   "diff": 158
+   "diff": 161
   },
   {
    "name": "GB",
@@ -230,9 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 218,
+   "current": 222,
    "previous": 155,
-   "diff": 63
+   "diff": 67
   },
   {
    "name": "Professional Services",

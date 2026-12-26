@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 449,
+ "current_total": 454,
  "previous_total": 816,
- "change_pct": -45.0,
+ "change_pct": -44.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -23,11 +23,11 @@
    "count": 23
   },
   {
-   "name": "safepay",
-   "count": 19
+   "name": "redwire",
+   "count": 22
   },
   {
-   "name": "redwire",
+   "name": "safepay",
    "count": 19
   },
   {
@@ -76,9 +76,9 @@
   },
   {
    "name": "redwire",
-   "current": 19,
+   "current": 22,
    "previous": 1,
-   "diff": 18
+   "diff": 21
   },
   {
    "name": "safepay",
@@ -99,13 +99,13 @@
    "diff": 10
   },
   {
-   "name": "silentvault",
+   "name": "eclipse",
    "current": 9,
    "previous": 0,
    "diff": 9
   },
   {
-   "name": "eclipse",
+   "name": "silentvault",
    "current": 9,
    "previous": 0,
    "diff": 9
@@ -135,13 +135,7 @@
    "diff": 7
   },
   {
-   "name": "interlock",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -153,7 +147,13 @@
    "diff": 5
   },
   {
-   "name": "dark project",
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "interlock",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 137,
+   "current": 140,
    "previous": 20,
-   "diff": 117
+   "diff": 120
   },
   {
    "name": "Germany",
@@ -197,13 +197,13 @@
    "diff": 6
   },
   {
-   "name": "NZ",
-   "current": 5,
+   "name": "South Korea",
+   "current": 6,
    "previous": 0,
-   "diff": 5
+   "diff": 6
   },
   {
-   "name": "South Korea",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -215,9 +215,9 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 2,
+   "name": "Canada",
+   "current": 10,
+   "previous": 6,
    "diff": 4
   }
  ],
@@ -236,9 +236,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 56,
+   "current": 60,
    "previous": 43,
-   "diff": 13
+   "diff": 17
   },
   {
    "name": "Retail & E-Commerce",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Education",
-   "current": 19,
+   "current": 20,
    "previous": 9,
-   "diff": 10
+   "diff": 11
   },
   {
    "name": "Other",
@@ -277,9 +277,9 @@
    "diff": 6
   },
   {
-   "name": "Energy & Utilities",
-   "current": 15,
-   "previous": 12,
+   "name": "Agriculture and Food Production",
+   "current": 12,
+   "previous": 9,
    "diff": 3
   }
  ],

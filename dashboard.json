@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T20:51:24.832559+00:00",
+ "generated_at": "2026-12-26T21:21:49.362959+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32105,
-  "recent_30d": 2143,
+  "total": 32110,
+  "recent_30d": 2148,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -62,14 +62,14 @@
     "count": 31
    },
    {
-    "name": "safepay",
-    "count": 29
+    "name": "redwire",
+    "count": 31
    }
   ],
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 655
+    "count": 659
    },
    {
     "name": "不明",
@@ -135,7 +135,7 @@
    },
    {
     "name": "医療",
-    "count": 218
+    "count": 222
    },
    {
     "name": "専門サービス",
@@ -171,7 +171,7 @@
    },
    {
     "name": "教育",
-    "count": 52
+    "count": 53
    },
    {
     "name": "宿泊・観光",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2029
+    "count": 2034
    }
   ],
   "jp_total": 215,
@@ -509,8 +509,8 @@
   "sector_known_pct": 77.3
  },
  "commercial_ok_only": {
-  "total": 17015,
-  "recent_30d": 1057,
+  "total": 17019,
+  "recent_30d": 1061,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -565,11 +565,11 @@
     "count": 16
    },
    {
-    "name": "gorgona",
-    "count": 14
+    "name": "redwire",
+    "count": 15
    },
    {
-    "name": "lockbit5",
+    "name": "gorgona",
     "count": 14
    }
   ],
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 269
+    "count": 272
    },
    {
     "name": "ドイツ",
@@ -642,7 +642,7 @@
    },
    {
     "name": "医療",
-    "count": 83
+    "count": 86
    },
    {
     "name": "専門サービス",
@@ -678,7 +678,7 @@
    },
    {
     "name": "教育",
-    "count": 22
+    "count": 23
    },
    {
     "name": "宿泊・観光",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1057
+    "count": 1061
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 57.2,
-  "sector_known_pct": 56.9
+  "country_known_pct": 57.4,
+  "sector_known_pct": 57.0
  }
 }

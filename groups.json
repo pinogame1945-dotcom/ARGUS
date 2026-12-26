@@ -6376,6 +6376,56 @@
   ]
  },
  {
+  "name": "redwire",
+  "total": 31,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    25
+   ],
+   [
+    "USA",
+    3
+   ],
+   [
+    "AE",
+    1
+   ],
+   [
+    "CN",
+    1
+   ],
+   [
+    "IN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    18
+   ],
+   [
+    "Financial Services",
+    4
+   ],
+   [
+    "Transportation",
+    3
+   ],
+   [
+    "Manufacturing",
+    2
+   ],
+   [
+    "Professional Services",
+    2
+   ]
+  ]
+ },
+ {
   "name": "suncrypt",
   "total": 30,
   "first_seen": "2021-09-09",
@@ -6613,52 +6663,6 @@
    ],
    [
     "Financial Services",
-    2
-   ]
-  ]
- },
- {
-  "name": "redwire",
-  "total": 28,
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "US",
-    25
-   ],
-   [
-    "AE",
-    1
-   ],
-   [
-    "CN",
-    1
-   ],
-   [
-    "IN",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    15
-   ],
-   [
-    "Financial Services",
-    4
-   ],
-   [
-    "Transportation",
-    3
-   ],
-   [
-    "Manufacturing",
-    2
-   ],
-   [
-    "Professional Services",
     2
    ]
   ]
@@ -8172,6 +8176,56 @@
   ]
  },
  {
+  "name": "osiris",
+  "total": 17,
+  "first_seen": "2025-12-18",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "DE",
+    2
+   ],
+   [
+    "PH",
+    1
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "TW",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Manufacturing",
+    3
+   ],
+   [
+    "Technology",
+    2
+   ],
+   [
+    "Other",
+    2
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
   "name": "alp-001",
   "total": 17,
   "first_seen": "2026-03-21",
@@ -8405,56 +8459,6 @@
    ],
    [
     "Technology",
-    1
-   ]
-  ]
- },
- {
-  "name": "osiris",
-  "total": 16,
-  "first_seen": "2025-12-18",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    9
-   ],
-   [
-    "DE",
-    2
-   ],
-   [
-    "PH",
-    1
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "TW",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    3
-   ],
-   [
-    "Healthcare",
-    3
-   ],
-   [
-    "Technology",
-    2
-   ],
-   [
-    "Other",
-    2
-   ],
-   [
-    "Hospitality",
     1
    ]
   ]
@@ -10850,6 +10854,44 @@
   ]
  },
  {
+  "name": "obsoft",
+  "total": 5,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "AE",
+    1
+   ],
+   [
+    "UAE",
+    1
+   ],
+   [
+    "South Korea",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Real Estate",
+    1
+   ],
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
   "name": "sub-rosa",
   "total": 5,
   "first_seen": "2026-12-14",
@@ -11104,36 +11146,6 @@
    [
     "Professional Services",
     2
-   ]
-  ]
- },
- {
-  "name": "obsoft",
-  "total": 4,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "AE",
-    1
-   ],
-   [
-    "UAE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
-    1
-   ],
-   [
-    "Not Found",
-    1
-   ],
-   [
-    "Real Estate",
-    1
    ]
   ]
  },
