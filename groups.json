@@ -1,7 +1,7 @@
 [
  {
   "name": "qilin",
-  "total": 2371,
+  "total": 2373,
   "first_seen": "2022-10-08",
   "last_seen": "2026-12-26",
   "top_countries": [
@@ -133,11 +133,11 @@
    ],
    [
     "Technology",
-    172
+    174
    ],
    [
     "Professional Services",
-    156
+    157
    ],
    [
     "Healthcare",
@@ -145,7 +145,7 @@
    ],
    [
     "Retail & E-Commerce",
-    99
+    100
    ]
   ]
  },
@@ -3013,13 +3013,13 @@
  },
  {
   "name": "payload",
-  "total": 97,
+  "total": 100,
   "first_seen": "2026-02-17",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-26",
   "top_countries": [
    [
     "DE",
-    20
+    23
    ],
    [
     "CH",
@@ -3041,7 +3041,7 @@
   "top_sectors": [
    [
     "Manufacturing",
-    26
+    28
    ],
    [
     "Professional Services",
@@ -3056,8 +3056,8 @@
     6
    ],
    [
-    "Energy & Utilities",
-    5
+    "Hospitality",
+    6
    ]
   ]
  },
