@@ -1,7 +1,136 @@
 {
- "generated_at": "2026-12-26T08:29:15.816315+00:00",
- "total": 135,
+ "generated_at": "2026-12-26T08:57:31.726074+00:00",
+ "total": 138,
  "articles": [
+  {
+   "id": "20261226-017",
+   "title": "認証基盤authentikで外部ID連携の認証回避　既存ユーザーへのなりすましのおそれ",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "12月26日にCVE-2026-160087が公開された。authentikが外部ID基盤から受け取る認証トークンと既存ユーザーの対応付けに不備があり、連携先アプリケーションでなりすましが生じるおそれがある。修正版は11月25日に案内済みである。",
+   "tags": [
+    "脆弱性",
+    "authentik",
+    "ID管理",
+    "認証回避",
+    "CVE-2026-160087"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：CVE-2026-160087（VulnCheck CNA）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160087.json"
+    },
+    {
+     "name": "authentik：セキュリティ勧告（11月25日）",
+     "url": "https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw"
+    },
+    {
+     "name": "authentik：リリースノート 2026.8",
+     "url": "https://docs.goauthentik.io/releases/2026.8/"
+    },
+    {
+     "name": "authentik：システム間認証の公式ドキュメント",
+     "url": "https://docs.goauthentik.io/add-secure-apps/providers/oauth2/machine_to_machine/"
+    },
+    {
+     "name": "authentik：サービスアカウント",
+     "url": "https://docs.goauthentik.io/users-sources/user/account-types/service-accounts/"
+    }
+   ],
+   "created_at": "2026-12-26T15:05:18+09:00",
+   "updated_at": "2026-12-26T15:05:18+09:00",
+   "published_at": "2026-12-26T17:56:38+09:00",
+   "html": "<p>12月26日、オープンソースの認証・ID管理基盤authentikの脆弱性CVE-2026-160087が公開された。外部ID基盤が発行した認証トークンと内部アカウントの対応付けに不備があり、第三者が既存ユーザーの権限で連携先のサービスを利用できるおそれがある。開発元は11月25日に修正版を案内している。</p>\n<h2 id=\"外部IDと内部アカウントの対応付けに不備\">外部IDと内部アカウントの対応付けに不備</h2>\n<p>authentikには、外部のOpenID Connect（OIDC）認証基盤が発行する署名済みトークン（JWT）を受け取り、連携先アプリケーション向けのアクセストークンを発行する機能がある。人の操作を伴わないシステム間認証にも用いられる。</p>\n<p>本脆弱性は、外部から受け取ったトークンのユーザー名だけで既存アカウントを識別していたことによる。外部ID基盤で当該ユーザー名を含むトークンを取得できる場合、別の内部ユーザーとして扱われる可能性がある。署名そのものの偽造ではなく、署名済みトークンに記載された情報を誰のアカウントとして扱うかという処理の欠陥である。</p>\n<p>開発元によれば、悪用されたアカウントはサービスアカウントに変更される。サービスアカウントはシステム間連携や自動処理向けのアカウントであり、通常のユーザーとは認証方法が異なる。連携先サービスでの不正なデータ閲覧・変更に加え、意図しないアカウント種別の変更にも注意が必要である。CNAによる評価はCVSS v3.1で8.7、v4.0で9.4。公開資料に実際の攻撃を確認した記載はない。</p>\n<h2 id=\"連携設定の有無を確認し-修正版に更新\">連携設定の有無を確認し、修正版に更新</h2>\n<p>対象は2026.5.9未満および2026.8.0以上2026.8.7未満である。OAuth2プロバイダーで外部OIDC基盤のJWTを受け入れる設定（Federated OIDC Sources）を利用している環境が影響を受ける。</p>\n<p>2026.5.9または2026.8.7以降のサポート対象版に更新する。更新までの間、開発元は連携元IdPにおける利用者自身によるユーザー名・ニックネームの設定を制限するよう推奨している。不要な外部JWT連携は無効化し、利用中の連携については認証先アプリケーションと許可する発行元を棚卸しする。</p>\n<p>調査時はauthentikのイベントログを利用する。システム間のJWT認証はログインイベントとして記録され、認証方法や発行元の情報を確認できる。通常のユーザーがサービスアカウントに変更されていないか、接続先アプリケーションのアクセス履歴と併せて確認する。侵害が疑われるアカウントは停止し、不正に発行されたトークンの失効を行う。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160087.json\" rel=\"noopener\">CVE Program：CVE-2026-160087（VulnCheck CNA）</a></li><li><a href=\"https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw\" rel=\"noopener\">authentik：セキュリティ勧告（11月25日）</a></li><li><a href=\"https://docs.goauthentik.io/releases/2026.8/\" rel=\"noopener\">authentik：リリースノート 2026.8</a></li><li><a href=\"https://docs.goauthentik.io/add-secure-apps/providers/oauth2/machine_to_machine/\" rel=\"noopener\">authentik：システム間認証の公式ドキュメント</a></li><li><a href=\"https://docs.goauthentik.io/users-sources/user/account-types/service-accounts/\" rel=\"noopener\">authentik：サービスアカウント</a></li></ul>"
+  },
+  {
+   "id": "20261226-018",
+   "title": "RSA Authentication Managerに認証不要のコード実行脆弱性　トークン配布用サーバーも更新対象",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "12月26日（日本時間）、RSA Authentication ManagerのCT-KIPサービスに関するCVE-2026-103052が公開された。外部から認証なしでコード実行に至るおそれがあり、認証基盤本体・レプリカ・Web Tierの更新が必要となる。RSAの修正は11月までに提供されている。",
+   "tags": [
+    "脆弱性",
+    "RSA",
+    "SecurID",
+    "多要素認証",
+    "CVE-2026-103052"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：CVE-2026-103052（CNA記録）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103052.json"
+    },
+    {
+     "name": "RSA：セキュリティ勧告 RSA-2026-21（11月16日更新）",
+     "url": "https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager"
+    },
+    {
+     "name": "RSA：Authentication Managerパッチ提供状況",
+     "url": "https://community.rsa.com/s/article/RSA-Authentication-Manager-Patch-Updates"
+    },
+    {
+     "name": "CISA：KEV公式データ（関連CVE-2026-90436）",
+     "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+    }
+   ],
+   "created_at": "2026-12-26T16:00:14+09:00",
+   "updated_at": "2026-12-26T16:00:14+09:00",
+   "published_at": "2026-12-26T17:56:38+09:00",
+   "html": "<p>12月26日（日本時間）、多要素認証基盤RSA Authentication Managerの脆弱性CVE-2026-103052が公開された。ソフトウェアトークンの配布に使用するCT-KIPサービスに不備があり、ネットワーク越しに認証を受けていない第三者が任意のコードを実行できるおそれがある。CVSS v3.1は9.8。RSAは11月16日更新の勧告で対策を案内している。</p>\n<h2 id=\"認証トークンを配布するサービスが攻撃対象に\">認証トークンを配布するサービスが攻撃対象に</h2>\n<p>CT-KIPはSecurIDのソフトウェアトークンを利用者の端末に配布するための仕組みである。初期配布時に端末が接続する必要があるため、CT-KIPのWebサービスは信頼されていないネットワークからの接続も想定し、事前の認証を要求しない設計となっている。</p>\n<p>RSAによれば、サービスに組み込まれたWebサービス用ライブラリApache Axis 1.xの不備が原因である。外部から受け取ったデータの処理を通じてサーバー上でコードが実行され、認証インフラの機密性・完全性・可用性が損なわれる可能性がある。</p>\n<p>関連するApache Axisの脆弱性CVE-2026-90436は11月18日にCISAの悪用確認済みカタログ（KEV）に登録されている。ただし、RSA製品におけるCVE-2026-103052の実際の悪用はRSAの勧告で報告されていない。</p>\n<h2 id=\"Web-Tierを含めた更新と暫定対策\">Web Tierを含めた更新と暫定対策</h2>\n<p>RSAが示す影響範囲と修正版は次のとおりである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>影響を受けるバージョン</th><th>修正版</th></tr></thead><tbody><tr><td>8.9～8.9 P3</td><td>8.9 P4以降</td></tr><tr><td>8.8～8.8 P4</td><td>8.8 P5</td></tr><tr><td>8.7～8.7 SP2 P7およびそれ以前</td><td>8.7 SP2 P8</td></tr></tbody></table></div>\n<p>8.9 P4と8.8 P5は9月、8.7 SP2 P8は11月に提供された。RSAは可能な限り8.9 P4以降への更新を推奨している。認証を処理するプライマリと全レプリカに加え、外部との接続を担う全Web Tierを更新する。</p>\n<p>直ちに更新できない場合、RSAは次のいずれかの暫定対策を案内している。</p>\n<ul><li>WAFまたはリバースプロキシでCT-KIPの通信内容を公式のサービス定義に従って検証し、Web Tierへの直接通信を遮断する。</li><li>全Web Tierで動的なトークン配布機能を無効化し、CTFやトークンファイルによる代替配布方法を利用する。</li></ul>\n<p>認証基盤の構成台帳では、認証サーバーだけでなくWeb Tierのバージョンと外部公開状態も確認する。トークンの新規発行や再配布を業務で利用している場合は、暫定対策の影響と代替配布の手順を事前に確認しておく必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103052.json\" rel=\"noopener\">CVE Program：CVE-2026-103052（CNA記録）</a></li><li><a href=\"https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager\" rel=\"noopener\">RSA：セキュリティ勧告 RSA-2026-21（11月16日更新）</a></li><li><a href=\"https://community.rsa.com/s/article/RSA-Authentication-Manager-Patch-Updates\" rel=\"noopener\">RSA：Authentication Managerパッチ提供状況</a></li><li><a href=\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\" rel=\"noopener\">CISA：KEV公式データ（関連CVE-2026-90436）</a></li></ul>"
+  },
+  {
+   "id": "20261226-019",
+   "title": "ZeroTierに不正アクセス、顧客ネットワークを管理する鍵が流出した可能性　全端末の新ネットワーク移行を推奨",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "仮想ネットワークサービスZeroTierは12月25日に社内システムへの不正アクセスを公表した。顧客ネットワークに参加できる機器や経路などを制御するホステッドコントローラーの鍵に攻撃者がアクセスできた可能性があり、顧客にネットワークの再作成とMFAの再登録を推奨している。",
+   "tags": [
+    "インシデント",
+    "ZeroTier",
+    "ネットワーク",
+    "リモートアクセス",
+    "コントロールプレーン"
+   ],
+   "sources": [
+    {
+     "name": "ZeroTier：12月25日付セキュリティインシデント情報",
+     "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+    },
+    {
+     "name": "ZeroTier：セキュリティ仕様",
+     "url": "https://docs.zerotier.com/security/"
+    },
+    {
+     "name": "ZeroTier：ネットワーク管理",
+     "url": "https://docs.zerotier.com/networks/"
+    },
+    {
+     "name": "ZeroTier：ネットワーク移行ガイド",
+     "url": "https://docs.zerotier.com/faq/transfernetwork/"
+    },
+    {
+     "name": "ZeroTier：MFA設定と再登録",
+     "url": "https://docs.zerotier.com/mfa/"
+    },
+    {
+     "name": "ZeroTier：監査ログ",
+     "url": "https://docs.zerotier.com/audit-logs/"
+    }
+   ],
+   "created_at": "2026-12-26T17:04:05+09:00",
+   "updated_at": "2026-12-26T17:04:05+09:00",
+   "published_at": "2026-12-26T17:56:38+09:00",
+   "html": "<p>仮想ネットワークサービスを提供するZeroTierは12月25日、社内システムへの不正アクセスを公表した。同社が管理するネットワークコントローラーの鍵に攻撃者がアクセスできた可能性があり、利用者に新しいネットワークの作成と全端末の移行、多要素認証（MFA）の再登録を推奨している。</p>\n<h2 id=\"管理基盤を通じて不正端末が参加するおそれ\">管理基盤を通じて不正端末が参加するおそれ</h2>\n<p>同社は12月21日に不正アクセスを検知し、調査を開始した。暫定結果では18日から22日にかけて、社内ネットワーク、データベース、一部の請求関連データへの不正アクセスがあり、ソースコードのリポジトリもアクセスされた可能性がある。資格情報・セキュリティ鍵の更新、脆弱性修正、サーバーの再配備、監視の強化を実施した。</p>\n<p>ZeroTierは離れた拠点や端末を仮想ネットワークで結ぶサービスである。通信内容は端末間で暗号化される一方、ネットワークへの参加許可や通信経路、DNS、通信制御ルールはコントローラーが管理する。</p>\n<p>今回、同社が管理するコントローラーの鍵が攻撃者に取得された場合、正規の管理者が承認していない端末をネットワークに参加させたり、構成を変更したりするおそれがある。これは端末間の暗号化を破る問題ではなく、誰を通信相手として信頼するかを決定する管理基盤の問題である。接続元をZeroTierの仮想ネットワークに限定していた内部サーバーも、意図しない端末から通信を受ける可能性がある。</p>\n<p>鍵への実際のアクセスや、それを使った顧客ネットワークへの侵入を示す証拠は現時点で確認されていない。同社は独立した専門機関による調査を予定し、影響を受けた可能性のある顧客への個別連絡を進めている。</p>\n<h2 id=\"ネットワーク再構築時の確認事項\">ネットワーク再構築時の確認事項</h2>\n<p>ZeroTierは公表後に作成されたネットワークには新しいコントローラー鍵が利用され、本事案の影響を受けないと説明している。利用組織は管理画面で端末・管理者・経路・通信制御ルールを確認するとともに、以下の対応を進める。</p>\n<ul><li>MFAを再登録し、旧認証アプリの登録情報と復旧コードを更新する。</li><li>既存ネットワークの設定を承認済みの構成情報と照合したうえで、新規ネットワークを作成する。</li><li>正規端末を移行し、移行後は各端末が旧ネットワークから離脱したことを確認する。</li><li>エンドポイントの通信制御や拠点間ルーティング、監視・バックアップなど、旧ネットワークのIP設定に依存する業務を確認する。</li></ul>\n<p>遠隔管理にZeroTierを利用する環境では、移行中に管理経路を失わないよう、別の管理経路を確保する。移行完了まで重要なシステムへのアクセスは、端末側のファイアウォール等でも必要な通信だけに制限する。</p>\n<p>監査ログを利用できる契約では、管理画面とAPIを経由したネットワークの構成変更や端末追加の履歴を確認する。公式文書によればCentralの監査ログの保持期間は30日であり、調査用の記録は早期に保全する。端末側や接続先サービスのログも照合し、管理基盤の変更と実際の通信を分けて調べることが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://status.zerotier.com/posts/details/PEAUZTB\" rel=\"noopener\">ZeroTier：12月25日付セキュリティインシデント情報</a></li><li><a href=\"https://docs.zerotier.com/security/\" rel=\"noopener\">ZeroTier：セキュリティ仕様</a></li><li><a href=\"https://docs.zerotier.com/networks/\" rel=\"noopener\">ZeroTier：ネットワーク管理</a></li><li><a href=\"https://docs.zerotier.com/faq/transfernetwork/\" rel=\"noopener\">ZeroTier：ネットワーク移行ガイド</a></li><li><a href=\"https://docs.zerotier.com/mfa/\" rel=\"noopener\">ZeroTier：MFA設定と再登録</a></li><li><a href=\"https://docs.zerotier.com/audit-logs/\" rel=\"noopener\">ZeroTier：監査ログ</a></li></ul>"
+  },
   {
    "id": "20261226-013",
    "title": "住友生命Vitalityコインで約2万9千人の情報漏えい　約9千人のコインが不正交換",

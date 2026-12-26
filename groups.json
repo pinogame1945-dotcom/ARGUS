@@ -8274,7 +8274,7 @@
     1
    ],
    [
-    "DE",
+    "Germany",
     1
    ]
   ],
@@ -8325,6 +8325,52 @@
   "last_seen": "2021-12-18",
   "top_countries": [],
   "top_sectors": []
+ },
+ {
+  "name": "blackout",
+  "total": 16,
+  "first_seen": "2024-02-27",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "JP",
+    3
+   ],
+   [
+    "IN",
+    2
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Other",
+    1
+   ],
+   [
+    "Energy & Utilities",
+    1
+   ]
+  ]
  },
  {
   "name": "redransomware",
@@ -8529,52 +8575,6 @@
    ],
    [
     "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
-  "name": "blackout",
-  "total": 15,
-  "first_seen": "2024-02-27",
-  "last_seen": "2026-11-23",
-  "top_countries": [
-   [
-    "JP",
-    3
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "US",
-    1
-   ],
-   [
-    "IN",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Other",
-    1
-   ],
-   [
-    "Energy & Utilities",
     1
    ]
   ]
