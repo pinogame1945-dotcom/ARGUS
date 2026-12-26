@@ -9088,6 +9088,40 @@
   ]
  },
  {
+  "name": "takahashi",
+  "total": 11,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    7
+   ],
+   [
+    "GB",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    5
+   ],
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Retail & E-Commerce",
+    1
+   ]
+  ]
+ },
+ {
   "name": "nefilim",
   "total": 10,
   "first_seen": "2021-09-09",
@@ -9520,40 +9554,6 @@
    ],
    [
     "Healthcare",
-    1
-   ],
-   [
-    "Retail & E-Commerce",
-    1
-   ]
-  ]
- },
- {
-  "name": "takahashi",
-  "total": 9,
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-15",
-  "top_countries": [
-   [
-    "US",
-    5
-   ],
-   [
-    "GB",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    3
-   ],
-   [
-    "Professional Services",
-    2
-   ],
-   [
-    "Technology",
     1
    ],
    [
