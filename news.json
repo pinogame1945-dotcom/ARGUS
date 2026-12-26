@@ -1,7 +1,149 @@
 {
- "generated_at": "2026-12-26T17:22:00.442879+00:00",
- "total": 144,
+ "generated_at": "2026-12-26T17:44:47.988282+00:00",
+ "total": 147,
  "articles": [
+  {
+   "id": "20261227-001",
+   "title": "Solace Event Brokerに認証不要のサービス停止脆弱性　11月の修正版に加え12月の別件修正も確認を",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Solace Event BrokerのWeb Transportのメッセージ処理にメモリ破損の脆弱性（CVE-2026-146900）があり、認証前の遠隔アクセスでブローカーが再起動するおそれがある。後続の別件も含め修正版を確認する必要がある。",
+   "tags": [
+    "Solace",
+    "PubSub+",
+    "CVE-2026-146900",
+    "DoS",
+    "WebSocket"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：CVE-2026-146900",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146900.json"
+    },
+    {
+     "name": "Solace：長さ計算の脆弱性（CVE-2026-146900）",
+     "url": "https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/"
+    },
+    {
+     "name": "Solace：別のWeb Transport解析状態の脆弱性",
+     "url": "https://solace.com/support/web-transport-heap-buffer-overflow-parser-state-vulnerability/"
+    },
+    {
+     "name": "Solace：サービス管理",
+     "url": "https://docs.solace.com/Services/Managing-Services.htm"
+    },
+    {
+     "name": "Solace：クラウドの接続とセキュリティ",
+     "url": "https://docs.solace.com/Cloud/Security/security-client-connectivity.htm"
+    }
+   ],
+   "created_at": "2026-12-26T23:58:41+09:00",
+   "updated_at": "2026-12-26T23:58:41+09:00",
+   "published_at": "2026-12-27T02:44:04+09:00",
+   "html": "<p>企業内外のアプリケーション間でメッセージを中継するSolace Event Brokerに、認証を必要とせず遠隔からサービス停止を引き起こせる脆弱性（CVE-2026-146900）のCVEレコードが2026年12月26日に公開された。Solaceは11月24日に修正版を提供しているが、同じ通信機能の追加調査で別の脆弱性も発見しており、更新時には両方の修正状況を確認する必要がある。</p>\n<h2 id=\"Web-Transportのメモリ管理に不備\">Web Transportのメモリ管理に不備</h2>\n<p>Event BrokerのWeb Transportは、HTTPやWebSocketを介してクライアントのメッセージを受信する。受信データを処理する際、バッファの長さの計算に不備があり、確保したヒープ領域の範囲外にデータを書き込む可能性がある。Solaceはブローカーが再起動するサービス妨害（DoS）を影響として挙げている。CVEレコードのCVSS v4.0基本値は9.9であり、認証前にネットワーク経由で攻撃が成立する。実環境での悪用事例は両資料に記載されていない。</p>\n<h2 id=\"修正版と後続の脆弱性\">修正版と後続の脆弱性</h2>\n<p>ソフトウェア版、アプライアンス版、Solace Cloudが対象となる。今回CVE番号が付与された脆弱性の各系列の修正済みバージョンは以下のとおりである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>系列</th><th>11月24日提供の修正版</th></tr></thead><tbody><tr><td>10.8</td><td>10.8.1.638</td></tr><tr><td>10.25</td><td>10.25.0.435</td></tr><tr><td>10.26</td><td>10.26.0.9280</td></tr><tr><td>Rolling</td><td>10.26.11.15216</td></tr></tbody></table></div>\n<p>一方、追加調査でメッセージの解析状態の管理にも別のメモリ破損の問題（Solace参照番号SOL-158648）が見つかった。上のバージョンはこの別件の修正を含まない。SolaceはRolling版について12月9日提供の10.26.12.15409で修正したと説明している。長期サポート版の追加修正については、12月14日更新の勧告で12月18日提供予定と案内しており、利用中の系列の最新修正ビルドを確認する必要がある。</p>\n<h2 id=\"Web-Transportの利用有無で判断する\">Web Transportの利用有無で判断する</h2>\n<p>自己管理型の企業向けブローカーではWeb Transportは標準で無効だが、クラウド版では暗号化されたWeb Messaging用の接続口が既定で有効になる構成がある。インターネット公開や外部連携のためにWeb Transportを有効にした環境は優先的に点検する。</p>\n<p>Solaceの暫定対策は全ブローカーノードでWeb Transportを停止することである。JavaScript APIやWeb Messaging APIを利用するクライアントは接続できなくなるため、事前に依存関係を確認する。脆弱な処理は認証前の段階に存在するため、認証設定の強化だけでは解消しない。更新作業では冗長構成の各ノードと接続経路を確認し、更新後にメッセージの送受信や再接続が正常に行われることを確かめる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146900.json\" rel=\"noopener\">CVE Program：CVE-2026-146900</a></li><li><a href=\"https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/\" rel=\"noopener\">Solace：長さ計算の脆弱性（CVE-2026-146900）</a></li><li><a href=\"https://solace.com/support/web-transport-heap-buffer-overflow-parser-state-vulnerability/\" rel=\"noopener\">Solace：別のWeb Transport解析状態の脆弱性</a></li><li><a href=\"https://docs.solace.com/Services/Managing-Services.htm\" rel=\"noopener\">Solace：サービス管理</a></li><li><a href=\"https://docs.solace.com/Cloud/Security/security-client-connectivity.htm\" rel=\"noopener\">Solace：クラウドの接続とセキュリティ</a></li></ul>"
+  },
+  {
+   "id": "20261227-002",
+   "title": "IPsec VPNのstrongSwanに脆弱性10件　証明書による認証回避や接続資格情報の流出に注意",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "IPsec VPNソフトウェアstrongSwanの脆弱性10件のCVEレコードが日本時間12月26日に公開された。認証回避、クライアントのパスワード流出、認証前のサービス妨害などを含む。12月7日公開の6.2.0で修正されている。",
+   "tags": [
+    "strongSwan",
+    "IPsec",
+    "VPN",
+    "IKE",
+    "CVE-2026-132820"
+   ],
+   "sources": [
+    {
+     "name": "strongSwan：6.2.0 リリース情報",
+     "url": "https://strongswan.org/blog/2026/12/07/strongswan-6.2.0-released.html"
+    },
+    {
+     "name": "strongSwan：セキュリティ勧告一覧",
+     "url": "https://strongswan.org/security/"
+    },
+    {
+     "name": "strongSwan：CVE-2026-132811",
+     "url": "https://strongswan.org/security/CVE-2026-132811.html"
+    },
+    {
+     "name": "strongSwan：CVE-2026-132817",
+     "url": "https://strongswan.org/security/CVE-2026-132817.html"
+    },
+    {
+     "name": "strongSwan：CVE-2026-132819",
+     "url": "https://strongswan.org/security/CVE-2026-132819.html"
+    },
+    {
+     "name": "strongSwan：CVE-2026-132820",
+     "url": "https://strongswan.org/security/CVE-2026-132820.html"
+    },
+    {
+     "name": "CVE Program：CVE-2026-132820",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132820.json"
+    }
+   ],
+   "created_at": "2026-12-27T01:02:19+09:00",
+   "updated_at": "2026-12-27T01:02:19+09:00",
+   "published_at": "2026-12-27T02:44:04+09:00",
+   "html": "<p>IPsec VPNの実装であるstrongSwanに関する10件のCVEレコードが、日本時間2026年12月26日に公開された。VPN接続時の相手の認証や証明書の読み取り、接続状態の管理などに不備があり、構成によって認証回避、資格情報の流出、VPNサービスの停止につながる。開発元は12月7日に全10件を修正した6.2.0を公開している。</p>\n<h2 id=\"認証方式と証明書の設定によって異なる影響\">認証方式と証明書の設定によって異なる影響</h2>\n<p>strongSwanはIKE（Internet Key Exchange）を用いて通信相手を認証し、IPsecの暗号通信に必要な鍵などを取り決める。今回のうち認証に関係する主要な脆弱性は次のとおりである。</p>\n<ul><li><strong>CVE-2026-132820（CVSS 8.2）</strong>：X.509証明書の拡張情報を識別するOIDの照合に不備があり、発行権限を持たない証明書を認証局の証明書と誤認する可能性がある。信頼する認証局が特定の不正な拡張情報を含む証明書を発行し得る場合に認証回避につながる。</li><li><strong>CVE-2026-132811（CVSS 6.8）</strong>：IKEv2のEAP認証でVPNサーバーの真正性を確認する前に、クライアントがパスワードやそのハッシュを送信してしまう問題である。EAP-TLSなど相互認証を行う方式に限定したクライアントは、この資格情報流出の対象外である。</li><li><strong>CVE-2026-132812</strong>：証明書失効リスト（CRL）の処理の不備により、失効済み証明書が拒否されない可能性がある。</li></ul>\n<h2 id=\"VPNの可用性と冗長構成にも影響\">VPNの可用性と冗長構成にも影響</h2>\n<p>認証前の接続状態の処理に不備があるCVE-2026-132817は、外部から認証不要でVPNサービスを異常終了させるおそれがある。ほかに証明書取得機能でのSSRFや、旧式のIKEv1通信の処理によるサービス妨害なども修正された。</p>\n<p>高可用性構成で使うhaプラグインのCVE-2026-132819では、認証済みの接続相手が提供した識別情報を冗長構成のノード間で同期する際、データの長さを正しく処理できず、待機系の処理停止や同期された状態の変更が起こり得る。新版では同期プロトコルのバージョンが変わるため、開発元は全ノードを同時に更新する必要があるとしている。</p>\n<h2 id=\"対象バージョンと更新方針\">対象バージョンと更新方針</h2>\n<p>10件はいずれもstrongSwan 6.2.0で修正済みであり、影響を受ける最古の版は脆弱性ごとに異なる。開発元の勧告には旧版向け修正パッチも掲載されている。LinuxディストリビューションやVPN製品に組み込まれている場合は、その提供元による修正版やバックポートの状況を確認する。開発元の公表資料に実環境での悪用事例は示されていない。</p>\n<p>外部公開しているVPNでは、接続元を固定できる拠点間接続のアクセスを必要な相手に限定する。証明書認証を採用している組織は、認証局の証明書発行時に利用者指定の未知の拡張情報が許可されていないかも確認する。クライアント側も更新の対象に含める必要がある。</p>\n<p>6.2.0では暗号アルゴリズムの既定値も変更され、3DESやSHA-1などが既定の提案から除外された。IKEv1は6.1.0以降で標準無効になっている。更新にあたっては、接続先機器との暗号方式の整合性や冗長系の切替計画も確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://strongswan.org/blog/2026/12/07/strongswan-6.2.0-released.html\" rel=\"noopener\">strongSwan：6.2.0 リリース情報</a></li><li><a href=\"https://strongswan.org/security/\" rel=\"noopener\">strongSwan：セキュリティ勧告一覧</a></li><li><a href=\"https://strongswan.org/security/CVE-2026-132811.html\" rel=\"noopener\">strongSwan：CVE-2026-132811</a></li><li><a href=\"https://strongswan.org/security/CVE-2026-132817.html\" rel=\"noopener\">strongSwan：CVE-2026-132817</a></li><li><a href=\"https://strongswan.org/security/CVE-2026-132819.html\" rel=\"noopener\">strongSwan：CVE-2026-132819</a></li><li><a href=\"https://strongswan.org/security/CVE-2026-132820.html\" rel=\"noopener\">strongSwan：CVE-2026-132820</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132820.json\" rel=\"noopener\">CVE Program：CVE-2026-132820</a></li></ul>"
+  },
+  {
+   "id": "20261227-003",
+   "title": "Apinizer API Gatewayに認証回避の脆弱性3件　管理機能とキャッシュの外部公開を遮断",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "TR-CERTがApinizer API Gatewayの署名検証不備、キャッシュ機能の認証欠如、管理機能の固定暗号鍵に関する脆弱性3件を公表した。12月26日提供の2027.01.2へ更新し、管理系の通信を内部に制限する必要がある。",
+   "tags": [
+    "Apinizer",
+    "API Gateway",
+    "認証回避",
+    "CVE-2026-160189",
+    "CVE-2026-160190",
+    "CVE-2026-160191"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：CVE-2026-160189",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160189.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-160190",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160190.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-160191",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160191.json"
+    },
+    {
+     "name": "Apinizer：変更履歴 2027.01.2",
+     "url": "https://docs.apinizer.com/en/release-notes/change-log"
+    },
+    {
+     "name": "Apinizer：アップグレード手順",
+     "url": "https://docs.apinizer.com/en/upgrade/apinizer-version-upgrade"
+    },
+    {
+     "name": "Apinizer：アーキテクチャ",
+     "url": "https://docs.apinizer.com/en/concepts/architecture"
+    }
+   ],
+   "created_at": "2026-12-27T01:57:37+09:00",
+   "updated_at": "2026-12-27T01:57:37+09:00",
+   "published_at": "2026-12-27T02:44:04+09:00",
+   "html": "<p>トルコのTR-CERTは2026年12月26日、PruvaSoftのAPI管理基盤Apinizer API Gatewayに関する認証回避の脆弱性3件を公表した。いずれも認証情報を持たない第三者がネットワーク経由で攻撃可能と評価され、CVSS v3.1基本値は9.1～9.8である。開発元は同日、2027.01.2を公開した。</p>\n<h2 id=\"ゲートウェイ・キャッシュ・管理機能に認証不備\">ゲートウェイ・キャッシュ・管理機能に認証不備</h2>\n<p>Apinizerは外部からのAPIリクエストを受け付け、認証や認可、後段サービスへの振り分けを担うAPI Gatewayと、これらの設定を一元管理するAPI Managerを備える。キャッシュ機能は設定やトークンなどの情報を処理する。今回の3件は認証の異なる部分に存在する。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>CVE</th><th>CVSS</th><th>内容</th></tr></thead><tbody><tr><td>CVE-2026-160189</td><td>9.1</td><td>デジタル署名の検証不備により認証回避が可能になる</td></tr><tr><td>CVE-2026-160190</td><td>9.4</td><td>キャッシュモジュールの重要機能に認証処理が欠けている</td></tr><tr><td>CVE-2026-160191</td><td>9.8</td><td>API Gateway Managerで暗号鍵が固定されており、認証回避につながる</td></tr></tbody></table></div>\n<p>TR-CERTのCVE記録は実際の悪用事例を報告していない。</p>\n<h2 id=\"修正版で認証設定とアクセスキーが変更される\">修正版で認証設定とアクセスキーが変更される</h2>\n<p>3件の対象はいずれもCNA表記で2027.01.02未満である。開発元の変更履歴では2027.01.2が12月26日提供のセキュリティ更新版として掲載されている。これにより、署名や認証サーバーで正当性を確認できないOIDCトークン、署名で保護されていないSAMLアサーションを拒否する処理が強化される。新たにキャッシュサーバーへのアクセスキーが必要となり、API ManagerとAPI Portalは導入環境に固有の署名鍵でセッションを管理する。</p>\n<p>更新はAPI Manager（Integrationモジュールを含む）、全ゲートウェイ、Cache Serverの順で実施する。ゲートウェイの管理用キーが未設定の場合は設定が必要であり、更新後は管理画面とAPI Portalの利用者が再ログインする。既存のOIDCやSAMLポリシーの挙動も変わるため、業務APIの認証テストを行う。</p>\n<h2 id=\"管理系ネットワークは更新に先立って確認\">管理系ネットワークは更新に先立って確認</h2>\n<p>開発元は、API ManagerとCache Serverを組織の内部ネットワークからのみアクセス可能にし、外部公開されている場合は更新を待たずに遮断するよう求めている。キャッシュ関連通信はゲートウェイ、Manager、キャッシュサーバー間に限定する。ゲートウェイの管理・配備・診断用インターフェースも、公開APIとは分離して外部から接続できないようにする。</p>\n<p>API管理基盤では、通常のAPI受付口が公開されていても、設定変更やキャッシュ管理の機能まで公開する必要はない。構成台帳とロードバランサー、ファイアウォールの設定を突き合わせて管理系への通信経路を点検し、過去の管理操作やAPIの認証記録も確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160189.json\" rel=\"noopener\">CVE Program：CVE-2026-160189</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160190.json\" rel=\"noopener\">CVE Program：CVE-2026-160190</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160191.json\" rel=\"noopener\">CVE Program：CVE-2026-160191</a></li><li><a href=\"https://docs.apinizer.com/en/release-notes/change-log\" rel=\"noopener\">Apinizer：変更履歴 2027.01.2</a></li><li><a href=\"https://docs.apinizer.com/en/upgrade/apinizer-version-upgrade\" rel=\"noopener\">Apinizer：アップグレード手順</a></li><li><a href=\"https://docs.apinizer.com/en/concepts/architecture\" rel=\"noopener\">Apinizer：アーキテクチャ</a></li></ul>"
+  },
   {
    "id": "20261226-023",
    "title": "OpenStack Glanceのイメージ取得機能にSSRF　内部サービスから情報を取得されるおそれ、CVE記録2件が公開",
