@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 384,
+ "current_total": 391,
  "previous_total": 816,
- "change_pct": -52.9,
+ "change_pct": -52.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -39,6 +39,10 @@
    "count": 9
   },
   {
+   "name": "lockbit5",
+   "count": 9
+  },
+  {
    "name": "eclipse",
    "count": 9
   },
@@ -60,10 +64,6 @@
   },
   {
    "name": "whitearmor",
-   "count": 5
-  },
-  {
-   "name": "spacebears",
    "count": 5
   }
  ],
@@ -99,13 +99,13 @@
    "diff": 8
   },
   {
-   "name": "x corp",
+   "name": "global secret group",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "global secret group",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -117,19 +117,7 @@
    "diff": 5
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "dark project",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -141,10 +129,16 @@
    "diff": 5
   },
   {
-   "name": "majinahanashi",
-   "current": 4,
+   "name": "vexy",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
+  },
+  {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "spacebears",
@@ -153,18 +147,24 @@
    "diff": 4
   },
   {
-   "name": "rhysida",
-   "current": 13,
-   "previous": 9,
+   "name": "majinahanashi",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "lockbit5",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 117,
+   "current": 118,
    "previous": 20,
-   "diff": 97
+   "diff": 98
   },
   {
    "name": "Germany",
@@ -185,6 +185,12 @@
    "diff": 5
   },
   {
+   "name": "Taiwan",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "Netherlands",
    "current": 5,
    "previous": 0,
@@ -197,27 +203,21 @@
    "diff": 4
   },
   {
-   "name": "Taiwan",
-   "current": 4,
+   "name": "NL",
+   "current": 3,
    "previous": 0,
-   "diff": 4
+   "diff": 3
   },
   {
-   "name": "France",
-   "current": 5,
-   "previous": 2,
+   "name": "IT",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
    "name": "Thailand",
    "current": 5,
    "previous": 2,
-   "diff": 3
-  },
-  {
-   "name": "NL",
-   "current": 3,
-   "previous": 0,
    "diff": 3
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 8
   },
   {
-   "name": "Healthcare",
-   "current": 50,
-   "previous": 43,
-   "diff": 7
-  },
-  {
    "name": "Transportation",
    "current": 19,
    "previous": 12,
+   "diff": 7
+  },
+  {
+   "name": "Healthcare",
+   "current": 50,
+   "previous": 43,
    "diff": 7
   },
   {
@@ -271,15 +271,15 @@
    "diff": 2
   },
   {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 26,
-   "diff": 1
-  },
-  {
    "name": "Software Development",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 26,
    "diff": 1
   }
  ],

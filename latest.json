@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:57:10.813304+00:00",
+ "generated_at": "2026-12-26T09:22:16.007799+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-13",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 5
+   "count": 12
   }
  ],
  "active_groups_7d": [
@@ -92,6 +92,10 @@
    "count": 9
   },
   {
+   "name": "lockbit5",
+   "count": 9
+  },
+  {
    "name": "eclipse",
    "count": 9
   },
@@ -113,10 +117,6 @@
   },
   {
    "name": "whitearmor",
-   "count": 5
-  },
-  {
-   "name": "spacebears",
    "count": 5
   }
  ]

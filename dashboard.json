@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T08:57:10.501718+00:00",
+ "generated_at": "2026-12-26T09:22:15.679889+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32040,
-  "recent_30d": 2078,
+  "total": 32047,
+  "recent_30d": 2085,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 633
+    "count": 634
    },
    {
     "name": "不明",
@@ -105,7 +105,7 @@
    },
    {
     "name": "インド",
-    "count": 33
+    "count": 34
    },
    {
     "name": "オーストラリア",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 650
+    "count": 657
    },
    {
     "name": "医療",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 1964
+    "count": 1971
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.2,
-  "sector_known_pct": 76.8
+  "country_known_pct": 72.3,
+  "sector_known_pct": 76.5
  },
  "commercial_ok_only": {
-  "total": 16942,
-  "recent_30d": 984,
+  "total": 16949,
+  "recent_30d": 991,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -565,12 +565,12 @@
     "count": 14
    },
    {
-    "name": "metaencryptor",
-    "count": 13
+    "name": "lockbit5",
+    "count": 14
    },
    {
-    "name": "tempest",
-    "count": 12
+    "name": "metaencryptor",
+    "count": 13
    }
   ],
   "by_country_30d": [
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 242
+    "count": 243
    },
    {
     "name": "ドイツ",
@@ -599,11 +599,11 @@
     "count": 17
    },
    {
-    "name": "ロシア",
-    "count": 12
+    "name": "インド",
+    "count": 13
    },
    {
-    "name": "インド",
+    "name": "ロシア",
     "count": 12
    },
    {
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 493
+    "count": 500
    },
    {
     "name": "医療",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 984
+    "count": 991
    }
   ],
   "jp_total": 3,
-  "country_known_pct": 54.1,
-  "sector_known_pct": 54.2
+  "country_known_pct": 54.4,
+  "sector_known_pct": 53.8
  }
 }
