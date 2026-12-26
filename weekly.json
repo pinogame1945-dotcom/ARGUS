@@ -111,6 +111,12 @@
    "diff": 7
   },
   {
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
@@ -123,33 +129,27 @@
    "diff": 5
   },
   {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "rhysida",
-   "current": 13,
-   "previous": 9,
-   "diff": 4
+   "name": "dark project",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "rhysida",
+   "current": 13,
+   "previous": 9,
    "diff": 4
   },
   {
@@ -179,13 +179,13 @@
    "diff": 6
   },
   {
-   "name": "NZ",
+   "name": "Netherlands",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "Netherlands",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -215,9 +215,9 @@
    "diff": 3
   },
   {
-   "name": "Canada",
-   "current": 9,
-   "previous": 6,
+   "name": "IT",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
@@ -241,27 +241,27 @@
    "diff": 8
   },
   {
-   "name": "Healthcare",
-   "current": 50,
-   "previous": 43,
-   "diff": 7
-  },
-  {
    "name": "Transportation",
    "current": 19,
    "previous": 12,
    "diff": 7
   },
   {
-   "name": "Education",
-   "current": 15,
-   "previous": 9,
-   "diff": 6
+   "name": "Healthcare",
+   "current": 50,
+   "previous": 43,
+   "diff": 7
   },
   {
    "name": "Hospitality",
    "current": 17,
    "previous": 11,
+   "diff": 6
+  },
+  {
+   "name": "Education",
+   "current": 15,
+   "previous": 9,
    "diff": 6
   },
   {
@@ -271,15 +271,15 @@
    "diff": 1
   },
   {
-   "name": "Financial Services",
-   "current": 27,
-   "previous": 26,
-   "diff": 1
-  },
-  {
    "name": "Retail & E-Commerce",
    "current": 18,
    "previous": 17,
+   "diff": 1
+  },
+  {
+   "name": "Financial Services",
+   "current": 27,
+   "previous": 26,
    "diff": 1
   }
  ],

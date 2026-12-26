@@ -1,7 +1,147 @@
 {
- "generated_at": "2026-12-26T02:24:35.854203+00:00",
- "total": 128,
+ "generated_at": "2026-12-26T02:46:13.012824+00:00",
+ "total": 131,
  "articles": [
+  {
+   "id": "20261226-010",
+   "title": "Android版JPKI利用者ソフトに脆弱性　意図しないサイトへの誘導、2.5へ更新を",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "JVNは12月25日、公的個人認証サービスのAndroid版JPKI利用者ソフトにブラウザ連携の制御不備（CVE-2026-157056）があると公表した。2.4.0以前が対象で、提供元は11月19日に2.5をリリースしている。",
+   "tags": [
+    "脆弱性",
+    "Android",
+    "公的個人認証",
+    "CVE-2026-157056"
+   ],
+   "sources": [
+    {
+     "name": "JVN：JPKI利用者ソフトの脆弱性（JVN#42431444）",
+     "url": "https://jvn.jp/jp/JVN42431444/"
+    },
+    {
+     "name": "CVE Program：CVE-2026-157056（JPCERT/CC CNA記録）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157056.json"
+    },
+    {
+     "name": "J-LIS：利用者クライアントソフトの更新情報",
+     "url": "https://www.jpki.go.jp/download/news.html"
+    },
+    {
+     "name": "J-LIS：Android版Ver2.5インストール手順書",
+     "url": "https://www.jpki.go.jp/download/pdf/install_android2_5_01-00.pdf"
+    },
+    {
+     "name": "J-LIS：Google Play公式配布ページ",
+     "url": "https://play.google.com/store/apps/details?hl=ja&id=jp.go.jpki.mobile.utility"
+    },
+    {
+     "name": "J-LIS：利用者クライアントソフトのダウンロード",
+     "url": "https://www.jpki.go.jp/download/index.html"
+    }
+   ],
+   "created_at": "2026-12-26T09:00:54+09:00",
+   "updated_at": "2026-12-26T09:00:54+09:00",
+   "published_at": "2026-12-26T11:45:27+09:00",
+   "html": "<p>JVNは12月25日、地方公共団体情報システム機構（J-LIS）が提供するAndroid版「JPKI利用者ソフト」の脆弱性を公表した。ブラウザとアプリを連携する機能の制御に不備があり、利用者が意図しないWebサイトへ誘導され、機微な情報が取得されるおそれがある。</p>\n<h2 id=\"公的個人認証を扱うアプリのブラウザ連携に不備\">公的個人認証を扱うアプリのブラウザ連携に不備</h2>\n<p>JPKI利用者ソフトは、マイナンバーカードの電子証明書を利用した電子署名や証明書の確認などを行うソフトウェアである。Android端末では「JPKIMobile」と表示される。スマートフォン単体での利用に加え、WindowsパソコンのICカードリーダーとしてAndroid端末を使う構成でも利用されている。</p>\n<p>今回のCVE-2026-157056は、ブラウザ連携の際に許可する入力の制限が不十分な問題（CWE-183）である。想定していないWebサイトからも連携機能を利用される可能性があり、利用者が本来の手続きとは異なるサイトに移動させられるおそれがある。</p>\n<p>JPCERT/CCの評価はCVSS v3.0で6.5、v4.0で7.1。攻撃者に認証済みの権限は必要ないが、利用者の関与を必要とする。公表された影響は機密性の侵害であり、実際の悪用や被害についての報告は掲載されていない。</p>\n<h2 id=\"対象と対策\">対象と対策</h2>\n<ul><li>対象：Android版JPKI利用者ソフト 2.4.0以前。</li><li>更新先：2.5などの対応済み最新版。</li></ul>\n<p>J-LISの更新履歴では、2.4.1は10月29日、2.5は11月19日に提供が開始されている。すでに対象範囲より新しいバージョンが提供されているため、端末のアプリ情報を確認し、Google Playから更新する。</p>\n<p>企業で電子申請用の端末を管理している場合、スマートフォン単体で申請する端末だけでなく、パソコンに接続してカードを読み取るためのAndroid端末も確認対象に含める。Ver2.5の公式手順書ではAndroid 16と17を動作環境としているため、旧OSの端末で最新版を利用できない場合には、対応端末への切り替えも検討する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://jvn.jp/jp/JVN42431444/\" rel=\"noopener\">JVN：JPKI利用者ソフトの脆弱性（JVN#42431444）</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157056.json\" rel=\"noopener\">CVE Program：CVE-2026-157056（JPCERT/CC CNA記録）</a></li><li><a href=\"https://www.jpki.go.jp/download/news.html\" rel=\"noopener\">J-LIS：利用者クライアントソフトの更新情報</a></li><li><a href=\"https://www.jpki.go.jp/download/pdf/install_android2_5_01-00.pdf\" rel=\"noopener\">J-LIS：Android版Ver2.5インストール手順書</a></li><li><a href=\"https://play.google.com/store/apps/details?hl=ja&amp;id=jp.go.jpki.mobile.utility\" rel=\"noopener\">J-LIS：Google Play公式配布ページ</a></li><li><a href=\"https://www.jpki.go.jp/download/index.html\" rel=\"noopener\">J-LIS：利用者クライアントソフトのダウンロード</a></li></ul>"
+  },
+  {
+   "id": "20261226-011",
+   "title": "政府、サイバー被害企業のログ提供を促進　SCS取得企業からの情報集約も検討",
+   "category": "policy",
+   "category_label": "制度・政策・規制",
+   "category_raw": "policy",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "政府は12月25日のサイバーセキュリティ戦略本部で緊急対策パッケージの進捗を報告した。警察への通報・証拠提供を企業に働き掛けるほか、SCS評価取得企業の被害情報をNCOへ集約する仕組みを検討している。",
+   "tags": [
+    "サイバーセキュリティ政策",
+    "インシデント対応",
+    "ログ保全",
+    "SCS",
+    "IPA"
+   ],
+   "sources": [
+    {
+     "name": "NCO：第8回サイバーセキュリティ戦略本部の報道資料",
+     "url": "https://www.cyber.go.jp/pdf/council/cs/n08/08cs_press.pdf#page=1"
+    },
+    {
+     "name": "NCO：緊急対策パッケージの進捗状況（12月25日）",
+     "url": "https://www.cyber.go.jp/pdf/council/cs/n08/08document1.pdf#page=3"
+    },
+    {
+     "name": "警察庁：サイバー警察局便り Vol.25（捜査・実態解明への協力）",
+     "url": "https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.25cpal.pdf#page=1"
+    },
+    {
+     "name": "警察庁：事業者向け通報・相談窓口の開設",
+     "url": "https://www.npa.go.jp/news/release/2026/20261201320.html"
+    },
+    {
+     "name": "IPA：AI駆動型サイバーセキュリティ人材拠点WISHの設置",
+     "url": "https://www.ipa.go.jp/pressrelease/2026/press20261222-2.html"
+    },
+    {
+     "name": "IPA：SCS評価制度 概要説明資料 v1.1",
+     "url": "https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview-v1.1.pdf#page=9"
+    }
+   ],
+   "created_at": "2026-12-26T10:05:22+09:00",
+   "updated_at": "2026-12-26T10:05:22+09:00",
+   "published_at": "2026-12-26T11:45:27+09:00",
+   "html": "<p>政府は12月25日、第8回サイバーセキュリティ戦略本部を開催し、11月6日に決定した緊急対策パッケージの進捗を報告した。重要インフラ事業者からNCOへの報告や個人情報保護委員会への報告が10月以降急増している状況を受け、官民の情報共有や証拠収集の体制を強化する。</p>\n<h2 id=\"ログ提供の働き掛けとSCS制度の連携\">ログ提供の働き掛けとSCS制度の連携</h2>\n<p>警察庁と国家サイバー統括室（NCO）は23日、サイバー被害に遭った企業からの通報や証拠提供について、関係省庁に連名で要請した。今後、各省庁が所管する事業者へ協力を求める。12月1日には各都道府県警察のサイバー部門で法人向け窓口「サイバー被害110番」の運用が始まっている。</p>\n<p>また、2027年3月に★3・★4の申請受付を予定するSCS評価制度について、評価取得企業の被害情報をNCOへ集める仕組みの準備が進んでいる。22日の有識者会議で始まったサイバー対処能力強化法の改正検討と併せ、民間からの情報収集体制が論点となる。具体的な新規報告制度は検討段階である。</p>\n<p>予防面ではIPAが22日、AIを使ったセキュリティテストや防御技術の開発、人材育成を担う新拠点「WISH」を設置した。</p>\n<h2 id=\"企業が準備すべき証拠\">企業が準備すべき証拠</h2>\n<p>警察庁の資料では、通信記録、認証・アカウント管理、EDRやデータベース監査、OSのイベント記録などが提供を求める情報の例に挙げられている。通信記録は時刻やIPアドレスだけでなく、ポート番号も保存するよう求めている。</p>\n<p>企業はインシデント対応手順の連絡先と併せ、委託先やクラウド事業者から必要な記録を誰が取得できるか、保存期間内に確実に保全できるかを点検しておきたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.cyber.go.jp/pdf/council/cs/n08/08cs_press.pdf#page=1\" rel=\"noopener\">NCO：第8回サイバーセキュリティ戦略本部の報道資料</a></li><li><a href=\"https://www.cyber.go.jp/pdf/council/cs/n08/08document1.pdf#page=3\" rel=\"noopener\">NCO：緊急対策パッケージの進捗状況（12月25日）</a></li><li><a href=\"https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.25cpal.pdf#page=1\" rel=\"noopener\">警察庁：サイバー警察局便り Vol.25（捜査・実態解明への協力）</a></li><li><a href=\"https://www.npa.go.jp/news/release/2026/20261201320.html\" rel=\"noopener\">警察庁：事業者向け通報・相談窓口の開設</a></li><li><a href=\"https://www.ipa.go.jp/pressrelease/2026/press20261222-2.html\" rel=\"noopener\">IPA：AI駆動型サイバーセキュリティ人材拠点WISHの設置</a></li><li><a href=\"https://www.ipa.go.jp/security/scs/rcu1hd0000007ajp-att/SCS-overview-v1.1.pdf#page=9\" rel=\"noopener\">IPA：SCS評価制度 概要説明資料 v1.1</a></li></ul>"
+  },
+  {
+   "id": "20261226-012",
+   "title": "Dokployに重大なコマンド実行脆弱性　開発者権限からサーバー侵害のおそれ、0.31.1以降へ",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "12月25日、アプリケーション配備基盤Dokployのパッチ処理に関するCVE-2026-159640が公開された。CVEでは0.31.0が影響範囲外だが、開発元の関連勧告には0.31.1での修正も記載されており、0.31.1以降への更新が望ましい。",
+   "tags": [
+    "脆弱性",
+    "Dokploy",
+    "CI/CD",
+    "コマンドインジェクション",
+    "CVE-2026-159640"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：CVE-2026-159640（VulnCheck CNA記録）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159640.json"
+    },
+    {
+     "name": "Dokploy：セキュリティ勧告 GHSA-phrr-h3mm-9vp6",
+     "url": "https://github.com/Dokploy/dokploy/security/advisories/GHSA-phrr-h3mm-9vp6"
+    },
+    {
+     "name": "Dokploy：セキュリティ勧告 GHSA-6hx3-6r7f-pw6w",
+     "url": "https://github.com/Dokploy/dokploy/security/advisories/GHSA-6hx3-6r7f-pw6w"
+    },
+    {
+     "name": "Dokploy：0.31.1リリースノート（11月12日）",
+     "url": "https://github.com/Dokploy/dokploy/releases/tag/v0.31.1"
+    },
+    {
+     "name": "Dokploy：Patches公式ドキュメント",
+     "url": "https://docs.dokploy.com/docs/core/patches"
+    },
+    {
+     "name": "Dokploy：配備構成の公式ドキュメント",
+     "url": "https://docs.dokploy.com/docs/core/deployment-options"
+    }
+   ],
+   "created_at": "2026-12-26T11:05:29+09:00",
+   "updated_at": "2026-12-26T11:05:29+09:00",
+   "published_at": "2026-12-26T11:45:27+09:00",
+   "html": "<p>12月25日、コンテナアプリケーションの配備・運用基盤Dokployの脆弱性CVE-2026-159640が公開された。サービスを作成できる権限を持つ利用者が、アプリケーションの配備処理を通じてサーバー上で任意のコマンドを実行できるおそれがある。CVSS v3.1の基本値は9.9、v4.0では9.4である。</p>\n<h2 id=\"アプリの修正機能から基盤サーバーに影響\">アプリの修正機能から基盤サーバーに影響</h2>\n<p>Dokployには、Gitリポジトリのソースを取得した後、ビルド前に設定ファイルやソースコード等の変更を適用するパッチ機能がある。元のリポジトリを書き換えなくても、配備時だけ変更を反映できる仕組みである。</p>\n<p>今回の脆弱性は、パッチ処理で利用者が指定するファイルの場所を適切に制限せず、OSコマンドの一部として扱うことに起因する。結果として、対象アプリケーションの作業領域外にあるファイルを変更・削除したり、配備先のOS上で意図しない処理を実行したりできる可能性がある。</p>\n<p>開発元によれば、配備処理は通常root権限で動作する。アプリケーションの管理だけを担当する利用者に、サーバー全体の管理に相当する能力を与えてしまう危険がある。開発元が11月に公開した勧告と12月25日のCVE記録は、脆弱性の存在と想定される影響を示しているが、実環境での悪用の確認は記載されていない。</p>\n<h2 id=\"CVE記録と開発元の修正版に差異\">CVE記録と開発元の修正版に差異</h2>\n<ul><li>CVE記録：0.28.0以上0.31.0未満。</li><li>開発元の関連勧告：GHSA-6hx3-6r7f-pw6wは0.31.0を、GHSA-phrr-h3mm-9vp6は0.31.1を修正版としている。</li></ul>\n<p>0.31.1は11月12日のリリースで、パッチ等によるファイル書き込みの制限を強化する修正や、組織・権限間の保護に関する複数の修正も含まれている。従って、CVE記録上の影響範囲だけで更新先を判断せず、0.31.1以上の最新安定版へ更新することを推奨する。</p>\n<h2 id=\"対応上の注意点\">対応上の注意点</h2>\n<p>複数の開発者や組織が基盤を共有する場合は、サービス作成・配備権限を持つアカウントの範囲を確認する。更新までの間は権限を必要最小限に絞り、管理画面への接続を制限する。</p>\n<p>Dokployは管理画面とアプリを同じサーバーに配置する構成に加え、遠隔サーバーへの配備にも対応している。調査の対象を管理画面のサーバーだけに限定せず、実際のビルド・配備先を特定する。保管されているパッチ設定と承認済みの変更記録、配備ログ、ホスト上の不審な変更を照合し、侵害が疑われる場合は関連する認証情報の失効・再発行を検討する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/159xxx/CVE-2026-159640.json\" rel=\"noopener\">CVE Program：CVE-2026-159640（VulnCheck CNA記録）</a></li><li><a href=\"https://github.com/Dokploy/dokploy/security/advisories/GHSA-phrr-h3mm-9vp6\" rel=\"noopener\">Dokploy：セキュリティ勧告 GHSA-phrr-h3mm-9vp6</a></li><li><a href=\"https://github.com/Dokploy/dokploy/security/advisories/GHSA-6hx3-6r7f-pw6w\" rel=\"noopener\">Dokploy：セキュリティ勧告 GHSA-6hx3-6r7f-pw6w</a></li><li><a href=\"https://github.com/Dokploy/dokploy/releases/tag/v0.31.1\" rel=\"noopener\">Dokploy：0.31.1リリースノート（11月12日）</a></li><li><a href=\"https://docs.dokploy.com/docs/core/patches\" rel=\"noopener\">Dokploy：Patches公式ドキュメント</a></li><li><a href=\"https://docs.dokploy.com/docs/core/deployment-options\" rel=\"noopener\">Dokploy：配備構成の公式ドキュメント</a></li></ul>"
+  },
   {
    "id": "20261226-007",
    "title": "製薬8社が2027年2月にISAC設立へ　GMPに沿った脆弱性対応・安定供給を業界で検討",
