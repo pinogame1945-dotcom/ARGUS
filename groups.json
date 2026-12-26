@@ -5205,6 +5205,56 @@
   ]
  },
  {
+  "name": "whitearmor",
+  "total": 43,
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "CO",
+    4
+   ],
+   [
+    "BR",
+    3
+   ],
+   [
+    "CN",
+    2
+   ],
+   [
+    "USA",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    9
+   ],
+   [
+    "Healthcare",
+    7
+   ],
+   [
+    "Transportation",
+    6
+   ],
+   [
+    "Manufacturing",
+    5
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ]
+  ]
+ },
+ {
   "name": "securotrop",
   "total": 42,
   "first_seen": "2025-07-22",
@@ -5347,56 +5397,6 @@
    [
     "Professional Services",
     3
-   ]
-  ]
- },
- {
-  "name": "whitearmor",
-  "total": 42,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-12-25",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "CO",
-    4
-   ],
-   [
-    "BR",
-    3
-   ],
-   [
-    "CN",
-    2
-   ],
-   [
-    "AR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    9
-   ],
-   [
-    "Healthcare",
-    7
-   ],
-   [
-    "Transportation",
-    6
-   ],
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Retail & E-Commerce",
-    5
    ]
   ]
  },
@@ -8823,6 +8823,44 @@
   ]
  },
  {
+  "name": "exodus",
+  "total": 13,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "Mexico",
+    11
+   ],
+   [
+    "Brazil",
+    1
+   ],
+   [
+    "Argentina",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ],
+   [
+    "Government & Defense",
+    1
+   ],
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
   "name": "unsafe",
   "total": 12,
   "first_seen": "2026-06-29",
@@ -10102,34 +10140,21 @@
   ]
  },
  {
-  "name": "exodus",
+  "name": "vantacore",
   "total": 7,
   "first_seen": "2026-12-26",
   "last_seen": "2026-12-26",
   "top_countries": [
    [
-    "MX",
+    "Russia",
     6
+   ],
+   [
+    "India",
+    1
    ]
   ],
-  "top_sectors": [
-   [
-    "Financial Services",
-    3
-   ],
-   [
-    "Energy & Utilities",
-    2
-   ],
-   [
-    "Government & Defense",
-    1
-   ],
-   [
-    "Education",
-    1
-   ]
-  ]
+  "top_sectors": []
  },
  {
   "name": "babuk",
@@ -10918,6 +10943,44 @@
   ]
  },
  {
+  "name": "osiris2026",
+  "total": 5,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "RW",
+    1
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Other",
+    2
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Energy & Utilities",
+    1
+   ],
+   [
+    "Healthcare",
+    1
+   ]
+  ]
+ },
+ {
   "name": "kn0tt",
   "total": 5,
   "first_seen": "2026-12-22",
@@ -11150,36 +11213,6 @@
   ]
  },
  {
-  "name": "osiris2026",
-  "total": 4,
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "RW",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Other",
-    2
-   ],
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Energy & Utilities",
-    1
-   ]
-  ]
- },
- {
   "name": "climax",
   "total": 4,
   "first_seen": "2026-12-18",
@@ -11217,6 +11250,28 @@
    ],
    [
     "Other",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "team13",
+  "total": 4,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "China",
+    3
+   ],
+   [
+    "Hong Kong",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
     1
    ]
   ]
@@ -12434,5 +12489,44 @@
     1
    ]
   ]
+ },
+ {
+  "name": "exfs team",
+  "total": 1,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "South Korea",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "rx00rx",
+  "total": 1,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": []
+ },
+ {
+  "name": "samurai",
+  "total": 1,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "Austria",
+    1
+   ]
+  ],
+  "top_sectors": []
  }
 ]

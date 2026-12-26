@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 454,
+ "current_total": 476,
  "previous_total": 816,
- "change_pct": -44.4,
+ "change_pct": -41.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -39,6 +39,10 @@
    "count": 13
   },
   {
+   "name": "exodus",
+   "count": 13
+  },
+  {
    "name": "gunra",
    "count": 10
   },
@@ -60,10 +64,6 @@
   },
   {
    "name": "x corp",
-   "count": 7
-  },
-  {
-   "name": "global secret group",
    "count": 7
   }
  ],
@@ -93,6 +93,12 @@
    "diff": 17
   },
   {
+   "name": "exodus",
+   "current": 13,
+   "previous": 0,
+   "diff": 13
+  },
+  {
    "name": "gunra",
    "current": 10,
    "previous": 0,
@@ -117,13 +123,13 @@
    "diff": 8
   },
   {
-   "name": "x corp",
+   "name": "vantacore",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "exodus",
+   "name": "x corp",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -135,19 +141,7 @@
    "diff": 7
   },
   {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
+   "name": "dark project",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -157,14 +151,20 @@
    "current": 5,
    "previous": 0,
    "diff": 5
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 140,
+   "current": 143,
    "previous": 20,
-   "diff": 120
+   "diff": 123
   },
   {
    "name": "Germany",
@@ -173,16 +173,28 @@
    "diff": 14
   },
   {
+   "name": "Mexico",
+   "current": 11,
+   "previous": 1,
+   "diff": 10
+  },
+  {
    "name": "DE",
    "current": 13,
    "previous": 5,
    "diff": 8
   },
   {
-   "name": "Netherlands",
-   "current": 6,
+   "name": "South Korea",
+   "current": 7,
    "previous": 0,
-   "diff": 6
+   "diff": 7
+  },
+  {
+   "name": "Russia",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
   },
   {
    "name": "AU",
@@ -197,7 +209,7 @@
    "diff": 6
   },
   {
-   "name": "South Korea",
+   "name": "Netherlands",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -207,18 +219,6 @@
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "MX",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
-  },
-  {
-   "name": "Canada",
-   "current": 10,
-   "previous": 6,
-   "diff": 4
   }
  ],
  "sector_bias": [
@@ -236,9 +236,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 60,
+   "current": 61,
    "previous": 43,
-   "diff": 17
+   "diff": 18
   },
   {
    "name": "Retail & E-Commerce",
@@ -265,16 +265,16 @@
    "diff": 8
   },
   {
+   "name": "Financial Services",
+   "current": 33,
+   "previous": 26,
+   "diff": 7
+  },
+  {
    "name": "Hospitality",
    "current": 18,
    "previous": 11,
    "diff": 7
-  },
-  {
-   "name": "Financial Services",
-   "current": 32,
-   "previous": 26,
-   "diff": 6
   },
   {
    "name": "Agriculture and Food Production",
@@ -286,6 +286,7 @@
  "new_groups": [
   "abyss-data",
   "ammit",
+  "exfs team",
   "exodus",
   "ivy glimmer",
   "kn0tt",
@@ -293,7 +294,11 @@
   "paradox",
   "rooklocker",
   "run some wares",
+  "rx00rx",
+  "samurai",
   "space bears",
+  "team13",
+  "vantacore",
   "vexy",
   "x corp"
  ],

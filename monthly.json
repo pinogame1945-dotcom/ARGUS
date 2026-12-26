@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2148,
+ "current_total": 2170,
  "previous_total": 1274,
- "change_pct": 68.6,
+ "change_pct": 70.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "n0n",
-   "current": 163,
-   "previous": 124,
-   "diff": 39
-  },
-  {
    "name": "alduin",
    "current": 39,
    "previous": 0,
+   "diff": 39
+  },
+  {
+   "name": "n0n",
+   "current": 163,
+   "previous": 124,
    "diff": 39
   },
   {
@@ -129,13 +129,13 @@
    "diff": 28
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -162,15 +162,15 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 577,
+   "current": 576,
    "previous": 180,
-   "diff": 397
+   "diff": 396
   },
   {
    "name": "USA",
-   "current": 161,
+   "current": 164,
    "previous": 0,
-   "diff": 161
+   "diff": 164
   },
   {
    "name": "GB",
@@ -198,9 +198,9 @@
   },
   {
    "name": "Brazil",
-   "current": 19,
+   "current": 20,
    "previous": 0,
-   "diff": 19
+   "diff": 20
   },
   {
    "name": "BR",
@@ -209,30 +209,30 @@
    "diff": 19
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "India",
-   "current": 15,
+   "name": "Canada",
+   "current": 16,
    "previous": 0,
-   "diff": 15
+   "diff": 16
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 487,
+   "current": 507,
    "previous": 1,
-   "diff": 486
+   "diff": 506
   },
   {
    "name": "Healthcare",
-   "current": 222,
+   "current": 223,
    "previous": 155,
-   "diff": 67
+   "diff": 68
   },
   {
    "name": "Professional Services",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 101,
+   "current": 102,
    "previous": 83,
-   "diff": 18
+   "diff": 19
   }
  ],
  "new_groups": [
@@ -296,6 +296,7 @@
   "black-eris",
   "booba team",
   "climax",
+  "exfs team",
   "exodus",
   "gorgona",
   "h4x0r laab",
@@ -314,6 +315,8 @@
   "redwire",
   "rooklocker",
   "run some wares",
+  "rx00rx",
+  "samurai",
   "sanguis",
   "shard",
   "soul",
@@ -321,9 +324,11 @@
   "sub-rosa",
   "takahashi",
   "takeover",
+  "team13",
   "tempest",
   "the cabal",
   "thecabal",
+  "vantacore",
   "ven0m",
   "vexy",
   "x corp"
