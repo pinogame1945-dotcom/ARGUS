@@ -141,12 +141,6 @@
    "diff": 5
   },
   {
-   "name": "rhysida",
-   "current": 13,
-   "previous": 9,
-   "diff": 4
-  },
-  {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
@@ -156,6 +150,12 @@
    "name": "majinahanashi",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "rhysida",
+   "current": 13,
+   "previous": 9,
    "diff": 4
   }
  ],
@@ -179,12 +179,6 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "DE",
    "current": 10,
    "previous": 5,
@@ -197,16 +191,16 @@
    "diff": 5
   },
   {
+   "name": "Netherlands",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "Taiwan",
    "current": 4,
    "previous": 0,
    "diff": 4
-  },
-  {
-   "name": "IT",
-   "current": 4,
-   "previous": 1,
-   "diff": 3
   },
   {
    "name": "NL",
@@ -215,9 +209,15 @@
    "diff": 3
   },
   {
-   "name": "France",
+   "name": "Thailand",
    "current": 5,
    "previous": 2,
+   "diff": 3
+  },
+  {
+   "name": "IT",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   }
  ],
@@ -253,22 +253,16 @@
    "diff": 7
   },
   {
-   "name": "Hospitality",
-   "current": 17,
-   "previous": 11,
-   "diff": 6
-  },
-  {
    "name": "Education",
    "current": 15,
    "previous": 9,
    "diff": 6
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 18,
-   "previous": 17,
-   "diff": 1
+   "name": "Hospitality",
+   "current": 17,
+   "previous": 11,
+   "diff": 6
   },
   {
    "name": "Software Development",
@@ -280,6 +274,12 @@
    "name": "Financial Services",
    "current": 27,
    "previous": 26,
+   "diff": 1
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 18,
+   "previous": 17,
    "diff": 1
   }
  ],

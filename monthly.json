@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "n0n",
-   "current": 163,
-   "previous": 124,
-   "diff": 39
-  },
-  {
    "name": "alduin",
    "current": 39,
    "previous": 0,
+   "diff": 39
+  },
+  {
+   "name": "n0n",
+   "current": 163,
+   "previous": 124,
    "diff": 39
   },
   {
@@ -191,15 +191,15 @@
    "diff": 24
   },
   {
-   "name": "Brazil",
-   "current": 19,
-   "previous": 0,
-   "diff": 19
-  },
-  {
    "name": "BR",
    "current": 35,
    "previous": 16,
+   "diff": 19
+  },
+  {
+   "name": "Brazil",
+   "current": 19,
+   "previous": 0,
    "diff": 19
   },
   {
