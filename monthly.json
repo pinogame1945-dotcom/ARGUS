@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 138,
+   "current": 140,
    "previous": 0,
-   "diff": 138
+   "diff": 140
   },
   {
    "name": "GB",
@@ -216,9 +216,9 @@
   },
   {
    "name": "India",
-   "current": 13,
+   "current": 14,
    "previous": 0,
-   "diff": 13
+   "diff": 14
   }
  ],
  "sector_bias": [

@@ -1,7 +1,127 @@
 {
- "generated_at": "2026-12-26T11:37:39.364953+00:00",
- "total": 138,
+ "generated_at": "2026-12-26T12:25:12.528031+00:00",
+ "total": 141,
  "articles": [
+  {
+   "id": "20261226-020",
+   "title": "NECの通話管理ソフトUC Suiteに認証不備　コンタクトセンターのサーバーで任意プログラム実行のおそれ",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "NECプラットフォームズがUC SuiteのContact CenterとInControlに認証不備を公表した。認証なしでサーバー内の情報にアクセスしたり、任意のプログラムを実行したりするおそれがある。対象はUC Services v7.7.3以前で導入した構成で、修正版はv7.7.4。",
+   "tags": [
+    "NEC",
+    "CVE-2026-113346",
+    "unified-communications",
+    "authentication"
+   ],
+   "sources": [
+    {
+     "name": "NECプラットフォームズ：UNIVERGE SV9100 UC Suiteのセキュリティ勧告（2026年12月25日）",
+     "url": "https://www.necplatforms.co.jp/en/product/security_adv/261225.html"
+    },
+    {
+     "name": "NECプラットフォームズ：セキュリティ勧告一覧",
+     "url": "https://www.necplatforms.co.jp/en/product/security_adv/index.html"
+    },
+    {
+     "name": "CVE Program：NEC発行のCVE-2026-113346",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/113xxx/CVE-2026-113346.json"
+    },
+    {
+     "name": "NEC：UC Suite for UNIVERGE SV9100 製品資料",
+     "url": "https://id.nec.com/en_ID/PDF/Communications_Platforms/UC/UC_Suite.pdf"
+    }
+   ],
+   "created_at": "2026-12-26T18:04:03+09:00",
+   "updated_at": "2026-12-26T18:04:03+09:00",
+   "published_at": "2026-12-26T20:43:23+09:00",
+   "html": "<p>NECプラットフォームズは2026年12月25日、企業向け通話基盤UNIVERGE SV9100のUC Suiteに脆弱性（CVE-2026-113346）を公表した。コンタクトセンターなどで利用するサーバー側のソフトウェアに認証不備があり、正規の利用者としてログインしていない第三者でも情報へアクセスし、任意のプログラムを実行できるおそれがある。</p>\n<h2 id=\"認証処理に必要な確認が欠けている\">認証処理に必要な確認が欠けている</h2>\n<p>NECが発行したCVEレコードでは、認証に不可欠な処理の欠落（CWE-304）に分類されている。サーバーにネットワーク経由で到達できる第三者が、正規の認証情報や利用者の操作を必要とせずに、本来制限されるはずの処理を実行できる可能性がある。CVSS v4.0の基本値は9.3で、機密性・完全性・可用性のすべてへの影響が高いと評価されている。</p>\n<p>具体的にどの認証処理が欠落しているかは、同社の勧告では明らかにされていない。実際の攻撃による侵害事例も公表されていない。</p>\n<h2 id=\"影響を受ける製品と修正版\">影響を受ける製品と修正版</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>対象コンポーネント</th><th>影響を受ける版</th><th>修正版</th></tr></thead><tbody><tr><td>UC Suite Contact Center</td><td>UC Services v7.7.3以前で導入</td><td>UC Services v7.7.4</td></tr><tr><td>UC Suite InControl</td><td>UC Services v7.7.3以前で導入</td><td>UC Services v7.7.4</td></tr></tbody></table></div>\n<p>同社は12月25日に修正版の提供予定を案内し、勧告一覧ではv7.7.4で修正済みとしている。更新にあたっては該当するリリースノートを参照する。</p>\n<h2 id=\"電話設備の管理範囲も確認する\">電話設備の管理範囲も確認する</h2>\n<p>UC Suiteは通話制御や顧客対応に使われ、製品資料によればSV9100内蔵サーバーだけでなく、外部サーバーや仮想マシンでも運用できる。電話機の型番だけでは対象構成を判定できない。導入時のUC Servicesの版と、Contact Center、InControlの稼働有無を、電話設備の保守事業者や運用担当者と確認する必要がある。</p>\n<p>外部から対象サーバーへ到達できる構成は優先して更新する。更新をすぐに実施できない場合は、業務に必要な接続元だけに通信を制限し、不要な外部公開を解消する。過去の接続記録やサーバー上の不審なプログラム実行・設定変更も確認する。顧客対応業務でCRMなどと連携している場合は、自社の連携構成やサーバー内の保有情報を踏まえ、調査対象を決める。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.necplatforms.co.jp/en/product/security_adv/261225.html\" rel=\"noopener\">NECプラットフォームズ：UNIVERGE SV9100 UC Suiteのセキュリティ勧告（2026年12月25日）</a></li><li><a href=\"https://www.necplatforms.co.jp/en/product/security_adv/index.html\" rel=\"noopener\">NECプラットフォームズ：セキュリティ勧告一覧</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/113xxx/CVE-2026-113346.json\" rel=\"noopener\">CVE Program：NEC発行のCVE-2026-113346</a></li><li><a href=\"https://id.nec.com/en_ID/PDF/Communications_Platforms/UC/UC_Suite.pdf\" rel=\"noopener\">NEC：UC Suite for UNIVERGE SV9100 製品資料</a></li></ul>"
+  },
+  {
+   "id": "20261226-021",
+   "title": "飲食店の業務管理基盤F-Portalに不正アクセス　アカウント情報最大1万2500件、データ改ざんも確認",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "インフォマートの飲食店向けアカウント管理基盤F-Portalで不正アクセスが発生し、V-Manage利用者の情報が流出した。最大1万2500件のアカウント情報や29社の従業員情報が対象となり、一部顧客のデータ改ざんも確認された。",
+   "tags": [
+    "インフォマート",
+    "F-Portal",
+    "V-Manage",
+    "API",
+    "情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "インフォマート：F-Portalへの不正アクセスに伴う情報流出（2026年12月24日）",
+     "url": "https://corp.infomart.co.jp/news/20261224_6234/"
+    },
+    {
+     "name": "インフォマート：V-Manageへの不正アクセス（2026年11月29日・第2報）",
+     "url": "https://corp.infomart.co.jp/news/20261129_6225/"
+    },
+    {
+     "name": "インフォマート：V-Manageへの不正アクセス（2026年11月20日・第1報）",
+     "url": "https://corp.infomart.co.jp/news/20261120_6222/"
+    },
+    {
+     "name": "Restartz：V-Manage事業概要",
+     "url": "https://www.restartz.co.jp/"
+    }
+   ],
+   "created_at": "2026-12-26T18:59:44+09:00",
+   "updated_at": "2026-12-26T18:59:44+09:00",
+   "published_at": "2026-12-26T20:43:23+09:00",
+   "html": "<p>インフォマートは2026年12月24日、飲食店向け業務支援サービスのアカウント管理基盤「F-Portal」に対する不正アクセスにより、関連サービス「V-Manage」の利用者情報が流出したと発表した。一部の顧客ではデータの改ざんも確認された。11月19日にV-Manageで発生した不正アクセスに続く事案である。</p>\n<h2 id=\"認証機能の悪用とサービス停止\">認証機能の悪用とサービス停止</h2>\n<p>V-Manageは、グループ会社のRestartzが提供する飲食店の店舗運営業務を管理するサービスである。F-PortalはV-Manageなどに関連するアカウントと従業員データの管理を担う。</p>\n<p>12月17日夕方から18日14時34分にかけて不正アクセスがあり、登録情報の一部が取得された。17日の自動監視で不審なアクセスを検知し、通信の遮断を開始したものの、18日にはF-PortalとV-Manageの全サービスを停止する措置を取った。</p>\n<p>インフォマートは、アプリケーションが不正に解析され、認証機能の悪用とAPIへの不正アクセスに至ったとみている。19日から22日にかけてプログラムの修正、セキュリティ診断、操作ログの解析を進め、23日に総務省へ報告。24日10時45分にサービスを再開した。</p>\n<h2 id=\"流出した情報\">流出した情報</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>区分</th><th>対象件数</th><th>主な内容</th></tr></thead><tbody><tr><td>利用者アカウント</td><td>最大12,500件</td><td>氏名、内部ID、最終ログイン時刻など</td></tr><tr><td>従業員データ</td><td>29社、最大4,526件</td><td>雇用形態、役職、所属先、メールアドレス、付与された権限など</td></tr><tr><td>利用招待</td><td>最大302件</td><td>招待先の企業・店舗、担当者、メールアドレス、予定されていた付与権限</td></tr><tr><td>その他</td><td>136件</td><td>チャット、店舗の連絡先、営業時間など</td></tr></tbody></table></div>\n<p>同社はパスワードと銀行口座情報の漏えいはなかったとしており、クレジットカード情報は保有していない。改ざんを確認した顧客には個別に連絡している。BtoBプラットフォームなどの他サービスは今回の影響範囲に含まれていない。</p>\n<h2 id=\"11月の事案とは侵害された機能が異なる\">11月の事案とは侵害された機能が異なる</h2>\n<p>11月19日の事案ではV-Manageの内部向けAPIが外部から到達可能になっており、Web Application Firewall（WAF）による防御を突破された。11月29日付の調査結果では、最大6件の情報が流出した可能性があるものの、ログから対象者を特定できなかったとしている。データの改ざんは確認されていなかった。</p>\n<p>今回はアカウント・従業員データの管理基盤であるF-Portalが侵害され、情報取得に加えて改ざんが確認されている。同社はアクセス遮断、認証情報の更新・無効化、プログラムの修正を実施した。</p>\n<h2 id=\"利用企業が確認すべきこと\">利用企業が確認すべきこと</h2>\n<p>今回の被害には従業員の役職や所属店舗、権限の情報が含まれる。利用企業は提供元からの連絡を確認し、改ざんされた項目が自社に存在するかを把握する。自社が保管する人事・店舗管理データとサービス上の登録内容を照合し、意図しないアカウント追加、権限変更、招待先の変更がないか点検することが重要である。</p>\n<p>サービス提供側では、製品単体の修正だけでなく、関連する認証・アカウント管理基盤を含むシステム全体での検証が求められる。特に、APIの公開範囲とサーバー側の認可制御、データ取得・変更の監査記録を確認したい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://corp.infomart.co.jp/news/20261224_6234/\" rel=\"noopener\">インフォマート：F-Portalへの不正アクセスに伴う情報流出（2026年12月24日）</a></li><li><a href=\"https://corp.infomart.co.jp/news/20261129_6225/\" rel=\"noopener\">インフォマート：V-Manageへの不正アクセス（2026年11月29日・第2報）</a></li><li><a href=\"https://corp.infomart.co.jp/news/20261120_6222/\" rel=\"noopener\">インフォマート：V-Manageへの不正アクセス（2026年11月20日・第1報）</a></li><li><a href=\"https://www.restartz.co.jp/\" rel=\"noopener\">Restartz：V-Manage事業概要</a></li></ul>"
+  },
+  {
+   "id": "20261226-022",
+   "title": "ショップサーブに不正アクセス、年末商戦の受注処理が停止　商品・受注データの移行も困難に",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "EストアーのEC構築サービス「ショップサーブ」で不正アクセスが確認され、12月24日から提供を停止している。通販サイトだけでなく管理画面やAPIも利用できず、既存データを取り出せないため、代替店舗を開設しても過去の受注への対応に課題が残る。",
+   "tags": [
+    "Eストアー",
+    "ショップサーブ",
+    "EC",
+    "SaaS",
+    "事業継続"
+   ],
+   "sources": [
+    {
+     "name": "Eストアー：ショップサーブへの不正アクセスと停止継続（2026年12月25日20時30分更新）",
+     "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+    },
+    {
+     "name": "Eストアー：サーバーのバックアップに関するFAQ",
+     "url": "https://help.shopserve.jp/faq/faq-592-127.html"
+    },
+    {
+     "name": "ショップサーブ：受注データのCSVダウンロード",
+     "url": "https://help.shopserve.jp/manual/099/"
+    },
+    {
+     "name": "ショップサーブ：商品データの一括登録・変更・削除",
+     "url": "https://help.shopserve.jp/manual/063/index.html"
+    },
+    {
+     "name": "ショップサーブ：受注台帳の使い方",
+     "url": "https://help.shopserve.jp/manual/020/index.html"
+    }
+   ],
+   "created_at": "2026-12-26T20:03:53+09:00",
+   "updated_at": "2026-12-26T20:03:53+09:00",
+   "published_at": "2026-12-26T20:43:23+09:00",
+   "html": "<p>ECサイト構築サービス「ショップサーブ」を提供するEストアーは2026年12月25日、同サービスへの外部からの不正アクセスを確認し、前日からのサービス停止を継続していると発表した。年末商戦の最中に店舗の通販サイトと管理画面へのアクセスが失われ、販売だけでなく既存注文の処理にも影響している。</p>\n<h2 id=\"管理画面と外部連携も停止\">管理画面と外部連携も停止</h2>\n<p>同社は12月24日16時に、緊急のセキュリティ対策を理由として事前の案内なくサービスを停止した。25日20時30分時点の発表では、侵入経路や影響範囲を調査しており、復旧時期は未定である。顧客情報の流出については具体的な調査結果を公表していない。</p>\n<p>停止の影響は次のとおりである。</p>\n<ul><li>店舗のオンラインショップを閲覧できず、新たな注文も受け付けられない。</li><li>店舗向け管理画面が使用できず、受注管理などの事務処理ができない。</li><li>APIやFTPによる外部システムとのデータ授受もできない。</li></ul>\n<p>Eストアーは、自社で広告運用を受託している店舗の該当広告を停止した。店舗自身や広告代理店が配信を管理している場合にも、停止中の広告費の発生を防ぐため配信の中断を求めている。</p>\n<h2 id=\"代替ECサイトに既存データを移せない\">代替ECサイトに既存データを移せない</h2>\n<p>同社は代替の販売手段として、グループ会社のBASEが提供するネットショップ作成サービスを案内した。ただし、別サービスとして店舗を新設する必要があり、サイトのURLも変わる。ショップサーブから商品・受注情報を取得できない現状では、既存データをそのまま移行できず、商品は新たに登録する必要がある。</p>\n<p>代替販売は新規の注文受付を再開するための手段である。停止前の注文については、店舗側に保管している受注通知、出荷記録、決済記録と照合し、未出荷や入金状況を整理する。復旧後に未処理の注文を確認し、二重出荷や重複決済を防ぐことも必要となる。</p>\n<h2 id=\"ARGUS分析-SaaSの復旧と利用企業の事業継続\">ARGUS分析：SaaSの復旧と利用企業の事業継続</h2>\n<p>ショップサーブの公式FAQでは、サービス提供者としてシステム保全は実施する一方、契約者の求めに応じて預託データを引き渡すためのバックアップは実施していないと説明している。通常稼働時には商品台帳や受注台帳のCSV出力機能が提供されている。</p>\n<p>EC事業者にとって、販売基盤が復旧するまで待つことと、既に確定した注文を処理することは別の課題である。事業継続計画では、商品・在庫・未処理注文・出荷状況などをどのシステムで保持するか、委託先を含めて整理する必要がある。外部保管するデータは業務に必要な項目に絞り、アクセス制御と暗号化を施した上で、停止時にも利用できる形式と更新頻度を定めておきたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://help.shopserve.jp/htmlmail/maintenance/20261224.html\" rel=\"noopener\">Eストアー：ショップサーブへの不正アクセスと停止継続（2026年12月25日20時30分更新）</a></li><li><a href=\"https://help.shopserve.jp/faq/faq-592-127.html\" rel=\"noopener\">Eストアー：サーバーのバックアップに関するFAQ</a></li><li><a href=\"https://help.shopserve.jp/manual/099/\" rel=\"noopener\">ショップサーブ：受注データのCSVダウンロード</a></li><li><a href=\"https://help.shopserve.jp/manual/063/index.html\" rel=\"noopener\">ショップサーブ：商品データの一括登録・変更・削除</a></li><li><a href=\"https://help.shopserve.jp/manual/020/index.html\" rel=\"noopener\">ショップサーブ：受注台帳の使い方</a></li></ul>"
+  },
   {
    "id": "20261226-017",
    "title": "認証基盤authentikで外部ID連携の認証回避　既存ユーザーへのなりすましのおそれ",
