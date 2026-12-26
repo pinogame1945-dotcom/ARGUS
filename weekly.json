@@ -111,19 +111,13 @@
    "diff": 7
   },
   {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "dark project",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -135,7 +129,13 @@
    "diff": 5
   },
   {
-   "name": "kn0tt",
+   "name": "dark project",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -179,22 +179,16 @@
    "diff": 6
   },
   {
-   "name": "NZ",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "Netherlands",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "Taiwan",
-   "current": 4,
+   "name": "NZ",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "DE",
@@ -203,15 +197,21 @@
    "diff": 4
   },
   {
-   "name": "IT",
+   "name": "Taiwan",
    "current": 4,
-   "previous": 1,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "France",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   },
   {
-   "name": "NL",
-   "current": 3,
-   "previous": 0,
+   "name": "IT",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 9,
-   "previous": 9,
+   "name": "Financial Services",
+   "current": 26,
+   "previous": 26,
    "diff": 0
   }
  ],
