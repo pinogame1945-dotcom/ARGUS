@@ -117,15 +117,15 @@
    "diff": 33
   },
   {
-   "name": "qilin",
-   "current": 109,
-   "previous": 81,
-   "diff": 28
-  },
-  {
    "name": "redwire",
    "current": 28,
    "previous": 0,
+   "diff": 28
+  },
+  {
+   "name": "qilin",
+   "current": 109,
+   "previous": 81,
    "diff": 28
   },
   {
@@ -253,15 +253,15 @@
    "diff": 35
   },
   {
-   "name": "Government & Defense",
-   "current": 62,
-   "previous": 35,
-   "diff": 27
-  },
-  {
    "name": "Technology",
    "current": 168,
    "previous": 141,
+   "diff": 27
+  },
+  {
+   "name": "Government & Defense",
+   "current": 62,
+   "previous": 35,
    "diff": 27
   },
   {
