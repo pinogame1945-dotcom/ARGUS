@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 466,
- "previous_total": 781,
- "change_pct": -40.3,
+ "current_total": 380,
+ "previous_total": 816,
+ "change_pct": -53.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -11,16 +11,8 @@
    "count": 73
   },
   {
-   "name": "bavacai",
-   "count": 35
-  },
-  {
    "name": "2027 dataleaks",
    "count": 30
-  },
-  {
-   "name": "medusalocker",
-   "count": 24
   },
   {
    "name": "n0n",
@@ -32,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 18
+   "count": 16
   },
   {
    "name": "everest",
@@ -55,16 +47,24 @@
    "count": 9
   },
   {
-   "name": "ven0m",
-   "count": 7
-  },
-  {
    "name": "x corp",
    "count": 7
   },
   {
    "name": "global secret group",
    "count": 7
+  },
+  {
+   "name": "play",
+   "count": 7
+  },
+  {
+   "name": "whitearmor",
+   "count": 5
+  },
+  {
+   "name": "spacebears",
+   "count": 5
   }
  ],
  "group_contribution": [
@@ -77,8 +77,8 @@
   {
    "name": "redwire",
    "current": 19,
-   "previous": 3,
-   "diff": 16
+   "previous": 1,
+   "diff": 18
   },
   {
    "name": "everest",
@@ -111,6 +111,12 @@
    "diff": 7
   },
   {
+   "name": "dark project",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
@@ -123,28 +129,16 @@
    "diff": 5
   },
   {
+   "name": "interlock",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "falcon",
-   "current": 6,
-   "previous": 1,
-   "diff": 5
-  },
-  {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "spacebears",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
   },
   {
    "name": "majinahanashi",
@@ -153,33 +147,27 @@
    "diff": 4
   },
   {
-   "name": "ransomhouse",
+   "name": "spacebears",
    "current": 5,
-   "previous": 2,
-   "diff": 3
+   "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "rhysida",
+   "current": 13,
+   "previous": 9,
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 127,
-   "previous": 10,
-   "diff": 117
+   "current": 117,
+   "previous": 20,
+   "diff": 97
   },
   {
    "name": "Germany",
-   "current": 13,
-   "previous": 2,
-   "diff": 11
-  },
-  {
-   "name": "UK",
-   "current": 8,
-   "previous": 0,
-   "diff": 8
-  },
-  {
-   "name": "Canada",
    "current": 11,
    "previous": 4,
    "diff": 7
@@ -197,96 +185,107 @@
    "diff": 5
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "DE",
-   "current": 10,
-   "previous": 5,
-   "diff": 5
+   "name": "Taiwan",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
-   "name": "Italy",
-   "current": 8,
-   "previous": 3,
-   "diff": 5
+   "name": "DE",
+   "current": 9,
+   "previous": 5,
+   "diff": 4
+  },
+  {
+   "name": "France",
+   "current": 5,
+   "previous": 2,
+   "diff": 3
+  },
+  {
+   "name": "NL",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "IT",
+   "current": 4,
+   "previous": 1,
+   "diff": 3
   }
  ],
  "sector_bias": [
   {
    "name": "Professional Services",
-   "current": 53,
-   "previous": 34,
-   "diff": 19
+   "current": 50,
+   "previous": 30,
+   "diff": 20
   },
   {
    "name": "Manufacturing",
-   "current": 51,
-   "previous": 38,
-   "diff": 13
-  },
-  {
-   "name": "Hospitality",
-   "current": 21,
-   "previous": 10,
-   "diff": 11
+   "current": 44,
+   "previous": 35,
+   "diff": 9
   },
   {
    "name": "Transportation",
-   "current": 21,
-   "previous": 11,
-   "diff": 10
-  },
-  {
-   "name": "Healthcare",
-   "current": 54,
-   "previous": 45,
-   "diff": 9
-  },
-  {
-   "name": "Other",
-   "current": 25,
-   "previous": 16,
-   "diff": 9
-  },
-  {
-   "name": "Education",
-   "current": 16,
-   "previous": 9,
+   "current": 19,
+   "previous": 12,
    "diff": 7
   },
   {
-   "name": "Automotive",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
+   "name": "Other",
+   "current": 23,
+   "previous": 16,
+   "diff": 7
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 10,
-   "previous": 8,
-   "diff": 2
+   "name": "Healthcare",
+   "current": 50,
+   "previous": 43,
+   "diff": 7
   },
   {
-   "name": "Energy & Utilities",
-   "current": 13,
+   "name": "Education",
+   "current": 15,
+   "previous": 9,
+   "diff": 6
+  },
+  {
+   "name": "Hospitality",
+   "current": 17,
    "previous": 11,
-   "diff": 2
+   "diff": 6
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 18,
+   "previous": 17,
+   "diff": 1
+  },
+  {
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Automotive",
+   "current": 1,
+   "previous": 1,
+   "diff": 0
   }
  ],
  "new_groups": [
   "abyss-data",
   "ammit",
-  "black nevas",
   "ivy glimmer",
   "kn0tt",
   "leaknet",
@@ -294,9 +293,8 @@
   "rooklocker",
   "run some wares",
   "space bears",
-  "the cabal",
   "vexy",
   "x corp"
  ],
- "jp_current": 1
+ "jp_current": 0
 }

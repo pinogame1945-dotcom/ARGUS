@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T23:46:15.228715+00:00",
+ "generated_at": "2026-12-26T00:38:39.232928+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32035,
-  "recent_30d": 2104,
+  "total": 32036,
+  "recent_30d": 2074,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 100
+    "count": 99
    },
    {
     "name": "medusalocker",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 46
+    "count": 42
    },
    {
     "name": "alduin",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 645
+    "count": 632
    },
    {
     "name": "不明",
-    "count": 585
+    "count": 579
    },
    {
     "name": "イギリス",
@@ -85,7 +85,7 @@
    },
    {
     "name": "カナダ",
-    "count": 59
+    "count": 57
    },
    {
     "name": "ブラジル",
@@ -105,7 +105,7 @@
    },
    {
     "name": "インド",
-    "count": 33
+    "count": 32
    },
    {
     "name": "オーストラリア",
@@ -131,27 +131,27 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 651
+    "count": 650
    },
    {
     "name": "医療",
-    "count": 214
+    "count": 212
    },
    {
     "name": "専門サービス",
-    "count": 205
+    "count": 201
    },
    {
     "name": "製造業",
-    "count": 187
+    "count": 184
    },
    {
     "name": "テクノロジー",
-    "count": 167
+    "count": 162
    },
    {
     "name": "小売・EC",
-    "count": 154
+    "count": 150
    },
    {
     "name": "その他",
@@ -159,31 +159,31 @@
    },
    {
     "name": "金融",
-    "count": 99
-   },
-   {
-    "name": "政府・防衛",
-    "count": 62
+    "count": 95
    },
    {
     "name": "運輸",
     "count": 62
    },
    {
+    "name": "政府・防衛",
+    "count": 61
+   },
+   {
     "name": "教育",
-    "count": 50
+    "count": 48
    },
    {
     "name": "宿泊・観光",
-    "count": 49
+    "count": 47
    },
    {
     "name": "エネルギー・公益",
-    "count": 42
+    "count": 41
    },
    {
     "name": "農業・食品",
-    "count": 40
+    "count": 39
    },
    {
     "name": "建設",
@@ -501,12 +501,12 @@
    },
    {
     "month": "2026-12",
-    "count": 1959
+    "count": 1960
    }
   ],
   "jp_total": 214,
-  "country_known_pct": 72.2,
-  "sector_known_pct": 77.1
+  "country_known_pct": 72.1,
+  "sector_known_pct": 76.8
  },
  "commercial_ok_only": {
   "total": 16939,

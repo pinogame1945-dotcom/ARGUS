@@ -6794,6 +6794,56 @@
   ]
  },
  {
+  "name": "climax inc",
+  "total": 26,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    6
+   ],
+   [
+    "IN",
+    3
+   ],
+   [
+    "KR",
+    2
+   ],
+   [
+    "JP",
+    2
+   ],
+   [
+    "CN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    5
+   ],
+   [
+    "Retail & E-Commerce",
+    4
+   ],
+   [
+    "Other",
+    4
+   ],
+   [
+    "Hospitality",
+    3
+   ],
+   [
+    "Not Found",
+    2
+   ]
+  ]
+ },
+ {
   "name": "silentvault",
   "total": 26,
   "first_seen": "2026-11-19",
@@ -7016,56 +7066,6 @@
    [
     "Retail & E-Commerce",
     3
-   ]
-  ]
- },
- {
-  "name": "climax inc",
-  "total": 25,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "US",
-    6
-   ],
-   [
-    "IN",
-    3
-   ],
-   [
-    "KR",
-    2
-   ],
-   [
-    "JP",
-    2
-   ],
-   [
-    "CN",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Retail & E-Commerce",
-    4
-   ],
-   [
-    "Other",
-    3
-   ],
-   [
-    "Hospitality",
-    3
-   ],
-   [
-    "Not Found",
-    2
    ]
   ]
  },

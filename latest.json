@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-25T23:46:15.522482+00:00",
+ "generated_at": "2026-12-26T00:38:39.685057+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-12",
-   "count": 52
-  },
   {
    "date": "2026-12-13",
    "count": 37
@@ -56,6 +52,10 @@
   {
    "date": "2026-12-25",
    "count": 46
+  },
+  {
+   "date": "2026-12-26",
+   "count": 1
   }
  ],
  "active_groups_7d": [
@@ -64,16 +64,8 @@
    "count": 73
   },
   {
-   "name": "bavacai",
-   "count": 35
-  },
-  {
    "name": "2027 dataleaks",
    "count": 30
-  },
-  {
-   "name": "medusalocker",
-   "count": 24
   },
   {
    "name": "n0n",
@@ -85,7 +77,7 @@
   },
   {
    "name": "qilin",
-   "count": 18
+   "count": 16
   },
   {
    "name": "everest",
@@ -108,16 +100,24 @@
    "count": 9
   },
   {
-   "name": "ven0m",
-   "count": 7
-  },
-  {
    "name": "x corp",
    "count": 7
   },
   {
    "name": "global secret group",
    "count": 7
+  },
+  {
+   "name": "play",
+   "count": 7
+  },
+  {
+   "name": "whitearmor",
+   "count": 5
+  },
+  {
+   "name": "spacebears",
+   "count": 5
   }
  ]
 }
