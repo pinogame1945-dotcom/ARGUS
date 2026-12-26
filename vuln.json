@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:22:29.635181+00:00",
+ "generated_at": "2026-12-26T14:45:04.347378+00:00",
  "total": 1867,
  "recent_7d": 6,
  "items": [
@@ -65,7 +65,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
    "ransomware": "Unknown",
-   "epss": 0.03128,
+   "epss": 0.03327,
    "summary_ja": "ServiceNow AI Platformで外部入力によるクラス・コード選択（安全でないリフレクション）が可能で、認証なしのリモート攻撃者がスクリプトのサンドボックス制限を回避し、対象インスタンス上で任意のコードを実行できる脆弱性。"
   },
   {
@@ -91,7 +91,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
    "ransomware": "Unknown",
-   "epss": 0.01,
+   "epss": 0.00916,
    "summary_ja": "cPanel & WHM向けAcronis Backupプラグインのシステムログ収集における不適切な認可により、ローカルでの権限昇格が可能になる脆弱性。"
   },
   {
@@ -104,7 +104,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
    "ransomware": "Unknown",
-   "epss": 0.03462,
+   "epss": 0.03171,
    "summary_ja": "cPanel & WHM向けAcronis BackupプラグインのOSコマンドインジェクションにより、ローカルでの権限昇格が可能になる脆弱性。"
   },
   {
@@ -156,7 +156,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
-   "epss": 0.03163,
+   "epss": 0.0556,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のOSコマンドインジェクションにより、管理者権限を持つ認証済み攻撃者が任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -169,7 +169,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
    "ransomware": "Unknown",
-   "epss": 0.01488,
+   "epss": 0.01634,
    "summary_ja": "Mitel MiCollabの会議コンポーネント（AWV）のSQLインジェクションにより、管理者権限を持つ認証済み攻撃者がデータベースへ不正な操作を行える脆弱性。"
   },
   {
@@ -234,7 +234,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
    "ransomware": "Unknown",
-   "epss": 0.11303,
+   "epss": 0.23955,
    "summary_ja": "Drupal CoreのJSON:APIにおける認可不足により、認証なしのリモート攻撃者がアクセス制限のあるデータへ到達できる脆弱性。"
   },
   {
@@ -312,7 +312,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
    "ransomware": "Unknown",
-   "epss": 0.99705,
+   "epss": 0.99026,
    "summary_ja": "Vercel Next.jsの不適切な認可により、ミドルウェアで認可を強制しているアプリケーションで認可チェックを回避できる脆弱性。"
   },
   {
@@ -377,7 +377,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
    "ransomware": "Unknown",
-   "epss": 0.25785,
+   "epss": 0.28867,
    "summary_ja": "Adobe Experience Managerのサーバーサイドリクエストフォージェリ（SSRF）により、低権限の攻撃者がサーバー側リクエストを操作し、セキュリティ制御を回避して不正な読み取りができる脆弱性。"
   },
   {
@@ -442,7 +442,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
    "ransomware": "Unknown",
-   "epss": 0.04449,
+   "epss": 0.05016,
    "summary_ja": "Apache HTTP Serverのmod_rewriteにおける出力の不適切なエンコーディングにより、設定上許可されつつURLから直接到達できないディレクトリでスクリプトを実行したり、CGIとして実行されるスクリプトのソースを開示したりできる脆弱性。悪用可否は書き換えルールと構成に依存する。"
   },
   {
@@ -468,7 +468,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
    "ransomware": "Unknown",
-   "epss": 0.20011,
+   "epss": 0.80107,
    "summary_ja": "Argo CDの不適切な認証により、認証なしの攻撃者が/api/v1/settingsエンドポイントへアクセスし、passwordPattern設定を閲覧できる脆弱性。"
   },
   {
@@ -481,7 +481,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
    "ransomware": "Unknown",
-   "epss": 0.27812,
+   "epss": 0.35464,
    "summary_ja": "Apache TomcatのHTTPトレーラーヘッダ解析における入力検証の不備により、認証なしのリモート攻撃者が細工した無効なトレーラーヘッダで1つのリクエストを複数と誤認させ、リバースプロキシ配下でHTTPリクエストスマグリングを可能にする脆弱性。"
   },
   {
@@ -507,7 +507,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "ransomware": "Unknown",
-   "epss": 0.71915,
+   "epss": 0.78185,
    "summary_ja": "Fortinet FortiWebのGUIにおけるパストラバーサルにより、認証なしのリモート攻撃者が認証を回避して管理者としてリクエストを実行できる脆弱性。"
   },
   {
@@ -559,7 +559,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
    "ransomware": "Unknown",
-   "epss": 0.83586,
+   "epss": 0.83139,
    "summary_ja": "Broadcom VMware vCenter ServerのVMware Directory Service（vmdir）における不適切な認証により、ネットワークアクセスを持つ認証なしのリモート攻撃者が認証を回避して特権的なディレクトリ操作を行い、管理者アカウントの作成やvCenter SSO情報へのアクセスが可能になる脆弱性。"
   },
   {
@@ -598,7 +598,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
    "ransomware": "Unknown",
-   "epss": 0.10608,
+   "epss": 0.12421,
    "summary_ja": "Fortinet FortiAnalyzer／FortiManagerの不適切な認証により、認証なしの攻撃者が細工したHTTP／HTTPSリクエストで対象機器の管理コマンドを実行できる脆弱性。"
   },
   {
@@ -611,7 +611,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
    "ransomware": "Unknown",
-   "epss": 0.04342,
+   "epss": 0.05104,
    "summary_ja": "Palo Alto Networks PAN-OSのSAML認証における暗号署名検証の不備により、認証なしの攻撃者がサービス拒否を引き起こしたり、ファイアウォールに内部サービスへの不正なリクエストを送らせたりできる脆弱性。"
   },
   {
@@ -624,7 +624,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
    "ransomware": "Unknown",
-   "epss": 0.9918,
+   "epss": 0.99906,
    "summary_ja": "Microsoft Windows IISにおけるパス等価性の不適切な解決により、認証なしの攻撃者がネットワーク経由でコードを実行できる脆弱性。悪用にはASP.NET Forms認証と構成ベースのアクセス制限を使う対象アプリケーションが必要。"
   },
   {
@@ -676,7 +676,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
    "ransomware": "Unknown",
-   "epss": 0.13865,
+   "epss": 0.21494,
    "summary_ja": "F5 BIG-IP APMで、APM有効化とVDIプロファイル設定時に、未認証の遠隔攻撃者が細工したリクエストでTMMに任意コードを実行させられる脆弱性。"
   },
   {
@@ -702,7 +702,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
    "ransomware": "Unknown",
-   "epss": 0.10178,
+   "epss": 0.11921,
    "summary_ja": "Cisco Secure Email GatewayのAsyncOSで、Anti-Spamエンジンのメールヘッダー解析に欠陥があり、未認証の攻撃者が細工したメールでOS上のroot権限コマンド実行に至る恐れがある脆弱性。"
   },
   {
@@ -715,7 +715,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
    "ransomware": "Unknown",
-   "epss": 0.30282,
+   "epss": 0.37377,
    "summary_ja": "Microsoft Exchange ServerのOutlook on the webで、細工したメールを閲覧したユーザーのセッション内で攻撃者のスクリプトが実行され、そのユーザーとしてメールの閲覧・送信が可能になるXSSの脆弱性。"
   },
   {
@@ -754,7 +754,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
    "ransomware": "Unknown",
-   "epss": 0.0092,
+   "epss": 0.00912,
    "summary_ja": "TYPO3 CMSで、エラーメッセージに機密情報が含まれ、未認証の遠隔攻撃者がアップロード保存先パスやアップロードファイルの公開URLを特定できる脆弱性。構成によってはXSSにつながる恐れがある。"
   },
   {
@@ -767,7 +767,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
    "ransomware": "Unknown",
-   "epss": 0.55588,
+   "epss": 0.64275,
    "summary_ja": "Rejetto HTTP File Server (HFS)で暗号学的に弱い乱数生成が使われ、未認証の攻撃者がログイン応答からセッションCookie署名鍵を復元して管理者Cookieを偽造し、任意コードを実行できる脆弱性。"
   },
   {
@@ -806,7 +806,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
    "ransomware": "Unknown",
-   "epss": 0.55343,
+   "epss": 0.65115,
    "summary_ja": "Drupal Coreで、異常・不完全なインストール状態にあるサイトでは、公開されたインストーラー経由で未認証の遠隔攻撃者にサイトを乗っ取られる恐れがある脆弱性。"
   },
   {
@@ -819,7 +819,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
    "ransomware": "Unknown",
-   "epss": 0.01822,
+   "epss": 0.01904,
    "summary_ja": "HPE Juniper Session Smart Conductor／Session Smart RouterでOSコマンドインジェクションが可能で、細工したsalt minion IDにより遠隔攻撃者がroot権限で任意コマンドを実行できる脆弱性。"
   },
   {
@@ -832,7 +832,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
    "ransomware": "Unknown",
-   "epss": 0.33324,
+   "epss": 0.52269,
    "summary_ja": "Vates Xen Orchestraで入力型検証の欠陥があり、空のJSONオブジェクトを含む細工した認証トークンで未認証の攻撃者が認証を回避し、管理者権限で操作できる脆弱性。"
   },
   {
@@ -845,7 +845,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
    "ransomware": "Unknown",
-   "epss": 0.05092,
+   "epss": 0.0554,
    "summary_ja": "Danfoss AK-SM 800Aシリーズで認証の欠陥があり、内部IPアドレスやユーザー名、店舗名を含む機密情報を含むWebレポートを生成される恐れがある脆弱性。"
   },
   {
@@ -858,7 +858,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
    "ransomware": "Unknown",
-   "epss": 0.22055,
+   "epss": 0.22675,
    "summary_ja": "Danfoss AK-SM 800Aシリーズでパストラバーサルが可能で、XMLインターフェース経由でサーバーのシステムファイルを読み取られる恐れがある脆弱性。"
   },
   {
@@ -871,7 +871,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
    "ransomware": "Unknown",
-   "epss": 0.28316,
+   "epss": 0.2908,
    "summary_ja": "Danfoss AK-SM 800Aシリーズで入力検証の欠陥があり、遠隔攻撃者が対象システム上で任意コマンドを実行できる脆弱性。"
   },
   {
@@ -884,7 +884,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
    "ransomware": "Unknown",
-   "epss": 0.00973,
+   "epss": 0.01101,
    "summary_ja": "Mitel MiCollabのAWVコンポーネントで安全側に失敗しない欠陥があり、未認証の攻撃者が認証制御を回避して不正な操作を行える脆弱性。"
   },
   {
@@ -897,7 +897,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
    "ransomware": "Unknown",
-   "epss": 0.00903,
+   "epss": 0.01021,
    "summary_ja": "Mitel MiCollabのAWVコンポーネントでファイル種別検証が不十分なため、未認証の攻撃者が危険な形式のファイルを無制限にアップロードできる脆弱性。"
   },
   {
@@ -910,7 +910,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
    "ransomware": "Unknown",
-   "epss": 0.01128,
+   "epss": 0.01275,
    "summary_ja": "Mitel MiCollabのAWVコンポーネントで認証が弱く、未認証の攻撃者が特定のシステム生成識別子や事前配置コンテンツを用いて機密情報へアクセスできる脆弱性。"
   },
   {
@@ -923,7 +923,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
    "ransomware": "Unknown",
-   "epss": 0.01551,
+   "epss": 0.01864,
    "summary_ja": "Mitel MiCollabのAWVコンポーネントでXMLインジェクションが可能で、未認証の攻撃者が事前配置した悪性コンテンツを用いて任意コマンドを実行できる脆弱性。"
   },
   {
@@ -936,7 +936,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
    "ransomware": "Unknown",
-   "epss": 0.12422,
+   "epss": 0.14033,
    "summary_ja": "Mitel MiCollabの音声・Web・ビデオ会議（AWV）コンポーネントにおけるOSコマンドインジェクションにより、認証なしの攻撃者が任意のシステムコマンドを実行できる脆弱性。"
   },
   {
@@ -949,7 +949,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
    "ransomware": "Unknown",
-   "epss": 0.01121,
+   "epss": 0.01216,
    "summary_ja": "Optimizely Web Experimentationのアカウント登録フローで重要な状態データを外部から操作でき、攻撃者が既存顧客ユーザーになりすましてProject JavaScriptを変更できる脆弱性。悪用されると、攻撃者のJavaScriptがOptimizely配信アセット経由で対象顧客サイトの訪問者ブラウザ上で実行されるおそれがある。"
   },
   {
@@ -962,7 +962,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "ransomware": "Unknown",
-   "epss": 0.04238,
+   "epss": 0.25743,
    "summary_ja": "Idunno AntiCsrfで信頼できないデータのデシリアライズが行われ、認証なしのリモート攻撃者がオブジェクトインジェクションにより任意のコードを実行できる脆弱性。対象製品はサポート終了の可能性があり、使用中止またはサポート対象版への移行が推奨されている。"
   },
   {
@@ -975,7 +975,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
    "ransomware": "Unknown",
-   "epss": 0.77298,
+   "epss": 0.93866,
    "summary_ja": "Drupal Coreが安全側に失敗しないため、特定条件下で認証なしの攻撃者がインストーラー（install.php）から再インストールを試み、既存サイトの乗っ取りや任意のコード実行ができる脆弱性。"
   },
   {
@@ -988,7 +988,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
    "ransomware": "Unknown",
-   "epss": 0.78206,
+   "epss": 0.7798,
    "summary_ja": "Project MONAIのMONAI Labelにおけるパストラバーサルにより、認証なしのリモート攻撃者が意図したデータストア外へ任意のファイルを書き込め、リモートコード実行につながるおそれがある脆弱性。"
   },
   {
@@ -1001,7 +1001,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
    "ransomware": "Unknown",
-   "epss": 0.0186,
+   "epss": 0.09105,
    "summary_ja": "N-able MailAssure（SpamExperts）のLDAP同期接続チェックにおけるサーバーサイドリクエストフォージェリ（SSRF）により、認証済みAPIユーザーが任意の内部ホスト・ポートへ接続し、到達可否の確認や細工したデータの送信ができる脆弱性。"
   },
   {
@@ -1014,7 +1014,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
    "ransomware": "Unknown",
-   "epss": 0.51769,
+   "epss": 0.62182,
    "summary_ja": "Apache RollerのXML-RPCエンドポイントが認証前にベンダー拡張型をデシリアライズするため、認証なしのリモート攻撃者が信頼できないデータのデシリアライズにより任意のコードを実行できる脆弱性。CVE-2026-82384と同一の根本原因で、より広いバージョン範囲が対象。"
   },
   {
@@ -1027,7 +1027,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines",
    "desc": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
    "ransomware": "Unknown",
-   "epss": 0.13788,
+   "epss": 0.74637,
    "summary_ja": "Broadcom VMware vCenterのVMware Directory Serviceにおける代替経路による認証回避により、vCenterへネットワーク到達可能な認証なしの攻撃者が認証を回避して不正アクセスできる脆弱性。"
   },
   {
@@ -1053,7 +1053,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
    "ransomware": "Unknown",
-   "epss": 0.02697,
+   "epss": 0.18933,
    "summary_ja": "Cisco Expressway Seriesでハードコードされた認証情報が使われており、永続Cookieを持ちネットワーク到達可能な認証なしのリモート攻撃者が、データベースサービス経由でクラスタ機器上にてrootとしてコマンドを実行できる脆弱性。"
   },
   {
@@ -1066,7 +1066,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
    "ransomware": "Known",
-   "epss": 0.03069,
+   "epss": 0.0327,
    "summary_ja": "Synology BeeStation OS（BSM）のシステムプラグインデーモンにおける出力のエンコード・エスケープ不足により、リモート攻撃者が未特定の経路で任意のコードを実行できるおそれがある脆弱性。"
   },
   {
@@ -1079,7 +1079,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
    "ransomware": "Unknown",
-   "epss": 0.84032,
+   "epss": 0.96992,
    "summary_ja": "BerriAI LiteLLMの保護されていない代替チャネルにより、リモート攻撃者が/guardrails/test_custom_code URIでのバイトコード書き換えを通じて任意のコードを実行できる脆弱性。"
   },
   {
@@ -1092,7 +1092,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processing. Exploitation requires knowledge of a valid public survey hash.",
    "ransomware": "Unknown",
-   "epss": 0.37584,
+   "epss": 0.52501,
    "summary_ja": "Vanderbilt UniversityのREDCapにおけるコードインジェクションにより、認証なしの攻撃者がサーバー上で任意のコードを実行できる脆弱性。有効な公開アンケートのハッシュを知っていることが前提で、公開アンケート経由で意図しないコントローラールートへ細工したHTTPリクエストを送る手口が示されている。"
   },
   {
@@ -1131,7 +1131,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
    "ransomware": "Unknown",
-   "epss": 0.10202,
+   "epss": 0.10645,
    "summary_ja": "UnrealIRCdで区切り文字の無害化が不十分なため、2台以上のリンクサーバーがあるネットワークでは任意のユーザーがサーバー権限で実行されるサーバー間コマンドを注入できる脆弱性。"
   },
   {
@@ -1157,7 +1157,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
    "ransomware": "Unknown",
-   "epss": 0.24894,
+   "epss": 0.27802,
    "summary_ja": "Microsoft Office Outlookで危険な操作に対するユーザー操作確認が欠けているため、権限のない攻撃者がネットワーク越しになりすまし（スプーフィング）を行える脆弱性。"
   },
   {
@@ -1170,7 +1170,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.",
    "ransomware": "Unknown",
-   "epss": 0.01316,
+   "epss": 0.01375,
    "summary_ja": "Openwave Messaging Limited Webtop Media Transcoderにおける領域間での不適切なリソース転送により、認証済みユーザーがWebmailの体験を迂回した場合に、意図しない文書形式を処理・変換できるおそれがある脆弱性。"
   },
   {
@@ -1183,7 +1183,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
    "ransomware": "Unknown",
-   "epss": 0.02678,
+   "epss": 0.02067,
    "summary_ja": "Cisco BroadWorksにおけるXML外部実体参照（XXE）の制限不足により、認証なしのリモート攻撃者が対象システム上の機密性の高い設定情報を読み取れる脆弱性。"
   },
   {
@@ -1196,7 +1196,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
    "ransomware": "Unknown",
-   "epss": 0.66465,
+   "epss": 0.6632,
    "summary_ja": "Barracuda NetworksのEmail Security Gateway（ESG）、Load Balancer、Application Delivery Controller（ADC）、Message Archiver（BMA）、WAF Control Center（WCC）、Web Application Firewall（WAF）、Web Security Gateway（WSG）におけるOSコマンドインジェクションにより、認証済み管理者が細工したタイムゾーン値を処理させることでroot権限でOSコマンドを実行できる脆弱性。CVE-2026-116606と連鎖させられる。"
   },
   {
@@ -1209,7 +1209,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
    "ransomware": "Unknown",
-   "epss": 0.77091,
+   "epss": 0.73397,
    "summary_ja": "Barracuda Networks Email Security Gateway（ESG）における代替経路による認証回避により、認証なしのリモート攻撃者が設定インポート機能を呼び出して細工した互換性のあるバックアップアーカイブを復元し、機器の全体設定を不正に変更できる脆弱性。CVE-2026-111560と連鎖させられる。"
   },
   {
@@ -1222,7 +1222,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
    "ransomware": "Unknown",
-   "epss": 0.06511,
+   "epss": 0.06206,
    "summary_ja": "Google ChromiumのXMLコンポーネントにおける解放済みメモリ使用（Use-After-Free）により、リモート攻撃者が細工したウェブページを通じてサンドボックス内で任意のコードを実行できる脆弱性。Google Chrome、Microsoft Edge、OperaなどChromiumを利用する複数のブラウザに影響するおそれがある。"
   },
   {
@@ -1235,7 +1235,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
    "ransomware": "Unknown",
-   "epss": 0.2014,
+   "epss": 0.2177,
    "summary_ja": "GPUStackにおける不適切な認証により、認証なしで管理者アクセスが可能となり、ユーザーやモデルの変更、永続的な管理者APIキーの作成、ワーカーやクラウド事業者の秘密情報の開示、さらには推論バックエンド登録経由のコード実行につながるおそれがある脆弱性。"
   },
   {
@@ -1248,7 +1248,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
    "ransomware": "Unknown",
-   "epss": 0.89631,
+   "epss": 0.91529,
    "summary_ja": "Linux上のOpenBSD OpenSSH（10.6p2未満）で、musl libcをPAMなしで使う環境（Alpine Linuxなど）ではパスワードハッシュ文字列の解釈を誤り、一部のアカウント設定では256〜1024文字の任意のパスワードで認証を回避できる脆弱性。"
   },
   {
@@ -1261,7 +1261,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
    "ransomware": "Unknown",
-   "epss": 0.43693,
+   "epss": 0.45142,
    "summary_ja": "SignalWire FreeSwitchにおけるコードインジェクションにより、設定情報や認証情報の開示、任意の通話制御、コマンド実行が可能になる脆弱性。"
   },
   {
@@ -1274,7 +1274,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
    "ransomware": "Unknown",
-   "epss": 0.01014,
+   "epss": 0.0106,
    "summary_ja": "IBM Aspera Faspexにおける不適切な認可により、認証済みユーザーが特定のメッセージを細工して認可を回避し、権限昇格を行える脆弱性。"
   },
   {
@@ -1287,7 +1287,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
    "ransomware": "Unknown",
-   "epss": 0.0804,
+   "epss": 0.0862,
    "summary_ja": "SonicWall SonicOS SSLVPNにおける単一要素認証の使用により、代替の認証方式で有効な認証情報を持つユーザーがSAML認証制御を回避でき、SAMLで強制された多要素認証（MFA）も回避されるおそれがある脆弱性。"
   },
   {
@@ -1300,7 +1300,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
    "ransomware": "Unknown",
-   "epss": 0.01032,
+   "epss": 0.01215,
    "summary_ja": "Apple iOS、iPadOS、macOS、Safari、tvOSおよびwatchOS 10.5における不適切な認証により、任意の読み書き能力を持つ攻撃者がポインタ認証を回避できる脆弱性。"
   }
  ]

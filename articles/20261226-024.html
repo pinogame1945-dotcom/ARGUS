@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="IT資産管理製品Docusnapの中央サーバーで、認証処理と収集データの復元処理の不備により、遠隔からOSコマンドを実行できる脆弱性のCVEレコードが公開された。Docusnap 15は10月27日提供の15.0.528.26302以降への更新が必要である。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261226-024.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="IT資産管理基盤Docusnapに遠隔コード実行脆弱性　拠点の情報収集を担う中央サーバーを更新 | ARGUS">
+<meta property="og:description" content="IT資産管理製品Docusnapの中央サーバーで、認証処理と収集データの復元処理の不備により、遠隔からOSコマンドを実行できる脆弱性のCVEレコードが公開された。Docusnap 15は10月27日提供の15.0.528.26302以降への更新が必要である。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261226-024.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>IT資産管理基盤Docusnapに遠隔コード実行脆弱性　拠点の情報収集を担う中央サーバーを更新 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "IT資産管理基盤Docusnapに遠隔コード実行脆弱性　拠点の情報収集を担う中央サーバーを更新", "description": "IT資産管理製品Docusnapの中央サーバーで、認証処理と収集データの復元処理の不備により、遠隔からOSコマンドを実行できる脆弱性のCVEレコードが公開された。Docusnap 15は10月27日提供の15.0.528.26302以降への更新が必要である。", "datePublished": "2026-12-26T23:44:17+09:00", "dateModified": "2026-12-26T22:05:36+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261226-024.html", "url": "https://argus-jp.com/articles/20261226-024.html", "keywords": ["Docusnap", "CVE-2026-108172", "RCE", "IT資産管理", "CMDB"], "citation": ["https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108172.json", "https://www.docusnap.com/en/on-premises/docs/release-notes/2026-10-27/", "https://www.docusnap.com/en/on-premises/docs/release-notes/changelog/", "https://www.docusnap.com/en/on-premises/docs/user-manual/discovery-service/", "https://www.docusnap.com/en/on-premises/docs/user-manual/docusnap-server/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>IT資産管理基盤Docusnapに遠隔コード実行脆弱性　拠点の情報収集を担う中央サーバーを更新</h1>
+<div class="sub">2026-12-26　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#資産情報を受け取る処理に不備">資産情報を受け取る処理に不備</a></li><li><a href="#影響バージョン">影響バージョン</a></li><li><a href="#中央サーバーへの接続と収集ジョブを確認">中央サーバーへの接続と収集ジョブを確認</a></li></ul></aside><div class="article-content"><section class="article"><p>IT資産管理・構成管理製品Docusnapのサーバーに関する遠隔コード実行脆弱性（CVE-2026-108172）のCVEレコードが、日本時間2026年12月26日に公開された。資産情報を収集するクライアントからのデータ処理に不備があり、サーバーへ通信できる第三者がOSコマンドを実行できるおそれがある。メーカーは10月27日に修正版を提供している。</p>
+<h2 id="資産情報を受け取る処理に不備">資産情報を受け取る処理に不備</h2>
+<p>DocusnapのDiscovery Serviceは、拠点などに配置したクライアントで資産情報を収集し、中央のDocusnap Serverへ送信する機能を提供する。</p>
+<p>脆弱性は、収集データをサーバー上のオブジェクトに変換するJSONのデシリアライズ処理に存在する。外部から受信したデータで使用できるオブジェクトの種類が適切に制限されておらず、データ処理の過程で意図しないプログラム実行につながる。Discoveryクライアントの認証にも不備があり、正規の認証情報をあらかじめ保有していない第三者による攻撃が可能とされる。</p>
+<p>発見者のRedTeam Pentestingは12月8日に研究結果を公表し、ネットワーク経由でのコード実行を検証した。実環境での悪用については、確認したCVEレコードとメーカーの発表に記載がない。CVEレコードのCVSS v3.1基本値は9.6である。</p>
+<h2 id="影響バージョン">影響バージョン</h2>
+<ul><li>Docusnap 15：15.0.528.26302未満（SP1を含む）。</li><li>Docusnap 14以前：CVEレコードでは14.0.2895.26300未満が対象。</li></ul>
+<p>Docusnap 15はメーカーとCNAが修正済みとする15.0.528.26302以降へ更新する。12月10日付の変更履歴では、さらに新しい15.0.619.26343が案内されている。Docusnap 14では14.0.2895.26300以降の対応版を利用する。</p>
+<h2 id="中央サーバーへの接続と収集ジョブを確認">中央サーバーへの接続と収集ジョブを確認</h2>
+<p>メーカーの製品資料によると、Docusnap ServerはWindowsサービスとして稼働し、標準ではローカルシステムアカウントを使う。スケジュールされた資産収集や文書生成を実行するほか、SQL Serverへアクセスする。そのため侵害時には、資産台帳そのものと、サーバーが接続できる関連システムも調査対象となる。</p>
+<p>速やかに更新できない場合は、中央サーバーのHTTPS APIへの通信を正規の収集クライアントおよび必要な管理元に制限する。遠隔拠点からインターネット経由で収集している環境は特に優先して点検する。</p>
+<p>更新後は各拠点のDiscovery Serviceと中央サーバー間の認証・通信が正常に行われ、収集ジョブが再開していることを確認する。過去の侵害が疑われる場合は、サーバーのOSやアプリケーションのログ、認証・接続記録、予定外のジョブや資産データの変更を確認し、登録済みの管理用資格情報についても影響を評価する。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108172.json" rel="noopener">CVE Program：CVE-2026-108172</a></li><li><a href="https://www.docusnap.com/en/on-premises/docs/release-notes/2026-10-27/" rel="noopener">Docusnap：2026年10月27日リリースノート</a></li><li><a href="https://www.docusnap.com/en/on-premises/docs/release-notes/changelog/" rel="noopener">Docusnap：変更履歴（2026年12月10日更新）</a></li><li><a href="https://www.docusnap.com/en/on-premises/docs/user-manual/discovery-service/" rel="noopener">Docusnap：Discovery Service</a></li><li><a href="https://www.docusnap.com/en/on-premises/docs/user-manual/docusnap-server/" rel="noopener">Docusnap：Docusnap Serverの構成</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261226-023.html">OpenStack Glanceのイメージ取得機能にSSRF　内部サービスから情報を取得されるおそれ、CVE記録2件が公開</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261226-020.html">NECの通話管理ソフトUC Suiteに認証不備　コンタクトセンターのサーバーで任意プログラム実行のおそれ</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261226-017.html">認証基盤authentikで外部ID連携の認証回避　既存ユーザーへのなりすましのおそれ</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261226-018.html">RSA Authentication Managerに認証不要のコード実行脆弱性　トークン配布用サーバーも更新対象</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261226-010.html">Android版JPKI利用者ソフトに脆弱性　意図しないサイトへの誘導、2.5へ更新を</a></div><div class="meta">2026-12-26</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a>　<a href="../privacy.html">プライバシーポリシー</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

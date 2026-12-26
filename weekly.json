@@ -129,7 +129,19 @@
    "diff": 7
   },
   {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "interlock",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -142,18 +154,6 @@
   },
   {
    "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "interlock",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -173,6 +173,12 @@
    "diff": 10
   },
   {
+   "name": "Taiwan",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
    "name": "Netherlands",
    "current": 6,
    "previous": 0,
@@ -180,12 +186,6 @@
   },
   {
    "name": "AU",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
-   "name": "Taiwan",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -215,9 +215,9 @@
    "diff": 4
   },
   {
-   "name": "Canada",
-   "current": 9,
-   "previous": 6,
+   "name": "Hong Kong",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],

@@ -1,7 +1,129 @@
 {
- "generated_at": "2026-12-26T14:22:30.058350+00:00",
- "total": 141,
+ "generated_at": "2026-12-26T14:45:04.797962+00:00",
+ "total": 144,
  "articles": [
+  {
+   "id": "20261226-023",
+   "title": "OpenStack Glanceのイメージ取得機能にSSRF　内部サービスから情報を取得されるおそれ、CVE記録2件が公開",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "OpenStackの仮想マシンイメージ管理サービスGlanceに関するSSRFのCVEレコード2件が12月26日付で公開された。認証済み利用者がイメージ取得機能を経由して内部サービスの情報へアクセスできるおそれがあり、同年9月の開発元勧告では関連する別のSSRFも修正対象としている。",
+   "tags": [
+    "OpenStack",
+    "Glance",
+    "SSRF",
+    "CVE-2026-71196",
+    "CVE-2026-71197",
+    "CVE-2026-71198"
+   ],
+   "sources": [
+    {
+     "name": "OpenStack：OSSA-2026-038（2026年9月3日、12月17日更新）",
+     "url": "https://security.openstack.org/ossa/OSSA-2026-038.html"
+    },
+    {
+     "name": "CVE Program：CVE-2026-71196",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71196.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-71197",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71197.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-71198",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71198.json"
+    },
+    {
+     "name": "OpenStack：Glance 2026.1イメージインポート管理ガイド",
+     "url": "https://docs.openstack.org/glance/2026.1/admin/interoperable-image-import.html"
+    }
+   ],
+   "created_at": "2026-12-26T20:56:46+09:00",
+   "updated_at": "2026-12-26T20:56:46+09:00",
+   "published_at": "2026-12-26T23:44:17+09:00",
+   "html": "<p>2026年12月26日、OpenStackのイメージ管理サービスGlanceにおけるSSRF（サーバー側リクエスト偽造）脆弱性2件のCVEレコードが公開された。Glanceが仮想マシン用のイメージを外部から取得する機能の不備により、認証済み利用者が本来アクセスできない内部サービスの情報を取得できるおそれがある。開発元は9月3日に関連する3件のセキュリティ勧告を公表していた。</p>\n<h2 id=\"イメージ取得機能が内部ネットワークへの入口に\">イメージ取得機能が内部ネットワークへの入口に</h2>\n<p>Glanceはクラウド環境で利用する仮想マシンのディスクイメージを管理する。web-download機能では、利用者が指定した取得元からGlanceのサーバーがイメージを取得し、保存する。</p>\n<p>今回の脆弱性は取得先の検証に関するものである。攻撃者自身では到達できないネットワーク上のサービスにも、Glanceから通信できる場合がある。取得した応答がイメージデータとして保存されることにより、内部情報が利用者に渡る可能性が生じる。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>CVE</th><th>問題</th><th>CVSS v4.0</th></tr></thead><tbody><tr><td>CVE-2026-71196</td><td>web-downloadの初期設定で取得先ホストの制限が不十分</td><td>8.3</td></tr><tr><td>CVE-2026-71197</td><td>取得先ホストの検証で名前解決の結果が適切に考慮されず、検証時点と取得時点にも差が生じる</td><td>7.0</td></tr><tr><td>CVE-2026-71198</td><td>HTTPストレージを有効化した構成で、イメージの保存場所を管理するAPIに取得先ホストの検証が欠けている</td><td>7.0</td></tr></tbody></table></div>\n<p>前者2件のCVEレコードは12月26日公開、3件目は9月14日に公開されていた関連脆弱性である。今回確認した開発元勧告とCVEレコードに実際の悪用の報告はない。</p>\n<h2 id=\"対象バージョン\">対象バージョン</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>影響を受けるGlance</th><th>修正版</th></tr></thead><tbody><tr><td>16.0.0以上、30.2.1未満</td><td>30.2.1</td></tr><tr><td>31.0.0以上、31.1.1未満</td><td>31.1.1</td></tr><tr><td>32.0.0以上、32.0.1未満</td><td>32.0.1</td></tr></tbody></table></div>\n<p>開発元は2025.1（Epoxy）、2025.2（Flamingo）、2026.1（Gazpacho）向けの修正を案内している。古いリリースでは、利用しているディストリビューションや保守元の修正提供状況を確認し、対応済みのサポート対象リリースへ更新する。個別にパッチを適用する場合、開発元が示す一連の変更は相互に依存しているため、一部だけを適用しないことが重要である。</p>\n<h2 id=\"対策-取得機能の必要性と通信先の制限を確認\">対策：取得機能の必要性と通信先の制限を確認</h2>\n<p>Glanceの管理者はweb-download機能やHTTPストレージの利用状況を確認する。不要な機能は無効化し、修正版の適用を進める。修正後の仕様ではデータ取得時にも通信先を再検証し、一部の内部向けアドレスへのアクセスを初期設定で拒否する。ただし、一般的なプライベートIPアドレスへの通信まで一律で拒否する設計ではない。</p>\n<p>業務で必要なイメージ取得先を明確にして許可リストで制限し、ネットワーク側でもGlanceから管理用サービスなどへの不要な通信を遮断する。利用者ごとのAPI操作記録とGlanceからの外部・内部通信記録を照合し、不審な取得処理を調査する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://security.openstack.org/ossa/OSSA-2026-038.html\" rel=\"noopener\">OpenStack：OSSA-2026-038（2026年9月3日、12月17日更新）</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71196.json\" rel=\"noopener\">CVE Program：CVE-2026-71196</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71197.json\" rel=\"noopener\">CVE Program：CVE-2026-71197</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/71xxx/CVE-2026-71198.json\" rel=\"noopener\">CVE Program：CVE-2026-71198</a></li><li><a href=\"https://docs.openstack.org/glance/2026.1/admin/interoperable-image-import.html\" rel=\"noopener\">OpenStack：Glance 2026.1イメージインポート管理ガイド</a></li></ul>"
+  },
+  {
+   "id": "20261226-024",
+   "title": "IT資産管理基盤Docusnapに遠隔コード実行脆弱性　拠点の情報収集を担う中央サーバーを更新",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "IT資産管理製品Docusnapの中央サーバーで、認証処理と収集データの復元処理の不備により、遠隔からOSコマンドを実行できる脆弱性のCVEレコードが公開された。Docusnap 15は10月27日提供の15.0.528.26302以降への更新が必要である。",
+   "tags": [
+    "Docusnap",
+    "CVE-2026-108172",
+    "RCE",
+    "IT資産管理",
+    "CMDB"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：CVE-2026-108172",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108172.json"
+    },
+    {
+     "name": "Docusnap：2026年10月27日リリースノート",
+     "url": "https://www.docusnap.com/en/on-premises/docs/release-notes/2026-10-27/"
+    },
+    {
+     "name": "Docusnap：変更履歴（2026年12月10日更新）",
+     "url": "https://www.docusnap.com/en/on-premises/docs/release-notes/changelog/"
+    },
+    {
+     "name": "Docusnap：Discovery Service",
+     "url": "https://www.docusnap.com/en/on-premises/docs/user-manual/discovery-service/"
+    },
+    {
+     "name": "Docusnap：Docusnap Serverの構成",
+     "url": "https://www.docusnap.com/en/on-premises/docs/user-manual/docusnap-server/"
+    }
+   ],
+   "created_at": "2026-12-26T22:05:36+09:00",
+   "updated_at": "2026-12-26T22:05:36+09:00",
+   "published_at": "2026-12-26T23:44:17+09:00",
+   "html": "<p>IT資産管理・構成管理製品Docusnapのサーバーに関する遠隔コード実行脆弱性（CVE-2026-108172）のCVEレコードが、日本時間2026年12月26日に公開された。資産情報を収集するクライアントからのデータ処理に不備があり、サーバーへ通信できる第三者がOSコマンドを実行できるおそれがある。メーカーは10月27日に修正版を提供している。</p>\n<h2 id=\"資産情報を受け取る処理に不備\">資産情報を受け取る処理に不備</h2>\n<p>DocusnapのDiscovery Serviceは、拠点などに配置したクライアントで資産情報を収集し、中央のDocusnap Serverへ送信する機能を提供する。</p>\n<p>脆弱性は、収集データをサーバー上のオブジェクトに変換するJSONのデシリアライズ処理に存在する。外部から受信したデータで使用できるオブジェクトの種類が適切に制限されておらず、データ処理の過程で意図しないプログラム実行につながる。Discoveryクライアントの認証にも不備があり、正規の認証情報をあらかじめ保有していない第三者による攻撃が可能とされる。</p>\n<p>発見者のRedTeam Pentestingは12月8日に研究結果を公表し、ネットワーク経由でのコード実行を検証した。実環境での悪用については、確認したCVEレコードとメーカーの発表に記載がない。CVEレコードのCVSS v3.1基本値は9.6である。</p>\n<h2 id=\"影響バージョン\">影響バージョン</h2>\n<ul><li>Docusnap 15：15.0.528.26302未満（SP1を含む）。</li><li>Docusnap 14以前：CVEレコードでは14.0.2895.26300未満が対象。</li></ul>\n<p>Docusnap 15はメーカーとCNAが修正済みとする15.0.528.26302以降へ更新する。12月10日付の変更履歴では、さらに新しい15.0.619.26343が案内されている。Docusnap 14では14.0.2895.26300以降の対応版を利用する。</p>\n<h2 id=\"中央サーバーへの接続と収集ジョブを確認\">中央サーバーへの接続と収集ジョブを確認</h2>\n<p>メーカーの製品資料によると、Docusnap ServerはWindowsサービスとして稼働し、標準ではローカルシステムアカウントを使う。スケジュールされた資産収集や文書生成を実行するほか、SQL Serverへアクセスする。そのため侵害時には、資産台帳そのものと、サーバーが接続できる関連システムも調査対象となる。</p>\n<p>速やかに更新できない場合は、中央サーバーのHTTPS APIへの通信を正規の収集クライアントおよび必要な管理元に制限する。遠隔拠点からインターネット経由で収集している環境は特に優先して点検する。</p>\n<p>更新後は各拠点のDiscovery Serviceと中央サーバー間の認証・通信が正常に行われ、収集ジョブが再開していることを確認する。過去の侵害が疑われる場合は、サーバーのOSやアプリケーションのログ、認証・接続記録、予定外のジョブや資産データの変更を確認し、登録済みの管理用資格情報についても影響を評価する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/108xxx/CVE-2026-108172.json\" rel=\"noopener\">CVE Program：CVE-2026-108172</a></li><li><a href=\"https://www.docusnap.com/en/on-premises/docs/release-notes/2026-10-27/\" rel=\"noopener\">Docusnap：2026年10月27日リリースノート</a></li><li><a href=\"https://www.docusnap.com/en/on-premises/docs/release-notes/changelog/\" rel=\"noopener\">Docusnap：変更履歴（2026年12月10日更新）</a></li><li><a href=\"https://www.docusnap.com/en/on-premises/docs/user-manual/discovery-service/\" rel=\"noopener\">Docusnap：Discovery Service</a></li><li><a href=\"https://www.docusnap.com/en/on-premises/docs/user-manual/docusnap-server/\" rel=\"noopener\">Docusnap：Docusnap Serverの構成</a></li></ul>"
+  },
+  {
+   "id": "20261226-025",
+   "title": "LINE販促支援GEPPYから23社・10万5190人分の情報流出　外部データベースの認証情報が窃取される",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "マインドフリーのGEPPYでフォーム作成機能の認証不備が悪用され、外部データベースから23社のフォームデータが取得された。宝酒造も7303人分のアンケート等の流出を公表した。",
+   "tags": [
+    "GEPPY",
+    "マインドフリー",
+    "LINE",
+    "委託先",
+    "情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "マインドフリー：第二報（12月24日）",
+     "url": "https://mindfree.jp/news/98120/"
+    },
+    {
+     "name": "マインドフリー：第一報（12月18日）",
+     "url": "https://mindfree.jp/news/98089/"
+    },
+    {
+     "name": "宝酒造：12月25日発表",
+     "url": "https://www.takarashuzo.co.jp/news/1188800_1999.html"
+    }
+   ],
+   "created_at": "2026-12-26T23:03:24+09:00",
+   "updated_at": "2026-12-26T23:03:24+09:00",
+   "published_at": "2026-12-26T23:44:17+09:00",
+   "html": "<p>マインドフリーは2026年12月24日、企業のLINE公式アカウント運用やキャンペーンを支援する「GEPPY」の不正アクセスについて調査結果を公表した。23社のフォームに入力された10万5190人分の情報が第三者に取得された。25日には導入企業の宝酒造も被害を公表した。</p>\n<h2 id=\"フォームの認証不備から外部データベースへ\">フォームの認証不備から外部データベースへ</h2>\n<p>侵害されたのは、企業が問い合わせやアンケートのフォームを作成する機能である。第三者は12月13日から14日にかけて、認証の脆弱性を悪用してフォーム管理環境に侵入し、保存先である外部データベースの認証情報を窃取した。取得した認証情報を使ってデータベースにアクセスし、応募内容や添付画像等を持ち出した。</p>\n<p>マインドフリーは14日中に修正と資格情報の変更を実施したが、16日に同じ第三者が別の脆弱性を悪用してフォームの設定情報等を取得した。16日のアクセスでは応募者の入力内容は取得されていない。同社は同日、追加の修正とサーバー停止を実施し、現在はフォーム作成機能を廃止して環境を閉鎖している。</p>\n<h2 id=\"応募情報に加え-ギフトコードも流出\">応募情報に加え、ギフトコードも流出</h2>\n<p>調査で確認されたデータは67フォームの16万6831件。人数は企業ごとに同一応募者を集計しており、複数企業への応募者は重複して数えられる。氏名などの連絡先情報や生年月日のいずれかを含むフォームの対象者は3万6499人、取得されたレシート等の画像は244件、キャンペーン景品のギフトコード等は5万3220件に及ぶ。決済情報は同サービスで取り扱っていない。</p>\n<p>宝酒造はキャンペーン用LINEアカウントの登録者7303人について、表示名、同アカウントに紐づく識別子、アンケート回答が漏えいしたと発表した。同社の対象情報に氏名や連絡先、決済情報は含まれていない。公式アカウントから不審な配信が行われた事実も確認されていない。</p>\n<h2 id=\"委託先のフォームとデータ保存先を分けて管理\">委託先のフォームとデータ保存先を分けて管理</h2>\n<p>今回の事案では、フォームを管理する機能の侵害が、その先にあるデータベースへのアクセスに波及した。販促や問い合わせ業務の委託先評価では、顧客向けの表示画面だけでなく、管理機能が使う外部サービスの認証情報やアクセス権限も確認する必要がある。</p>\n<p>キャンペーン終了後の応募データや景品コードの保存期間を決め、必要な範囲だけを保持することも有効である。漏えいした景品コードの無効化・再発行の可否については、発行事業者を含めて確認する。マインドフリーは外部データベースの認証情報を変更し、管理者権限を削除して接続元を制限した。対象企業への個別報告も23日までに完了している。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://mindfree.jp/news/98120/\" rel=\"noopener\">マインドフリー：第二報（12月24日）</a></li><li><a href=\"https://mindfree.jp/news/98089/\" rel=\"noopener\">マインドフリー：第一報（12月18日）</a></li><li><a href=\"https://www.takarashuzo.co.jp/news/1188800_1999.html\" rel=\"noopener\">宝酒造：12月25日発表</a></li></ul>"
+  },
   {
    "id": "20261226-020",
    "title": "NECの通話管理ソフトUC Suiteに認証不備　コンタクトセンターのサーバーで任意プログラム実行のおそれ",
