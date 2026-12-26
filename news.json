@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-26T20:22:48.324105+00:00",
- "total": 147,
+ "generated_at": "2026-12-26T20:44:58.655054+00:00",
+ "total": 149,
  "articles": [
+  {
+   "id": "20261227-005",
+   "title": "学習管理システムBlackboardが世界規模で停止　セキュリティ事案で講義資料にアクセスできず",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Blackboardはセキュリティ事案を調査するため学習管理サービスを予防的に停止した。ベルギーのKU Leuvenでも講義資料が閲覧できなくなり、大学は偽のパスワード変更通知に注意を呼びかけている。",
+   "tags": [
+    "Blackboard",
+    "LMS",
+    "SaaS",
+    "サービス停止",
+    "教育"
+   ],
+   "sources": [
+    {
+     "name": "Blackboard：インシデント情報",
+     "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+    },
+    {
+     "name": "KU Leuven ICTS：Toledoの障害情報",
+     "url": "https://status.kuleuven.io/posts/01marspn0kj5hpyp4rvk5pf5zs"
+    },
+    {
+     "name": "Blackboard：LMSの機能",
+     "url": "https://www.blackboard.com/products/teaching-and-learning/learning-effectiveness/blackboard-lms/capabilities"
+    }
+   ],
+   "created_at": "2026-12-27T03:57:51+09:00",
+   "updated_at": "2026-12-27T03:57:51+09:00",
+   "published_at": "2026-12-27T05:44:08+09:00",
+   "html": "<p>学習管理システム（LMS）を提供するBlackboardは2026年12月26日、セキュリティ事案の調査と安全な復旧のため、同社のLMSを予防的に停止した。公式の稼働状況ページではクラウド版のグローバルサービスが重大障害となっている。日本時間27日3時54分の更新では調査と対処が進んだことを報告したが、事案の原因や情報漏えいの有無、復旧時期は公表されていない。</p>\n<h2 id=\"大学の講義資料にも影響\">大学の講義資料にも影響</h2>\n<p>Blackboard LMSは教材の配布、試験、成績管理、教員と学生の連絡などを担う。ベルギーのKU Leuven（ルーヴェン・カトリック大学）は、同社がBlackboard Ultraを停止した影響で、大学の学習環境Toledoから授業や教材にアクセスできなくなったと発表した。クリスマスから年末年始にかけて大学が休業する期間中も調査状況を追跡している。26日現地時間18時の大学発表では、試験日程や提出期限の変更はない。</p>\n<p>大学は今回の障害に便乗した偽の通知についても注意喚起している。リンク経由でパスワード変更や個人情報の確認を求めるメッセージに応じないよう案内した。</p>\n<p>LMSを使用する教育機関や企業の研修部門では、利用者への連絡をLMSだけに依存させず、組織の公式メールや別のポータルなどで代替手段を確保することが望ましい。提出期限や評価への影響は、サービス復旧の見通しとは別に判断する必要がある。</p>\n<p>Blackboardは米国東部時間26日15時（日本時間27日5時）までに次の状況を公表する予定である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://status.blackboard.com/incidents/c35ypdd8l8zq\" rel=\"noopener\">Blackboard：インシデント情報</a></li><li><a href=\"https://status.kuleuven.io/posts/01marspn0kj5hpyp4rvk5pf5zs\" rel=\"noopener\">KU Leuven ICTS：Toledoの障害情報</a></li><li><a href=\"https://www.blackboard.com/products/teaching-and-learning/learning-effectiveness/blackboard-lms/capabilities\" rel=\"noopener\">Blackboard：LMSの機能</a></li></ul>"
+  },
+  {
+   "id": "20261227-006",
+   "title": "欧州決済事業者Nexiで約4万2千取引のカード情報が流出　一部にセキュリティコードも",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "イタリアの決済事業者Nexiは、12月10日に検知した不正アクセスにより約4万2千件の取引に関するカード情報が影響を受けたと公表した。一部にはCVVや連絡先も含まれる。",
+   "tags": [
+    "Nexi",
+    "決済",
+    "カード情報",
+    "不正アクセス",
+    "情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "Nexi：12月25日付プレスリリース",
+     "url": "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf"
+    },
+    {
+     "name": "Nexi：12月21日付個人データ保護に関する告知",
+     "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+    },
+    {
+     "name": "Reuters（Euronext掲載）：12月26日報道",
+     "url": "https://live.euronext.com/en/financial-news/italys-nexi-says-card-data-relating-42000-transactions-affected-hack"
+    }
+   ],
+   "created_at": "2026-12-27T05:05:18+09:00",
+   "updated_at": "2026-12-27T05:05:18+09:00",
+   "published_at": "2026-12-27T05:44:08+09:00",
+   "html": "<p>イタリアの決済事業者Nexiは2026年12月25日、サイバーインシデントによるカード情報の流出について、約4万2千件の決済取引が影響を受けたと明らかにした。年間約420億件の取引を処理する同社の発表によれば、影響件数はその0.0001％にあたる。対象は取引件数であり、カード保有者の人数は公表されていない。</p>\n<h2 id=\"一部でセキュリティコードも流出\">一部でセキュリティコードも流出</h2>\n<p>同社は12月10日に自社システムの一つで不正アクセスを検知し、封じ込めを実施した。21日の告知では、カード情報を含む決済データが窃取された可能性が極めて高いと報告していた。一部の取引ではカードのセキュリティコード（CVV）、さらに少数の取引では連絡先も影響を受けたとしている。</p>\n<p>Nexiは不正決済の監視を強化し、イタリアの個人データ保護当局などに報告した。決済ネットワークにも連絡し、必要に応じてカード発行銀行と連携した追加対策を可能にしている。25日の発表では影響を受けた顧客への通知も済ませたと説明した。侵入経路やカード発行国別の影響は明らかにされていない。</p>\n<h2 id=\"決済時の本人確認と不正利用監視\">決済時の本人確認と不正利用監視</h2>\n<p>同社はスマートフォンでの承認や生体認証などを必要とする決済について、流出したカード情報だけでは決済を完了できないとしている。カード利用者には、身に覚えのない決済の承認を拒否すること、利用明細を確認し、不審な取引があれば発行元に連絡することを求めている。</p>\n<p>決済サービスを利用する企業は、委託先からの漏えい通知の受領、影響カードの特定、利用停止や再発行の判断を誰が担当するか確認しておきたい。本人確認の適用状況と、漏えい後の不正利用監視は分けて管理する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2026/2026-12-25-pr-press-note.pdf\" rel=\"noopener\">Nexi：12月25日付プレスリリース</a></li><li><a href=\"https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali\" rel=\"noopener\">Nexi：12月21日付個人データ保護に関する告知</a></li><li><a href=\"https://live.euronext.com/en/financial-news/italys-nexi-says-card-data-relating-42000-transactions-affected-hack\" rel=\"noopener\">Reuters（Euronext掲載）：12月26日報道</a></li></ul>"
+  },
   {
    "id": "20261227-001",
    "title": "Solace Event Brokerに認証不要のサービス停止脆弱性　11月の修正版に加え12月の別件修正も確認を",

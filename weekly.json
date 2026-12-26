@@ -75,13 +75,13 @@
    "diff": 42
   },
   {
-   "name": "redwire",
+   "name": "safepay",
    "current": 19,
    "previous": 1,
    "diff": 18
   },
   {
-   "name": "safepay",
+   "name": "redwire",
    "current": 19,
    "previous": 1,
    "diff": 18
@@ -99,13 +99,13 @@
    "diff": 10
   },
   {
-   "name": "eclipse",
+   "name": "silentvault",
    "current": 9,
    "previous": 0,
    "diff": 9
   },
   {
-   "name": "silentvault",
+   "name": "eclipse",
    "current": 9,
    "previous": 0,
    "diff": 9
@@ -135,7 +135,7 @@
    "diff": 7
   },
   {
-   "name": "vexy ransomware",
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "dark project",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "kn0tt",
+   "name": "dark project",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -179,12 +179,6 @@
    "diff": 8
   },
   {
-   "name": "Taiwan",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "Netherlands",
    "current": 6,
    "previous": 0,
@@ -197,13 +191,19 @@
    "diff": 6
   },
   {
-   "name": "South Korea",
+   "name": "Taiwan",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "NZ",
+   "name": "South Korea",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -215,9 +215,9 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 2,
+   "name": "Canada",
+   "current": 10,
+   "previous": 6,
    "diff": 4
   }
  ],
@@ -253,15 +253,15 @@
    "diff": 10
   },
   {
-   "name": "Other",
-   "current": 24,
-   "previous": 16,
-   "diff": 8
-  },
-  {
    "name": "Transportation",
    "current": 20,
    "previous": 12,
+   "diff": 8
+  },
+  {
+   "name": "Other",
+   "current": 24,
+   "previous": 16,
    "diff": 8
   },
   {
@@ -277,9 +277,9 @@
    "diff": 6
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 12,
-   "previous": 9,
+   "name": "Energy & Utilities",
+   "current": 15,
+   "previous": 12,
    "diff": 3
   }
  ],
