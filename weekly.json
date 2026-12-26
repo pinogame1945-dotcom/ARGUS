@@ -111,25 +111,25 @@
    "diff": 7
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "interlock",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
    "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "interlock",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,15 +147,15 @@
    "diff": 4
   },
   {
-   "name": "rhysida",
-   "current": 13,
-   "previous": 9,
-   "diff": 4
-  },
-  {
    "name": "majinahanashi",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "rhysida",
+   "current": 13,
+   "previous": 9,
    "diff": 4
   }
  ],
@@ -203,21 +203,21 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 2,
+   "name": "IT",
+   "current": 4,
+   "previous": 1,
+   "diff": 3
+  },
+  {
+   "name": "NL",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
    "name": "France",
    "current": 5,
    "previous": 2,
-   "diff": 3
-  },
-  {
-   "name": "IT",
-   "current": 4,
-   "previous": 1,
    "diff": 3
   }
  ],
@@ -253,15 +253,15 @@
    "diff": 7
   },
   {
-   "name": "Hospitality",
-   "current": 17,
-   "previous": 11,
-   "diff": 6
-  },
-  {
    "name": "Education",
    "current": 15,
    "previous": 9,
+   "diff": 6
+  },
+  {
+   "name": "Hospitality",
+   "current": 17,
+   "previous": 11,
    "diff": 6
   },
   {
