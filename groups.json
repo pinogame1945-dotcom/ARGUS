@@ -677,11 +677,11 @@
   "top_sectors": [
    [
     "Professional Services",
-    68
+    69
    ],
    [
     "Manufacturing",
-    67
+    69
    ],
    [
     "Technology",
@@ -689,11 +689,11 @@
    ],
    [
     "Healthcare",
-    39
+    40
    ],
    [
     "Retail & E-Commerce",
-    29
+    30
    ]
   ]
  },
@@ -5836,39 +5836,10 @@
   ]
  },
  {
-  "name": "nokoyawa",
-  "total": 36,
-  "first_seen": "2023-01-05",
-  "last_seen": "2023-08-04",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Education",
-    3
-   ],
-   [
-    "Automotive",
-    1
-   ],
-   [
-    "Insurance",
-    1
-   ],
-   [
-    "Government & Defense",
-    1
-   ]
-  ]
- },
- {
   "name": "hyflock",
-  "total": 36,
+  "total": 37,
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "top_countries": [
    [
     "US",
@@ -5879,11 +5850,11 @@
     3
    ],
    [
-    "TR",
-    2
+    "VN",
+    3
    ],
    [
-    "VN",
+    "TR",
     2
    ],
    [
@@ -5911,6 +5882,35 @@
    [
     "Financial Services",
     3
+   ]
+  ]
+ },
+ {
+  "name": "nokoyawa",
+  "total": 36,
+  "first_seen": "2023-01-05",
+  "last_seen": "2023-08-04",
+  "top_countries": [],
+  "top_sectors": [
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Education",
+    3
+   ],
+   [
+    "Automotive",
+    1
+   ],
+   [
+    "Insurance",
+    1
+   ],
+   [
+    "Government & Defense",
+    1
    ]
   ]
  },

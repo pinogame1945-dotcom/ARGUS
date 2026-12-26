@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T09:22:15.679889+00:00",
+ "generated_at": "2026-12-26T10:22:02.734014+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32047,
-  "recent_30d": 2085,
+  "total": 32048,
+  "recent_30d": 2086,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -131,19 +131,19 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 657
+    "count": 650
    },
    {
     "name": "医療",
-    "count": 212
+    "count": 214
    },
    {
     "name": "専門サービス",
-    "count": 202
+    "count": 203
    },
    {
     "name": "製造業",
-    "count": 184
+    "count": 186
    },
    {
     "name": "テクノロジー",
@@ -151,7 +151,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 151
+    "count": 152
    },
    {
     "name": "その他",
@@ -171,7 +171,7 @@
    },
    {
     "name": "教育",
-    "count": 48
+    "count": 49
    },
    {
     "name": "宿泊・観光",
@@ -179,7 +179,7 @@
    },
    {
     "name": "エネルギー・公益",
-    "count": 41
+    "count": 42
    },
    {
     "name": "農業・食品",
@@ -501,12 +501,12 @@
    },
    {
     "month": "2026-12",
-    "count": 1971
+    "count": 1972
    }
   ],
   "jp_total": 214,
   "country_known_pct": 72.3,
-  "sector_known_pct": 76.5
+  "sector_known_pct": 76.9
  },
  "commercial_ok_only": {
   "total": 16949,
@@ -638,19 +638,19 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 500
+    "count": 493
    },
    {
     "name": "医療",
-    "count": 76
+    "count": 77
    },
    {
     "name": "専門サービス",
-    "count": 72
+    "count": 73
    },
    {
     "name": "製造業",
-    "count": 60
+    "count": 62
    },
    {
     "name": "テクノロジー",
@@ -662,7 +662,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 29
+    "count": 30
    },
    {
     "name": "その他",
@@ -682,11 +682,11 @@
    },
    {
     "name": "教育",
-    "count": 17
+    "count": 18
    },
    {
     "name": "エネルギー・公益",
-    "count": 17
+    "count": 18
    },
    {
     "name": "農業・食品",
@@ -945,6 +945,6 @@
   ],
   "jp_total": 3,
   "country_known_pct": 54.4,
-  "sector_known_pct": 53.8
+  "sector_known_pct": 54.5
  }
 }
