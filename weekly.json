@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 380,
+ "current_total": 381,
  "previous_total": 816,
- "change_pct": -53.4,
+ "change_pct": -53.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,13 +111,7 @@
    "diff": 7
   },
   {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "kn0tt",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -129,27 +123,33 @@
    "diff": 5
   },
   {
+   "name": "dark project",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "interlock",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "vexy",
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "spacebears",
    "current": 5,
    "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "majinahanashi",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -179,13 +179,13 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
+   "name": "NZ",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "NZ",
+   "name": "Netherlands",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -203,9 +203,9 @@
    "diff": 4
   },
   {
-   "name": "France",
-   "current": 5,
-   "previous": 2,
+   "name": "IT",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
@@ -215,9 +215,9 @@
    "diff": 3
   },
   {
-   "name": "IT",
-   "current": 4,
-   "previous": 1,
+   "name": "Canada",
+   "current": 9,
+   "previous": 6,
    "diff": 3
   }
  ],
@@ -235,15 +235,15 @@
    "diff": 9
   },
   {
+   "name": "Other",
+   "current": 24,
+   "previous": 16,
+   "diff": 8
+  },
+  {
    "name": "Transportation",
    "current": 19,
    "previous": 12,
-   "diff": 7
-  },
-  {
-   "name": "Other",
-   "current": 23,
-   "previous": 16,
    "diff": 7
   },
   {
@@ -253,15 +253,15 @@
    "diff": 7
   },
   {
-   "name": "Education",
-   "current": 15,
-   "previous": 9,
-   "diff": 6
-  },
-  {
    "name": "Hospitality",
    "current": 17,
    "previous": 11,
+   "diff": 6
+  },
+  {
+   "name": "Education",
+   "current": 15,
+   "previous": 9,
    "diff": 6
   },
   {
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Automotive",
-   "current": 1,
-   "previous": 1,
+   "name": "Agriculture and Food Production",
+   "current": 9,
+   "previous": 9,
    "diff": 0
   }
  ],

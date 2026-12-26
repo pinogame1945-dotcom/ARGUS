@@ -11084,6 +11084,48 @@
   ]
  },
  {
+  "name": "climax",
+  "total": 4,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "Philippines",
+    1
+   ],
+   [
+    "USA",
+    1
+   ],
+   [
+    "Italy",
+    1
+   ],
+   [
+    "Thailand",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Other",
+    1
+   ]
+  ]
+ },
+ {
   "name": "bonacigroup",
   "total": 3,
   "first_seen": "2021-10-04",
@@ -11524,40 +11566,6 @@
    ],
    [
     "Not Found",
-    1
-   ]
-  ]
- },
- {
-  "name": "climax",
-  "total": 3,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-22",
-  "top_countries": [
-   [
-    "Philippines",
-    1
-   ],
-   [
-    "USA",
-    1
-   ],
-   [
-    "Italy",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Manufacturing",
     1
    ]
   ]
