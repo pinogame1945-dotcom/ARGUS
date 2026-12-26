@@ -1,6 +1,6 @@
 {
  "note": "日本関連は推定分類であり、確定ではない。根拠スコア3以上を集計",
- "total_incidents": 32050,
+ "total_incidents": 32082,
  "japan_related": 218,
  "japan_candidates": 50,
  "group_count": 62,
@@ -205,7 +205,7 @@
  "reason_breakdown": {
   "country=JP": 214,
   "既知の日本企業名": 31,
-  "domain=.jp": 102,
+  "domain=.jp": 103,
   "漢字名（中国等と区別不可）": 1,
   "日本語ローマ字パターン": 4,
   "台帳登録": 29

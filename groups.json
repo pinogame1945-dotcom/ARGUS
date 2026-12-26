@@ -1,9 +1,9 @@
 [
  {
   "name": "qilin",
-  "total": 2363,
+  "total": 2364,
   "first_seen": "2022-10-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "top_countries": [
    [
     "US",
@@ -45,7 +45,7 @@
    ],
    [
     "Healthcare",
-    150
+    151
    ]
   ]
  },
@@ -1990,11 +1990,11 @@
     1
    ],
    [
-    "GB",
+    "USA",
     1
    ],
    [
-    "SE",
+    "GB",
     1
    ]
   ],
@@ -4209,6 +4209,56 @@
   ]
  },
  {
+  "name": "nitrogen",
+  "total": 59,
+  "first_seen": "2024-10-25",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    19
+   ],
+   [
+    "CA",
+    3
+   ],
+   [
+    "USA",
+    3
+   ],
+   [
+    "FR",
+    1
+   ],
+   [
+    "TW",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    13
+   ],
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Retail & E-Commerce",
+    3
+   ],
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Financial Services",
+    2
+   ]
+  ]
+ },
+ {
   "name": "warlock",
   "total": 59,
   "first_seen": "2025-08-17",
@@ -4493,52 +4543,6 @@
    [
     "Education",
     1
-   ]
-  ]
- },
- {
-  "name": "nitrogen",
-  "total": 55,
-  "first_seen": "2024-10-25",
-  "last_seen": "2026-10-19",
-  "top_countries": [
-   [
-    "US",
-    18
-   ],
-   [
-    "CA",
-    3
-   ],
-   [
-    "FR",
-    1
-   ],
-   [
-    "TW",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    12
-   ],
-   [
-    "Professional Services",
-    4
-   ],
-   [
-    "Retail & E-Commerce",
-    3
-   ],
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Hospitality",
-    2
    ]
   ]
  },
@@ -4839,6 +4843,56 @@
    [
     "Hospitality",
     3
+   ]
+  ]
+ },
+ {
+  "name": "gunra",
+  "total": 51,
+  "first_seen": "2025-08-18",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "KR",
+    6
+   ],
+   [
+    "ES",
+    4
+   ],
+   [
+    "BR",
+    3
+   ],
+   [
+    "HK",
+    3
+   ],
+   [
+    "TH",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    9
+   ],
+   [
+    "Professional Services",
+    8
+   ],
+   [
+    "Healthcare",
+    5
+   ],
+   [
+    "Financial Services",
+    4
+   ],
+   [
+    "Technology",
+    4
    ]
   ]
  },
@@ -5373,56 +5427,6 @@
   ]
  },
  {
-  "name": "gunra",
-  "total": 41,
-  "first_seen": "2025-08-18",
-  "last_seen": "2026-09-04",
-  "top_countries": [
-   [
-    "KR",
-    6
-   ],
-   [
-    "ES",
-    4
-   ],
-   [
-    "BR",
-    3
-   ],
-   [
-    "HK",
-    3
-   ],
-   [
-    "TH",
-    3
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    9
-   ],
-   [
-    "Professional Services",
-    7
-   ],
-   [
-    "Healthcare",
-    5
-   ],
-   [
-    "Financial Services",
-    4
-   ],
-   [
-    "Technology",
-    4
-   ]
-  ]
- },
- {
   "name": "majinahanashi",
   "total": 40,
   "first_seen": "2026-08-12",
@@ -5757,6 +5761,56 @@
   ]
  },
  {
+  "name": "hyflock",
+  "total": 38,
+  "first_seen": "2026-10-13",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "US",
+    4
+   ],
+   [
+    "IN",
+    3
+   ],
+   [
+    "VN",
+    3
+   ],
+   [
+    "TR",
+    2
+   ],
+   [
+    "FR",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Government & Defense",
+    6
+   ],
+   [
+    "Not Found",
+    6
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "knight",
   "total": 37,
   "first_seen": "2023-07-09",
@@ -5832,56 +5886,6 @@
    [
     "Manufacturing",
     2
-   ]
-  ]
- },
- {
-  "name": "hyflock",
-  "total": 37,
-  "first_seen": "2026-10-13",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "US",
-    4
-   ],
-   [
-    "IN",
-    3
-   ],
-   [
-    "VN",
-    3
-   ],
-   [
-    "TR",
-    2
-   ],
-   [
-    "FR",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    6
-   ],
-   [
-    "Government & Defense",
-    6
-   ],
-   [
-    "Not Found",
-    6
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Financial Services",
-    3
    ]
   ]
  },
@@ -5990,6 +5994,56 @@
    [
     "Automotive",
     1
+   ]
+  ]
+ },
+ {
+  "name": "silentvault",
+  "total": 35,
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "USA",
+    8
+   ],
+   [
+    "US",
+    6
+   ],
+   [
+    "GB",
+    2
+   ],
+   [
+    "DE",
+    1
+   ],
+   [
+    "China",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    15
+   ],
+   [
+    "Retail & E-Commerce",
+    6
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Agriculture and Food Production",
+    3
+   ],
+   [
+    "Healthcare",
+    2
    ]
   ]
  },
@@ -6840,48 +6894,6 @@
    [
     "Not Found",
     2
-   ]
-  ]
- },
- {
-  "name": "silentvault",
-  "total": 26,
-  "first_seen": "2026-11-19",
-  "last_seen": "2026-12-12",
-  "top_countries": [
-   [
-    "US",
-    6
-   ],
-   [
-    "GB",
-    2
-   ],
-   [
-    "DE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Not Found",
-    15
-   ],
-   [
-    "Retail & E-Commerce",
-    3
-   ],
-   [
-    "Agriculture and Food Production",
-    2
-   ],
-   [
-    "Manufacturing",
-    2
-   ],
-   [
-    "Healthcare",
-    1
    ]
   ]
  },
@@ -10081,6 +10093,36 @@
   "top_sectors": [
    [
     "Technology",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "exodus",
+  "total": 7,
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "top_countries": [
+   [
+    "MX",
+    6
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ],
+   [
+    "Government & Defense",
+    1
+   ],
+   [
+    "Education",
     1
    ]
   ]

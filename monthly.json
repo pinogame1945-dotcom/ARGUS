@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2088,
+ "current_total": 2120,
  "previous_total": 1274,
- "change_pct": 63.9,
+ "change_pct": 66.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 99
+   "count": 100
   },
   {
    "name": "medusalocker",
@@ -136,9 +136,9 @@
   },
   {
    "name": "qilin",
-   "current": 99,
+   "current": 100,
    "previous": 81,
-   "diff": 18
+   "diff": 19
   },
   {
    "name": "sanguis",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 140,
+   "current": 152,
    "previous": 0,
-   "diff": 140
+   "diff": 152
   },
   {
    "name": "GB",
@@ -191,60 +191,60 @@
    "diff": 24
   },
   {
-   "name": "Brazil",
-   "current": 19,
-   "previous": 0,
-   "diff": 19
-  },
-  {
    "name": "BR",
    "current": 35,
    "previous": 16,
    "diff": 19
   },
   {
-   "name": "Germany",
-   "current": 16,
+   "name": "Brazil",
+   "current": 19,
    "previous": 0,
-   "diff": 16
+   "diff": 19
+  },
+  {
+   "name": "Germany",
+   "current": 18,
+   "previous": 0,
+   "diff": 18
+  },
+  {
+   "name": "India",
+   "current": 15,
+   "previous": 0,
+   "diff": 15
   },
   {
    "name": "Canada",
    "current": 15,
    "previous": 0,
    "diff": 15
-  },
-  {
-   "name": "India",
-   "current": 14,
-   "previous": 0,
-   "diff": 14
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 482,
+   "current": 491,
    "previous": 1,
-   "diff": 481
+   "diff": 490
   },
   {
    "name": "Healthcare",
-   "current": 214,
+   "current": 217,
    "previous": 155,
-   "diff": 59
+   "diff": 62
   },
   {
    "name": "Professional Services",
-   "current": 203,
+   "current": 204,
    "previous": 152,
-   "diff": 51
+   "diff": 52
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 152,
+   "current": 156,
    "previous": 113,
-   "diff": 39
+   "diff": 43
   },
   {
    "name": "Not Found",
@@ -254,33 +254,33 @@
   },
   {
    "name": "Government & Defense",
-   "current": 61,
+   "current": 62,
    "previous": 35,
-   "diff": 26
+   "diff": 27
   },
   {
    "name": "Transportation",
-   "current": 62,
+   "current": 63,
    "previous": 39,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "Technology",
-   "current": 162,
+   "current": 163,
    "previous": 141,
-   "diff": 21
+   "diff": 22
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 39,
+   "current": 40,
    "previous": 21,
-   "diff": 18
+   "diff": 19
   },
   {
-   "name": "Hospitality",
-   "current": 47,
-   "previous": 32,
-   "diff": 15
+   "name": "Financial Services",
+   "current": 100,
+   "previous": 83,
+   "diff": 17
   }
  ],
  "new_groups": [
@@ -296,6 +296,7 @@
   "black-eris",
   "booba team",
   "climax",
+  "exodus",
   "gorgona",
   "h4x0r laab",
   "iah647",

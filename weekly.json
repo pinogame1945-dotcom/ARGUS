@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 394,
+ "current_total": 426,
  "previous_total": 816,
- "change_pct": -51.7,
+ "change_pct": -47.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -23,16 +23,20 @@
    "count": 19
   },
   {
+   "name": "qilin",
+   "count": 17
+  },
+  {
    "name": "everest",
    "count": 17
   },
   {
-   "name": "qilin",
-   "count": 16
-  },
-  {
    "name": "rhysida",
    "count": 13
+  },
+  {
+   "name": "gunra",
+   "count": 10
   },
   {
    "name": "incransom",
@@ -51,20 +55,16 @@
    "count": 9
   },
   {
+   "name": "silentvault",
+   "count": 9
+  },
+  {
    "name": "x corp",
    "count": 7
   },
   {
    "name": "global secret group",
    "count": 7
-  },
-  {
-   "name": "play",
-   "count": 7
-  },
-  {
-   "name": "whitearmor",
-   "count": 5
   }
  ],
  "group_contribution": [
@@ -87,6 +87,18 @@
    "diff": 17
   },
   {
+   "name": "gunra",
+   "current": 10,
+   "previous": 0,
+   "diff": 10
+  },
+  {
+   "name": "silentvault",
+   "current": 9,
+   "previous": 0,
+   "diff": 9
+  },
+  {
    "name": "eclipse",
    "current": 9,
    "previous": 0,
@@ -105,28 +117,16 @@
    "diff": 7
   },
   {
-   "name": "global secret group",
+   "name": "exodus",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "interlock",
-   "current": 5,
+   "name": "global secret group",
+   "current": 7,
    "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
+   "diff": 7
   },
   {
    "name": "vexy ransomware",
@@ -141,36 +141,42 @@
    "diff": 5
   },
   {
-   "name": "lockbit5",
-   "current": 9,
-   "previous": 5,
-   "diff": 4
-  },
-  {
-   "name": "rhysida",
-   "current": 13,
-   "previous": 9,
-   "diff": 4
-  },
-  {
-   "name": "spacebears",
+   "name": "vexy",
    "current": 5,
-   "previous": 1,
-   "diff": 4
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "interlock",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 120,
+   "current": 131,
    "previous": 20,
-   "diff": 100
+   "diff": 111
   },
   {
    "name": "Germany",
-   "current": 12,
+   "current": 14,
    "previous": 4,
-   "diff": 8
+   "diff": 10
+  },
+  {
+   "name": "Netherlands",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
   },
   {
    "name": "AU",
@@ -179,10 +185,10 @@
    "diff": 6
   },
   {
-   "name": "Netherlands",
-   "current": 5,
+   "name": "Taiwan",
+   "current": 6,
    "previous": 0,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "NZ",
@@ -191,10 +197,16 @@
    "diff": 5
   },
   {
-   "name": "Taiwan",
+   "name": "South Korea",
    "current": 5,
    "previous": 0,
    "diff": 5
+  },
+  {
+   "name": "MX",
+   "current": 6,
+   "previous": 2,
+   "diff": 4
   },
   {
    "name": "DE",
@@ -203,42 +215,36 @@
    "diff": 4
   },
   {
-   "name": "France",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
-   "name": "IT",
-   "current": 4,
-   "previous": 1,
+   "name": "Canada",
+   "current": 9,
+   "previous": 6,
    "diff": 3
   }
  ],
  "sector_bias": [
   {
    "name": "Professional Services",
-   "current": 52,
+   "current": 53,
    "previous": 30,
-   "diff": 22
+   "diff": 23
   },
   {
    "name": "Manufacturing",
-   "current": 48,
+   "current": 51,
    "previous": 35,
-   "diff": 13
+   "diff": 16
   },
   {
    "name": "Healthcare",
-   "current": 52,
+   "current": 55,
    "previous": 43,
-   "diff": 9
+   "diff": 12
+  },
+  {
+   "name": "Transportation",
+   "current": 20,
+   "previous": 12,
+   "diff": 8
   },
   {
    "name": "Other",
@@ -248,14 +254,14 @@
   },
   {
    "name": "Education",
-   "current": 16,
+   "current": 17,
    "previous": 9,
-   "diff": 7
+   "diff": 8
   },
   {
-   "name": "Transportation",
-   "current": 19,
-   "previous": 12,
+   "name": "Retail & E-Commerce",
+   "current": 24,
+   "previous": 17,
    "diff": 7
   },
   {
@@ -265,27 +271,22 @@
    "diff": 6
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 20,
-   "previous": 17,
-   "diff": 3
-  },
-  {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Financial Services",
-   "current": 27,
+   "current": 31,
    "previous": 26,
-   "diff": 1
+   "diff": 5
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 14,
+   "previous": 12,
+   "diff": 2
   }
  ],
  "new_groups": [
   "abyss-data",
   "ammit",
+  "exodus",
   "ivy glimmer",
   "kn0tt",
   "leaknet",

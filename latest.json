@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:22:01.332403+00:00",
+ "generated_at": "2026-12-26T14:22:12.411119+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-13",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 15
+   "count": 47
   }
  ],
  "active_groups_7d": [
@@ -76,16 +76,20 @@
    "count": 19
   },
   {
+   "name": "qilin",
+   "count": 17
+  },
+  {
    "name": "everest",
    "count": 17
   },
   {
-   "name": "qilin",
-   "count": 16
-  },
-  {
    "name": "rhysida",
    "count": 13
+  },
+  {
+   "name": "gunra",
+   "count": 10
   },
   {
    "name": "incransom",
@@ -104,20 +108,16 @@
    "count": 9
   },
   {
+   "name": "silentvault",
+   "count": 9
+  },
+  {
    "name": "x corp",
    "count": 7
   },
   {
    "name": "global secret group",
    "count": 7
-  },
-  {
-   "name": "play",
-   "count": 7
-  },
-  {
-   "name": "whitearmor",
-   "count": 5
   }
  ]
 }
