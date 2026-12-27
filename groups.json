@@ -8376,6 +8376,44 @@
   ]
  },
  {
+  "name": "everstake",
+  "total": 17,
+  "first_seen": "2026-10-29",
+  "last_seen": "2026-12-27",
+  "top_countries": [
+   [
+    "US",
+    1
+   ],
+   [
+    "JP",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    10
+   ],
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Retail & E-Commerce",
+    2
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Healthcare",
+    1
+   ]
+  ]
+ },
+ {
   "name": "sanguis",
   "total": 17,
   "first_seen": "2026-12-15",
@@ -8517,40 +8555,6 @@
    ],
    [
     "Technology",
-    1
-   ]
-  ]
- },
- {
-  "name": "everstake",
-  "total": 16,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "US",
-    1
-   ],
-   [
-    "JP",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Not Found",
-    10
-   ],
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Retail & E-Commerce",
-    2
-   ],
-   [
-    "Manufacturing",
     1
    ]
   ]
