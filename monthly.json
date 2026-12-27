@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "alduin",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
-  },
-  {
    "name": "n0n",
    "current": 163,
    "previous": 124,
+   "diff": 39
+  },
+  {
+   "name": "alduin",
+   "current": 39,
+   "previous": 0,
    "diff": 39
   },
   {
@@ -209,13 +209,13 @@
    "diff": 19
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -235,15 +235,15 @@
    "diff": 69
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 162,
-   "previous": 113,
-   "diff": 49
-  },
-  {
    "name": "Professional Services",
    "current": 202,
    "previous": 153,
+   "diff": 49
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 162,
+   "previous": 113,
    "diff": 49
   },
   {
