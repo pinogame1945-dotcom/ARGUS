@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2170,
- "previous_total": 1274,
- "change_pct": 70.3,
+ "current_total": 2151,
+ "previous_total": 1270,
+ "change_pct": 69.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 109
+   "count": 108
   },
   {
    "name": "medusalocker",
@@ -36,11 +36,11 @@
   },
   {
    "name": "incransom",
-   "count": 49
+   "count": 46
   },
   {
    "name": "rhysida",
-   "count": 42
+   "count": 41
   },
   {
    "name": "alduin",
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "n0n",
-   "current": 163,
-   "previous": 124,
-   "diff": 39
-  },
-  {
    "name": "alduin",
    "current": 39,
    "previous": 0,
+   "diff": 39
+  },
+  {
+   "name": "n0n",
+   "current": 163,
+   "previous": 124,
    "diff": 39
   },
   {
@@ -124,18 +124,18 @@
   },
   {
    "name": "qilin",
-   "current": 109,
-   "previous": 81,
-   "diff": 28
+   "current": 108,
+   "previous": 82,
+   "diff": 26
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 576,
-   "previous": 180,
-   "diff": 396
+   "current": 573,
+   "previous": 176,
+   "diff": 397
   },
   {
    "name": "USA",
@@ -174,27 +174,27 @@
   },
   {
    "name": "GB",
-   "current": 99,
+   "current": 98,
    "previous": 41,
-   "diff": 58
+   "diff": 57
   },
   {
    "name": "CH",
-   "current": 43,
-   "previous": 11,
-   "diff": 32
+   "current": 42,
+   "previous": 12,
+   "diff": 30
+  },
+  {
+   "name": "FR",
+   "current": 45,
+   "previous": 20,
+   "diff": 25
   },
   {
    "name": "Germany",
    "current": 25,
    "previous": 0,
    "diff": 25
-  },
-  {
-   "name": "FR",
-   "current": 45,
-   "previous": 21,
-   "diff": 24
   },
   {
    "name": "Brazil",
@@ -209,13 +209,13 @@
    "diff": 19
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -230,15 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 223,
-   "previous": 155,
+   "current": 222,
+   "previous": 154,
    "diff": 68
-  },
-  {
-   "name": "Professional Services",
-   "current": 207,
-   "previous": 152,
-   "diff": 55
   },
   {
    "name": "Retail & E-Commerce",
@@ -247,16 +241,16 @@
    "diff": 48
   },
   {
-   "name": "Not Found",
-   "current": 168,
-   "previous": 133,
-   "diff": 35
+   "name": "Professional Services",
+   "current": 201,
+   "previous": 153,
+   "diff": 48
   },
   {
-   "name": "Technology",
+   "name": "Not Found",
    "current": 168,
-   "previous": 141,
-   "diff": 27
+   "previous": 130,
+   "diff": 38
   },
   {
    "name": "Government & Defense",
@@ -267,20 +261,26 @@
   {
    "name": "Transportation",
    "current": 63,
-   "previous": 39,
-   "diff": 24
+   "previous": 37,
+   "diff": 26
+  },
+  {
+   "name": "Technology",
+   "current": 166,
+   "previous": 141,
+   "diff": 25
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 42,
-   "previous": 21,
-   "diff": 21
+   "current": 41,
+   "previous": 22,
+   "diff": 19
   },
   {
    "name": "Financial Services",
-   "current": 102,
+   "current": 101,
    "previous": 83,
-   "diff": 19
+   "diff": 18
   }
  ],
  "new_groups": [
@@ -311,7 +311,6 @@
   "onslaught",
   "osiris2026",
   "paradox",
-  "puppeteer",
   "redwire",
   "rooklocker",
   "run some wares",

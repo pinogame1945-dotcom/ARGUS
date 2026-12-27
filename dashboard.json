@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T23:45:06.015287+00:00",
+ "generated_at": "2026-12-27T00:40:56.932143+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32132,
-  "recent_30d": 2170,
+  "recent_30d": 2151,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 109
+    "count": 108
    },
    {
     "name": "medusalocker",
@@ -35,11 +35,11 @@
    },
    {
     "name": "incransom",
-    "count": 49
+    "count": 46
    },
    {
     "name": "rhysida",
-    "count": 42
+    "count": 41
    },
    {
     "name": "alduin",
@@ -69,23 +69,23 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 662
+    "count": 656
    },
    {
     "name": "不明",
-    "count": 576
+    "count": 573
    },
    {
     "name": "イギリス",
-    "count": 107
+    "count": 106
    },
    {
     "name": "ドイツ",
-    "count": 84
+    "count": 83
    },
    {
     "name": "カナダ",
-    "count": 58
+    "count": 57
    },
    {
     "name": "ブラジル",
@@ -97,26 +97,26 @@
    },
    {
     "name": "スイス",
-    "count": 46
+    "count": 45
    },
    {
     "name": "イタリア",
-    "count": 38
+    "count": 37
    },
    {
     "name": "インド",
-    "count": 36
+    "count": 35
    },
    {
     "name": "オーストラリア",
     "count": 28
    },
    {
-    "name": "スペイン",
-    "count": 26
+    "name": "メキシコ",
+    "count": 25
    },
    {
-    "name": "メキシコ",
+    "name": "スペイン",
     "count": 25
    },
    {
@@ -135,19 +135,19 @@
    },
    {
     "name": "医療",
-    "count": 223
+    "count": 222
    },
    {
     "name": "専門サービス",
-    "count": 207
+    "count": 201
    },
    {
     "name": "製造業",
-    "count": 196
+    "count": 193
    },
    {
     "name": "テクノロジー",
-    "count": 168
+    "count": 166
    },
    {
     "name": "小売・EC",
@@ -155,11 +155,11 @@
    },
    {
     "name": "その他",
-    "count": 112
+    "count": 110
    },
    {
     "name": "金融",
-    "count": 102
+    "count": 101
    },
    {
     "name": "運輸",
@@ -171,19 +171,19 @@
    },
    {
     "name": "教育",
-    "count": 53
+    "count": 52
    },
    {
     "name": "宿泊・観光",
-    "count": 48
+    "count": 47
    },
    {
     "name": "エネルギー・公益",
-    "count": 46
+    "count": 45
    },
    {
     "name": "農業・食品",
-    "count": 42
+    "count": 41
    },
    {
     "name": "建設",
@@ -505,8 +505,8 @@
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 73.5,
-  "sector_known_pct": 76.6
+  "country_known_pct": 73.4,
+  "sector_known_pct": 76.4
  },
  "commercial_ok_only": {
   "total": 17051,

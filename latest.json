@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-26T23:45:06.381099+00:00",
+ "generated_at": "2026-12-27T00:40:57.298044+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-13",
-   "count": 37
-  },
   {
    "date": "2026-12-14",
    "count": 66
@@ -56,6 +52,10 @@
   {
    "date": "2026-12-26",
    "count": 97
+  },
+  {
+   "date": "2026-12-27",
+   "count": 0
   }
  ],
  "active_groups_7d": [
@@ -69,7 +69,7 @@
   },
   {
    "name": "qilin",
-   "count": 26
+   "count": 25
   },
   {
    "name": "n0n",
@@ -88,10 +88,6 @@
    "count": 17
   },
   {
-   "name": "rhysida",
-   "count": 13
-  },
-  {
    "name": "exodus",
    "count": 13
   },
@@ -100,15 +96,7 @@
    "count": 10
   },
   {
-   "name": "incransom",
-   "count": 9
-  },
-  {
-   "name": "lockbit5",
-   "count": 9
-  },
-  {
-   "name": "eclipse",
+   "name": "rhysida",
    "count": 9
   },
   {
@@ -116,7 +104,19 @@
    "count": 9
   },
   {
-   "name": "x corp",
+   "name": "eclipse",
+   "count": 8
+  },
+  {
+   "name": "incransom",
+   "count": 8
+  },
+  {
+   "name": "lockbit5",
+   "count": 8
+  },
+  {
+   "name": "global secret group",
    "count": 7
   }
  ]
