@@ -8598,6 +8598,56 @@
   ]
  },
  {
+  "name": "wasp",
+  "total": 16,
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "top_countries": [
+   [
+    "US",
+    9
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "IT",
+    1
+   ],
+   [
+    "GB",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    7
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Education",
+    1
+   ],
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "azroteam",
   "total": 15,
   "first_seen": "2021-09-09",

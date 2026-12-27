@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2183,
+ "current_total": 2199,
  "previous_total": 1270,
- "change_pct": 71.9,
+ "change_pct": 73.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -153,7 +153,7 @@
    "diff": 17
   },
   {
-   "name": "gorgona",
+   "name": "wasp",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -174,21 +174,21 @@
   },
   {
    "name": "GB",
-   "current": 98,
+   "current": 99,
    "previous": 41,
-   "diff": 57
+   "diff": 58
   },
   {
    "name": "CH",
-   "current": 42,
+   "current": 43,
    "previous": 12,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "FR",
-   "current": 45,
+   "current": 46,
    "previous": 20,
-   "diff": 25
+   "diff": 26
   },
   {
    "name": "Germany",
@@ -197,25 +197,25 @@
    "diff": 25
   },
   {
+   "name": "BR",
+   "current": 37,
+   "previous": 16,
+   "diff": 21
+  },
+  {
    "name": "Brazil",
    "current": 20,
    "previous": 0,
    "diff": 20
   },
   {
-   "name": "BR",
-   "current": 36,
-   "previous": 16,
-   "diff": 20
-  },
-  {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -230,15 +230,15 @@
   },
   {
    "name": "Healthcare",
-   "current": 228,
+   "current": 232,
    "previous": 154,
-   "diff": 74
+   "diff": 78
   },
   {
    "name": "Professional Services",
-   "current": 218,
+   "current": 220,
    "previous": 153,
-   "diff": 65
+   "diff": 67
   },
   {
    "name": "Retail & E-Commerce",
@@ -254,15 +254,15 @@
   },
   {
    "name": "Government & Defense",
-   "current": 65,
+   "current": 72,
    "previous": 35,
-   "diff": 30
+   "diff": 37
   },
   {
    "name": "Transportation",
-   "current": 67,
+   "current": 68,
    "previous": 37,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "Technology",
@@ -272,9 +272,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 105,
+   "current": 106,
    "previous": 83,
-   "diff": 22
+   "diff": 23
   },
   {
    "name": "Manufacturing",
@@ -331,6 +331,7 @@
   "vantacore",
   "ven0m",
   "vexy",
+  "wasp",
   "x corp"
  ],
  "jp_current": 14
