@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T04:23:51.864041+00:00",
+ "generated_at": "2026-12-27T05:22:29.097558+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32133,
-  "recent_30d": 2152,
+  "total": 32134,
+  "recent_30d": 2153,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -73,7 +73,7 @@
    },
    {
     "name": "不明",
-    "count": 573
+    "count": 574
    },
    {
     "name": "イギリス",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 667
+    "count": 668
    },
    {
     "name": "医療",
@@ -501,12 +501,12 @@
    },
    {
     "month": "2026-12",
-    "count": 2057
+    "count": 2058
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 73.4,
-  "sector_known_pct": 77.0
+  "country_known_pct": 73.3,
+  "sector_known_pct": 77.1
  },
  "commercial_ok_only": {
   "total": 17051,
