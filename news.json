@@ -1,7 +1,146 @@
 {
- "generated_at": "2026-12-27T02:25:43.900256+00:00",
- "total": 152,
+ "generated_at": "2026-12-27T02:44:39.599975+00:00",
+ "total": 155,
  "articles": [
+  {
+   "id": "20261227-010",
+   "title": "Java向けSSHライブラリApache MINA SSHDに脆弱性6件　認証の回避やサービス停止に注意",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Apache MINAプロジェクトはSSHライブラリMINA SSHDに関する6件の脆弱性を公表した。認証の検証不備や他ユーザーへのなりすまし、認証前のサービス停止などが含まれる。Java製アプリケーションに組み込まれたライブラリも更新対象となる。",
+   "tags": [
+    "Apache MINA SSHD",
+    "SSH",
+    "Java",
+    "SFTP"
+   ],
+   "sources": [
+    {
+     "name": "Apache MINA SSHD：2.21.0リリースノート",
+     "url": "https://github.com/apache/mina-sshd/releases/tag/sshd-2.21.0"
+    },
+    {
+     "name": "Apache MINA SSHD：配布ページ",
+     "url": "https://mina.apache.org/sshd-project/downloads.html"
+    },
+    {
+     "name": "Apache MINA：CVE-2026-113878 公開勧告",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/26/7"
+    },
+    {
+     "name": "Apache MINA：CVE-2026-120321 公開勧告",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/26/8"
+    },
+    {
+     "name": "Apache MINA：CVE-2026-124322 公開勧告",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/26/9"
+    },
+    {
+     "name": "Apache MINA：CVE-2026-133125 公開勧告",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/26/10"
+    },
+    {
+     "name": "Apache MINA：CVE-2026-145781 公開勧告",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/26/11"
+    },
+    {
+     "name": "Apache MINA：CVE-2026-147699 公開勧告",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/26/12"
+    }
+   ],
+   "created_at": "2026-12-27T09:01:47+09:00",
+   "updated_at": "2026-12-27T09:01:47+09:00",
+   "published_at": "2026-12-27T11:43:43+09:00",
+   "html": "<p>Apache MINAプロジェクトは2026年12月26日、JavaアプリケーションにSSHのクライアント・サーバー機能を組み込むためのライブラリ「Apache MINA SSHD」に関する脆弱性6件を公表した。修正版は2.21.0および開発版3.0.0-M8で、いずれも12月17日に公開されている。</p>\n<h2 id=\"SSHの認証処理に2件の不備\">SSHの認証処理に2件の不備</h2>\n<ul><li>CVE-2026-113878（CVSS v3.1：8.1）：Kerberosなどを利用するGSSAPI認証のサーバー側実装で、認証時のデータの完全性を検証するMIC（Message Integrity Code）の確認が回避されるおそれがある。</li><li>CVE-2026-145781（8.1）：サーバーの認証処理における状態管理に不備があり、ログイン試行回数の制限を回避される可能性がある。公開鍵の認証結果をキャッシュする特定の実装では、自分の鍵を持つ利用者が別の利用者になりすますおそれもある。</li></ul>\n<p>いずれもSSHサーバー側の問題であり、利用している認証方式や実装を確認する必要がある。</p>\n<h2 id=\"認証前のサービス停止-ファイル転送障害\">認証前のサービス停止、ファイル転送障害</h2>\n<p>CVE-2026-133125（7.5）は、ログインが成立する前の段階でJavaプロセスのメモリが枯渇し、サービスが停止するおそれがある。外部から接続可能なSSHサーバーは優先して対応する。</p>\n<p>このほか、SFTPのエラー処理でファイルハンドルが解放されず、利用可能なリソースが不足する問題（CVE-2026-120321）、WinSCPとの互換性のために備えられたSCPサーバー側機能でメモリが枯渇する問題（CVE-2026-124322）がある。</p>\n<p>クライアント側ではCVE-2026-147699が公表された。初期の鍵交換が完了する前の処理に不備があり、通信経路上の攻撃者から受け取ったデータをSSHクライアントが正しくない状態で処理する可能性がある。開発元の勧告には、実環境での悪用が確認されたとの報告はない。</p>\n<h2 id=\"組み込みライブラリの更新が必要\">組み込みライブラリの更新が必要</h2>\n<p>対象は2.20.1以前の各該当バージョン、および3.0.0-M1からM7まで。2系は最新の2.21.0、3系の開発版を利用している環境はM8以降へ更新する。3系は2系とのAPI互換性がないため、修正目的だけで直接メジャーバージョンを変更する必要はない。</p>\n<p>MINA SSHDはOS標準のSSHサービスとは別に、Javaアプリケーションのファイル転送やリモート接続機能として使われる。Mavenなどの依存関係やSBOMを確認し、組み込まれたライブラリを特定する。製品に同梱されている場合は製造元の修正版を確認し、自社開発の場合はライブラリ更新後の成果物を再配備する。</p>\n<p>更新までの間はSSHサービスへの接続元を業務上必要な範囲に制限する。更新後は認証方式ごとのログイン制御、SFTP・SCPの転送機能、プロセスの稼働状況を確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://github.com/apache/mina-sshd/releases/tag/sshd-2.21.0\" rel=\"noopener\">Apache MINA SSHD：2.21.0リリースノート</a></li><li><a href=\"https://mina.apache.org/sshd-project/downloads.html\" rel=\"noopener\">Apache MINA SSHD：配布ページ</a></li><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/26/7\" rel=\"noopener\">Apache MINA：CVE-2026-113878 公開勧告</a></li><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/26/8\" rel=\"noopener\">Apache MINA：CVE-2026-120321 公開勧告</a></li><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/26/9\" rel=\"noopener\">Apache MINA：CVE-2026-124322 公開勧告</a></li><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/26/10\" rel=\"noopener\">Apache MINA：CVE-2026-133125 公開勧告</a></li><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/26/11\" rel=\"noopener\">Apache MINA：CVE-2026-145781 公開勧告</a></li><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/26/12\" rel=\"noopener\">Apache MINA：CVE-2026-147699 公開勧告</a></li></ul>"
+  },
+  {
+   "id": "20261227-011",
+   "title": "高齢者介護の電子記録基盤PointClickCareが停止　投薬記録のバックアップ配信にも影響",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "PointClickCareは12月26日、介護施設向け電子健康記録基盤の停止がセキュリティインシデントによるものと確認し、段階的な復旧を開始した。薬局連携や投薬記録のバックアップ配信も障害対象となっている。",
+   "tags": [
+    "PointClickCare",
+    "healthcare",
+    "SaaS",
+    "BCP"
+   ],
+   "sources": [
+    {
+     "name": "PointClickCare：障害情報（Service Disruption）",
+     "url": "https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157"
+    },
+    {
+     "name": "PointClickCare：SaaS稼働状況",
+     "url": "https://status.pointclickcare.com/"
+    },
+    {
+     "name": "PointClickCare：電子投薬記録 eMAR",
+     "url": "https://pointclickcare.com/products/emar/"
+    },
+    {
+     "name": "PointClickCare：QuickMAR製品情報",
+     "url": "https://pointclickcare.com/products/quickmar-senior-living/"
+    },
+    {
+     "name": "PointClickCare：eMAR Backup利用ガイド（2014年版）",
+     "url": "https://pages.pointclickcare.com/rs/740-IBO-752/images/PointClickCare_eMAR_Backup_User_Guide.pdf"
+    }
+   ],
+   "created_at": "2026-12-27T10:03:42+09:00",
+   "updated_at": "2026-12-27T10:03:42+09:00",
+   "published_at": "2026-12-27T11:43:43+09:00",
+   "html": "<p>北米の介護施設向けクラウドサービスを提供するPointClickCareは2026年12月26日（米東部時間）、電子健康記録（EHR）基盤のサービス停止についてセキュリティインシデントであることを確認したと発表した。介護記録に加え、薬局との連携や投薬管理、バックアップ記録の配信にも影響が及んでいる。</p>\n<h2 id=\"25日から停止-段階的に復旧\">25日から停止、段階的に復旧</h2>\n<p>同社は25日午前5時ごろからサービス障害を調査し、同日14時にSenior Care EHRに関する不審な活動の検知と予防的な停止を公表した。利用施設には、あらかじめ定めたシステム停止時の業務手順を直ちに開始するよう求めた。</p>\n<p>26日14時4分には、社内のセキュリティチームと外部の専門家による確認を終え、段階的な復旧を進めていると発表した。同日18時56分（日本時間27日8時56分）の更新でも復旧作業は継続している。インシデントの具体的な原因、情報漏えいの有無、影響を受けた施設数は公表されていない。</p>\n<h2 id=\"投薬管理と薬局連携も障害対象\">投薬管理と薬局連携も障害対象</h2>\n<p>EHRには入居者の健康状態や介護に関する記録が集約される。PointClickCareの電子投薬記録（eMAR）は、投薬予定、実施状況、薬剤情報を現場の職員が参照し、記録するための機能である。QuickMARは薬局への発注や電子的な処方情報の連携にも用いられる。</p>\n<p>公式稼働状況では、Senior Care EHR本体のほか、QuickMAR、QuickMAR RX/Interface、Pharmacy Connect、シングルサインオン、ファイル交換などがサービス停止の対象となっている。米国・カナダ向けのeMAR Backup Deliveryも停止と表示されている。通常の記録閲覧だけでなく、新しいバックアップの受け取りにも制約が生じる構成である。</p>\n<h2 id=\"障害時の業務継続と復旧後の記録\">障害時の業務継続と復旧後の記録</h2>\n<p>同社の2014年版eMAR Backup利用ガイドでは、施設内の端末に投薬・処置記録を定期保存し、システムが利用できない間は印刷した記録に実施内容を書き込み、復旧後に電子記録へ反映する運用を示している。また現行のQuickMAR製品案内には、通信断に備えたオフライン機能がある。ただし、今回のサービス停止中に各施設がそれらを利用できているかは明らかになっていない。</p>\n<p>介護・医療施設がクラウドサービスを利用する場合、障害時に参照できる記録の最終更新時刻と保管場所、停止中の記録方法、復旧時に電子記録との整合を取る担当者を事前に定めておくことが重要である。特に通常サービスとバックアップ配信が同時に停止する状況も、業務継続訓練の対象に含めたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157\" rel=\"noopener\">PointClickCare：障害情報（Service Disruption）</a></li><li><a href=\"https://status.pointclickcare.com/\" rel=\"noopener\">PointClickCare：SaaS稼働状況</a></li><li><a href=\"https://pointclickcare.com/products/emar/\" rel=\"noopener\">PointClickCare：電子投薬記録 eMAR</a></li><li><a href=\"https://pointclickcare.com/products/quickmar-senior-living/\" rel=\"noopener\">PointClickCare：QuickMAR製品情報</a></li><li><a href=\"https://pages.pointclickcare.com/rs/740-IBO-752/images/PointClickCare_eMAR_Backup_User_Guide.pdf\" rel=\"noopener\">PointClickCare：eMAR Backup利用ガイド（2014年版）</a></li></ul>"
+  },
+  {
+   "id": "20261227-012",
+   "title": "販促支援アルファへの不正アクセス、247キャンペーンの応募記録が流出　終了済み企画にも影響",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "アルファのキャンペーン基盤で応募者23,548人分の情報が読み出されたと判断された。電子ギフトコードや外部連携の認証情報も流出し、12月26日にはロゴスが終了済みの3企画への影響を公表した。",
+   "tags": [
+    "アルファ",
+    "情報漏えい",
+    "サプライチェーン",
+    "LINE",
+    "電子ギフト"
+   ],
+   "sources": [
+    {
+     "name": "アルファ：12月24日第二報",
+     "url": "https://www.popalpha.co.jp/news/post-5335/"
+    },
+    {
+     "name": "アルファ：12月21日第一報",
+     "url": "https://www.popalpha.co.jp/news/post-5324/"
+    },
+    {
+     "name": "ロゴスコーポレーション：12月26日告知",
+     "url": "https://www.logos-co.com/news/details/1755"
+    },
+    {
+     "name": "永谷園：12月25日告知",
+     "url": "https://www.nagatanien.co.jp/a.php?id=2140"
+    },
+    {
+     "name": "オーディオテクニカ：12月25日告知",
+     "url": "https://www.audio-technica.co.jp/news/detail/408"
+    }
+   ],
+   "created_at": "2026-12-27T10:59:44+09:00",
+   "updated_at": "2026-12-27T10:59:44+09:00",
+   "published_at": "2026-12-27T11:43:43+09:00",
+   "html": "<p>販売促進事業を手掛けるアルファのキャンペーン運営基盤に対する不正アクセスで、247企画の応募者23,548人分の個人情報が読み出されたと判断された。12月24日の同社報告に続き、26日にはアウトドア用品のロゴスコーポレーションが、2023年と2025年に終了した3企画の情報にも漏えいのおそれがあると発表した。</p>\n<h2 id=\"応募フォームの記録と連携用の認証情報が流出\">応募フォームの記録と連携用の認証情報が流出</h2>\n<p>アルファは12月16日、キャンペーン用サーバーへの不正アクセスを検知した。初動対応後も攻撃が続いたため、同日中にサーバーを停止した。</p>\n<p>外部専門機関による調査では、画像を表示する機能の脆弱性が悪用され、2026年1月1日から12月16日までの応募・当選者用フォームの入力記録が読み取られたことが分かった。対象の247企画では、氏名や連絡先、LINE連携用の内部識別子など23,548人分（延べ25,597人分）の情報が流出したと判断されている。</p>\n<p>別の集計として、特定の1企画の応募データ1万件の流出も確認された。メールアドレスやアンケート回答、レシート画像のファイル名が含まれ、先の23,548人分と重複するデータがあるため、単純な合算はできない。一部企画ではレシート画像自体も取得された。</p>\n<p>さらに電子ギフトコード、ギフト発行サービスとのAPI連携キー、データベースのパスワード、LINEログインのチャネルシークレットが流出した。窃取されたギフトコードの一部には実際の不正使用が確認されている。</p>\n<h2 id=\"委託元企業にも影響が広がる\">委託元企業にも影響が広がる</h2>\n<p>25日、永谷園は2026年5月以降の小売業との共同企画で568人分、オーディオテクニカは冬のキャッシュバック企画で58人分の情報が流出したと発表した。26日に発表したロゴスの3企画は2023年・2025年実施分であり、個別の漏えい有無は調査中である。過去の企画で当選者が未使用のギフトコードも影響を受ける可能性がある。</p>\n<h2 id=\"連携先での認証情報の更新と補償\">連携先での認証情報の更新と補償</h2>\n<p>アルファは対象サーバーの遮断を続け、電子ギフト発行用APIキーを変更した。LINEログイン用の認証情報に加え、漏えいのおそれがあるメッセージ配信用の認証情報についても失効・再発行を進めている。使用できなくなった当選者のギフトについて再手配や補償を行う方針で、最終調査報告書は12月28日ごろの受領を予定する。</p>\n<p>キャンペーンの委託元は、実施中の企画だけでなく、終了済みの応募データや未使用の賞品、委託先と共有したAPIキーの残存状況も確認する必要がある。LINEのように自社名義で利用者へ連絡する仕組みがある場合は、その接続に使用した認証情報の失効状況も確認対象となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.popalpha.co.jp/news/post-5335/\" rel=\"noopener\">アルファ：12月24日第二報</a></li><li><a href=\"https://www.popalpha.co.jp/news/post-5324/\" rel=\"noopener\">アルファ：12月21日第一報</a></li><li><a href=\"https://www.logos-co.com/news/details/1755\" rel=\"noopener\">ロゴスコーポレーション：12月26日告知</a></li><li><a href=\"https://www.nagatanien.co.jp/a.php?id=2140\" rel=\"noopener\">永谷園：12月25日告知</a></li><li><a href=\"https://www.audio-technica.co.jp/news/detail/408\" rel=\"noopener\">オーディオテクニカ：12月25日告知</a></li></ul>"
+  },
   {
    "id": "20261227-008",
    "title": "HAProxyのクライアント証明書検証にサービス停止の脆弱性　HTTP/2・QUIC関連の修正も確認を",
