@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:26:39.178441+00:00",
+ "generated_at": "2026-12-27T13:22:44.258208+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-14",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 25
+   "count": 28
   }
  ],
  "active_groups_7d": [
@@ -64,12 +64,12 @@
    "count": 73
   },
   {
-   "name": "2027 dataleaks",
-   "count": 30
+   "name": "qilin",
+   "count": 31
   },
   {
-   "name": "qilin",
-   "count": 29
+   "name": "2027 dataleaks",
+   "count": 30
   },
   {
    "name": "n0n",
@@ -97,7 +97,7 @@
   },
   {
    "name": "rhysida",
-   "count": 10
+   "count": 11
   },
   {
    "name": "silentvault",

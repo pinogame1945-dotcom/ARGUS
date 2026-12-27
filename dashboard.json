@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T12:26:38.776412+00:00",
+ "generated_at": "2026-12-27T13:22:43.882290+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32157,
-  "recent_30d": 2176,
+  "total": 32160,
+  "recent_30d": 2179,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 112
+    "count": 114
    },
    {
     "name": "medusalocker",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 42
+    "count": 43
    },
    {
     "name": "alduin",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 667
+    "count": 669
    },
    {
     "name": "不明",
-    "count": 573
+    "count": 574
    },
    {
     "name": "イギリス",
@@ -143,11 +143,11 @@
    },
    {
     "name": "製造業",
-    "count": 207
+    "count": 208
    },
    {
     "name": "テクノロジー",
-    "count": 168
+    "count": 169
    },
    {
     "name": "小売・EC",
@@ -171,7 +171,7 @@
    },
    {
     "name": "教育",
-    "count": 57
+    "count": 58
    },
    {
     "name": "宿泊・観光",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2081
+    "count": 2084
    }
   ],
   "jp_total": 215,

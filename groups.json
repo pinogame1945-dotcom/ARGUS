@@ -1,13 +1,13 @@
 [
  {
   "name": "qilin",
-  "total": 2377,
+  "total": 2379,
   "first_seen": "2022-10-08",
   "last_seen": "2026-12-27",
   "top_countries": [
    [
     "US",
-    849
+    850
    ],
    [
     "GB",
@@ -29,7 +29,7 @@
   "top_sectors": [
    [
     "Manufacturing",
-    461
+    462
    ],
    [
     "Professional Services",
@@ -37,7 +37,7 @@
    ],
    [
     "Technology",
-    230
+    231
    ],
    [
     "Retail & E-Commerce",
@@ -883,13 +883,13 @@
  },
  {
   "name": "rhysida",
-  "total": 379,
+  "total": 380,
   "first_seen": "2023-06-17",
   "last_seen": "2026-12-27",
   "top_countries": [
    [
     "US",
-    71
+    72
    ],
    [
     "DE",
@@ -911,7 +911,7 @@
   "top_sectors": [
    [
     "Education",
-    48
+    49
    ],
    [
     "Professional Services",
