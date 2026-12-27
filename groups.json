@@ -2579,6 +2579,56 @@
   ]
  },
  {
+  "name": "anubis",
+  "total": 122,
+  "first_seen": "2025-08-13",
+  "last_seen": "2026-12-27",
+  "top_countries": [
+   [
+    "US",
+    63
+   ],
+   [
+    "GB",
+    8
+   ],
+   [
+    "DE",
+    7
+   ],
+   [
+    "AU",
+    5
+   ],
+   [
+    "CA",
+    4
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    30
+   ],
+   [
+    "Professional Services",
+    24
+   ],
+   [
+    "Manufacturing",
+    22
+   ],
+   [
+    "Technology",
+    9
+   ],
+   [
+    "Financial Services",
+    8
+   ]
+  ]
+ },
+ {
   "name": "settra",
   "total": 122,
   "first_seen": "2026-06-28",
@@ -2625,56 +2675,6 @@
    [
     "Other",
     10
-   ]
-  ]
- },
- {
-  "name": "anubis",
-  "total": 121,
-  "first_seen": "2025-08-13",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "US",
-    61
-   ],
-   [
-    "GB",
-    8
-   ],
-   [
-    "DE",
-    7
-   ],
-   [
-    "AU",
-    5
-   ],
-   [
-    "CA",
-    4
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    30
-   ],
-   [
-    "Manufacturing",
-    22
-   ],
-   [
-    "Professional Services",
-    21
-   ],
-   [
-    "Technology",
-    9
-   ],
-   [
-    "Financial Services",
-    8
    ]
   ]
  },
