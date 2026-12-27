@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T13:22:43.882290+00:00",
+ "generated_at": "2026-12-27T14:22:11.290830+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32160,
-  "recent_30d": 2179,
+  "total": 32161,
+  "recent_30d": 2180,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -47,7 +47,7 @@
    },
    {
     "name": "m3rx",
-    "count": 35
+    "count": 36
    },
    {
     "name": "vortex",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 669
+    "count": 671
    },
    {
     "name": "不明",
-    "count": 574
+    "count": 572
    },
    {
     "name": "イギリス",
@@ -93,7 +93,7 @@
    },
    {
     "name": "フランス",
-    "count": 52
+    "count": 53
    },
    {
     "name": "スイス",
@@ -147,7 +147,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 169
+    "count": 170
    },
    {
     "name": "小売・EC",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2084
+    "count": 2085
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 73.7,
+  "country_known_pct": 73.8,
   "sector_known_pct": 78.6
  },
  "commercial_ok_only": {
-  "total": 17059,
-  "recent_30d": 1101,
+  "total": 17064,
+  "recent_30d": 1106,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -530,7 +530,7 @@
    },
    {
     "name": "qilin",
-    "count": 43
+    "count": 45
    },
    {
     "name": "braincipher",
@@ -542,7 +542,7 @@
    },
    {
     "name": "rhysida",
-    "count": 22
+    "count": 24
    },
    {
     "name": "safepay",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 284
+    "count": 288
    },
    {
     "name": "ドイツ",
@@ -623,16 +623,16 @@
     "count": 12
    },
    {
+    "name": "フランス",
+    "count": 11
+   },
+   {
     "name": "フィリピン",
     "count": 11
    },
    {
     "name": "スイス",
     "count": 11
-   },
-   {
-    "name": "フランス",
-    "count": 10
    }
   ],
   "by_sector_30d": [
@@ -641,20 +641,20 @@
     "count": 482
    },
    {
+    "name": "医療",
+    "count": 92
+   },
+   {
     "name": "専門サービス",
     "count": 92
    },
    {
-    "name": "医療",
-    "count": 91
-   },
-   {
     "name": "製造業",
-    "count": 86
+    "count": 87
    },
    {
     "name": "テクノロジー",
-    "count": 62
+    "count": 63
    },
    {
     "name": "金融",
@@ -678,7 +678,7 @@
    },
    {
     "name": "教育",
-    "count": 25
+    "count": 27
    },
    {
     "name": "エネルギー・公益",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1101
+    "count": 1106
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 59.1,
-  "sector_known_pct": 60.5
+  "country_known_pct": 59.3,
+  "sector_known_pct": 60.7
  }
 }
