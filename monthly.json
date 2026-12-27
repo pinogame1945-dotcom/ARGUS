@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "alduin",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
-  },
-  {
    "name": "n0n",
    "current": 163,
    "previous": 124,
+   "diff": 39
+  },
+  {
+   "name": "alduin",
+   "current": 39,
+   "previous": 0,
    "diff": 39
   },
   {
@@ -129,13 +129,13 @@
    "diff": 26
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -185,15 +185,15 @@
    "diff": 30
   },
   {
-   "name": "FR",
-   "current": 45,
-   "previous": 20,
-   "diff": 25
-  },
-  {
    "name": "Germany",
    "current": 25,
    "previous": 0,
+   "diff": 25
+  },
+  {
+   "name": "FR",
+   "current": 45,
+   "previous": 20,
    "diff": 25
   },
   {
@@ -209,13 +209,13 @@
    "diff": 19
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -235,15 +235,15 @@
    "diff": 69
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 162,
-   "previous": 113,
-   "diff": 49
-  },
-  {
    "name": "Professional Services",
    "current": 202,
    "previous": 153,
+   "diff": 49
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 162,
+   "previous": 113,
    "diff": 49
   },
   {
@@ -253,15 +253,15 @@
    "diff": 44
   },
   {
-   "name": "Technology",
-   "current": 168,
-   "previous": 141,
-   "diff": 27
-  },
-  {
    "name": "Government & Defense",
    "current": 62,
    "previous": 35,
+   "diff": 27
+  },
+  {
+   "name": "Technology",
+   "current": 168,
+   "previous": 141,
    "diff": 27
   },
   {

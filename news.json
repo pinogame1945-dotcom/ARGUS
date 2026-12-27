@@ -1,7 +1,124 @@
 {
- "generated_at": "2026-12-27T05:22:48.040762+00:00",
- "total": 155,
+ "generated_at": "2026-12-27T05:56:12.587620+00:00",
+ "total": 158,
  "articles": [
+  {
+   "id": "20261227-013",
+   "title": "「熱中症ゼロへ」サイトのWordPressに不正アクセス　更新後に不正アカウント4件を発見",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "日本気象協会とヒロモリは、共同運営するサイトへの不正アクセスを公表した。修正版適用から約2カ月後に不正アカウント4件が確認され、一部のログがないため問い合わせ情報の漏えいを否定できない。",
+   "tags": [
+    "WordPress",
+    "日本気象協会",
+    "ヒロモリ",
+    "情報漏えい",
+    "ログ管理"
+   ],
+   "sources": [
+    {
+     "name": "日本気象協会：12月25日発表",
+     "url": "https://www.jwa.or.jp/news/2026/12/52452/"
+    },
+    {
+     "name": "ヒロモリ：不正アクセスに関する発表",
+     "url": "https://www.hiromori.co.jp/column/info/a223"
+    }
+   ],
+   "created_at": "2026-12-27T12:05:36+09:00",
+   "updated_at": "2026-12-27T12:05:36+09:00",
+   "published_at": "2026-12-27T14:55:29+09:00",
+   "html": "<p>日本気象協会とヒロモリは12月25日、共同運営する「熱中症ゼロへ」公式サイトへの不正アクセスについて、問い合わせ情報が漏えいした可能性を否定できないと公表した。サイト管理システムの更新から約2カ月後に不正アカウントが見つかっており、サイトは10月20日から公開を停止している。</p>\n<h2 id=\"緊急更新後に不正アカウント4件を確認\">緊急更新後に不正アカウント4件を確認</h2>\n<p>サイトの運営を担当するヒロモリによると、7月19日から24日にかけ、Webサイト管理システムWordPressの脆弱性を悪用したとみられる攻撃が発生した。修正版が公開されてから適用されるまでの間に攻撃を受け、21日から24日に不正アカウント4件が作られた。</p>\n<p>7月24日の緊急更新で脆弱性を解消したが、不正アカウントの存在を把握したのは9月29日であり、同日中に権限を無効化した。その後も問い合わせフォームは10月20日のサイト公開停止まで利用できる状態だった。12月2日には個人情報へアクセス可能な状態だったことなどが調査で判明した。具体的なCVE番号は公表されていない。</p>\n<h2 id=\"問い合わせ情報の保存件数は2-691件\">問い合わせ情報の保存件数は2,691件</h2>\n<p>対象は2018年4月25日から公開停止までに問い合わせフォームで受け付けた情報である。サイト停止時の保存件数は2,691件で、不正アカウントが最初に作成された7月21日時点では2,605件（メールアドレスの重複を除くと2,048件）だった。氏名や連絡先、所属、問い合わせ内容などが含まれる。カード情報やパスワードは保有していなかった。</p>\n<p>個人情報が実際に取得された形跡や不正利用は確認されていない。ただし、操作や通信に関する記録の一部が欠けているため、流出の有無を確定できていない。</p>\n<p>ヒロモリは個人情報保護委員会への速報とプライバシーマーク審査機関への報告を行い、対象者への個別通知を進めている。再開日は未定である。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>本事例では脆弱性の修正と不正アカウントの発見に時間差が生じた。公開サイトの緊急パッチ適用時に、更新前後の新規アカウント、管理権限変更、設定変更の履歴を確認する手順も組み込むことが重要である。問い合わせフォームを長期間運用する場合は、保存期間を決め、必要がなくなった個人情報を削除する仕組みも併せて整備したい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.jwa.or.jp/news/2026/12/52452/\" rel=\"noopener\">日本気象協会：12月25日発表</a></li><li><a href=\"https://www.hiromori.co.jp/column/info/a223\" rel=\"noopener\">ヒロモリ：不正アクセスに関する発表</a></li></ul>"
+  },
+  {
+   "id": "20261227-015",
+   "title": "Java配布基盤Eclipse Adoptiumで署名鍵流出　Temurin 17の取得先が一時改変",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Eclipse Adoptiumのビルド・配布基盤で自動化用アカウントが不正使用され、ソフトウェアの配布情報に使う署名鍵が流出した。APIは復旧したが、利用組織は取得経路とJDK本体の署名を確認する必要がある。",
+   "tags": [
+    "Eclipse Temurin",
+    "Java",
+    "CI/CD",
+    "サプライチェーン",
+    "署名"
+   ],
+   "sources": [
+    {
+     "name": "Eclipse Adoptium：インシデント更新",
+     "url": "https://adoptium.net/"
+    },
+    {
+     "name": "Eclipse Adoptium：稼働状況",
+     "url": "https://status.adoptium.net/"
+    },
+    {
+     "name": "SafeDep：12月24日の調査報告",
+     "url": "https://safedep.io/blog/adoptium-ci-secrets"
+    },
+    {
+     "name": "StepSecurity：Adoptium CIインシデント調査",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
+    },
+    {
+     "name": "Eclipse Adoptium：GPG署名の検証",
+     "url": "https://adoptium.net/installation/gpg-verification"
+    }
+   ],
+   "created_at": "2026-12-27T13:04:48+09:00",
+   "updated_at": "2026-12-27T13:04:48+09:00",
+   "published_at": "2026-12-27T14:55:29+09:00",
+   "html": "<p>オープンソースのJava実行環境Eclipse Temurinを提供するEclipse Adoptiumで12月24日、ビルド・配布基盤のセキュリティインシデントが発生した。調査会社は、配布情報の署名鍵が流出し、Temurin 17のダウンロード先が一時的に変更されたことを確認した。Adoptiumは予防的に停止したAPIを復旧し、影響を受けた秘密情報の更新とシステムの完全性調査を進めている。</p>\n<h2 id=\"配布情報の署名とJDK本体の署名は別\">配布情報の署名とJDK本体の署名は別</h2>\n<p>SafeDepとStepSecurityの調査によると、自動化に使われる2件のGitHubアカウントから複数のリポジトリに変更が加えられ、CIで使用する認証情報が公開ログに露出した。対象にはパッケージ配布、コンテナレジストリ、ビルド基盤などの認証情報が含まれる。</p>\n<p>24日15時26分（UTC、日本時間25日0時26分）には、Linux x64向けTemurin JDK 17.0.21.1+2の配布情報で、ダウンロード先が正規のGitHubリリースとは異なるホストへ変更された。変更後の配布情報にも有効な署名が付けられていた。約4分後に元に戻されたが、この情報が実際に利用者へ配信されたかは判明していない。</p>\n<p>流出したと確認されたのはMarketplaceの配布情報を署名する鍵である。JDK本体に付与されるGPG署名は別の鍵を用いる。SafeDepは24日18時20分（UTC）時点で確認した公式リリース、パッケージ索引、公式コンテナイメージに改変を見つけていない。JDK本体の署名鍵を狙う変更も観測されているが、その取得の成否は分かっていない。</p>\n<h2 id=\"利用組織が確認する取得経路\">利用組織が確認する取得経路</h2>\n<p>Javaアプリケーションの開発・運用組織は、開発者端末だけでなく、ビルドサーバーやCIランナー、コンテナのベースイメージに含まれるTemurinも確認対象とする。特に12月24日以降に自動でJDKや関連パッケージを取得したジョブについて、次の点を確認したい。</p>\n<ul><li>Marketplace経由で対象のLinux版JDKを取得した記録がないか。</li><li>保存したJDKアーカイブのハッシュ値と、信頼できる公式リリースの値が一致するか。</li><li>JDK本体のGPG署名を、信頼できる公開鍵で検証できるか。CIで検証エラーを失敗として扱う設定になっているか。</li><li>開発用キャッシュや社内配布リポジトリに、取得元を確認できないJDKが残っていないか。</li></ul>\n<p>StepSecurityは、公式パッケージリポジトリのうちDebian系では個別パッケージに署名が付いていないことを指摘し、配布用認証情報の更新とリポジトリの確認が済むまで新規インストール・更新を見合わせるよう提案している。配布経路ごとに検証方法が異なるため、Adoptiumの追加発表を確認して判断する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://adoptium.net/\" rel=\"noopener\">Eclipse Adoptium：インシデント更新</a></li><li><a href=\"https://status.adoptium.net/\" rel=\"noopener\">Eclipse Adoptium：稼働状況</a></li><li><a href=\"https://safedep.io/blog/adoptium-ci-secrets\" rel=\"noopener\">SafeDep：12月24日の調査報告</a></li><li><a href=\"https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin\" rel=\"noopener\">StepSecurity：Adoptium CIインシデント調査</a></li><li><a href=\"https://adoptium.net/installation/gpg-verification\" rel=\"noopener\">Eclipse Adoptium：GPG署名の検証</a></li></ul>"
+  },
+  {
+   "id": "20261227-016",
+   "title": "Open MercatoのCIで配布用認証情報が流出　マージ前の変更からも実行",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Open Mercatoの開発基盤で、npmの公開用トークンや署名関連の秘密情報がGitHub Actionsのログに露出した。調査会社はマージされていないプルリクエストの処理でも秘密情報にアクセスされたことを確認した。",
+   "tags": [
+    "Open Mercato",
+    "GitHub Actions",
+    "CI/CD",
+    "npm",
+    "サプライチェーン"
+   ],
+   "sources": [
+    {
+     "name": "SafeDep：12月26日の調査報告",
+     "url": "https://safedep.io/blog/open-mercato-ci-secrets"
+    },
+    {
+     "name": "StepSecurity：12月27日の脅威情報",
+     "url": "https://www.stepsecurity.io/threat-intel"
+    },
+    {
+     "name": "Open Mercato：セキュリティ方針",
+     "url": "https://github.com/open-mercato/open-mercato/security"
+    },
+    {
+     "name": "GitHub：Secretsの仕様",
+     "url": "https://docs.github.com/en/actions/concepts/security/secrets"
+    },
+    {
+     "name": "GitHub：安全な利用方法",
+     "url": "https://docs.github.com/en/actions/reference/security/secure-use"
+    }
+   ],
+   "created_at": "2026-12-27T14:04:47+09:00",
+   "updated_at": "2026-12-27T14:04:47+09:00",
+   "published_at": "2026-12-27T14:55:29+09:00",
+   "html": "<p>セキュリティ調査会社SafeDepは12月26日（UTC）、業務アプリケーション開発向けのオープンソース基盤Open Mercatoで、ソフトウェアの配布や署名に使用する秘密情報がGitHub Actionsのログに露出したと報告した。StepSecurityも27日、関連する6リポジトリを対象とした同事案を報告している。</p>\n<h2 id=\"マージの承認前に秘密情報が露出\">マージの承認前に秘密情報が露出</h2>\n<p>SafeDepによると、リポジトリの書き込み権限を持つ開発者アカウントが使用され、継続的インテグレーション（CI）の処理に不審な変更が加えられた。Open Mercato本体とCezarの2リポジトリでは、変更の取り込みを申請するプルリクエストが約2分以内に閉じられたが、その前にCI処理が実行され、重複を除き29件の秘密情報が読み取れる状態になった。</p>\n<p>対象にはnpmへのパッケージ公開用トークン、リリース処理に使用するGitHub Appの秘密鍵、Appleの署名証明書などが含まれる。GitHub Actionsはログに含まれる秘密情報を自動で伏せ字にする機能を備えるが、今回の出力では一部が伏せ字にならなかった。別のリポジトリではサーバー接続用の認証情報も露出した可能性がある。SafeDepが確認したAWSおよびサーバーへの接続の試みは失敗している。</p>\n<p>StepSecurityはさらに広い対象を調べ、32件の保存済み秘密情報が露出したと報告した。アカウントの侵害経路、第三者による秘密情報取得後の利用、失効・更新の完了は明らかになっていない。</p>\n<h2 id=\"配布されたプレビュー版と正式版の区別\">配布されたプレビュー版と正式版の区別</h2>\n<p>SafeDepはnpm上で、Cezarのプレビュー版「0.22.0-pr3162.8764」が関連するCI処理から公開されたことを確認した。対象はcezar-cli、cezar-run、@open-mercato/cezarである。同社はプレビュー版に悪意のあるコードを確認しておらず、悪意のあるnpmリリースも確認していない。</p>\n<p>利用組織は、依存関係のロックファイルやビルド記録から関連パッケージの有無、取得日時、正式版とプレビュー版の区別を確認する。開発元による配布用認証情報の失効・更新および配布物の検証結果が明らかになるまで、新規更新を保留することを検討したい。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>変更のマージに承認を要求するだけでは、承認前に動く自動テストやプレビュー公開処理まで保護できない。開発組織は、テストと本番配布で使用する認証情報を分離し、配布・署名用の秘密情報は承認を必要とする環境で管理する必要がある。</p>\n<p>Open Mercatoが公開するセキュリティ方針にも、正式版・スナップショット・プレビューごとに公開処理と認証情報を分け、環境へのアクセスを制限する方針が記載されている。設定の実効性を判断するには、承認者、許可するブランチ、既存トークンの失効状況を確認することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://safedep.io/blog/open-mercato-ci-secrets\" rel=\"noopener\">SafeDep：12月26日の調査報告</a></li><li><a href=\"https://www.stepsecurity.io/threat-intel\" rel=\"noopener\">StepSecurity：12月27日の脅威情報</a></li><li><a href=\"https://github.com/open-mercato/open-mercato/security\" rel=\"noopener\">Open Mercato：セキュリティ方針</a></li><li><a href=\"https://docs.github.com/en/actions/concepts/security/secrets\" rel=\"noopener\">GitHub：Secretsの仕様</a></li><li><a href=\"https://docs.github.com/en/actions/reference/security/secure-use\" rel=\"noopener\">GitHub：安全な利用方法</a></li></ul>"
+  },
   {
    "id": "20261227-010",
    "title": "Java向けSSHライブラリApache MINA SSHDに脆弱性6件　認証の回避やサービス停止に注意",

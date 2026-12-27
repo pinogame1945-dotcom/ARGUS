@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Open Mercatoの開発基盤で、npmの公開用トークンや署名関連の秘密情報がGitHub Actionsのログに露出した。調査会社はマージされていないプルリクエストの処理でも秘密情報にアクセスされたことを確認した。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261227-016.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Open MercatoのCIで配布用認証情報が流出　マージ前の変更からも実行 | ARGUS">
+<meta property="og:description" content="Open Mercatoの開発基盤で、npmの公開用トークンや署名関連の秘密情報がGitHub Actionsのログに露出した。調査会社はマージされていないプルリクエストの処理でも秘密情報にアクセスされたことを確認した。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261227-016.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Open MercatoのCIで配布用認証情報が流出　マージ前の変更からも実行 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Open MercatoのCIで配布用認証情報が流出　マージ前の変更からも実行", "description": "Open Mercatoの開発基盤で、npmの公開用トークンや署名関連の秘密情報がGitHub Actionsのログに露出した。調査会社はマージされていないプルリクエストの処理でも秘密情報にアクセスされたことを確認した。", "datePublished": "2026-12-27T14:55:29+09:00", "dateModified": "2026-12-27T14:04:47+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261227-016.html", "url": "https://argus-jp.com/articles/20261227-016.html", "keywords": ["Open Mercato", "GitHub Actions", "CI/CD", "npm", "サプライチェーン"], "citation": ["https://safedep.io/blog/open-mercato-ci-secrets", "https://www.stepsecurity.io/threat-intel", "https://github.com/open-mercato/open-mercato/security", "https://docs.github.com/en/actions/concepts/security/secrets", "https://docs.github.com/en/actions/reference/security/secure-use"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>Open MercatoのCIで配布用認証情報が流出　マージ前の変更からも実行</h1>
+<div class="sub">2026-12-27　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#マージの承認前に秘密情報が露出">マージの承認前に秘密情報が露出</a></li><li><a href="#配布されたプレビュー版と正式版の区別">配布されたプレビュー版と正式版の区別</a></li><li><a href="#ARGUS分析">ARGUS分析</a></li></ul></aside><div class="article-content"><section class="article"><p>セキュリティ調査会社SafeDepは12月26日（UTC）、業務アプリケーション開発向けのオープンソース基盤Open Mercatoで、ソフトウェアの配布や署名に使用する秘密情報がGitHub Actionsのログに露出したと報告した。StepSecurityも27日、関連する6リポジトリを対象とした同事案を報告している。</p>
+<h2 id="マージの承認前に秘密情報が露出">マージの承認前に秘密情報が露出</h2>
+<p>SafeDepによると、リポジトリの書き込み権限を持つ開発者アカウントが使用され、継続的インテグレーション（CI）の処理に不審な変更が加えられた。Open Mercato本体とCezarの2リポジトリでは、変更の取り込みを申請するプルリクエストが約2分以内に閉じられたが、その前にCI処理が実行され、重複を除き29件の秘密情報が読み取れる状態になった。</p>
+<p>対象にはnpmへのパッケージ公開用トークン、リリース処理に使用するGitHub Appの秘密鍵、Appleの署名証明書などが含まれる。GitHub Actionsはログに含まれる秘密情報を自動で伏せ字にする機能を備えるが、今回の出力では一部が伏せ字にならなかった。別のリポジトリではサーバー接続用の認証情報も露出した可能性がある。SafeDepが確認したAWSおよびサーバーへの接続の試みは失敗している。</p>
+<p>StepSecurityはさらに広い対象を調べ、32件の保存済み秘密情報が露出したと報告した。アカウントの侵害経路、第三者による秘密情報取得後の利用、失効・更新の完了は明らかになっていない。</p>
+<h2 id="配布されたプレビュー版と正式版の区別">配布されたプレビュー版と正式版の区別</h2>
+<p>SafeDepはnpm上で、Cezarのプレビュー版「0.22.0-pr3162.8764」が関連するCI処理から公開されたことを確認した。対象はcezar-cli、cezar-run、@open-mercato/cezarである。同社はプレビュー版に悪意のあるコードを確認しておらず、悪意のあるnpmリリースも確認していない。</p>
+<p>利用組織は、依存関係のロックファイルやビルド記録から関連パッケージの有無、取得日時、正式版とプレビュー版の区別を確認する。開発元による配布用認証情報の失効・更新および配布物の検証結果が明らかになるまで、新規更新を保留することを検討したい。</p>
+<h2 id="ARGUS分析">ARGUS分析</h2>
+<p>変更のマージに承認を要求するだけでは、承認前に動く自動テストやプレビュー公開処理まで保護できない。開発組織は、テストと本番配布で使用する認証情報を分離し、配布・署名用の秘密情報は承認を必要とする環境で管理する必要がある。</p>
+<p>Open Mercatoが公開するセキュリティ方針にも、正式版・スナップショット・プレビューごとに公開処理と認証情報を分け、環境へのアクセスを制限する方針が記載されている。設定の実効性を判断するには、承認者、許可するブランチ、既存トークンの失効状況を確認することが重要である。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://safedep.io/blog/open-mercato-ci-secrets" rel="noopener">SafeDep：12月26日の調査報告</a></li><li><a href="https://www.stepsecurity.io/threat-intel" rel="noopener">StepSecurity：12月27日の脅威情報</a></li><li><a href="https://github.com/open-mercato/open-mercato/security" rel="noopener">Open Mercato：セキュリティ方針</a></li><li><a href="https://docs.github.com/en/actions/concepts/security/secrets" rel="noopener">GitHub：Secretsの仕様</a></li><li><a href="https://docs.github.com/en/actions/reference/security/secure-use" rel="noopener">GitHub：安全な利用方法</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261227-015.html">Java配布基盤Eclipse Adoptiumで署名鍵流出　Temurin 17の取得先が一時改変</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261223-011.html">AI開発向けPyMilvusの正規配布版に不正コード　クラウドや開発ツールの認証情報が標的に</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261224-002.html">Redisの開発環境侵害、流出した認証情報による不正アクセスを追加確認　配布ソフトの改ざんは確認されず</a></div><div class="meta">2026-12-24</div></div><div class="row"><div><a href="20261227-012.html">販促支援アルファへの不正アクセス、247キャンペーンの応募記録が流出　終了済み企画にも影響</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261226-012.html">Dokployに重大なコマンド実行脆弱性　開発者権限からサーバー侵害のおそれ、0.31.1以降へ</a></div><div class="meta">2026-12-26</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a>　<a href="../privacy.html">プライバシーポリシー</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
