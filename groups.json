@@ -5155,6 +5155,56 @@
   ]
  },
  {
+  "name": "bravox",
+  "total": 43,
+  "first_seen": "2026-02-11",
+  "last_seen": "2026-12-27",
+  "top_countries": [
+   [
+    "US",
+    13
+   ],
+   [
+    "CH",
+    7
+   ],
+   [
+    "FR",
+    5
+   ],
+   [
+    "DE",
+    4
+   ],
+   [
+    "CA",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    6
+   ],
+   [
+    "Technology",
+    5
+   ],
+   [
+    "Manufacturing",
+    5
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Not Found",
+    5
+   ]
+  ]
+ },
+ {
   "name": "cmdorganization",
   "total": 43,
   "first_seen": "2026-05-02",
@@ -5297,56 +5347,6 @@
    [
     "Transportation",
     2
-   ]
-  ]
- },
- {
-  "name": "bravox",
-  "total": 42,
-  "first_seen": "2026-02-11",
-  "last_seen": "2026-12-12",
-  "top_countries": [
-   [
-    "US",
-    13
-   ],
-   [
-    "CH",
-    7
-   ],
-   [
-    "FR",
-    5
-   ],
-   [
-    "DE",
-    4
-   ],
-   [
-    "CA",
-    3
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    5
-   ],
-   [
-    "Technology",
-    5
-   ],
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Other",
-    5
-   ],
-   [
-    "Not Found",
-    5
    ]
   ]
  },

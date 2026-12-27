@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2182,
+ "current_total": 2183,
  "previous_total": 1270,
- "change_pct": 71.8,
+ "change_pct": 71.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "alduin",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
-  },
-  {
    "name": "n0n",
    "current": 163,
    "previous": 124,
+   "diff": 39
+  },
+  {
+   "name": "alduin",
+   "current": 39,
+   "previous": 0,
    "diff": 39
   },
   {
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 176,
+   "current": 177,
    "previous": 0,
-   "diff": 176
+   "diff": 177
   },
   {
    "name": "GB",
@@ -197,25 +197,25 @@
    "diff": 25
   },
   {
-   "name": "BR",
-   "current": 36,
-   "previous": 16,
-   "diff": 20
-  },
-  {
    "name": "Brazil",
    "current": 20,
    "previous": 0,
    "diff": 20
   },
   {
-   "name": "India",
+   "name": "BR",
+   "current": 36,
+   "previous": 16,
+   "diff": 20
+  },
+  {
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -230,9 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 227,
+   "current": 228,
    "previous": 154,
-   "diff": 73
+   "diff": 74
   },
   {
    "name": "Professional Services",
@@ -271,15 +271,15 @@
    "diff": 29
   },
   {
-   "name": "Manufacturing",
-   "current": 208,
-   "previous": 186,
-   "diff": 22
-  },
-  {
    "name": "Financial Services",
    "current": 105,
    "previous": 83,
+   "diff": 22
+  },
+  {
+   "name": "Manufacturing",
+   "current": 208,
+   "previous": 186,
    "diff": 22
   }
  ],
