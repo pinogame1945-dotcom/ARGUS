@@ -1,7 +1,7 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2180,
+ "current_total": 2181,
  "previous_total": 1270,
  "change_pct": 71.7,
  "change_note": null,
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "n0n",
-   "current": 163,
-   "previous": 124,
-   "diff": 39
-  },
-  {
    "name": "alduin",
    "current": 39,
    "previous": 0,
+   "diff": 39
+  },
+  {
+   "name": "n0n",
+   "current": 163,
+   "previous": 124,
    "diff": 39
   },
   {
@@ -162,15 +162,15 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 572,
+   "current": 573,
    "previous": 176,
-   "diff": 396
+   "diff": 397
   },
   {
    "name": "USA",
-   "current": 175,
+   "current": 176,
    "previous": 0,
-   "diff": 175
+   "diff": 176
   },
   {
    "name": "GB",
@@ -185,15 +185,15 @@
    "diff": 30
   },
   {
-   "name": "FR",
-   "current": 45,
-   "previous": 20,
-   "diff": 25
-  },
-  {
    "name": "Germany",
    "current": 25,
    "previous": 0,
+   "diff": 25
+  },
+  {
+   "name": "FR",
+   "current": 45,
+   "previous": 20,
    "diff": 25
   },
   {
@@ -209,13 +209,13 @@
    "diff": 20
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 466,
+   "current": 467,
    "previous": 1,
-   "diff": 465
+   "diff": 466
   },
   {
    "name": "Healthcare",
@@ -253,15 +253,15 @@
    "diff": 44
   },
   {
-   "name": "Transportation",
-   "current": 67,
-   "previous": 37,
-   "diff": 30
-  },
-  {
    "name": "Government & Defense",
    "current": 65,
    "previous": 35,
+   "diff": 30
+  },
+  {
+   "name": "Transportation",
+   "current": 67,
+   "previous": 37,
    "diff": 30
   },
   {
