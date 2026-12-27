@@ -123,15 +123,15 @@
    "diff": 8
   },
   {
-   "name": "eclipse",
-   "current": 8,
-   "previous": 1,
-   "diff": 7
-  },
-  {
    "name": "vantacore",
    "current": 7,
    "previous": 0,
+   "diff": 7
+  },
+  {
+   "name": "eclipse",
+   "current": 8,
+   "previous": 1,
    "diff": 7
   },
   {
@@ -141,15 +141,15 @@
    "diff": 7
   },
   {
-   "name": "x corp",
-   "current": 6,
-   "previous": 1,
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
+   "name": "x corp",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
@@ -179,13 +179,19 @@
    "diff": 10
   },
   {
+   "name": "Russia",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
    "name": "South Korea",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "Russia",
+   "name": "AU",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -194,12 +200,6 @@
    "name": "DE",
    "current": 10,
    "previous": 3,
-   "diff": 7
-  },
-  {
-   "name": "AU",
-   "current": 7,
-   "previous": 0,
    "diff": 7
   },
   {
@@ -247,12 +247,6 @@
    "diff": 13
   },
   {
-   "name": "Other",
-   "current": 26,
-   "previous": 14,
-   "diff": 12
-  },
-  {
    "name": "Education",
    "current": 23,
    "previous": 11,
@@ -262,6 +256,12 @@
    "name": "Retail & E-Commerce",
    "current": 29,
    "previous": 17,
+   "diff": 12
+  },
+  {
+   "name": "Other",
+   "current": 26,
+   "previous": 14,
    "diff": 12
   },
   {

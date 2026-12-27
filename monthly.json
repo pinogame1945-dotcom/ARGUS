@@ -185,22 +185,16 @@
    "diff": 30
   },
   {
-   "name": "FR",
-   "current": 45,
-   "previous": 20,
-   "diff": 25
-  },
-  {
    "name": "Germany",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "BR",
-   "current": 36,
-   "previous": 16,
-   "diff": 20
+   "name": "FR",
+   "current": 45,
+   "previous": 20,
+   "diff": 25
   },
   {
    "name": "Brazil",
@@ -209,13 +203,19 @@
    "diff": 20
   },
   {
-   "name": "Canada",
+   "name": "BR",
+   "current": 36,
+   "previous": 16,
+   "diff": 20
+  },
+  {
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -253,15 +253,15 @@
    "diff": 44
   },
   {
-   "name": "Transportation",
-   "current": 67,
-   "previous": 37,
-   "diff": 30
-  },
-  {
    "name": "Government & Defense",
    "current": 65,
    "previous": 35,
+   "diff": 30
+  },
+  {
+   "name": "Transportation",
+   "current": 67,
+   "previous": 37,
    "diff": 30
   },
   {
