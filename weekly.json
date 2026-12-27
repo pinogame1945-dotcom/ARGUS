@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 460,
+ "current_total": 481,
  "previous_total": 798,
- "change_pct": -42.4,
+ "change_pct": -39.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "qilin",
-   "count": 25
+   "count": 29
   },
   {
    "name": "n0n",
@@ -31,20 +31,20 @@
    "count": 19
   },
   {
+   "name": "exodus",
+   "count": 19
+  },
+  {
    "name": "everest",
    "count": 17
   },
   {
-   "name": "exodus",
-   "count": 13
-  },
-  {
    "name": "gunra",
-   "count": 10
+   "count": 12
   },
   {
    "name": "rhysida",
-   "count": 9
+   "count": 10
   },
   {
    "name": "silentvault",
@@ -63,8 +63,8 @@
    "count": 8
   },
   {
-   "name": "global secret group",
-   "count": 7
+   "name": "mimori",
+   "count": 8
   }
  ],
  "group_contribution": [
@@ -81,6 +81,12 @@
    "diff": 21
   },
   {
+   "name": "exodus",
+   "current": 19,
+   "previous": 0,
+   "diff": 19
+  },
+  {
    "name": "safepay",
    "current": 19,
    "previous": 1,
@@ -93,22 +99,16 @@
    "diff": 17
   },
   {
-   "name": "exodus",
-   "current": 13,
-   "previous": 0,
-   "diff": 13
-  },
-  {
    "name": "qilin",
-   "current": 25,
+   "current": 29,
    "previous": 14,
-   "diff": 11
+   "diff": 15
   },
   {
    "name": "gunra",
-   "current": 10,
+   "current": 12,
    "previous": 0,
-   "diff": 10
+   "diff": 12
   },
   {
    "name": "silentvault",
@@ -117,9 +117,15 @@
    "diff": 9
   },
   {
-   "name": "eclipse",
+   "name": "mimori",
    "current": 8,
-   "previous": 1,
+   "previous": 0,
+   "diff": 8
+  },
+  {
+   "name": "vantacore",
+   "current": 7,
+   "previous": 0,
    "diff": 7
   },
   {
@@ -129,13 +135,13 @@
    "diff": 7
   },
   {
-   "name": "vantacore",
-   "current": 7,
-   "previous": 0,
+   "name": "eclipse",
+   "current": 8,
+   "previous": 1,
    "diff": 7
   },
   {
-   "name": "kn0tt",
+   "name": "dark project",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -151,20 +157,14 @@
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "dark project",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 142,
+   "current": 149,
    "previous": 21,
-   "diff": 121
+   "diff": 128
   },
   {
    "name": "Germany",
@@ -179,6 +179,12 @@
    "diff": 10
   },
   {
+   "name": "South Korea",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
    "name": "Russia",
    "current": 7,
    "previous": 0,
@@ -191,7 +197,7 @@
    "diff": 7
   },
   {
-   "name": "South Korea",
+   "name": "AU",
    "current": 7,
    "previous": 0,
    "diff": 7
@@ -209,12 +215,6 @@
    "diff": 6
   },
   {
-   "name": "AU",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "NZ",
    "current": 5,
    "previous": 0,
@@ -224,63 +224,63 @@
  "sector_bias": [
   {
    "name": "Professional Services",
-   "current": 58,
+   "current": 71,
    "previous": 30,
-   "diff": 28
+   "diff": 41
   },
   {
    "name": "Manufacturing",
-   "current": 58,
+   "current": 69,
    "previous": 31,
-   "diff": 27
+   "diff": 38
   },
   {
    "name": "Healthcare",
-   "current": 62,
+   "current": 65,
    "previous": 39,
-   "diff": 23
-  },
-  {
-   "name": "Retail & E-Commerce",
-   "current": 30,
-   "previous": 16,
-   "diff": 14
-  },
-  {
-   "name": "Other",
-   "current": 23,
-   "previous": 14,
-   "diff": 9
+   "diff": 26
   },
   {
    "name": "Transportation",
-   "current": 19,
+   "current": 23,
    "previous": 10,
-   "diff": 9
+   "diff": 13
+  },
+  {
+   "name": "Other",
+   "current": 26,
+   "previous": 14,
+   "diff": 12
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 29,
+   "previous": 17,
+   "diff": 12
   },
   {
    "name": "Education",
-   "current": 17,
+   "current": 22,
    "previous": 11,
-   "diff": 6
+   "diff": 11
+  },
+  {
+   "name": "Financial Services",
+   "current": 35,
+   "previous": 28,
+   "diff": 7
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 13,
+   "previous": 8,
+   "diff": 5
   },
   {
    "name": "Hospitality",
    "current": 16,
    "previous": 12,
    "diff": 4
-  },
-  {
-   "name": "Agriculture and Food Production",
-   "current": 12,
-   "previous": 8,
-   "diff": 4
-  },
-  {
-   "name": "Financial Services",
-   "current": 31,
-   "previous": 28,
-   "diff": 3
   }
  ],
  "new_groups": [
