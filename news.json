@@ -1,7 +1,96 @@
 {
- "generated_at": "2026-12-27T20:22:29.094329+00:00",
- "total": 165,
+ "generated_at": "2026-12-27T20:48:46.197187+00:00",
+ "total": 167,
  "articles": [
+  {
+   "id": "20261228-004",
+   "title": "NiX JAPAN、テスト環境から本番バックアップに侵害拡大　自治体向けクラウド1973アカウント流出",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "NiX JAPANは12月27日の続報で、テスト環境のアクセス権限が過大だったため本番環境のバックアップが窃取された経緯を明らかにした。富山県や富山市は道路維持管理クラウドを停止し、同社は自治体利用者のパスワード変更を進めている。",
+   "tags": [
+    "自治体",
+    "クラウド",
+    "バックアップ",
+    "アクセス権限",
+    "個人情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "NiX JAPAN：12月27日 続報",
+     "url": "https://nix-japan.co.jp/news/20261227"
+    },
+    {
+     "name": "NiX JAPAN：12月25日 第一報",
+     "url": "https://nix-japan.co.jp/news/20261225"
+    },
+    {
+     "name": "富山県：12月25日 情報漏えいについて",
+     "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html"
+    },
+    {
+     "name": "富山市：12月26日 情報漏えいについて",
+     "url": "https://www.city.toyama.lg.jp/kurashi/road/1010280/1019942.html"
+    },
+    {
+     "name": "NiX JAPAN：道路維持管理クラウドサービス「みちクラ」",
+     "url": "https://nix-japan.co.jp/douro-dx"
+    }
+   ],
+   "created_at": "2026-12-28T02:57:52+09:00",
+   "updated_at": "2026-12-28T02:57:52+09:00",
+   "published_at": "2026-12-28T05:47:51+09:00",
+   "html": "<p>NiX JAPANは2026年12月27日、自治体向けクラウドサービスの情報漏えいについて続報を公表した。22日に侵害されたテスト環境の権限が本番バックアップにも及んでいたことが原因で、ログイン情報を含むファイルが持ち出された。25日に公表した1973アカウントという漏えい件数に変更はない。</p>\n<h2 id=\"テスト環境への侵入検知から漏えい確認まで2日\">テスト環境への侵入検知から漏えい確認まで2日</h2>\n<p>同社は22日午後に侵入を検知してテスト環境を停止した。しかし、影響をテスト環境に限定して捉えていたため、本番データの漏えい確認はクラウド事業者から通知された24日まで遅れた。</p>\n<p>流出した情報には利用者名、氏名、電子メールアドレス、所属、役職、ハッシュ化されたパスワードが含まれる。1973件にはテスト用や重複アカウントも含む。一般住民の個人情報の窃取や、漏えいした利用者情報の悪用は確認されていない。</p>\n<h2 id=\"富山県・富山市で道路維持管理サービスを停止\">富山県・富山市で道路維持管理サービスを停止</h2>\n<p>富山県は1006件、富山市は153件の利用者情報が漏えいしたか、そのおそれがあると公表し、安全性を確認するまで運用を停止する。道路維持管理クラウドは巡回時の道路異状の記録や、現場と事務所間の情報共有、日誌作成などに用いられる。</p>\n<p>NiX JAPANは25日から27日にかけて自治体等の利用者のパスワードを変更した。侵害に使われた認証情報を失効・削除し、バックアップのアクセスを制限したほか、年内に各環境の外部公開状況を点検する方針である。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>テスト環境の侵害を調査する際は、その環境に付与したクラウド上の権限まで調査対象に含める必要がある。実行環境を分離していても、認証情報やアクセス権限を共有していれば本番データに影響が及び得る。特にバックアップの保存先を別の権限で管理し、読み出しの記録を監視することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://nix-japan.co.jp/news/20261227\" rel=\"noopener\">NiX JAPAN：12月27日 続報</a></li><li><a href=\"https://nix-japan.co.jp/news/20261225\" rel=\"noopener\">NiX JAPAN：12月25日 第一報</a></li><li><a href=\"https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html\" rel=\"noopener\">富山県：12月25日 情報漏えいについて</a></li><li><a href=\"https://www.city.toyama.lg.jp/kurashi/road/1010280/1019942.html\" rel=\"noopener\">富山市：12月26日 情報漏えいについて</a></li><li><a href=\"https://nix-japan.co.jp/douro-dx\" rel=\"noopener\">NiX JAPAN：道路維持管理クラウドサービス「みちクラ」</a></li></ul>"
+  },
+  {
+   "id": "20261228-005",
+   "title": "学術出版社Springer Natureがセキュリティ事案でシステム停止　論文閲覧・投稿に影響、国内大学も告知",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "学術出版社Springer Natureがセキュリティ事案の調査に伴い一部システムを停止した。NatureやSpringerLinkの論文閲覧、投稿・査読基盤に影響が出ており、国内の大学図書館もアクセス障害を告知している。",
+   "tags": [
+    "学術出版",
+    "大学",
+    "サービス停止",
+    "事業継続"
+   ],
+   "sources": [
+    {
+     "name": "Springer Nature：12月25日 公式声明（LinkedIn）",
+     "url": "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ"
+    },
+    {
+     "name": "東京大学附属図書館：障害情報",
+     "url": "https://www.lib.u-tokyo.ac.jp/ja/library/literacy/user-guide/servicestatus"
+    },
+    {
+     "name": "京都大学図書館機構：12月25日 アクセス障害",
+     "url": "https://www.kulib.kyoto-u.ac.jp/bulletin/1410514?print=1"
+    },
+    {
+     "name": "日本大学理工学部図書館：12月25日 アクセス障害",
+     "url": "https://www.lib.cst.nihon-u.ac.jp/topics/19747.html"
+    },
+    {
+     "name": "Springer Nature：2026年上期業績発表",
+     "url": "https://group.springernature.com/cn/group/media/press-releases/h1-2026-results/53064670"
+    },
+    {
+     "name": "The Next Web：12月26日 各サイトの障害確認",
+     "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+    }
+   ],
+   "created_at": "2026-12-28T03:58:18+09:00",
+   "updated_at": "2026-12-28T03:58:18+09:00",
+   "published_at": "2026-12-28T05:47:51+09:00",
+   "html": "<p>学術出版大手Springer Natureは2026年12月25日、サイバーセキュリティ事案を調査するため、一部のシステムを停止したと公式LinkedInで発表した。学術誌Natureなどへのアクセスだけでなく、論文の投稿にも影響が及んでいる。</p>\n<h2 id=\"日本の研究機関でも閲覧障害\">日本の研究機関でも閲覧障害</h2>\n<p>東京大学、京都大学、日本大学理工学部などの図書館は25日、同社の電子ジャーナルや電子書籍を利用できない状況を告知した。The Next Webは26日夕方（UTC）、Nature、SpringerLink、BMC、論文投稿サイトの4つでサービス利用不能を示すエラーが表示されたと報じた。</p>\n<p>Springer Natureの2026年上期業績発表によれば、同期間の論文投稿の6割超が統合出版基盤SNAPPを経由して処理されていた。今回の停止は、刊行済みの研究成果を閲覧する機能と、投稿・編集・査読という出版前の業務の双方に影響する。</p>\n<h2 id=\"安全確認後に復旧\">安全確認後に復旧</h2>\n<p>同社は外部のセキュリティ専門家も交えて影響範囲を調査している。現時点で顧客データに影響が及んだ証拠は見つかっていないと説明し、調査が完了したシステムから復旧する方針である。原因や具体的な復旧予定は公表されていない。</p>\n<p>投稿や査読の期限が迫る研究者は、原稿・査読結果を手元に保全し、既知の編集部の連絡先を通じて代替提出方法や期限を確認する。研究機関は図書館の障害情報を確認し、必要な文献については機関リポジトリ等の正規の公開先も利用するとよい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ\" rel=\"noopener\">Springer Nature：12月25日 公式声明（LinkedIn）</a></li><li><a href=\"https://www.lib.u-tokyo.ac.jp/ja/library/literacy/user-guide/servicestatus\" rel=\"noopener\">東京大学附属図書館：障害情報</a></li><li><a href=\"https://www.kulib.kyoto-u.ac.jp/bulletin/1410514?print=1\" rel=\"noopener\">京都大学図書館機構：12月25日 アクセス障害</a></li><li><a href=\"https://www.lib.cst.nihon-u.ac.jp/topics/19747.html\" rel=\"noopener\">日本大学理工学部図書館：12月25日 アクセス障害</a></li><li><a href=\"https://group.springernature.com/cn/group/media/press-releases/h1-2026-results/53064670\" rel=\"noopener\">Springer Nature：2026年上期業績発表</a></li><li><a href=\"https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline\" rel=\"noopener\">The Next Web：12月26日 各サイトの障害確認</a></li></ul>"
+  },
   {
    "id": "20261228-002",
    "title": "米アリゾナ大学、共通IDを使うサービスへの接続を停止　メール・学務・クラウドストレージに影響",
