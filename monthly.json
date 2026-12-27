@@ -209,13 +209,13 @@
    "diff": 19
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -224,21 +224,21 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 507,
+   "current": 497,
    "previous": 1,
-   "diff": 506
+   "diff": 496
   },
   {
    "name": "Healthcare",
-   "current": 222,
+   "current": 223,
    "previous": 154,
-   "diff": 68
+   "diff": 69
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 161,
+   "current": 162,
    "previous": 113,
-   "diff": 48
+   "diff": 49
   },
   {
    "name": "Professional Services",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Not Found",
-   "current": 168,
+   "current": 173,
    "previous": 130,
-   "diff": 38
+   "diff": 43
   },
   {
    "name": "Government & Defense",
@@ -259,16 +259,16 @@
    "diff": 27
   },
   {
+   "name": "Technology",
+   "current": 167,
+   "previous": 141,
+   "diff": 26
+  },
+  {
    "name": "Transportation",
    "current": 63,
    "previous": 37,
    "diff": 26
-  },
-  {
-   "name": "Technology",
-   "current": 166,
-   "previous": 141,
-   "diff": 25
   },
   {
    "name": "Agriculture and Food Production",

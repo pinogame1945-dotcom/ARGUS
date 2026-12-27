@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:40:56.932143+00:00",
+ "generated_at": "2026-12-27T01:22:01.055918+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32132,
@@ -131,11 +131,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 675
+    "count": 670
    },
    {
     "name": "医療",
-    "count": 222
+    "count": 223
    },
    {
     "name": "専門サービス",
@@ -143,15 +143,15 @@
    },
    {
     "name": "製造業",
-    "count": 193
+    "count": 194
    },
    {
     "name": "テクノロジー",
-    "count": 166
+    "count": 167
    },
    {
     "name": "小売・EC",
-    "count": 161
+    "count": 162
    },
    {
     "name": "その他",
@@ -179,7 +179,7 @@
    },
    {
     "name": "エネルギー・公益",
-    "count": 45
+    "count": 46
    },
    {
     "name": "農業・食品",
@@ -506,7 +506,7 @@
   ],
   "jp_total": 215,
   "country_known_pct": 73.4,
-  "sector_known_pct": 76.4
+  "sector_known_pct": 76.9
  },
  "commercial_ok_only": {
   "total": 17051,
@@ -638,11 +638,11 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 518
+    "count": 513
    },
    {
     "name": "医療",
-    "count": 87
+    "count": 88
    },
    {
     "name": "専門サービス",
@@ -650,11 +650,11 @@
    },
    {
     "name": "製造業",
-    "count": 75
+    "count": 76
    },
    {
     "name": "テクノロジー",
-    "count": 60
+    "count": 61
    },
    {
     "name": "金融",
@@ -662,7 +662,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 41
+    "count": 42
    },
    {
     "name": "その他",
@@ -677,11 +677,11 @@
     "count": 26
    },
    {
-    "name": "教育",
-    "count": 24
+    "name": "エネルギー・公益",
+    "count": 25
    },
    {
-    "name": "エネルギー・公益",
+    "name": "教育",
     "count": 24
    },
    {
@@ -945,6 +945,6 @@
   ],
   "jp_total": 5,
   "country_known_pct": 58.6,
-  "sector_known_pct": 56.5
+  "sector_known_pct": 57.4
  }
 }

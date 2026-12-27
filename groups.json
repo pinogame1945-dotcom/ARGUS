@@ -10154,7 +10154,20 @@
     1
    ]
   ],
-  "top_sectors": []
+  "top_sectors": [
+   [
+    "Not Found",
+    5
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Energy & Utilities",
+    1
+   ]
+  ]
  },
  {
   "name": "babuk",
@@ -11270,6 +11283,18 @@
    ]
   ],
   "top_sectors": [
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Retail & E-Commerce",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ],
    [
     "Financial Services",
     1
