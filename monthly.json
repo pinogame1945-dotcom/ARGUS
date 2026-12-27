@@ -1,7 +1,7 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2151,
+ "current_total": 2152,
  "previous_total": 1270,
  "change_pct": 69.4,
  "change_note": null,
@@ -129,13 +129,13 @@
    "diff": 26
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 497,
+   "current": 494,
    "previous": 1,
-   "diff": 496
+   "diff": 493
   },
   {
    "name": "Healthcare",
@@ -235,16 +235,16 @@
    "diff": 69
   },
   {
+   "name": "Professional Services",
+   "current": 202,
+   "previous": 153,
+   "diff": 49
+  },
+  {
    "name": "Retail & E-Commerce",
    "current": 162,
    "previous": 113,
    "diff": 49
-  },
-  {
-   "name": "Professional Services",
-   "current": 201,
-   "previous": 153,
-   "diff": 48
   },
   {
    "name": "Not Found",
@@ -253,16 +253,16 @@
    "diff": 43
   },
   {
+   "name": "Technology",
+   "current": 168,
+   "previous": 141,
+   "diff": 27
+  },
+  {
    "name": "Government & Defense",
    "current": 62,
    "previous": 35,
    "diff": 27
-  },
-  {
-   "name": "Technology",
-   "current": 167,
-   "previous": 141,
-   "diff": 26
   },
   {
    "name": "Transportation",
@@ -296,6 +296,7 @@
   "black-eris",
   "booba team",
   "climax",
+  "exfs",
   "exfs team",
   "exodus",
   "gorgona",

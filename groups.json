@@ -12526,7 +12526,12 @@
     1
    ]
   ],
-  "top_sectors": []
+  "top_sectors": [
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
  },
  {
   "name": "rx00rx",
@@ -12539,7 +12544,12 @@
     1
    ]
   ],
-  "top_sectors": []
+  "top_sectors": [
+   [
+    "Professional Services",
+    1
+   ]
+  ]
  },
  {
   "name": "samurai",
@@ -12552,6 +12562,29 @@
     1
    ]
   ],
-  "top_sectors": []
+  "top_sectors": [
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "exfs",
+  "total": 1,
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "top_countries": [
+   [
+    "KR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    1
+   ]
+  ]
  }
 ]
