@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-12-27T17:22:08.948400+00:00",
- "total": 164,
+ "generated_at": "2026-12-27T17:45:23.077006+00:00",
+ "total": 165,
  "articles": [
+  {
+   "id": "20261228-002",
+   "title": "米アリゾナ大学、共通IDを使うサービスへの接続を停止　メール・学務・クラウドストレージに影響",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "米アリゾナ大学は12月24日に発生したサイバーセキュリティ事案を受け、NetIDで認証するMicrosoft 365、学務管理、学習管理、Boxなどへのアクセスを予防的に停止した。大学は心当たりのない多要素認証要求の報告を呼びかけている。",
+   "tags": [
+    "米国",
+    "大学",
+    "ID管理",
+    "事業継続"
+   ],
+   "sources": [
+    {
+     "name": "アリゾナ大学：12月26日 インシデントに関する公式告知",
+     "url": "https://it.arizona.edu/incident"
+    },
+    {
+     "name": "アリゾナ大学：NetIDの概要",
+     "url": "https://its.pbc.arizona.edu/information-technology/ua-netid"
+    },
+    {
+     "name": "アリゾナ大学：UAccessの機能",
+     "url": "https://nursing.arizona.edu/resources/uaccess"
+    },
+    {
+     "name": "アリゾナ大学：Duoによる二要素認証の案内",
+     "url": "https://it.arizona.edu/news/new-streamlined-netid-and-2fa"
+    }
+   ],
+   "created_at": "2026-12-28T01:00:39+09:00",
+   "updated_at": "2026-12-28T01:00:39+09:00",
+   "published_at": "2026-12-28T02:44:38+09:00",
+   "html": "<p>米アリゾナ大学は2026年12月26日（現地時間）、24日に発生したサイバーセキュリティ事案への対応として、大学共通のNetIDとパスワードでログインするシステムへのアクセスを予防的に停止したと発表した。メールや共同作業ツールだけでなく、学務管理にも利用制限が及んでいる。</p>\n<h2 id=\"共通認証を使う幅広いサービスが対象\">共通認証を使う幅広いサービスが対象</h2>\n<p>大学が公表した制限対象にはMicrosoft 365（Outlook、Teams）、学務・人事等の管理システムUAccess、研修システムEDGE Learning、学習管理システムBrightspace（D2L）、クラウドストレージBoxが含まれる。UAccessは履修登録や成績確認、授業料の支払いなどにも利用されている。</p>\n<p>大学は原因や情報漏えいの有無、アクセス再開の時期を明らかにしていない。自分がログインを試みていない際にDuoの二要素認証通知を受け取った場合や不審なメールを確認した場合は、大学のセキュリティ部門へ報告するよう求めている。</p>\n<h2 id=\"認証停止時の連絡手段\">認証停止時の連絡手段</h2>\n<p>NetIDは大学の複数サービスの本人確認を集約する仕組みである。今回のように認証を伴う利用を広範に制限する場合、事故対応の連絡に用いるメールやチャットも利用できなくなる。大学は公開のインシデント情報ページで状況を案内している。</p>\n<p>共通認証基盤を導入する組織は、利用停止時に影響する業務の一覧と、同じ認証に依存しない緊急連絡手段を事前に整備しておくことが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://it.arizona.edu/incident\" rel=\"noopener\">アリゾナ大学：12月26日 インシデントに関する公式告知</a></li><li><a href=\"https://its.pbc.arizona.edu/information-technology/ua-netid\" rel=\"noopener\">アリゾナ大学：NetIDの概要</a></li><li><a href=\"https://nursing.arizona.edu/resources/uaccess\" rel=\"noopener\">アリゾナ大学：UAccessの機能</a></li><li><a href=\"https://it.arizona.edu/news/new-streamlined-netid-and-2fa\" rel=\"noopener\">アリゾナ大学：Duoによる二要素認証の案内</a></li></ul>"
+  },
   {
    "id": "20261227-014",
    "title": "暗号化されていても、接続を許す鍵が危うい　ZeroTierの事案から考える管理基盤の信頼と復旧",
