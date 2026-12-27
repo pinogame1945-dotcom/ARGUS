@@ -185,27 +185,27 @@
    "diff": 30
   },
   {
-   "name": "FR",
-   "current": 45,
-   "previous": 20,
-   "diff": 25
-  },
-  {
    "name": "Germany",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "Brazil",
-   "current": 20,
-   "previous": 0,
-   "diff": 20
+   "name": "FR",
+   "current": 45,
+   "previous": 20,
+   "diff": 25
   },
   {
    "name": "BR",
    "current": 36,
    "previous": 16,
+   "diff": 20
+  },
+  {
+   "name": "Brazil",
+   "current": 20,
+   "previous": 0,
    "diff": 20
   },
   {
