@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:22:06.596589+00:00",
+ "generated_at": "2026-12-27T17:21:45.541508+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-14",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-27",
-   "count": 30
+   "count": 31
   }
  ],
  "active_groups_7d": [
@@ -92,12 +92,12 @@
    "count": 17
   },
   {
-   "name": "gunra",
+   "name": "rhysida",
    "count": 12
   },
   {
-   "name": "rhysida",
-   "count": 11
+   "name": "gunra",
+   "count": 12
   },
   {
    "name": "silentvault",

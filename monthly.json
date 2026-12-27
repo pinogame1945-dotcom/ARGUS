@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2181,
+ "current_total": 2182,
  "previous_total": 1270,
- "change_pct": 71.7,
+ "change_pct": 71.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 43
+   "count": 44
   },
   {
    "name": "alduin",
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "alduin",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
-  },
-  {
    "name": "n0n",
    "current": 163,
    "previous": 124,
+   "diff": 39
+  },
+  {
+   "name": "alduin",
+   "current": 39,
+   "previous": 0,
    "diff": 39
   },
   {
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -185,27 +185,27 @@
    "diff": 30
   },
   {
-   "name": "Germany",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
-  },
-  {
    "name": "FR",
    "current": 45,
    "previous": 20,
    "diff": 25
   },
   {
-   "name": "Brazil",
-   "current": 20,
+   "name": "Germany",
+   "current": 25,
    "previous": 0,
-   "diff": 20
+   "diff": 25
   },
   {
    "name": "BR",
    "current": 36,
    "previous": 16,
+   "diff": 20
+  },
+  {
+   "name": "Brazil",
+   "current": 20,
+   "previous": 0,
    "diff": 20
   },
   {
