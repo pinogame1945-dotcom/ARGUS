@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 573,
+   "current": 572,
    "previous": 176,
-   "diff": 397
+   "diff": 396
   },
   {
    "name": "USA",
@@ -185,27 +185,27 @@
    "diff": 30
   },
   {
-   "name": "Germany",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
-  },
-  {
    "name": "FR",
    "current": 45,
    "previous": 20,
    "diff": 25
   },
   {
-   "name": "Brazil",
-   "current": 20,
+   "name": "Germany",
+   "current": 25,
    "previous": 0,
-   "diff": 20
+   "diff": 25
   },
   {
    "name": "BR",
    "current": 36,
    "previous": 16,
+   "diff": 20
+  },
+  {
+   "name": "Brazil",
+   "current": 20,
+   "previous": 0,
    "diff": 20
   },
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 467,
+   "current": 466,
    "previous": 1,
-   "diff": 466
+   "diff": 465
   },
   {
    "name": "Healthcare",
@@ -253,15 +253,15 @@
    "diff": 44
   },
   {
-   "name": "Government & Defense",
-   "current": 65,
-   "previous": 35,
-   "diff": 30
-  },
-  {
    "name": "Transportation",
    "current": 67,
    "previous": 37,
+   "diff": 30
+  },
+  {
+   "name": "Government & Defense",
+   "current": 65,
+   "previous": 35,
    "diff": 30
   },
   {

@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ZeroTierの管理基盤への侵害を受け、顧客はネットワークの作り直しを求められている。12月26日更新の移行ガイド、Tailscaleの端末署名とオフライン機能、NISTのゼロトラスト設計を比較し、管理基盤の侵害に備えたネットワーク設計と復旧の判断点を整理する。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261227-014.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="暗号化されていても、接続を許す鍵が危うい　ZeroTierの事案から考える管理基盤の信頼と復旧 | ARGUS">
+<meta property="og:description" content="ZeroTierの管理基盤への侵害を受け、顧客はネットワークの作り直しを求められている。12月26日更新の移行ガイド、Tailscaleの端末署名とオフライン機能、NISTのゼロトラスト設計を比較し、管理基盤の侵害に備えたネットワーク設計と復旧の判断点を整理する。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261227-014.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>暗号化されていても、接続を許す鍵が危うい　ZeroTierの事案から考える管理基盤の信頼と復旧 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "暗号化されていても、接続を許す鍵が危うい　ZeroTierの事案から考える管理基盤の信頼と復旧", "description": "ZeroTierの管理基盤への侵害を受け、顧客はネットワークの作り直しを求められている。12月26日更新の移行ガイド、Tailscaleの端末署名とオフライン機能、NISTのゼロトラスト設計を比較し、管理基盤の侵害に備えたネットワーク設計と復旧の判断点を整理する。", "datePublished": "2026-12-28T00:57:42+09:00", "dateModified": "2026-12-27T12:26:06+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261227-014.html", "url": "https://argus-jp.com/articles/20261227-014.html", "keywords": ["ZeroTier", "Tailscale", "ゼロトラスト", "コントロールプレーン", "BCP"], "citation": ["https://status.zerotier.com/posts/details/PEAUZTB", "https://docs.zerotier.com/protocol/", "https://docs.zerotier.com/security/", "https://docs.zerotier.com/what-is-a-controller/", "https://docs.zerotier.com/recreate-network/", "https://tailscale.com/docs/concepts/control-data-planes", "https://tailscale.com/docs/concepts/tailnet-lock-whitepaper", "https://tailscale.com/docs/features/tailnet-lock", "https://tailscale.com/blog/netmap-caching", "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>暗号化されていても、接続を許す鍵が危うい　ZeroTierの事案から考える管理基盤の信頼と復旧<span class="badge">深堀り</span></h1>
+<div class="sub">2026-12-28　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#1-ZeroTierの事案で問題になった信頼">1．ZeroTierの事案で問題になった信頼</a></li><li><a href="#2-ネットワークを作り直すのは-なぜか">2．ネットワークを作り直すのは、なぜか</a></li><li><a href="#3-利用企業が接続相手の信頼を管理する設計">3．利用企業が接続相手の信頼を管理する設計</a></li><li><a href="#4-停止しても通信できることと-停止させられること">4．停止しても通信できることと、停止させられること</a></li><li><a href="#5-実務に落とすための資産台帳と復旧判定">5．実務に落とすための資産台帳と復旧判定</a></li><li><a href="#6-ARGUSの見方">6．ARGUSの見方</a></li></ul></aside><div class="article-content"><section class="article"><p>端末間の通信を暗号化していても、どの端末を通信相手として認めるかは、それとは別の仕組みが決めている。仮想ネットワークサービスZeroTierは12月25日、自社の管理基盤への不正アクセスを公表し、利用者にネットワークを新たに作成して全端末を移すよう推奨した。単にサービスへログインするためのパスワードを変更するのではなく、端末が信頼するネットワークそのものを切り替える必要が生じた事例である。[1]</p>
+<p>同社は26日に移行ガイドを更新した。そこではIPアドレスの選択、遠隔地の機器、電源が入っていない機器などへの配慮が示されている。ネットワークの管理を外部事業者へ委ねる場合、信頼を失ったときの復旧がどこまで自社で可能なのか。本稿では管理基盤の仕組みと、異なる設計の製品が抱える課題を比較し、導入時に決めておくべき事項を整理する。</p>
+<h2 id="1-ZeroTierの事案で問題になった信頼">1．ZeroTierの事案で問題になった信頼</h2>
+<p>ZeroTierが12月21日に検知した不正アクセスについて、暫定調査では18日から22日にかけて内部ネットワークやデータベース、一部の請求関連情報にアクセスがあり、ソースコードのリポジトリにも及んだ可能性がある。12月25日1時（UTC、日本時間10時）の公表で同社は、ホステッドコントローラーの鍵が攻撃者に到達し得る状態だったことを明らかにした。鍵の取得や悪用は確認されていないが、既存ネットワークの再構築を推奨し、告知後の新規ネットワークには新しいコントローラー鍵を使うとしている。[1]</p>
+<p>ZeroTierの仕組みには、機器間の実際の通信を運ぶ役割と、仮想ネットワークの構成を決める役割がある。通信そのものは各機器が持つ暗号学的な識別情報に基づいて保護される。直接通信ができないときには暗号化された通信を中継する仕組みもあるが、中継局はその内容を復号する主体ではない。一方、ネットワークコントローラーは、参加機器に対して認証用の証明情報や通信構成を発行する。各機器は、信頼しているコントローラーの署名を検証して構成を受け入れる。[2][3][4]</p>
+<p>この構造では、通信の内容を盗み読む能力と、不正な端末を参加させる能力は別物である。コントローラーの鍵が侵害されれば、参加を許容する機器や経路、通信制御の設定に影響を与えられる可能性がある。正規の暗号方式を使って不正なアクセスが行われる懸念であり、暗号方式そのものが破られたという話ではない。</p>
+<p>例えば、企業の拠点間連携で利用しているネットワークにバックアップサーバーや管理用の端末が接続されているとする。サーバーが仮想ネットワークに属する機器を一律に信頼する設計なら、そのネットワークに意図しない端末が加わることは、保護された領域の境界が変わることを意味する。ただし、サーバーが独立した認証・認可を要求していれば、仮想ネットワークに参加できることとバックアップ操作を行えることは別である。被害範囲は接続先の設計まで調べて初めて判断できる。</p>
+<h2 id="2-ネットワークを作り直すのは-なぜか">2．ネットワークを作り直すのは、なぜか</h2>
+<p>ZeroTierではネットワークの識別子にコントローラーの識別情報が組み込まれている。[2][4] 既存のネットワークを別の管理者に移譲する話と、参加機器が新しいコントローラーの下で動くネットワークへ移る話は区別する必要がある。今回の案内で新ネットワークの作成と端末移行が求められていることには、この構造が関係する。</p>
+<p>26日更新の移行ガイドは、既存と同じIPアドレス範囲を使う方式と、異なる範囲を使う方式の双方を示している。[5] 同じ範囲を選べば、対象機器のIPアドレスを引き継ぎ、アプリケーションや監視システムで使われている接続先の設定を維持しやすい。短時間で全端末を切り替えられる環境には適している。しかし、同じ範囲に属する二つの仮想ネットワークが共存すると、端末の経路選択によって片方にしか通信できない場合がある。</p>
+<p>異なるIPアドレス範囲を選ぶ方法には、グループ単位での移行や、稼働時間の異なる拠点に対応しやすい利点がある。反対に、接続先IPを固定している設定の変更が必要になる。ファイアウォール、バックアップ製品、監視サービス、許可リスト、DNSの変更が典型的な付随作業となる。</p>
+<div class="table-wrap"><table><thead><tr><th>移行計画の判断点</th><th>同一IP範囲</th><th>異なるIP範囲</th></tr></thead><tbody><tr><td>接続先の設定変更</td><td>少なくできる</td><td>IP依存の設定を修正する</td></tr><tr><td>段階移行</td><td>短時間でまとめて行う必要がある</td><td>拠点や端末群ごとに進めやすい</td></tr><tr><td>遠隔機器</td><td>切替順序を誤ると管理経路を失う</td><td>新経路で疎通を確認した後に旧経路を離脱できる</td></tr><tr><td>オフライン機器</td><td>再接続時に旧設定が残る事態を想定</td><td>別範囲の移行先を準備し、個別に対応する</td></tr></tbody></table></div>
+<p>これはベンダーの移行資料を業務継続の観点から整理したものである。どちらの場合も既存環境から設定を無条件にコピーしてはならない。現行の端末一覧・通信ルールは、侵害のおそれが生じる前の承認済み構成と比較する必要がある。覚えのない機器を移行先で改めて認めることは、信頼を新しくする目的と矛盾する。</p>
+<p>また、ガイドではモバイル端末が一度に接続できるネットワークは一つであること、旧ネットワークを削除しただけでは端末の設定が残る場合があることも説明している。管理画面上で旧ネットワークを消す作業と、機器自身が旧ネットワークから離脱したことの検証を分ける理由である。稼働していない機器をどう扱うか、遠隔アクセスに利用する経路のほかに拠点担当者や代替管理経路を確保できるかは、事前に決めておきたい。[5]</p>
+<h2 id="3-利用企業が接続相手の信頼を管理する設計">3．利用企業が接続相手の信頼を管理する設計</h2>
+<p>クラウド側に判断を集中させず、利用者が管理する鍵による承認を追加する製品もある。TailscaleのTailnet Lockはその一例である。両社の製品が同じ実装を採用しているわけではないが、仮想ネットワークの管理権限をどこに置くかという比較には意味がある。</p>
+<p>Tailscaleの通常の構成では、調整サーバーが各端末へ通信相手の公開鍵やネットワーク構成を配布し、実際の通信はWireGuardを用いて端末間で暗号化する。Tailnet Lockを有効にした場合、他の端末の鍵を受け入れる際、利用者側が信頼する署名用端末による認証を追加で検証する。[6][7]</p>
+<p>この署名に使う秘密鍵は利用者側の端末に置かれる。正常な初期設定を確立した後は、調整サーバーだけで未承認の機器を新たに信頼させることを難しくする設計である。ここでは、提供事業者の管理画面が利用可能であることに加え、利用者側の署名が必要となる。</p>
+<p>ただし、何が保護されるかを正しく理解しておく必要がある。Tailnet Lockの技術仕様は、新規端末の信頼に関する保護と通信の可用性を明確に分けている。管理基盤が新しい構成を配布しなければ接続に影響が生じる。利用者側で署名を管理しても、クラウド側が通信相手の情報を届ける役割は残る。また、最初に設定するときや新しい端末を追加するときには、初期の信頼状態を受け取る仕組みが関与するため、導入後に各端末が認める署名鍵を期待値と照合する必要がある。[7]</p>
+<p>運用上は、署名用端末が一般の業務端末と同じ扱いでは困る。端末を失ったときに署名できる担当者を複数確保し、復旧用の秘密情報を安全に保管する。Tailscaleの公式ガイドは、復旧用の秘密情報をなくした場合の復旧上の制約、署名端末の侵害時の鍵失効、対応端末や台数の制約も示している。[8] 署名用端末と復旧手段を実際に使える状態で維持する業務が、事業者への信頼依存を減らしたことの代償となる。</p>
+<p>もう一つの設計は、自社がネットワークコントローラーを運用する方法である。ZeroTierは自前のコントローラーに関する資料も公開している。[4] 全てを内製化すれば今回と同種の問題がなくなるわけではなく、自社の運用するコントローラーの鍵やバックアップの管理、アクセス制御、監視、障害対応が必要になる。契約上利用している外部の端末探索や中継などの機能も含め、どの部分を自社で管理し、どの部分を外部に依存するのか整理しておくべきである。</p>
+<h2 id="4-停止しても通信できることと-停止させられること">4．停止しても通信できることと、停止させられること</h2>
+<p>コントロールプレーンが利用できない状態では、新規の端末を追加できるか、既存端末が通信を続けられるか、認可の取り消しが反映されるかが異なる可能性がある。</p>
+<p>Tailscaleは2026年にネットワーク構成情報を端末へ保存する機能を案内している。[6][9] 稼働中の端末が保持している情報に加えて、再起動後も利用できる情報を用意することで、調整サーバーへ一時的に接続できない環境でも、それまで認められていた通信を継続しやすくする仕組みである。一方、端末が移動したり他の端末が追加・削除されたりすれば、保存情報と現実との差が大きくなる。同社の技術説明では通信の両端でアクセス制御を適用するため、一方が最新のポリシーを受け取れる場合は変更を反映できるとしている。[9]</p>
+<p>ここで問うべきなのは、単なるクラウド障害の試験だけではない。管理基盤を信頼できなくなったとして、サービスへの接続を遮断する判断を行った場合に、どこまで通信が継続するのか。逆に、管理基盤を止めている間に特定の端末を排除したい場合、どうやってその端末を重要システムへ接続させないのかという点である。</p>
+<p>端末が最後に受け取った許可を維持する設計は事業継続に役立つ。最新の許可を取得できなければ停止する設計は、失効時の保護には役立つが業務停止を招き得る。これを一律にどちらかへ寄せるのではなく、対象業務とデータの性質に応じて使い分ける必要がある。たとえば、人命や設備の安全に関わるシステムと管理者用のリモートアクセス経路では、停止・継続の判断基準は異なる。</p>
+<h2 id="5-実務に落とすための資産台帳と復旧判定">5．実務に落とすための資産台帳と復旧判定</h2>
+<p>NIST SP 800-207はゼロトラストの論理構成として、リソースへのアクセスを決める部分、決定を実行する部分、実際に通信を制御する部分を区別する。第5章では、アクセス判断を行う部分やその実行機能が侵害された場合に、本来認めていないアクセスや業務の中断が生じるリスクを扱っている。また付録Bでは、クラウドを含む複数の依存関係が障害の連鎖を生む可能性を指摘し、事業継続計画への反映を課題としている。[10]</p>
+<p>この観点を導入時の確認事項にすると、次のように整理できる。</p>
+<div class="table-wrap"><table><thead><tr><th>対象</th><th>台帳に残す項目</th><th>訓練で確認すること</th></tr></thead><tbody><tr><td>ネットワーク管理基盤</td><td>運営主体、認証方式、管理者、鍵の管理主体</td><td>管理画面が停止した場合の代替経路、鍵の更新方法</td></tr><tr><td>端末・サブネットルーター</td><td>正規機器の識別情報、設置拠点、管理者、接続先</td><td>未移行の機器を発見し、旧経路から離脱したことの確認</td></tr><tr><td>接続先サービス</td><td>仮想ネットワークと独立した認証・権限、許可された通信</td><td>不要な端末やアカウントの接続・操作を拒否できること</td></tr><tr><td>署名・復旧用情報</td><td>保管担当者、復旧方法、独立した保管先</td><td>署名用機器が失われた場合の承認済み復旧</td></tr><tr><td>業務依存関係</td><td>固定IP、DNS、経路設定、監視やバックアップ</td><td>切り替え後の業務実行、監視通知、バックアップ成否</td></tr></tbody></table></div>
+<p>例えば複数の拠点を接続する企業では、経路が戻っただけで移行完了とせず、旧ネットワークへの接続を残した機器の有無、管理可能な端末の数、業務に必要な通信と不要な通信の双方を確認する。移行できない端末は対象、理由、代替措置、期限を記録し、その状態で運用を継続する責任者を明確にする。</p>
+<p>ベンダーの標準的な移行手順はサービス構成の変更を中心にしている。これに対し、自社側の復旧判定には、接続先システムの責任者や業務部門による確認も必要となる。旧ネットワークを介した通信を停止する時点まで、安全な代替手段が確保されていることを確認したい。</p>
+<h2 id="6-ARGUSの見方">6．ARGUSの見方</h2>
+<p>ネットワークサービスの選定において、通信の暗号化や認証の強度は重要である。しかし、管理基盤が侵害された場合に利用企業がどのような信頼を置き直せるかという観点は、それらとは別に評価するべきだ。</p>
+<p>管理機能をサービス事業者に委ねる方式、利用企業側に署名権限を残す方式、自前で管理機能を運用する方式には、それぞれ異なる運用上の負担がある。必要な復旧時間や現場に配備された端末数、代替の管理経路の有無を把握した上で比較することが重要である。契約時点で、管理基盤が侵害された際の通知内容、設定の持ち出し可否、利用企業が独立して行える遮断措置まで確認しておくとよい。</p>
+<p>本事案で注目すべきは、暗号化の成否ではなく、ネットワークの接続を許可する仕組みをどの主体が管理しているかである。既存のネットワークが使えるかだけを可用性の指標とせず、その信頼を利用企業が再確立できるかを復旧計画の評価対象に加えることが求められる。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://status.zerotier.com/posts/details/PEAUZTB" rel="noopener">ZeroTier：12月25日セキュリティ通知</a></li><li><a href="https://docs.zerotier.com/protocol/" rel="noopener">ZeroTier：プロトコル仕様</a></li><li><a href="https://docs.zerotier.com/security/" rel="noopener">ZeroTier：セキュリティ仕様</a></li><li><a href="https://docs.zerotier.com/what-is-a-controller/" rel="noopener">ZeroTier：ネットワークコントローラー</a></li><li><a href="https://docs.zerotier.com/recreate-network/" rel="noopener">ZeroTier：ネットワーク再構築と端末移行（12月26日更新）</a></li><li><a href="https://tailscale.com/docs/concepts/control-data-planes" rel="noopener">Tailscale：コントロールプレーンとデータプレーン</a></li><li><a href="https://tailscale.com/docs/concepts/tailnet-lock-whitepaper" rel="noopener">Tailscale：Tailnet Lock技術仕様</a></li><li><a href="https://tailscale.com/docs/features/tailnet-lock" rel="noopener">Tailscale：Tailnet Lock運用ガイド</a></li><li><a href="https://tailscale.com/blog/netmap-caching" rel="noopener">Tailscale：ネットワークマップのキャッシュ</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf" rel="noopener">NIST SP 800-207：Zero Trust Architecture（第3章、第5章、付録B）</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261226-019.html">ZeroTierに不正アクセス、顧客ネットワークを管理する鍵が流出した可能性　全端末の新ネットワーク移行を推奨</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261226-014.html">警察に出せるログは残っているか　クラウド時代の証拠保全と記録設計</a></div><div class="meta">2026-12-26</div></div><div class="row"><div><a href="20261223-014.html">AIによる攻撃は検知を待たない　ARTEXの観測とMicrosoftの新防御機能から考える対応時間の設計</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261227-011.html">高齢者介護の電子記録基盤PointClickCareが停止　投薬記録のバックアップ配信にも影響</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261226-015.html">サ高住の登録システムで約6万2千人の情報漏えい　国交省・厚労省が期限付き手続きの書面受付を要請</a></div><div class="meta">2026-12-26</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a>　<a href="../privacy.html">プライバシーポリシー</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
