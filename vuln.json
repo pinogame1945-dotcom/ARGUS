@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:22:33.831426+00:00",
+ "generated_at": "2026-12-27T14:44:03.367349+00:00",
  "total": 1867,
  "recent_7d": 6,
  "items": [
@@ -481,7 +481,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
    "ransomware": "Unknown",
-   "epss": 0.35464,
+   "epss": 0.36562,
    "summary_ja": "Apache TomcatのHTTPトレーラーヘッダ解析における入力検証の不備により、認証なしのリモート攻撃者が細工した無効なトレーラーヘッダで1つのリクエストを複数と誤認させ、リバースプロキシ配下でHTTPリクエストスマグリングを可能にする脆弱性。"
   },
   {
