@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T11:44:23.746780+00:00",
+ "generated_at": "2026-12-28T12:28:31.817456+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32202,
-  "recent_30d": 2209,
+  "total": 32207,
+  "recent_30d": 2214,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 688
+    "count": 689
    },
    {
     "name": "不明",
@@ -81,7 +81,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 84
+    "count": 86
    },
    {
     "name": "カナダ",
@@ -101,7 +101,7 @@
    },
    {
     "name": "イタリア",
-    "count": 37
+    "count": 39
    },
    {
     "name": "インド",
@@ -139,23 +139,23 @@
    },
    {
     "name": "専門サービス",
-    "count": 218
+    "count": 219
    },
    {
     "name": "製造業",
-    "count": 207
+    "count": 208
    },
    {
     "name": "テクノロジー",
-    "count": 169
+    "count": 170
    },
    {
     "name": "小売・EC",
-    "count": 161
+    "count": 162
    },
    {
     "name": "その他",
-    "count": 112
+    "count": 113
    },
    {
     "name": "金融",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2126
+    "count": 2131
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 74.1,
-  "sector_known_pct": 78.7
+  "country_known_pct": 74.2,
+  "sector_known_pct": 78.8
  },
  "commercial_ok_only": {
-  "total": 17089,
-  "recent_30d": 1131,
+  "total": 17091,
+  "recent_30d": 1133,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -566,7 +566,7 @@
    },
    {
     "name": "redwire",
-    "count": 15
+    "count": 16
    },
    {
     "name": "gorgona",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 301
+    "count": 302
    },
    {
     "name": "ドイツ",
@@ -615,11 +615,11 @@
     "count": 14
    },
    {
-    "name": "中国",
-    "count": 12
+    "name": "イタリア",
+    "count": 13
    },
    {
-    "name": "イタリア",
+    "name": "中国",
     "count": 12
    },
    {
@@ -642,7 +642,7 @@
    },
    {
     "name": "医療",
-    "count": 107
+    "count": 108
    },
    {
     "name": "専門サービス",
@@ -654,7 +654,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 65
+    "count": 66
    },
    {
     "name": "金融",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1131
+    "count": 1133
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 60.2,
-  "sector_known_pct": 61.2
+  "country_known_pct": 60.3,
+  "sector_known_pct": 61.3
  }
 }
