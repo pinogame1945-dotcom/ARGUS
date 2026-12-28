@@ -7834,6 +7834,56 @@
   ]
  },
  {
+  "name": "falcon",
+  "total": 19,
+  "first_seen": "2026-08-30",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "US",
+    11
+   ],
+   [
+    "USA",
+    3
+   ],
+   [
+    "Switzerland",
+    2
+   ],
+   [
+    "NZ",
+    1
+   ],
+   [
+    "FI",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
   "name": "exodus",
   "total": 19,
   "first_seen": "2026-12-26",
@@ -8042,56 +8092,6 @@
    ],
    [
     "Energy & Utilities",
-    1
-   ]
-  ]
- },
- {
-  "name": "falcon",
-  "total": 18,
-  "first_seen": "2026-08-30",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "US",
-    11
-   ],
-   [
-    "USA",
-    3
-   ],
-   [
-    "Switzerland",
-    2
-   ],
-   [
-    "NZ",
-    1
-   ],
-   [
-    "FI",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    5
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Energy & Utilities",
-    2
-   ],
-   [
-    "Hospitality",
     1
    ]
   ]

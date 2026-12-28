@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 458,
+ "current_total": 459,
  "previous_total": 800,
- "change_pct": -42.8,
+ "change_pct": -42.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -141,6 +141,12 @@
    "diff": 7
   },
   {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "vexy",
    "current": 5,
    "previous": 0,
@@ -148,12 +154,6 @@
   },
   {
    "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -191,13 +191,13 @@
    "diff": 7
   },
   {
-   "name": "Netherlands",
+   "name": "Taiwan",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Taiwan",
+   "name": "Netherlands",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Other",
-   "current": 19,
-   "previous": 17,
+   "name": "Energy & Utilities",
+   "current": 14,
+   "previous": 12,
    "diff": 2
   }
  ],
