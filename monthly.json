@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2220,
+ "current_total": 2233,
  "previous_total": 1252,
- "change_pct": 77.3,
+ "change_pct": 78.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 224
+   "count": 230
   },
   {
    "name": "n0n",
@@ -47,6 +47,10 @@
    "count": 39
   },
   {
+   "name": "play",
+   "count": 36
+  },
+  {
    "name": "m3rx",
    "count": 36
   },
@@ -57,10 +61,6 @@
   {
    "name": "booba project",
    "count": 33
-  },
-  {
-   "name": "play",
-   "count": 31
   },
   {
    "name": "redwire",
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 224,
+   "current": 230,
    "previous": 133,
-   "diff": 91
+   "diff": 97
   },
   {
    "name": "medusalocker",
@@ -129,16 +129,22 @@
    "diff": 31
   },
   {
+   "name": "memory hole",
+   "current": 25,
+   "previous": 0,
+   "diff": 25
+  },
+  {
    "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
+   "name": "play",
+   "current": 36,
+   "previous": 16,
+   "diff": 20
   },
   {
    "name": "exodus",
@@ -147,30 +153,24 @@
    "diff": 19
   },
   {
-   "name": "booba project",
-   "current": 33,
-   "previous": 16,
-   "diff": 17
-  },
-  {
-   "name": "sanguis",
-   "current": 17,
-   "previous": 0,
+   "name": "emperador",
+   "current": 22,
+   "previous": 5,
    "diff": 17
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 572,
+   "current": 574,
    "previous": 168,
-   "diff": 404
+   "diff": 406
   },
   {
    "name": "USA",
-   "current": 190,
+   "current": 195,
    "previous": 0,
-   "diff": 190
+   "diff": 195
   },
   {
    "name": "GB",
@@ -197,25 +197,25 @@
    "diff": 26
   },
   {
-   "name": "Brazil",
-   "current": 21,
-   "previous": 0,
-   "diff": 21
-  },
-  {
    "name": "BR",
    "current": 37,
    "previous": 16,
    "diff": 21
   },
   {
-   "name": "Canada",
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
+   "diff": 21
+  },
+  {
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 471,
+   "current": 479,
    "previous": 1,
-   "diff": 470
+   "diff": 478
   },
   {
    "name": "Healthcare",
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 220,
+   "current": 221,
    "previous": 152,
-   "diff": 68
+   "diff": 69
   },
   {
    "name": "Retail & E-Commerce",
@@ -259,28 +259,28 @@
    "diff": 39
   },
   {
+   "name": "Technology",
+   "current": 173,
+   "previous": 140,
+   "diff": 33
+  },
+  {
    "name": "Transportation",
    "current": 68,
    "previous": 36,
    "diff": 32
   },
   {
-   "name": "Technology",
-   "current": 171,
-   "previous": 140,
+   "name": "Financial Services",
+   "current": 109,
+   "previous": 78,
    "diff": 31
   },
   {
-   "name": "Financial Services",
-   "current": 108,
-   "previous": 78,
-   "diff": 30
-  },
-  {
    "name": "Manufacturing",
-   "current": 209,
+   "current": 210,
    "previous": 186,
-   "diff": 23
+   "diff": 24
   }
  ],
  "new_groups": [
@@ -289,6 +289,7 @@
   "alduin",
   "ammit",
   "aoqin leaks",
+  "atlas",
   "azur",
   "azur group",
   "bavacai",

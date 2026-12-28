@@ -101,7 +101,7 @@
  },
  {
   "name": "thegentlemen",
-  "total": 1361,
+  "total": 1367,
   "first_seen": "2025-09-09",
   "last_seen": "2026-12-28",
   "top_countries": [
@@ -129,11 +129,11 @@
   "top_sectors": [
    [
     "Manufacturing",
-    251
+    252
    ],
    [
     "Technology",
-    175
+    176
    ],
    [
     "Professional Services",
@@ -151,9 +151,9 @@
  },
  {
   "name": "play",
-  "total": 1326,
+  "total": 1331,
   "first_seen": "2022-12-11",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-28",
   "top_countries": [
    [
     "US",
@@ -172,8 +172,8 @@
     15
    ],
    [
-    "NL",
-    4
+    "USA",
+    5
    ]
   ],
   "top_sectors": [
@@ -183,7 +183,7 @@
    ],
    [
     "Technology",
-    83
+    84
    ],
    [
     "Professional Services",
@@ -5637,11 +5637,11 @@
     3
    ],
    [
-    "KR",
-    3
+    "TR",
+    2
    ],
    [
-    "TR",
+    "FR",
     2
    ]
   ],
@@ -12272,6 +12272,28 @@
   "top_sectors": [
    [
     "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "atlas",
+  "total": 2,
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "US",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Professional Services",
     1
    ]
   ]

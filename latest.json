@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:22:03.712078+00:00",
+ "generated_at": "2026-12-28T20:22:43.137078+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-15",
@@ -55,13 +55,13 @@
   },
   {
    "date": "2026-12-28",
-   "count": 33
+   "count": 46
   }
  ],
  "active_groups_7d": [
   {
    "name": "thegentlemen",
-   "count": 78
+   "count": 84
   },
   {
    "name": "n0n",
@@ -92,6 +92,10 @@
    "count": 17
   },
   {
+   "name": "play",
+   "count": 12
+  },
+  {
    "name": "gunra",
    "count": 12
   },
@@ -113,10 +117,6 @@
   },
   {
    "name": "payload",
-   "count": 8
-  },
-  {
-   "name": "mimori",
    "count": 8
   }
  ]

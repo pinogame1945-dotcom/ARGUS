@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T19:22:03.133022+00:00",
+ "generated_at": "2026-12-28T20:22:42.725537+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32213,
-  "recent_30d": 2220,
+  "total": 32226,
+  "recent_30d": 2233,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 224
+    "count": 230
    },
    {
     "name": "n0n",
@@ -46,6 +46,10 @@
     "count": 39
    },
    {
+    "name": "play",
+    "count": 36
+   },
+   {
     "name": "m3rx",
     "count": 36
    },
@@ -58,10 +62,6 @@
     "count": 33
    },
    {
-    "name": "play",
-    "count": 31
-   },
-   {
     "name": "redwire",
     "count": 31
    }
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 691
+    "count": 698
    },
    {
     "name": "不明",
-    "count": 572
+    "count": 574
    },
    {
     "name": "イギリス",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 646
+    "count": 654
    },
    {
     "name": "医療",
@@ -139,15 +139,15 @@
    },
    {
     "name": "専門サービス",
-    "count": 220
+    "count": 221
    },
    {
     "name": "製造業",
-    "count": 209
+    "count": 210
    },
    {
     "name": "テクノロジー",
-    "count": 171
+    "count": 173
    },
    {
     "name": "小売・EC",
@@ -159,7 +159,7 @@
    },
    {
     "name": "金融",
-    "count": 108
+    "count": 109
    },
    {
     "name": "政府・防衛",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2137
+    "count": 2150
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 74.2,
-  "sector_known_pct": 78.8
+  "country_known_pct": 74.3,
+  "sector_known_pct": 78.5
  },
  "commercial_ok_only": {
-  "total": 17116,
-  "recent_30d": 1158,
+  "total": 17122,
+  "recent_30d": 1164,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -545,6 +545,10 @@
     "count": 25
    },
    {
+    "name": "play",
+    "count": 21
+   },
+   {
     "name": "safepay",
     "count": 19
    },
@@ -565,10 +569,6 @@
     "count": 17
    },
    {
-    "name": "play",
-    "count": 16
-   },
-   {
     "name": "redwire",
     "count": 16
    }
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 451
+    "count": 453
    },
    {
     "name": "アメリカ",
-    "count": 313
+    "count": 315
    },
    {
     "name": "ドイツ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 489
+    "count": 493
    },
    {
     "name": "医療",
@@ -654,7 +654,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 66
+    "count": 68
    },
    {
     "name": "金融",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1158
+    "count": 1164
    }
   ],
   "jp_total": 5,
   "country_known_pct": 61.1,
-  "sector_known_pct": 62.0
+  "sector_known_pct": 61.9
  }
 }
