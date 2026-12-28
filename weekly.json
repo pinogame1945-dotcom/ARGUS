@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "vexy",
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "kn0tt",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -203,15 +203,15 @@
    "diff": 6
   },
   {
-   "name": "France",
+   "name": "Thailand",
    "current": 6,
    "previous": 2,
    "diff": 4
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
+   "name": "France",
+   "current": 6,
+   "previous": 2,
    "diff": 4
   },
   {
@@ -241,15 +241,15 @@
    "diff": 16
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 29,
-   "previous": 17,
-   "diff": 12
-  },
-  {
    "name": "Transportation",
    "current": 22,
    "previous": 10,
+   "diff": 12
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 29,
+   "previous": 17,
    "diff": 12
   },
   {
