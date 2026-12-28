@@ -5105,6 +5105,56 @@
   ]
  },
  {
+  "name": "whitearmor",
+  "total": 44,
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "CO",
+    4
+   ],
+   [
+    "BR",
+    3
+   ],
+   [
+    "CN",
+    2
+   ],
+   [
+    "USA",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    9
+   ],
+   [
+    "Healthcare",
+    7
+   ],
+   [
+    "Transportation",
+    6
+   ],
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ]
+  ]
+ },
+ {
   "name": "blackshrantac",
   "total": 43,
   "first_seen": "2025-09-17",
@@ -5251,56 +5301,6 @@
    [
     "Retail & E-Commerce",
     4
-   ]
-  ]
- },
- {
-  "name": "whitearmor",
-  "total": 43,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "CO",
-    4
-   ],
-   [
-    "BR",
-    3
-   ],
-   [
-    "CN",
-    2
-   ],
-   [
-    "USA",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    9
-   ],
-   [
-    "Healthcare",
-    7
-   ],
-   [
-    "Transportation",
-    6
-   ],
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Retail & E-Commerce",
-    5
    ]
   ]
  },
@@ -10531,6 +10531,48 @@
   ]
  },
  {
+  "name": "osiris2026",
+  "total": 6,
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "USA",
+    2
+   ],
+   [
+    "RW",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Other",
+    2
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Energy & Utilities",
+    1
+   ],
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "aoqin leaks",
   "total": 6,
   "first_seen": "2026-12-16",
@@ -11092,44 +11134,6 @@
    ],
    [
     "Not Found",
-    1
-   ]
-  ]
- },
- {
-  "name": "osiris2026",
-  "total": 5,
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "RW",
-    1
-   ],
-   [
-    "USA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Other",
-    2
-   ],
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Energy & Utilities",
-    1
-   ],
-   [
-    "Healthcare",
     1
    ]
   ]

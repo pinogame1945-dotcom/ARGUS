@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 465,
+ "current_total": 467,
  "previous_total": 800,
- "change_pct": -41.9,
+ "change_pct": -41.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -93,15 +93,15 @@
    "diff": 18
   },
   {
-   "name": "safepay",
-   "current": 18,
-   "previous": 1,
-   "diff": 17
-  },
-  {
    "name": "everest",
    "current": 17,
    "previous": 0,
+   "diff": 17
+  },
+  {
+   "name": "safepay",
+   "current": 18,
+   "previous": 1,
    "diff": 17
   },
   {
@@ -147,7 +147,7 @@
    "diff": 7
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 166,
+   "current": 167,
    "previous": 21,
-   "diff": 145
+   "diff": 146
   },
   {
    "name": "Germany",
@@ -203,21 +203,21 @@
    "diff": 6
   },
   {
-   "name": "Spain",
-   "current": 7,
-   "previous": 3,
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
-   "name": "France",
+   "name": "Thailand",
    "current": 6,
    "previous": 2,
    "diff": 4
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
+   "name": "Spain",
+   "current": 7,
+   "previous": 3,
    "diff": 4
   }
  ],
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 59,
+   "current": 60,
    "previous": 42,
-   "diff": 17
+   "diff": 18
   },
   {
    "name": "Retail & E-Commerce",
