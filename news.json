@@ -1,7 +1,130 @@
 {
- "generated_at": "2026-12-28T05:25:08.479425+00:00",
- "total": 172,
+ "generated_at": "2026-12-28T05:44:32.543358+00:00",
+ "total": 175,
  "articles": [
+  {
+   "id": "20261228-014",
+   "title": "JRシステムの宿泊予約管理「らく通」、不正アクセスで停止継続　年末年始の予約業務に影響",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "鉄道情報システムが運営する宿泊施設向け予約管理サービス「らく通」が不正アクセスで停止し、12月28日10時時点でも利用できない。各宿泊施設は予約サイトとの連携停止や予約確認の代替手段を案内している。",
+   "tags": [
+    "宿泊",
+    "事業継続",
+    "SaaS"
+   ],
+   "sources": [
+    {
+     "name": "JRシステム：12月28日10時 第六報",
+     "url": "https://www.jrs.co.jp/news/info/6303/"
+    },
+    {
+     "name": "JRシステム：12月26日10時 第一報",
+     "url": "https://www.jrs.co.jp/news/info/6273/"
+    },
+    {
+     "name": "JRシステム：らく通のサービス概要",
+     "url": "https://www.jrs.co.jp/service/product/rakutsu/"
+    },
+    {
+     "name": "然別湖畔温泉ホテル風水：予約システム障害のお知らせ",
+     "url": "https://www.hotelfusui.com/"
+    },
+    {
+     "name": "ホテル風の山：予約管理システムの不具合に関するお知らせ",
+     "url": "https://kazenoyama.jp/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%9B%E3%83%86%E3%83%AB%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%AB%E9%96%A2%E3%81%97/"
+    }
+   ],
+   "created_at": "2026-12-28T12:05:04+09:00",
+   "updated_at": "2026-12-28T12:05:04+09:00",
+   "published_at": "2026-12-28T14:43:42+09:00",
+   "html": "<p>鉄道情報システム（JRシステム）は2026年12月28日10時、第六報でホテル・旅館向け予約管理サービス「らく通」の停止が続いていると発表した。26日の第一報で一部サーバーへの不正アクセスを公表して以来、外部の専門機関と影響を調査している。順次再開に向け準備中だが、漏えいの有無や再開時期は明らかになっていない。</p>\n<h2 id=\"各予約サイトと宿泊施設との連携に影響\">各予約サイトと宿泊施設との連携に影響</h2>\n<p>らく通は旅行会社や予約サイトからの予約を集約し、客室の在庫・価格やフロント会計システムとの連携を管理するサービスである。</p>\n<p>北海道の然別湖畔温泉ホテル風水は、予約サイトとの連携が停止し、予約確認メールや変更・キャンセルの反映が遅れる可能性があると告知した。直近の変更やキャンセルを電話で受け付けている。長野県のホテル風の山では、チェックイン時に予約完了メールの提示を求めている。</p>\n<h2 id=\"停止中の予約を復旧後に照合\">停止中の予約を復旧後に照合</h2>\n<p>宿泊施設では、各予約経路で受け付けた予約と、現場で管理している客室在庫を個別に照合する必要がある。停止期間中に手作業で受け付けた変更やキャンセルは予約番号とともに記録し、システム再開時に未反映・二重登録がないか確認したい。</p>\n<p>利用者は予約完了メールを保存し、不明点があれば公式サイトに掲載された施設の窓口で確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.jrs.co.jp/news/info/6303/\" rel=\"noopener\">JRシステム：12月28日10時 第六報</a></li><li><a href=\"https://www.jrs.co.jp/news/info/6273/\" rel=\"noopener\">JRシステム：12月26日10時 第一報</a></li><li><a href=\"https://www.jrs.co.jp/service/product/rakutsu/\" rel=\"noopener\">JRシステム：らく通のサービス概要</a></li><li><a href=\"https://www.hotelfusui.com/\" rel=\"noopener\">然別湖畔温泉ホテル風水：予約システム障害のお知らせ</a></li><li><a href=\"https://kazenoyama.jp/news/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E3%83%9B%E3%83%86%E3%83%AB%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%AB%E9%96%A2%E3%81%97/\" rel=\"noopener\">ホテル風の山：予約管理システムの不具合に関するお知らせ</a></li></ul>"
+  },
+  {
+   "id": "20261228-015",
+   "title": "Red HatのOpenStack管理機能に権限昇格の脆弱性　OpenShift全体への影響に注意",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "RHOSO 18.0.24のセキュリティ更新が公開された。OLMv0による権限集約の問題も踏まえ、利用者の権限と管理コンポーネントの更新・設定を確認する必要がある。",
+   "tags": [
+    "Red Hat",
+    "OpenShift",
+    "OpenStack",
+    "CVE-2026-156546",
+    "CVE-2026-133354"
+   ],
+   "sources": [
+    {
+     "name": "Red Hat CVE-2026-156546",
+     "url": "https://access.redhat.com/security/cve/cve-2026-156546"
+    },
+    {
+     "name": "Red Hat RHSA-2026:122190",
+     "url": "https://access.redhat.com/errata/RHSA-2026:122190"
+    },
+    {
+     "name": "Red Hat RHSB-2026-022",
+     "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022"
+    },
+    {
+     "name": "Red Hat CVE-2026-133354",
+     "url": "https://access.redhat.com/security/cve/cve-2026-133354"
+    },
+    {
+     "name": "Red Hat RHOSO 18.0 リリースノート",
+     "url": "https://docs.redhat.com/en/documentation/red_hat_openstack_services_on_openshift/18.0/whats_new-con_review_release_notes"
+    }
+   ],
+   "created_at": "2026-12-28T13:01:52+09:00",
+   "updated_at": "2026-12-28T13:01:52+09:00",
+   "published_at": "2026-12-28T14:43:42+09:00",
+   "html": "<p>Red Hatは12月23日、OpenShift上で仮想化基盤を運用するRed Hat OpenStack Services on OpenShift（RHOSO）のセキュリティ更新18.0.24を公開した。管理機能の認可に不備があり、限定的な権限を持つ利用者がクラスタ全体の管理権限を取得するおそれがある。脆弱性番号はCVE-2026-156546、CVSS基本値は9.9である。</p>\n<h2 id=\"プロジェクトを越えて広がる権限\">プロジェクトを越えて広がる権限</h2>\n<p>OpenShiftでは、プロジェクト単位でアプリケーションやリソースを管理できる。一方、Operatorはクラスタ内のサービスの導入や構成変更を自動化するコンポーネントであり、担当するサービスに応じて広い権限を持つことがある。</p>\n<p>今回の脆弱性では、OpenStackの管理Operatorによるリソースの識別と認可が不十分であり、プロジェクト内に限定されるべき操作がクラスタ全体の権限設定に及ぶ可能性がある。成立した場合、他のプロジェクトの機密情報へのアクセスやアクセス制御の改変、OpenStackの管理機能の停止につながり得る。</p>\n<p>Red Hatは同社の製品セキュリティ部門による発見として公表しており、実環境における悪用事例は公式の脆弱性情報では報告していない。</p>\n<h2 id=\"OpenShift本体とOperatorの両方を点検\">OpenShift本体とOperatorの両方を点検</h2>\n<p>背景には、旧世代のOperator Lifecycle Manager（OLMv0）の権限集約に関する問題（CVE-2026-133354）がある。Operatorが追加する管理権限が既定のロールに組み込まれ、管理者が個別に付与していない権限までプロジェクト利用者に与えられる場合がある。特に複数部門や顧客が同じクラスタを利用し、各プロジェクトの編集・管理権限を委任している環境では注意が必要である。OLMv1のみによるOperatorの導入は、この権限集約の問題の対象外である。</p>\n<p>RHOSO 18.0の利用組織はRHSA-2026:122190に従い、18.0.24のセキュリティ更新を適用する。さらにOpenShift Container Platform 4・5では、利用中のOperatorを棚卸しし、Red HatのRHSB-2026-022に掲載されている個別の修正・緩和策を確認する。</p>\n<p>既存クラスタはOpenShift本体を修正版に更新してもOLMv0の権限集約設定が引き継がれるため、無効化には管理者の明示的な設定が必要である。従来の集約権限に依存する正常な業務や自動処理を確認し、必要な権限を個別に割り当てたうえで切り替える。更新前後には、管理権限の割り当てとAPI監査ログを照合し、意図しない権限変更がないか点検する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://access.redhat.com/security/cve/cve-2026-156546\" rel=\"noopener\">Red Hat CVE-2026-156546</a></li><li><a href=\"https://access.redhat.com/errata/RHSA-2026:122190\" rel=\"noopener\">Red Hat RHSA-2026:122190</a></li><li><a href=\"https://access.redhat.com/security/vulnerabilities/RHSB-2026-022\" rel=\"noopener\">Red Hat RHSB-2026-022</a></li><li><a href=\"https://access.redhat.com/security/cve/cve-2026-133354\" rel=\"noopener\">Red Hat CVE-2026-133354</a></li><li><a href=\"https://docs.redhat.com/en/documentation/red_hat_openstack_services_on_openshift/18.0/whats_new-con_review_release_notes\" rel=\"noopener\">Red Hat RHOSO 18.0 リリースノート</a></li></ul>"
+  },
+  {
+   "id": "20261228-016",
+   "title": "台湾メモリ半導体2社にサイバー被害　Winbondは不正アクセス、ESMTは情報流出を確認",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "台湾のメモリ半導体メーカーWinbondが12月28日に不正アクセスを公表。ESMTも26日に一部情報の流出を確認したと発表しており、両社とも重大な事業・財務影響はないとしている。",
+   "tags": [
+    "Taiwan",
+    "Winbond",
+    "ESMT",
+    "semiconductor",
+    "data-breach"
+   ],
+   "sources": [
+    {
+     "name": "台湾証券取引所・公開情報観測站（Winbond 2344、12月28日公告）",
+     "url": "https://mops.twse.com.tw/?ctchannel=EDM&ctid=25532_RSP_2024Q2&ctsource=EDM"
+    },
+    {
+     "name": "Winbondの開示全文（非凡新聞掲載）",
+     "url": "https://news.ustv.com.tw/companynews/278470"
+    },
+    {
+     "name": "ESMT 12月26日付公式発表",
+     "url": "https://www.esmt.com.tw/en/press-room/2026122602"
+    },
+    {
+     "name": "Winbond 会社概要",
+     "url": "https://www.winbond.com/hq/amp.html?__locale=ja&url=%2Fabout-winbond%2Fcompany-profile%2Foverview%2Findex.html%3F"
+    }
+   ],
+   "created_at": "2026-12-28T13:57:45+09:00",
+   "updated_at": "2026-12-28T13:57:45+09:00",
+   "published_at": "2026-12-28T14:43:42+09:00",
+   "html": "<p>台湾のメモリ半導体メーカー、ウィンボンド・エレクトロニクス（Winbond、華邦電子）は12月28日、情報システムの一部に対する不正アクセスを公表した。台湾の同業企業Elite Semiconductor Microelectronics Technology（ESMT、晶豪科技）も26日にサイバー被害を公表し、一部の情報が流出したことを確認している。</p>\n<h2 id=\"Winbondは影響範囲を調査中\">Winbondは影響範囲を調査中</h2>\n<p>Winbondは27日に外部の第三者による不正アクセスを発見し、対象システムの隔離とアクセス制御を実施した。28日未明の台湾証券取引所への開示では、事業運営と財務への重大な影響はないと説明している。情報流出の有無や対象データについては調査中である。</p>\n<p>ESMTは26日の発表で、侵害されたシステムの範囲を特定し、隔離とアカウントのアクセス制限を行ったと報告した。事業を継続するためバックアップからの復旧措置も進めている。一部データの流出を確認しているが、内容と影響範囲は調査中であり、業務は正常に続いているという。両社の事案の関連性や侵入経路は明らかになっていない。</p>\n<h2 id=\"半導体調達先の状況確認\">半導体調達先の状況確認</h2>\n<p>Winbondは車載・産業機器、通信機器などに使われるメモリ製品を供給し、日本にも事業拠点を持つ。両社の製品を調達する企業では、供給状況に加え、共有した設計資料や取引情報の影響について、今後の開示や取引先への個別通知を確認する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://mops.twse.com.tw/?ctchannel=EDM&amp;ctid=25532_RSP_2024Q2&amp;ctsource=EDM\" rel=\"noopener\">台湾証券取引所・公開情報観測站（Winbond 2344、12月28日公告）</a></li><li><a href=\"https://news.ustv.com.tw/companynews/278470\" rel=\"noopener\">Winbondの開示全文（非凡新聞掲載）</a></li><li><a href=\"https://www.esmt.com.tw/en/press-room/2026122602\" rel=\"noopener\">ESMT 12月26日付公式発表</a></li><li><a href=\"https://www.winbond.com/hq/amp.html?__locale=ja&amp;url=%2Fabout-winbond%2Fcompany-profile%2Foverview%2Findex.html%3F\" rel=\"noopener\">Winbond 会社概要</a></li></ul>"
+  },
   {
    "id": "20261228-010",
    "title": "NHK学園高校、レポート約30万件に漏えいのおそれ　高校のシステム全体を停止",

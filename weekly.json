@@ -93,15 +93,15 @@
    "diff": 18
   },
   {
-   "name": "everest",
-   "current": 17,
-   "previous": 0,
-   "diff": 17
-  },
-  {
    "name": "safepay",
    "current": 18,
    "previous": 1,
+   "diff": 17
+  },
+  {
+   "name": "everest",
+   "current": 17,
+   "previous": 0,
    "diff": 17
   },
   {
@@ -141,12 +141,6 @@
    "diff": 7
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
@@ -154,6 +148,12 @@
   },
   {
    "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -203,13 +203,13 @@
    "diff": 6
   },
   {
-   "name": "Thailand",
+   "name": "France",
    "current": 6,
    "previous": 2,
    "diff": 4
   },
   {
-   "name": "France",
+   "name": "Thailand",
    "current": 6,
    "previous": 2,
    "diff": 4
@@ -241,15 +241,15 @@
    "diff": 16
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 29,
-   "previous": 17,
-   "diff": 12
-  },
-  {
    "name": "Transportation",
    "current": 22,
    "previous": 10,
+   "diff": 12
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 29,
+   "previous": 17,
    "diff": 12
   },
   {
