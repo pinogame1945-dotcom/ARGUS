@@ -157,11 +157,11 @@
   "top_countries": [
    [
     "US",
-    336
+    337
    ],
    [
     "CA",
-    30
+    31
    ],
    [
     "GB",
@@ -183,11 +183,11 @@
    ],
    [
     "Technology",
-    84
+    83
    ],
    [
     "Professional Services",
-    77
+    78
    ],
    [
     "Retail & E-Commerce",
@@ -1268,20 +1268,20 @@
  },
  {
   "name": "bavacai",
-  "total": 247,
+  "total": 248,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-28",
   "top_countries": [
    [
     "Brazil",
     8
    ],
    [
-    "BR",
-    5
+    "India",
+    6
    ],
    [
-    "India",
+    "BR",
     5
    ],
    [
@@ -1435,9 +1435,9 @@
  },
  {
   "name": "medusalocker",
-  "total": 183,
+  "total": 184,
   "first_seen": "2025-09-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-28",
   "top_countries": [
    [
     "US",
@@ -1452,11 +1452,11 @@
     8
    ],
    [
-    "CA",
-    5
+    "India",
+    6
    ],
    [
-    "GB",
+    "CA",
     5
    ]
   ],
@@ -1701,6 +1701,56 @@
   ]
  },
  {
+  "name": "braincipher",
+  "total": 163,
+  "first_seen": "2024-11-18",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "US",
+    56
+   ],
+   [
+    "CA",
+    20
+   ],
+   [
+    "GB",
+    12
+   ],
+   [
+    "DE",
+    6
+   ],
+   [
+    "ES",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    33
+   ],
+   [
+    "Healthcare",
+    23
+   ],
+   [
+    "Technology",
+    20
+   ],
+   [
+    "Financial Services",
+    11
+   ],
+   [
+    "Not Found",
+    9
+   ]
+  ]
+ },
+ {
   "name": "silentransomgroup",
   "total": 163,
   "first_seen": "2025-09-03",
@@ -1739,56 +1789,6 @@
    [
     "Energy & Utilities",
     1
-   ]
-  ]
- },
- {
-  "name": "braincipher",
-  "total": 162,
-  "first_seen": "2024-11-18",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "US",
-    56
-   ],
-   [
-    "CA",
-    20
-   ],
-   [
-    "GB",
-    12
-   ],
-   [
-    "DE",
-    6
-   ],
-   [
-    "ES",
-    3
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    33
-   ],
-   [
-    "Healthcare",
-    23
-   ],
-   [
-    "Technology",
-    20
-   ],
-   [
-    "Financial Services",
-    10
-   ],
-   [
-    "Not Found",
-    9
    ]
   ]
  },
@@ -12255,6 +12255,28 @@
   ]
  },
  {
+  "name": "ivy glimmer",
+  "total": 2,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "Germany",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Agriculture and Food Production",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "ammit",
   "total": 2,
   "first_seen": "2026-12-25",
@@ -12628,24 +12650,6 @@
    ]
   ],
   "top_sectors": []
- },
- {
-  "name": "ivy glimmer",
-  "total": 1,
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "Germany",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Agriculture and Food Production",
-    1
-   ]
-  ]
  },
  {
   "name": "abyss-data",

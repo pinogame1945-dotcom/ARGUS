@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T21:22:09.274268+00:00",
+ "generated_at": "2026-12-28T22:21:54.959643+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32230,
-  "recent_30d": 2237,
+  "total": 32234,
+  "recent_30d": 2241,
   "by_group_30d": [
    {
     "name": "bavacai",
-    "count": 247
+    "count": 248
    },
    {
     "name": "thegentlemen",
@@ -27,11 +27,11 @@
    },
    {
     "name": "medusalocker",
-    "count": 99
+    "count": 100
    },
    {
     "name": "braincipher",
-    "count": 50
+    "count": 51
    },
    {
     "name": "incransom",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 699
+    "count": 700
    },
    {
     "name": "不明",
-    "count": 574
+    "count": 573
    },
    {
     "name": "イギリス",
@@ -85,7 +85,7 @@
    },
    {
     "name": "カナダ",
-    "count": 58
+    "count": 60
    },
    {
     "name": "ブラジル",
@@ -100,12 +100,12 @@
     "count": 46
    },
    {
-    "name": "イタリア",
-    "count": 39
+    "name": "インド",
+    "count": 40
    },
    {
-    "name": "インド",
-    "count": 38
+    "name": "イタリア",
+    "count": 39
    },
    {
     "name": "メキシコ",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 656
+    "count": 657
    },
    {
     "name": "医療",
@@ -139,7 +139,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 222
+    "count": 224
    },
    {
     "name": "製造業",
@@ -147,7 +147,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 173
+    "count": 172
    },
    {
     "name": "小売・EC",
@@ -155,11 +155,11 @@
    },
    {
     "name": "その他",
-    "count": 113
+    "count": 114
    },
    {
     "name": "金融",
-    "count": 109
+    "count": 110
    },
    {
     "name": "政府・防衛",
@@ -501,20 +501,20 @@
    },
    {
     "month": "2026-12",
-    "count": 2154
+    "count": 2158
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 74.3,
-  "sector_known_pct": 78.5
+  "country_known_pct": 74.4,
+  "sector_known_pct": 78.6
  },
  "commercial_ok_only": {
-  "total": 17132,
-  "recent_30d": 1174,
+  "total": 17136,
+  "recent_30d": 1178,
   "by_group_30d": [
    {
     "name": "bavacai",
-    "count": 247
+    "count": 248
    },
    {
     "name": "2027 dataleaks",
@@ -534,7 +534,7 @@
    },
    {
     "name": "braincipher",
-    "count": 27
+    "count": 28
    },
    {
     "name": "rhysida",
@@ -553,6 +553,10 @@
     "count": 19
    },
    {
+    "name": "wasp",
+    "count": 19
+   },
+   {
     "name": "incransom",
     "count": 18
    },
@@ -565,10 +569,6 @@
     "count": 17
    },
    {
-    "name": "wasp",
-    "count": 17
-   },
-   {
     "name": "redwire",
     "count": 16
    }
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 453
+    "count": 451
    },
    {
     "name": "アメリカ",
-    "count": 321
+    "count": 322
    },
    {
     "name": "ドイツ",
@@ -588,7 +588,7 @@
    },
    {
     "name": "カナダ",
-    "count": 23
+    "count": 25
    },
    {
     "name": "ブラジル",
@@ -596,19 +596,19 @@
    },
    {
     "name": "イギリス",
-    "count": 21
+    "count": 22
    },
    {
     "name": "ロシア",
     "count": 18
    },
    {
-    "name": "スペイン",
-    "count": 17
+    "name": "インド",
+    "count": 18
    },
    {
-    "name": "インド",
-    "count": 16
+    "name": "スペイン",
+    "count": 17
    },
    {
     "name": "イタリア",
@@ -642,11 +642,11 @@
    },
    {
     "name": "医療",
-    "count": 112
+    "count": 113
    },
    {
     "name": "専門サービス",
-    "count": 96
+    "count": 98
    },
    {
     "name": "製造業",
@@ -654,11 +654,11 @@
    },
    {
     "name": "テクノロジー",
-    "count": 69
+    "count": 68
    },
    {
     "name": "金融",
-    "count": 59
+    "count": 60
    },
    {
     "name": "小売・EC",
@@ -670,7 +670,7 @@
    },
    {
     "name": "その他",
-    "count": 33
+    "count": 34
    },
    {
     "name": "運輸",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1174
+    "count": 1178
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 61.4,
-  "sector_known_pct": 61.7
+  "country_known_pct": 61.7,
+  "sector_known_pct": 62.1
  }
 }

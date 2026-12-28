@@ -1,14 +1,14 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2237,
+ "current_total": 2241,
  "previous_total": 1252,
- "change_pct": 78.7,
+ "change_pct": 79.0,
  "change_note": null,
  "group_ranking": [
   {
    "name": "bavacai",
-   "count": 247
+   "count": 248
   },
   {
    "name": "thegentlemen",
@@ -28,11 +28,11 @@
   },
   {
    "name": "medusalocker",
-   "count": 99
+   "count": 100
   },
   {
    "name": "braincipher",
-   "count": 50
+   "count": 51
   },
   {
    "name": "incransom",
@@ -70,9 +70,9 @@
  "group_contribution": [
   {
    "name": "bavacai",
-   "current": 247,
+   "current": 248,
    "previous": 0,
-   "diff": 247
+   "diff": 248
   },
   {
    "name": "2027 dataleaks",
@@ -88,9 +88,9 @@
   },
   {
    "name": "medusalocker",
-   "current": 99,
+   "current": 100,
    "previous": 30,
-   "diff": 69
+   "diff": 70
   },
   {
    "name": "n0n",
@@ -112,9 +112,9 @@
   },
   {
    "name": "braincipher",
-   "current": 50,
+   "current": 51,
    "previous": 17,
-   "diff": 33
+   "diff": 34
   },
   {
    "name": "qilin",
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 574,
+   "current": 573,
    "previous": 168,
-   "diff": 406
+   "diff": 405
   },
   {
    "name": "USA",
@@ -197,36 +197,36 @@
    "diff": 26
   },
   {
-   "name": "BR",
-   "current": 37,
-   "previous": 16,
-   "diff": 21
-  },
-  {
    "name": "Brazil",
    "current": 21,
    "previous": 0,
    "diff": 21
   },
   {
+   "name": "BR",
+   "current": 37,
+   "previous": 16,
+   "diff": 21
+  },
+  {
    "name": "India",
-   "current": 17,
+   "current": 19,
    "previous": 0,
-   "diff": 17
+   "diff": 19
   },
   {
    "name": "Canada",
-   "current": 16,
+   "current": 17,
    "previous": 0,
-   "diff": 16
+   "diff": 17
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 481,
+   "current": 479,
    "previous": 1,
-   "diff": 480
+   "diff": 478
   },
   {
    "name": "Healthcare",
@@ -236,21 +236,21 @@
   },
   {
    "name": "Professional Services",
-   "current": 222,
+   "current": 224,
    "previous": 152,
-   "diff": 70
+   "diff": 72
+  },
+  {
+   "name": "Not Found",
+   "current": 178,
+   "previous": 128,
+   "diff": 50
   },
   {
    "name": "Retail & E-Commerce",
    "current": 162,
    "previous": 113,
    "diff": 49
-  },
-  {
-   "name": "Not Found",
-   "current": 175,
-   "previous": 128,
-   "diff": 47
   },
   {
    "name": "Government & Defense",
@@ -260,9 +260,9 @@
   },
   {
    "name": "Technology",
-   "current": 173,
+   "current": 172,
    "previous": 140,
-   "diff": 33
+   "diff": 32
   },
   {
    "name": "Transportation",
@@ -272,9 +272,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 109,
+   "current": 110,
    "previous": 78,
-   "diff": 31
+   "diff": 32
   },
   {
    "name": "Manufacturing",
