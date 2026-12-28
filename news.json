@@ -1,7 +1,90 @@
 {
- "generated_at": "2026-12-28T06:40:55.213095+00:00",
- "total": 175,
+ "generated_at": "2026-12-28T07:06:06.331504+00:00",
+ "total": 176,
  "articles": [
+  {
+   "id": "20261228-013",
+   "title": "AIにコードを書かせる企業は、何を本番に入れたのか証明できるか　MistralとCI侵害から考える開発・配布の信頼境界",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "DEEP_DIVE",
+   "author": "ARGUS編集部",
+   "summary": "Mistral Vibeのサンドボックス侵害、Open Mercatoの未マージ変更によるCI秘密情報露出、Adoptiumの配布情報改変を比較。開発の委任、実行時の権限、成果物の来歴を別々に管理し、ソースレビューから本番配布までの統制を組み直す。",
+   "tags": [
+    "AIエージェント",
+    "CI/CD",
+    "サプライチェーン",
+    "SLSA",
+    "変更管理"
+   ],
+   "sources": [
+    {
+     "name": "Reuters：12月27日 Mistralの企業声明",
+     "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+    },
+    {
+     "name": "Fuites Infos：12月24日付Mistral利用者通知の掲載",
+     "url": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai"
+    },
+    {
+     "name": "Mistral：Vibe Code Webのサンドボックス仕様",
+     "url": "https://docs.mistral.ai/vibe/code/web/sandbox-environment"
+    },
+    {
+     "name": "Mistral：GitHubリポジトリと権限",
+     "url": "https://docs.mistral.ai/vibe/code/web/github-repositories-permissions"
+    },
+    {
+     "name": "SafeDep：Open Mercato CIの観測報告",
+     "url": "https://safedep.io/blog/open-mercato-ci-secrets"
+    },
+    {
+     "name": "SafeDep：Eclipse Adoptium CIの観測報告",
+     "url": "https://safedep.io/blog/adoptium-ci-secrets"
+    },
+    {
+     "name": "StepSecurity：Adoptium CIインシデント調査",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
+    },
+    {
+     "name": "Eclipse Adoptium：JDK配布物のGPG署名検証",
+     "url": "https://adoptium.net/installation/gpg-verification"
+    },
+    {
+     "name": "GitHub：Actionsの安全な利用方法",
+     "url": "https://docs.github.com/en/actions/reference/security/secure-use"
+    },
+    {
+     "name": "GitHub：デプロイ環境と保護規則",
+     "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments"
+    },
+    {
+     "name": "GitHub：クラウド事業者へのOIDC認証",
+     "url": "https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-cloud-providers"
+    },
+    {
+     "name": "GitHub：成果物の証明書（Artifact attestations）",
+     "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations"
+    },
+    {
+     "name": "SLSA v1.2：ビルドシステム・来歴情報の要件",
+     "url": "https://slsa.dev/spec/v1.2/build-requirements"
+    },
+    {
+     "name": "SLSA v1.2：成果物の検証",
+     "url": "https://slsa.dev/spec/v1.2/verifying-artifacts"
+    },
+    {
+     "name": "SLSA v1.2：ソースの検証",
+     "url": "https://slsa.dev/spec/v1.2/verifying-source"
+    }
+   ],
+   "created_at": "2026-12-28T11:48:06+09:00",
+   "updated_at": "2026-12-28T11:48:06+09:00",
+   "published_at": "2026-12-28T16:05:17+09:00",
+   "html": "<p>AIにリポジトリの修正を頼み、数分後に差分やテスト結果を受け取る。開発者がプルリクエストを確認すれば、問題のある変更を本番に入れずに済むという考え方は自然である。しかし、レビューが終わる前にも、テスト、依存関係の取得、プレビュー作成などの処理は動く。レビューで差分を却下できることと、その処理に与えた権限を安全に管理できることは別の問題である。</p>\n<p>2026年12月27日に公表されたMistral AIの作業環境への不正アクセスは、この問題をAIエージェントの利用企業にも突きつけた。直前の24日と26日には、ソフトウェア開発基盤のEclipse AdoptiumとOpen Mercatoでも自動処理に関わる認証情報の侵害が報告されている。三つの事案で確認された事実を整理し、AIに開発を委ねる企業がどこに承認と検証を置けばよいかを考える。</p>\n<h2 id=\"1-三つの事案で異なる-侵害された信頼の対象\">1．三つの事案で異なる、侵害された信頼の対象</h2>\n<h3 id=\"Mistral-コードを読む作業環境\">Mistral：コードを読む作業環境</h3>\n<p>Mistralは12月27日、第三者によるサンドボックスへの不正アクセスを数時間で封じ込め、窃取されたシステム認証情報を失効させたと説明した。12月24日付の顧客通知を掲載したFuites Infosによると、対象は11月3日と4日に作成されたVibeの作業環境の一部で、当時稼働していたものに限られる。通知ではGitHubから取得したコード、利用者が送ったファイル、セッションの情報が影響する可能性を示している。どのデータがコピーされたかは特定できていない。[1][2]</p>\n<p>公式仕様によれば、Vibe Code Webは実行ごとに隔離されたクラウド作業環境を用意し、利用者から許可を受けたリポジトリを読み書きする。外部への通信も可能である。GitHubでの操作は利用者の権限を受けたトークンで行われ、利用者本人のGitHub上の権限とアプリに許した権限の両方で制約される。[3][4]</p>\n<p>この仕組みで重要なのは、作業環境が開発者個人のPCとは別に存在しても、処理に必要な正当なアクセス権を持つ点である。本件で利用者のGitHubに対する変更が実際に行われたかは公表されていない。企業が確認すべき対象は、不正アクセスされた環境の中に置かれた情報に加え、その環境が操作できた外部資産である。</p>\n<h3 id=\"Open-Mercato-ソースへの取り込み前に動く処理\">Open Mercato：ソースへの取り込み前に動く処理</h3>\n<p>SafeDepは12月26日、Open Mercatoの開発リポジトリにおけるCIの侵害を報告した。二つのリポジトリでは、プルリクエストが開かれてから閉じられるまで約2分の間に処理が実行され、重複を除く29件の秘密情報が読み取れる状態になった。対象にはnpmへの公開権限や署名関連の秘密情報が含まれる。別の環境に対する接続の試みは失敗しており、調査会社が確認した範囲では悪意あるnpmパッケージは見つかっていない。[5]</p>\n<p>ここで注目すべきは、ソースの正式な変更承認と、自動処理が権限を使う時点の違いである。未承認の変更を検査するためにCIを動かすこと自体は正常な開発手順である。しかし、そこで公開用の認証情報を利用可能にしていれば、コードが本番ブランチに取り込まれる前から配布の信頼に影響が及ぶ。マージがないことをもって侵害がないと判断できる設計ではない。</p>\n<h3 id=\"Adoptium-成果物の取得先を保証する署名\">Adoptium：成果物の取得先を保証する署名</h3>\n<p>12月24日のEclipse Adoptiumに関するSafeDepとStepSecurityの原著報告では、自動化用アカウントの使用を通じて複数のCI認証情報が露出した。さらにLinux x64版Temurin 17のダウンロード先を示すMarketplaceの情報が改変され、変更内容に対して正規の鍵による署名が付された。記録上の変更は約4分で取り消されている。[6][7]</p>\n<p>ただし、JDK本体を署名するGPG鍵はMarketplaceの署名鍵とは別である。SafeDepが24日18時20分（UTC）時点で調べた公式配布物、パッケージ索引、公式コンテナイメージでは変更を確認していない。署名された配布情報の侵害と、実行ファイルそのものの改変は異なる段階である。[6][8]</p>\n<div class=\"table-wrap\"><table><thead><tr><th>事案</th><th>確認された侵害・露出</th><th>追加調査で判断すること</th></tr></thead><tbody><tr><td>Mistral Vibe</td><td>作業環境への不正アクセス、システム認証情報の窃取</td><td>利用者のコード・ファイルの取得範囲、連携先への影響</td></tr><tr><td>Open Mercato</td><td>CIで配布・署名に関わる秘密情報の露出</td><td>影響した認証情報の利用、公開済み成果物の完全性</td></tr><tr><td>Eclipse Adoptium</td><td>配布情報の改変と当該情報への有効な署名</td><td>実際の配布・取得経路、JDK本体と参照情報の整合性</td></tr></tbody></table></div>\n<p>三件の侵入経路や攻撃主体が共通しているとする資料はない。比較の目的は、どの段階でソフトウェアへの信頼が損なわれ得るかを理解することにある。</p>\n<h2 id=\"2-AIの出力を承認するだけでは開発工程の統制にならない\">2．AIの出力を承認するだけでは開発工程の統制にならない</h2>\n<p>企業がAIに開発を任せる場合、AIの利用可否を認める申請とは別に、どの操作を委任できるかを設計する必要がある。コードの提案、テストの実行、リポジトリへの反映、署名、公開は、互いに性質の異なる操作である。これらを一つの「開発者」権限で実行させると、作業環境の侵害時に、当初の依頼とは無関係の操作も影響範囲に入る。</p>\n<p>Vibe Code Webの仕様では、アプリによる操作にもリポジトリのブランチ保護や必須レビュー、ステータスチェックが適用される。[4] レビュー前の処理は、別途制限する必要がある。通常のテストを動かすための機能と、製品を配布するための能力を分けることが基本となる。</p>\n<p>GitHub Actionsには、組織やリポジトリ全体に設定する秘密情報とは別に、デプロイ環境単位で秘密情報や保護規則を設定する仕組みがある。所定の承認を通ったジョブだけが環境用の秘密情報を利用できる。レビューした本人が自身のデプロイを承認できない設定や、対象ブランチを制限する設定も用意されている。非公開リポジトリにおける必須レビュー機能には契約プランによる差があるため、利用可能な機能を確認して設計する。[9][10]</p>\n<p>ARGUSでは、開発工程を次の四つの区分に整理することを提案する。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>工程</th><th>常時許す能力</th><th>次の工程へ進む条件</th></tr></thead><tbody><tr><td>開発・提案</td><td>指定ソースの参照、作業ブランチへの変更</td><td>対象リポジトリと作業の識別情報が記録されている</td></tr><tr><td>テスト</td><td>テスト資源の利用、検査結果の作成</td><td>テスト結果と対象コミットが一致する</td></tr><tr><td>リリース構築</td><td>承認済みソースから配布物を構築、来歴情報を生成</td><td>管理された構築基盤・依存関係を使用する</td></tr><tr><td>公開・配備</td><td>配布先・本番環境への限定的な書き込み</td><td>検証済み成果物と公開承認が紐付いている</td></tr></tbody></table></div>\n<p>例えば顧客向けアプリのバグ修正をAIに依頼した場合、プレビュー環境に検証用のデータを作成してもよいが、公開用の署名鍵を与える必要はない。プレビューを公開する権限が必要なら、正式な製品の配布先とは分ける。AIに書き込み権限を認めたことが、そのまま本番反映を認めたことにならない設計である。</p>\n<h2 id=\"3-短命トークンだけで十分か\">3．短命トークンだけで十分か</h2>\n<p>自動処理に永続的なクラウド認証情報を置く代わりに、処理の実行時に必要な期間だけ利用できるトークンを発行する方法がある。GitHub ActionsのOpenID Connect（OIDC）連携はこの仕組みの一例である。クラウド側が発行条件を設定し、受け取った実行主体の情報が条件に合う場合に限って、クラウド資源への一時的なアクセスを許す。[11]</p>\n<p>鍵の有効期間を短くすれば、既に取得された認証情報を長い間利用される危険を抑えられる。一方、その処理が要求できる権限の強さは発行先で決まる。短命であっても、本番環境の広い変更権限を持つトークンを正常に取得できる実行主体が侵害されれば、期間内の操作に対しては別の防御が必要である。</p>\n<p>Adoptiumの調査について、StepSecurityはAzureのデプロイ用ワークロードIDでログインが成立し、当時のクラウド権限が広範であったと報告している。他方、SafeDepの報告には失敗したログインの観測もある。それぞれ異なる処理に関する記録であり、すべてのクラウド操作が成功したということではない。[6][7]</p>\n<p>短命の認証情報を使っているかに加え、どのリポジトリ、ブランチ、環境、実行条件から本番の権限を要求できるのかを調べるべきである。クラウド側が許可した対象と操作の集合を確認し、リリース処理だけに必要最小限の権限を与える。開発者がAIから変更できる設定と、クラウド側の認可条件を変更できる権限を同一の主体に集中させないことも重要となる。</p>\n<h2 id=\"4-署名に加えて-どこから-どう作ったか-を検証する\">4．署名に加えて「どこから、どう作ったか」を検証する</h2>\n<p>配布ファイルのハッシュを確認する方法は、期待するファイルと手元のファイルが同一かを確認するために有効である。署名はさらに、信頼している鍵により対象の情報が認証されているかを確認する。どちらも、参照先や検証鍵の信頼性に依存する。</p>\n<p>Adoptiumの事案は、署名されたダウンロード先情報と、取得したJDK本体の署名を別々に確認する必要性を示している。[8] 同じ考え方を自社開発に応用すると、コードのコミット、ビルド処理、生成物のハッシュ、配布先が一つの正規のリリースとして結びついているかという問題になる。</p>\n<p>これらを検証可能にする取り組みがSLSA（Supply-chain Levels for Software Artifacts）である。SLSA v1.2のBuild Trackでは、成果物の来歴（provenance）を扱う。Build L1は来歴の存在を要求する。L2ではホストされたビルド基盤を使い、来歴の真正性を確認できるようにする。L3ではさらに個々のビルドを隔離し、利用者が定義した処理から来歴署名用の秘密情報にアクセスできないようにする。[13]</p>\n<p>重要なのは生成と検証を分けることである。SLSAは検証側が信頼するビルド基盤をあらかじめ定め、対象ファイルと来歴の対応関係、署名、正式なソースリポジトリ、構築方法やパラメーターが期待値と合うかを検査する方法を示している。Build L3もビルド基盤そのものを信頼することが前提となる。またv1.2のSource Trackでは、対象ソースのリビジョンが期待する管理工程を経たかを検証する考え方が示されている。[14][15]</p>\n<p>GitHubのArtifact attestationsは、こうした来歴を扱う実装の一つである。成果物の構築に関する署名付き情報に、リポジトリ、コミット、環境、実行イベントなどを関連付けられる。生成した来歴を公開先で実際に検証して初めて、期待しない工程の成果物を拒否することができる。[12]</p>\n<p>「正規リポジトリから作った」という情報だけで合格とするのではなく、承認済みコミットを入力として、指定したビルド基盤が構築し、検証対象の成果物と一致することまで判定する。悪意あるコードが正式なソースに取り込まれる問題は、ソース側の審査やテストで防ぐ。来歴は、ソースの内容を審査した結果そのものではない。</p>\n<h2 id=\"5-実務で残すべき四つの対応関係\">5．実務で残すべき四つの対応関係</h2>\n<p>最初からすべての開発工程を作り直す必要はない。まず本番に配るアプリ、コンテナ、ライブラリを一つ選び、過去に公開した成果物がどのコミットから生成されたかを辿る。次に、そのコミットの承認記録、ビルド実行の識別子、成果物のハッシュ、公開記録を同一のリリースとして結びつける。</p>\n<p>管理する情報は以下のように整理できる。</p>\n<ul><li>作業：AIのセッション識別子、利用者、実施時刻、アクセス対象のリポジトリ、許可した外部連携。</li><li>ソース：変更申請、対象コミット、承認・テスト結果、レビュー後の追加変更の有無。</li><li>構築：実行基盤、使用したビルド定義、生成物の識別子とハッシュ、来歴の検証結果。</li><li>配布：公開承認、配布先、実際に展開した成果物の識別子、配備結果。</li></ul>\n<p>記録にプロンプト全文や認証情報を含めなくても、作業と配布物の対応は管理できる。機密データを含む作業内容については、閲覧権限を限定した記録の保存方針を別途定める。</p>\n<p>侵害通知を受けた場合は、この対応関係を使って調査対象を絞り込む。例えば作業環境へのアクセス日時が分かった場合、そこで作られたブランチから正式なリリースに至った変更を確認する。ビルド基盤の侵害であれば、それを利用して構築した配布物と展開先を特定する。配布情報のみの改変であれば、実際に取得したファイルの由来と署名を確認する。公開物の完全性が確認できない場合は、新規配布を保留し、信頼できるソースと復旧した基盤から再構築した成果物の検証結果をもって再開を判断する。</p>\n<h2 id=\"ARGUSの見方\">ARGUSの見方</h2>\n<p>AIによる開発の利点は、コード変更と検証に必要な時間を短縮できる点にある。その速度を活かすには、各作業を承認するため人間が細かい操作を監視する方式より、許す権限と成果物の合格条件を先に定義する方式が適している。開発用AIが生成した差分をテストにかけることと、本番環境の変更を認めることは、判断する責任者も必要な証拠も違う。</p>\n<p>今回の事案を契機に、開発組織はAIの利用規則を既存の変更管理・CI/CD・リリース管理に接続して見直したい。作業環境が正常に終了したか、変更が承認されたか、成果物が正しい工程から生成されたか、実際に公開されたものが何か。この四つに証拠を持てれば、開発速度を維持しながら、侵害時に止めるべき配布物や再構築の対象を特定できる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ol><li><a href=\"https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/\" rel=\"noopener\">Reuters：12月27日 Mistralの企業声明</a></li><li><a href=\"https://fuitesinfos.fr/article/2026-12-24-mistral-ai\" rel=\"noopener\">Fuites Infos：12月24日付Mistral利用者通知の掲載</a></li><li><a href=\"https://docs.mistral.ai/vibe/code/web/sandbox-environment\" rel=\"noopener\">Mistral：Vibe Code Webのサンドボックス仕様</a></li><li><a href=\"https://docs.mistral.ai/vibe/code/web/github-repositories-permissions\" rel=\"noopener\">Mistral：GitHubリポジトリと権限</a></li><li><a href=\"https://safedep.io/blog/open-mercato-ci-secrets\" rel=\"noopener\">SafeDep：Open Mercato CIの観測報告</a></li><li><a href=\"https://safedep.io/blog/adoptium-ci-secrets\" rel=\"noopener\">SafeDep：Eclipse Adoptium CIの観測報告</a></li><li><a href=\"https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin\" rel=\"noopener\">StepSecurity：Adoptium CIインシデント調査</a></li><li><a href=\"https://adoptium.net/installation/gpg-verification\" rel=\"noopener\">Eclipse Adoptium：JDK配布物のGPG署名検証</a></li><li><a href=\"https://docs.github.com/en/actions/reference/security/secure-use\" rel=\"noopener\">GitHub：Actionsの安全な利用方法</a></li><li><a href=\"https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments\" rel=\"noopener\">GitHub：デプロイ環境と保護規則</a></li><li><a href=\"https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-cloud-providers\" rel=\"noopener\">GitHub：クラウド事業者へのOIDC認証</a></li><li><a href=\"https://docs.github.com/en/actions/concepts/security/artifact-attestations\" rel=\"noopener\">GitHub：成果物の証明書（Artifact attestations）</a></li><li><a href=\"https://slsa.dev/spec/v1.2/build-requirements\" rel=\"noopener\">SLSA v1.2：ビルドシステム・来歴情報の要件</a></li><li><a href=\"https://slsa.dev/spec/v1.2/verifying-artifacts\" rel=\"noopener\">SLSA v1.2：成果物の検証</a></li><li><a href=\"https://slsa.dev/spec/v1.2/verifying-source\" rel=\"noopener\">SLSA v1.2：ソースの検証</a></li></ol>"
+  },
   {
    "id": "20261228-014",
    "title": "JRシステムの宿泊予約管理「らく通」、不正アクセスで停止継続　年末年始の予約業務に影響",
