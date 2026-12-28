@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2214,
+ "current_total": 2215,
  "previous_total": 1252,
- "change_pct": 76.8,
+ "change_pct": 76.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -147,15 +147,15 @@
    "diff": 19
   },
   {
-   "name": "emperador",
-   "current": 22,
-   "previous": 5,
-   "diff": 17
-  },
-  {
    "name": "sanguis",
    "current": 17,
    "previous": 0,
+   "diff": 17
+  },
+  {
+   "name": "emperador",
+   "current": 22,
+   "previous": 5,
    "diff": 17
   }
  ],
@@ -186,9 +186,9 @@
   },
   {
    "name": "Germany",
-   "current": 26,
+   "current": 28,
    "previous": 0,
-   "diff": 26
+   "diff": 28
   },
   {
    "name": "FR",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Manufacturing",
-   "current": 208,
+   "current": 209,
    "previous": 186,
-   "diff": 22
+   "diff": 23
   }
  ],
  "new_groups": [
