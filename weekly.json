@@ -93,15 +93,15 @@
    "diff": 18
   },
   {
-   "name": "safepay",
-   "current": 18,
-   "previous": 1,
-   "diff": 17
-  },
-  {
    "name": "everest",
    "current": 17,
    "previous": 0,
+   "diff": 17
+  },
+  {
+   "name": "safepay",
+   "current": 18,
+   "previous": 1,
    "diff": 17
   },
   {
@@ -141,12 +141,6 @@
    "diff": 7
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
@@ -154,6 +148,12 @@
   },
   {
    "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -191,13 +191,13 @@
    "diff": 7
   },
   {
-   "name": "Netherlands",
+   "name": "Taiwan",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Taiwan",
+   "name": "Netherlands",
    "current": 6,
    "previous": 0,
    "diff": 6
@@ -209,15 +209,15 @@
    "diff": 4
   },
   {
-   "name": "France",
-   "current": 6,
-   "previous": 2,
+   "name": "Canada",
+   "current": 10,
+   "previous": 6,
    "diff": 4
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
+   "name": "France",
+   "current": 6,
+   "previous": 2,
    "diff": 4
   }
  ],

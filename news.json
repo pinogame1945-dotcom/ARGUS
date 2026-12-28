@@ -1,7 +1,74 @@
 {
- "generated_at": "2026-12-28T02:27:12.802537+00:00",
- "total": 170,
+ "generated_at": "2026-12-28T02:44:43.734412+00:00",
+ "total": 172,
  "articles": [
+  {
+   "id": "20261228-010",
+   "title": "NHK学園高校、レポート約30万件に漏えいのおそれ　高校のシステム全体を停止",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "NHK学園高等学校のレポート管理システムが不正アクセスを受け、生徒・教員計5,114人の氏名やアカウントID、提出レポート約30万件が漏えいした可能性がある。安全性を確認するまで高校のシステム全体を停止する。",
+   "tags": [
+    "教育",
+    "個人情報漏えい",
+    "学習システム"
+   ],
+   "sources": [
+    {
+     "name": "学校法人NHK学園：個人情報漏えいの可能性に関する公表",
+     "url": "https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
+    },
+    {
+     "name": "NHK学園：通信制高校の学習システム紹介",
+     "url": "https://www.n-gaku.jp/sch/learning/net-study/"
+    },
+    {
+     "name": "共同通信：12月27日 NHK学園高校の情報漏えい報道（埼玉新聞掲載）",
+     "url": "https://www.saitama-np.co.jp/index.php/articles/229701"
+    }
+   ],
+   "created_at": "2026-12-28T09:02:08+09:00",
+   "updated_at": "2026-12-28T09:02:08+09:00",
+   "published_at": "2026-12-28T11:44:01+09:00",
+   "html": "<p>広域通信制高校を運営するNHK学園は2026年12月27日、レポート管理システムへの不正アクセスにより、生徒や教員の情報、約30万件の提出課題が外部に流出した可能性があると明らかにした。学校側は安全性の確認と対策を終えるまで、高校のシステム全体を停止する方針である。</p>\n<h2 id=\"課題の内容と採点結果も対象\">課題の内容と採点結果も対象</h2>\n<p>26日深夜に保守会社が異常なアクセスを検知し、対象システムを停止した。27日未明に学園へ連絡が入り、現在は実際の流出の有無や侵入経路を調べている。</p>\n<p>漏えいのおそれがある情報は、2025・2026年度に在籍した生徒4,244人と教員870人の氏名・Microsoft 365のアカウントID、および両年度の提出レポートと採点結果約30万件である。住所や電話番号、メールアドレス、生年月日、性別は対象に含まれない。社会福祉士養成課程や生涯学習講座の受講者も対象外である。</p>\n<h2 id=\"通信制高校の学習継続への影響\">通信制高校の学習継続への影響</h2>\n<p>NHK学園のオンライン学習では、課題の提出・添削、学習進捗の確認、教員への質問や学校からの連絡をシステム上で行っている。今回の停止に伴う提出期限などの変更は発表されていない。</p>\n<p>通信制高校で学習システムを停止する際は、課題提出や教員からの指導を代替手段で継続できること、復旧時に既存の提出記録と成績を確認できることが重要となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6\" rel=\"noopener\">学校法人NHK学園：個人情報漏えいの可能性に関する公表</a></li><li><a href=\"https://www.n-gaku.jp/sch/learning/net-study/\" rel=\"noopener\">NHK学園：通信制高校の学習システム紹介</a></li><li><a href=\"https://www.saitama-np.co.jp/index.php/articles/229701\" rel=\"noopener\">共同通信：12月27日 NHK学園高校の情報漏えい報道（埼玉新聞掲載）</a></li></ul>"
+  },
+  {
+   "id": "20261228-012",
+   "title": "独メール配信CleverReachが未知の脆弱性で侵害　DKIM署名鍵・OAuthトークンも影響",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "メールマーケティング基盤CleverReachが12月22日に未知の脆弱性を悪用された。アカウント情報、メール署名鍵、APIの認可トークンが影響を受け、顧客にはDKIM鍵の更新や連携の再設定を求めている。",
+   "tags": [
+    "SaaS",
+    "メール配信",
+    "DKIM",
+    "OAuth"
+   ],
+   "sources": [
+    {
+     "name": "CleverReach：セキュリティ事案と顧客向け対策（12月26日更新）",
+     "url": "https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident"
+    },
+    {
+     "name": "QF-Test：12月26日 配信委託先の侵害に関する告知",
+     "url": "https://www.qftest.com/en/company/news/dataincident.html"
+    },
+    {
+     "name": "CleverReach：DKIM設定の公式説明",
+     "url": "https://support.cleverreach.com/hc/en-us/articles/360016467539-Set-up-DKIM"
+    }
+   ],
+   "created_at": "2026-12-28T11:01:15+09:00",
+   "updated_at": "2026-12-28T11:01:15+09:00",
+   "published_at": "2026-12-28T11:44:01+09:00",
+   "html": "<p>ドイツのメール配信サービスCleverReachは2026年12月26日付の更新で、22日に未知の脆弱性を悪用され、システムの一部へ不正にアクセスされた事案について顧客向け対策を公表した。メールの送信元認証に使うDKIM鍵や、外部アプリケーションとの連携に使うOAuthトークンも影響範囲に入っている。</p>\n<h2 id=\"検知から50分でアクセスを遮断\">検知から50分でアクセスを遮断</h2>\n<p>同社は不審なアカウント活動を22日6時2分（現地時間）に検知し、6時52分にアクセスを遮断した。影響する情報は顧客ごとに異なり、ユーザー名、連絡先、bcryptでハッシュ化されたパスワード、各種認証鍵が含まれる。一部ではメールの配信先アドレスも影響を受けた。具体的な対象数や脆弱性の種類は明らかにしていない。</p>\n<p>ソフトウェアテスト製品QF-Testの提供会社も26日、同サービスを利用する自社ニュースレターの配信先アドレスが影響を受けたと公表した。</p>\n<h2 id=\"配信再開後も顧客側で鍵の更新が必要\">配信再開後も顧客側で鍵の更新が必要</h2>\n<p>CleverReachは全OAuthトークンを失効させ、一時停止していたメール送信機能を再開した。顧客にはパスワードの変更と二要素認証の有効化、DKIM鍵の再生成、DNSの公開鍵更新、REST API連携の再設定を求めている。</p>\n<p>DKIMでは送信側の秘密鍵でメールに署名し、受信側がDNS上の公開鍵で検証する。鍵が侵害された場合、メール配信担当だけでなくDNS管理者も復旧作業に関与する必要がある。利用企業は古い署名鍵を無効にし、正規メールが新しい鍵で検証されること、ECサイトなどの連携が正常に復旧することを確認したい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident\" rel=\"noopener\">CleverReach：セキュリティ事案と顧客向け対策（12月26日更新）</a></li><li><a href=\"https://www.qftest.com/en/company/news/dataincident.html\" rel=\"noopener\">QF-Test：12月26日 配信委託先の侵害に関する告知</a></li><li><a href=\"https://support.cleverreach.com/hc/en-us/articles/360016467539-Set-up-DKIM\" rel=\"noopener\">CleverReach：DKIM設定の公式説明</a></li></ul>"
+  },
   {
    "id": "20261228-007",
    "title": "Blackboard、不正アクセスを受けたLMSの段階的復旧へ　一部顧客は設定変更が必要",
