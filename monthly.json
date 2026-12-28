@@ -147,9 +147,9 @@
    "diff": 19
   },
   {
-   "name": "emperador",
-   "current": 22,
-   "previous": 5,
+   "name": "sanguis",
+   "current": 17,
+   "previous": 0,
    "diff": 17
   },
   {
@@ -185,22 +185,16 @@
    "diff": 31
   },
   {
-   "name": "Germany",
-   "current": 26,
-   "previous": 0,
-   "diff": 26
-  },
-  {
    "name": "FR",
    "current": 46,
    "previous": 20,
    "diff": 26
   },
   {
-   "name": "Brazil",
-   "current": 21,
+   "name": "Germany",
+   "current": 26,
    "previous": 0,
-   "diff": 21
+   "diff": 26
   },
   {
    "name": "BR",
@@ -209,13 +203,19 @@
    "diff": 21
   },
   {
-   "name": "India",
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
+   "diff": 21
+  },
+  {
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -277,9 +277,9 @@
    "diff": 29
   },
   {
-   "name": "Manufacturing",
-   "current": 207,
-   "previous": 186,
+   "name": "Agriculture and Food Production",
+   "current": 42,
+   "previous": 21,
    "diff": 21
   }
  ],
