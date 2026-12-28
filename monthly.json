@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -147,15 +147,15 @@
    "diff": 19
   },
   {
-   "name": "wasp",
-   "current": 17,
-   "previous": 0,
+   "name": "emperador",
+   "current": 22,
+   "previous": 5,
    "diff": 17
   },
   {
-   "name": "sanguis",
-   "current": 17,
-   "previous": 0,
+   "name": "booba project",
+   "current": 33,
+   "previous": 16,
    "diff": 17
   }
  ],
@@ -197,15 +197,15 @@
    "diff": 26
   },
   {
-   "name": "BR",
-   "current": 37,
-   "previous": 16,
-   "diff": 21
-  },
-  {
    "name": "Brazil",
    "current": 21,
    "previous": 0,
+   "diff": 21
+  },
+  {
+   "name": "BR",
+   "current": 37,
+   "previous": 16,
    "diff": 21
   },
   {
