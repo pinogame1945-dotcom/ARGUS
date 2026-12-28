@@ -153,9 +153,9 @@
    "diff": 17
   },
   {
-   "name": "booba project",
-   "current": 33,
-   "previous": 16,
+   "name": "emperador",
+   "current": 22,
+   "previous": 5,
    "diff": 17
   }
  ],
@@ -265,15 +265,15 @@
    "diff": 32
   },
   {
-   "name": "Financial Services",
-   "current": 108,
-   "previous": 78,
-   "diff": 30
-  },
-  {
    "name": "Technology",
    "current": 170,
    "previous": 140,
+   "diff": 30
+  },
+  {
+   "name": "Financial Services",
+   "current": 108,
+   "previous": 78,
    "diff": 30
   },
   {
