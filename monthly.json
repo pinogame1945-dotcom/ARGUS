@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -197,15 +197,15 @@
    "diff": 26
   },
   {
-   "name": "Brazil",
-   "current": 21,
-   "previous": 0,
-   "diff": 21
-  },
-  {
    "name": "BR",
    "current": 37,
    "previous": 16,
+   "diff": 21
+  },
+  {
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
    "diff": 21
   },
   {
@@ -277,9 +277,9 @@
    "diff": 29
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 42,
-   "previous": 21,
+   "name": "Manufacturing",
+   "current": 207,
+   "previous": 186,
    "diff": 21
   }
  ],
