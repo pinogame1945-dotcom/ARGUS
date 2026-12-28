@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2199,
- "previous_total": 1270,
- "change_pct": 73.1,
+ "current_total": 2192,
+ "previous_total": 1252,
+ "change_pct": 75.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 219
+   "count": 224
   },
   {
    "name": "n0n",
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 114
+   "count": 112
   },
   {
    "name": "medusalocker",
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 44
+   "count": 40
   },
   {
    "name": "alduin",
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 219,
+   "current": 224,
    "previous": 133,
-   "diff": 86
+   "diff": 91
   },
   {
    "name": "medusalocker",
@@ -93,15 +93,15 @@
    "diff": 69
   },
   {
-   "name": "alduin",
-   "current": 39,
-   "previous": 0,
-   "diff": 39
-  },
-  {
    "name": "n0n",
    "current": 163,
    "previous": 124,
+   "diff": 39
+  },
+  {
+   "name": "alduin",
+   "current": 39,
+   "previous": 0,
    "diff": 39
   },
   {
@@ -118,8 +118,8 @@
   },
   {
    "name": "qilin",
-   "current": 114,
-   "previous": 82,
+   "current": 112,
+   "previous": 80,
    "diff": 32
   },
   {
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -153,30 +153,30 @@
    "diff": 17
   },
   {
-   "name": "wasp",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
+   "name": "emperador",
+   "current": 22,
+   "previous": 5,
+   "diff": 17
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 572,
-   "previous": 176,
-   "diff": 396
+   "current": 571,
+   "previous": 168,
+   "diff": 403
   },
   {
    "name": "USA",
-   "current": 177,
+   "current": 179,
    "previous": 0,
-   "diff": 177
+   "diff": 179
   },
   {
    "name": "GB",
    "current": 99,
-   "previous": 41,
-   "diff": 58
+   "previous": 39,
+   "diff": 60
   },
   {
    "name": "CH",
@@ -224,63 +224,63 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 466,
+   "current": 470,
    "previous": 1,
-   "diff": 465
+   "diff": 469
   },
   {
    "name": "Healthcare",
-   "current": 232,
-   "previous": 154,
+   "current": 230,
+   "previous": 152,
    "diff": 78
   },
   {
    "name": "Professional Services",
-   "current": 220,
-   "previous": 153,
-   "diff": 67
+   "current": 218,
+   "previous": 152,
+   "diff": 66
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 162,
+   "current": 161,
    "previous": 113,
-   "diff": 49
+   "diff": 48
   },
   {
    "name": "Not Found",
-   "current": 174,
-   "previous": 130,
-   "diff": 44
+   "current": 173,
+   "previous": 128,
+   "diff": 45
   },
   {
    "name": "Government & Defense",
-   "current": 72,
-   "previous": 35,
-   "diff": 37
+   "current": 71,
+   "previous": 32,
+   "diff": 39
   },
   {
    "name": "Transportation",
    "current": 68,
-   "previous": 37,
-   "diff": 31
+   "previous": 36,
+   "diff": 32
   },
   {
    "name": "Technology",
-   "current": 170,
-   "previous": 141,
+   "current": 169,
+   "previous": 140,
    "diff": 29
   },
   {
    "name": "Financial Services",
    "current": 106,
-   "previous": 83,
-   "diff": 23
+   "previous": 78,
+   "diff": 28
   },
   {
    "name": "Manufacturing",
-   "current": 208,
+   "current": 207,
    "previous": 186,
-   "diff": 22
+   "diff": 21
   }
  ],
  "new_groups": [

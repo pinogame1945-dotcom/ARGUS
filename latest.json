@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-27T23:44:44.005171+00:00",
+ "generated_at": "2026-12-28T00:42:50.066775+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-14",
-   "count": 66
-  },
   {
    "date": "2026-12-15",
    "count": 70
@@ -56,19 +52,19 @@
   {
    "date": "2026-12-27",
    "count": 48
+  },
+  {
+   "date": "2026-12-28",
+   "count": 5
   }
  ],
  "active_groups_7d": [
   {
    "name": "thegentlemen",
-   "count": 73
+   "count": 78
   },
   {
    "name": "qilin",
-   "count": 31
-  },
-  {
-   "name": "2027 dataleaks",
    "count": 30
   },
   {
@@ -80,12 +76,12 @@
    "count": 22
   },
   {
-   "name": "safepay",
+   "name": "exodus",
    "count": 19
   },
   {
-   "name": "exodus",
-   "count": 19
+   "name": "safepay",
+   "count": 18
   },
   {
    "name": "everest",
@@ -96,20 +92,16 @@
    "count": 16
   },
   {
-   "name": "rhysida",
-   "count": 12
-  },
-  {
    "name": "gunra",
    "count": 12
   },
   {
-   "name": "silentvault",
-   "count": 9
+   "name": "rhysida",
+   "count": 10
   },
   {
-   "name": "eclipse",
-   "count": 8
+   "name": "silentvault",
+   "count": 9
   },
   {
    "name": "incransom",
@@ -118,6 +110,14 @@
   {
    "name": "lockbit5",
    "count": 8
+  },
+  {
+   "name": "mimori",
+   "count": 8
+  },
+  {
+   "name": "play",
+   "count": 7
   }
  ]
 }
