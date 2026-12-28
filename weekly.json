@@ -93,15 +93,15 @@
    "diff": 18
   },
   {
-   "name": "safepay",
-   "current": 18,
-   "previous": 1,
-   "diff": 17
-  },
-  {
    "name": "everest",
    "current": 17,
    "previous": 0,
+   "diff": 17
+  },
+  {
+   "name": "safepay",
+   "current": 18,
+   "previous": 1,
    "diff": 17
   },
   {
@@ -153,7 +153,7 @@
    "diff": 5
   },
   {
-   "name": "majinahanashi",
+   "name": "obsoft",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -203,12 +203,6 @@
    "diff": 6
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
-  },
-  {
    "name": "Hong Kong",
    "current": 4,
    "previous": 0,
@@ -218,6 +212,12 @@
    "name": "Canada",
    "current": 10,
    "previous": 6,
+   "diff": 4
+  },
+  {
+   "name": "Thailand",
+   "current": 6,
+   "previous": 2,
    "diff": 4
   }
  ],
@@ -235,15 +235,15 @@
    "diff": 16
   },
   {
-   "name": "Transportation",
-   "current": 22,
-   "previous": 10,
-   "diff": 12
-  },
-  {
    "name": "Retail & E-Commerce",
    "current": 29,
    "previous": 17,
+   "diff": 12
+  },
+  {
+   "name": "Transportation",
+   "current": 22,
+   "previous": 10,
    "diff": 12
   },
   {
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Energy & Utilities",
-   "current": 14,
-   "previous": 12,
+   "name": "Other",
+   "current": 19,
+   "previous": 17,
    "diff": 2
   }
  ],
