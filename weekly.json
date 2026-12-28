@@ -153,7 +153,7 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -203,21 +203,21 @@
    "diff": 6
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "Thailand",
    "current": 6,
    "previous": 2,
    "diff": 4
   },
   {
-   "name": "France",
-   "current": 6,
-   "previous": 2,
+   "name": "Canada",
+   "current": 10,
+   "previous": 6,
+   "diff": 4
+  },
+  {
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -271,15 +271,15 @@
    "diff": 4
   },
   {
-   "name": "Government & Defense",
-   "current": 23,
-   "previous": 20,
-   "diff": 3
-  },
-  {
    "name": "Other",
    "current": 20,
    "previous": 17,
+   "diff": 3
+  },
+  {
+   "name": "Government & Defense",
+   "current": 23,
+   "previous": 20,
    "diff": 3
   }
  ],

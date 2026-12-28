@@ -147,9 +147,9 @@
    "diff": 19
   },
   {
-   "name": "sanguis",
-   "current": 17,
-   "previous": 0,
+   "name": "booba project",
+   "current": 33,
+   "previous": 16,
    "diff": 17
   },
   {
@@ -209,13 +209,13 @@
    "diff": 21
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -265,15 +265,15 @@
    "diff": 32
   },
   {
-   "name": "Technology",
-   "current": 170,
-   "previous": 140,
-   "diff": 30
-  },
-  {
    "name": "Financial Services",
    "current": 108,
    "previous": 78,
+   "diff": 30
+  },
+  {
+   "name": "Technology",
+   "current": 170,
+   "previous": 140,
    "diff": 30
   },
   {
