@@ -191,16 +191,22 @@
    "diff": 7
   },
   {
+   "name": "Netherlands",
+   "current": 6,
+   "previous": 0,
+   "diff": 6
+  },
+  {
    "name": "Taiwan",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Netherlands",
+   "name": "Thailand",
    "current": 6,
-   "previous": 0,
-   "diff": 6
+   "previous": 2,
+   "diff": 4
   },
   {
    "name": "France",
@@ -212,12 +218,6 @@
    "name": "Hong Kong",
    "current": 4,
    "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "Canada",
-   "current": 10,
-   "previous": 6,
    "diff": 4
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 16
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 29,
-   "previous": 17,
-   "diff": 12
-  },
-  {
    "name": "Transportation",
    "current": 22,
    "previous": 10,
+   "diff": 12
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 29,
+   "previous": 17,
    "diff": 12
   },
   {
