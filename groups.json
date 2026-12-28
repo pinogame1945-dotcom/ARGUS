@@ -1,9 +1,9 @@
 [
  {
   "name": "qilin",
-  "total": 2379,
+  "total": 2380,
   "first_seen": "2022-10-08",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "top_countries": [
    [
     "US",
@@ -8473,6 +8473,56 @@
   ]
  },
  {
+  "name": "wasp",
+  "total": 17,
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "US",
+    9
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "IT",
+    1
+   ],
+   [
+    "GB",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    7
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Education",
+    1
+   ],
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "sabbath",
   "total": 16,
   "first_seen": "2021-11-22",
@@ -8598,56 +8648,6 @@
    ],
    [
     "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
-  "name": "wasp",
-  "total": 16,
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "top_countries": [
-   [
-    "US",
-    9
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "IT",
-    1
-   ],
-   [
-    "GB",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    7
-   ],
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Professional Services",
-    2
-   ],
-   [
-    "Education",
-    1
-   ],
-   [
-    "Financial Services",
     1
    ]
   ]

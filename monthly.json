@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2217,
+ "current_total": 2219,
  "previous_total": 1252,
- "change_pct": 77.1,
+ "change_pct": 77.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 112
+   "count": 113
   },
   {
    "name": "medusalocker",
@@ -111,16 +111,16 @@
    "diff": 36
   },
   {
+   "name": "qilin",
+   "current": 113,
+   "previous": 80,
+   "diff": 33
+  },
+  {
    "name": "braincipher",
    "current": 50,
    "previous": 17,
    "diff": 33
-  },
-  {
-   "name": "qilin",
-   "current": 112,
-   "previous": 80,
-   "diff": 32
   },
   {
    "name": "redwire",
@@ -147,15 +147,15 @@
    "diff": 19
   },
   {
-   "name": "booba project",
-   "current": 33,
-   "previous": 16,
-   "diff": 17
-  },
-  {
    "name": "emperador",
    "current": 22,
    "previous": 5,
+   "diff": 17
+  },
+  {
+   "name": "sanguis",
+   "current": 17,
+   "previous": 0,
    "diff": 17
   }
  ],
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 189,
+   "current": 190,
    "previous": 0,
-   "diff": 189
+   "diff": 190
   },
   {
    "name": "GB",
@@ -197,25 +197,25 @@
    "diff": 26
   },
   {
-   "name": "BR",
-   "current": 37,
-   "previous": 16,
-   "diff": 21
-  },
-  {
    "name": "Brazil",
    "current": 21,
    "previous": 0,
    "diff": 21
   },
   {
-   "name": "Canada",
+   "name": "BR",
+   "current": 37,
+   "previous": 16,
+   "diff": 21
+  },
+  {
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 471,
+   "current": 472,
    "previous": 1,
-   "diff": 470
+   "diff": 471
   },
   {
    "name": "Healthcare",
