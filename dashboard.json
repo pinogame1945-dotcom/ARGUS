@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T20:44:28.147864+00:00",
+ "generated_at": "2026-12-28T21:22:09.274268+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32226,
-  "recent_30d": 2233,
+  "total": 32230,
+  "recent_30d": 2237,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -11,7 +11,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 230
+    "count": 232
    },
    {
     "name": "n0n",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 698
+    "count": 699
    },
    {
     "name": "不明",
@@ -77,7 +77,7 @@
    },
    {
     "name": "イギリス",
-    "count": 108
+    "count": 109
    },
    {
     "name": "ドイツ",
@@ -105,7 +105,7 @@
    },
    {
     "name": "インド",
-    "count": 37
+    "count": 38
    },
    {
     "name": "メキシコ",
@@ -131,15 +131,15 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 654
+    "count": 656
    },
    {
     "name": "医療",
-    "count": 244
+    "count": 245
    },
    {
     "name": "専門サービス",
-    "count": 221
+    "count": 222
    },
    {
     "name": "製造業",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2150
+    "count": 2154
    }
   ],
   "jp_total": 215,
@@ -509,8 +509,8 @@
   "sector_known_pct": 78.5
  },
  "commercial_ok_only": {
-  "total": 17122,
-  "recent_30d": 1164,
+  "total": 17132,
+  "recent_30d": 1174,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -522,7 +522,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 104
+    "count": 112
    },
    {
     "name": "n0n",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 315
+    "count": 321
    },
    {
     "name": "ドイツ",
@@ -631,14 +631,14 @@
     "count": 12
    },
    {
-    "name": "フィリピン",
+    "name": "台湾",
     "count": 11
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 493
+    "count": 499
    },
    {
     "name": "医療",
@@ -646,19 +646,19 @@
    },
    {
     "name": "専門サービス",
-    "count": 95
+    "count": 96
    },
    {
     "name": "製造業",
-    "count": 89
+    "count": 90
    },
    {
     "name": "テクノロジー",
-    "count": 68
+    "count": 69
    },
    {
     "name": "金融",
-    "count": 58
+    "count": 59
    },
    {
     "name": "小売・EC",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1164
+    "count": 1174
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 61.1,
-  "sector_known_pct": 61.9
+  "country_known_pct": 61.4,
+  "sector_known_pct": 61.7
  }
 }

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2233,
+ "current_total": 2237,
  "previous_total": 1252,
- "change_pct": 78.4,
+ "change_pct": 78.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 230
+   "count": 232
   },
   {
    "name": "n0n",
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 230,
+   "current": 232,
    "previous": 133,
-   "diff": 97
+   "diff": 99
   },
   {
    "name": "medusalocker",
@@ -154,9 +154,9 @@
   },
   {
    "name": "wasp",
-   "current": 17,
+   "current": 19,
    "previous": 0,
-   "diff": 17
+   "diff": 19
   }
  ],
  "country_bias": [
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 195,
+   "current": 198,
    "previous": 0,
-   "diff": 195
+   "diff": 198
   },
   {
    "name": "GB",
@@ -210,9 +210,9 @@
   },
   {
    "name": "India",
-   "current": 16,
+   "current": 17,
    "previous": 0,
-   "diff": 16
+   "diff": 17
   },
   {
    "name": "Canada",
@@ -224,21 +224,21 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 479,
+   "current": 481,
    "previous": 1,
-   "diff": 478
+   "diff": 480
   },
   {
    "name": "Healthcare",
-   "current": 244,
+   "current": 245,
    "previous": 152,
-   "diff": 92
+   "diff": 93
   },
   {
    "name": "Professional Services",
-   "current": 221,
+   "current": 222,
    "previous": 152,
-   "diff": 69
+   "diff": 70
   },
   {
    "name": "Retail & E-Commerce",

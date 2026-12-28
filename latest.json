@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:44:28.656780+00:00",
+ "generated_at": "2026-12-28T21:22:09.674834+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-15",
@@ -55,13 +55,13 @@
   },
   {
    "date": "2026-12-28",
-   "count": 46
+   "count": 50
   }
  ],
  "active_groups_7d": [
   {
    "name": "thegentlemen",
-   "count": 84
+   "count": 86
   },
   {
    "name": "n0n",
@@ -80,15 +80,15 @@
    "count": 19
   },
   {
+   "name": "wasp",
+   "count": 19
+  },
+  {
    "name": "safepay",
    "count": 18
   },
   {
    "name": "everest",
-   "count": 17
-  },
-  {
-   "name": "wasp",
    "count": 17
   },
   {

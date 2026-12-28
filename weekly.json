@@ -1,14 +1,14 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 483,
+ "current_total": 487,
  "previous_total": 800,
- "change_pct": -39.6,
+ "change_pct": -39.1,
  "change_note": null,
  "group_ranking": [
   {
    "name": "thegentlemen",
-   "count": 84
+   "count": 86
   },
   {
    "name": "n0n",
@@ -27,15 +27,15 @@
    "count": 19
   },
   {
+   "name": "wasp",
+   "count": 19
+  },
+  {
    "name": "safepay",
    "count": 18
   },
   {
    "name": "everest",
-   "count": 17
-  },
-  {
-   "name": "wasp",
    "count": 17
   },
   {
@@ -70,21 +70,15 @@
  "group_contribution": [
   {
    "name": "thegentlemen",
-   "current": 84,
+   "current": 86,
    "previous": 31,
-   "diff": 53
+   "diff": 55
   },
   {
    "name": "redwire",
    "current": 22,
    "previous": 1,
    "diff": 21
-  },
-  {
-   "name": "qilin",
-   "current": 31,
-   "previous": 12,
-   "diff": 19
   },
   {
    "name": "exodus",
@@ -94,6 +88,18 @@
   },
   {
    "name": "wasp",
+   "current": 19,
+   "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "qilin",
+   "current": 31,
+   "previous": 12,
+   "diff": 19
+  },
+  {
+   "name": "everest",
    "current": 17,
    "previous": 0,
    "diff": 17
@@ -102,12 +108,6 @@
    "name": "safepay",
    "current": 18,
    "previous": 1,
-   "diff": 17
-  },
-  {
-   "name": "everest",
-   "current": 17,
-   "previous": 0,
    "diff": 17
   },
   {
@@ -135,25 +135,25 @@
    "diff": 8
   },
   {
-   "name": "vantacore",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
    "name": "payload",
    "current": 8,
    "previous": 1,
    "diff": 7
   },
   {
-   "name": "vexy",
+   "name": "vantacore",
+   "current": 7,
+   "previous": 0,
+   "diff": 7
+  },
+  {
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 173,
+   "current": 176,
    "previous": 21,
-   "diff": 152
+   "diff": 155
   },
   {
    "name": "Germany",
@@ -186,9 +186,9 @@
   },
   {
    "name": "Taiwan",
-   "current": 8,
+   "current": 9,
    "previous": 0,
-   "diff": 8
+   "diff": 9
   },
   {
    "name": "Russia",
@@ -203,9 +203,9 @@
    "diff": 6
   },
   {
-   "name": "France",
-   "current": 6,
-   "previous": 2,
+   "name": "Spain",
+   "current": 7,
+   "previous": 3,
    "diff": 4
   },
   {
@@ -230,15 +230,15 @@
   },
   {
    "name": "Healthcare",
-   "current": 73,
+   "current": 74,
    "previous": 48,
-   "diff": 25
+   "diff": 26
   },
   {
    "name": "Professional Services",
-   "current": 61,
+   "current": 62,
    "previous": 42,
-   "diff": 19
+   "diff": 20
   },
   {
    "name": "Retail & E-Commerce",
@@ -277,9 +277,9 @@
    "diff": 3
   },
   {
-   "name": "Other",
-   "current": 20,
-   "previous": 17,
+   "name": "Government & Defense",
+   "current": 23,
+   "previous": 20,
    "diff": 3
   }
  ],
