@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -147,15 +147,15 @@
    "diff": 19
   },
   {
-   "name": "sanguis",
-   "current": 17,
-   "previous": 0,
-   "diff": 17
-  },
-  {
    "name": "emperador",
    "current": 22,
    "previous": 5,
+   "diff": 17
+  },
+  {
+   "name": "booba project",
+   "current": 33,
+   "previous": 16,
    "diff": 17
   }
  ],
@@ -209,13 +209,13 @@
    "diff": 21
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -277,9 +277,9 @@
    "diff": 29
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 42,
-   "previous": 21,
+   "name": "Manufacturing",
+   "current": 207,
+   "previous": 186,
    "diff": 21
   }
  ],
