@@ -99,15 +99,15 @@
    "diff": 19
   },
   {
-   "name": "everest",
-   "current": 17,
-   "previous": 0,
-   "diff": 17
-  },
-  {
    "name": "safepay",
    "current": 18,
    "previous": 1,
+   "diff": 17
+  },
+  {
+   "name": "everest",
+   "current": 17,
+   "previous": 0,
    "diff": 17
   },
   {
@@ -135,15 +135,15 @@
    "diff": 8
   },
   {
-   "name": "payload",
-   "current": 8,
-   "previous": 1,
-   "diff": 7
-  },
-  {
    "name": "vantacore",
    "current": 7,
    "previous": 0,
+   "diff": 7
+  },
+  {
+   "name": "payload",
+   "current": 8,
+   "previous": 1,
    "diff": 7
   },
   {
@@ -215,9 +215,9 @@
    "diff": 4
   },
   {
-   "name": "Spain",
-   "current": 7,
-   "previous": 3,
+   "name": "Thailand",
+   "current": 6,
+   "previous": 2,
    "diff": 4
   }
  ],
@@ -265,21 +265,21 @@
    "diff": 8
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 12,
-   "previous": 8,
-   "diff": 4
-  },
-  {
    "name": "Other",
    "current": 21,
    "previous": 17,
    "diff": 4
   },
   {
-   "name": "Government & Defense",
-   "current": 23,
-   "previous": 20,
+   "name": "Agriculture and Food Production",
+   "current": 12,
+   "previous": 8,
+   "diff": 4
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 15,
+   "previous": 12,
    "diff": 3
   }
  ],

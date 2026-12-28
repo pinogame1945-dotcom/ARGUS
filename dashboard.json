@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:22:21.047851+00:00",
+ "generated_at": "2026-12-28T23:44:07.750932+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32235,
@@ -509,8 +509,8 @@
   "sector_known_pct": 78.6
  },
  "commercial_ok_only": {
-  "total": 17136,
-  "recent_30d": 1178,
+  "total": 17137,
+  "recent_30d": 1179,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -549,11 +549,11 @@
     "count": 21
    },
    {
-    "name": "safepay",
-    "count": 19
+    "name": "wasp",
+    "count": 20
    },
    {
-    "name": "wasp",
+    "name": "safepay",
     "count": 19
    },
    {
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 322
+    "count": 323
    },
    {
     "name": "ドイツ",
@@ -654,7 +654,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 68
+    "count": 69
    },
    {
     "name": "金融",
@@ -940,7 +940,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1178
+    "count": 1179
    }
   ],
   "jp_total": 5,
