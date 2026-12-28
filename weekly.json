@@ -141,12 +141,6 @@
    "diff": 7
   },
   {
-   "name": "kn0tt",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
@@ -157,20 +151,26 @@
    "current": 5,
    "previous": 0,
    "diff": 5
+  },
+  {
+   "name": "kn0tt",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 157,
+   "current": 166,
    "previous": 21,
-   "diff": 136
+   "diff": 145
   },
   {
    "name": "Germany",
-   "current": 21,
+   "current": 22,
    "previous": 4,
-   "diff": 17
+   "diff": 18
   },
   {
    "name": "Mexico",
