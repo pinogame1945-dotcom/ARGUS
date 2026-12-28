@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2219,
+ "current_total": 2220,
  "previous_total": 1252,
- "change_pct": 77.2,
+ "change_pct": 77.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -147,15 +147,15 @@
    "diff": 19
   },
   {
-   "name": "emperador",
-   "current": 22,
-   "previous": 5,
-   "diff": 17
-  },
-  {
    "name": "booba project",
    "current": 33,
    "previous": 16,
+   "diff": 17
+  },
+  {
+   "name": "sanguis",
+   "current": 17,
+   "previous": 0,
    "diff": 17
   }
  ],
@@ -209,13 +209,13 @@
    "diff": 21
   },
   {
-   "name": "India",
+   "name": "Canada",
    "current": 16,
    "previous": 0,
    "diff": 16
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -266,9 +266,9 @@
   },
   {
    "name": "Technology",
-   "current": 170,
+   "current": 171,
    "previous": 140,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "Financial Services",

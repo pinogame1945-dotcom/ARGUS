@@ -5619,6 +5619,56 @@
   ]
  },
  {
+  "name": "hyflock",
+  "total": 39,
+  "first_seen": "2026-10-13",
+  "last_seen": "2026-12-28",
+  "top_countries": [
+   [
+    "US",
+    4
+   ],
+   [
+    "IN",
+    3
+   ],
+   [
+    "VN",
+    3
+   ],
+   [
+    "KR",
+    3
+   ],
+   [
+    "TR",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    7
+   ],
+   [
+    "Government & Defense",
+    6
+   ],
+   [
+    "Not Found",
+    6
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "alduin",
   "total": 39,
   "first_seen": "2026-12-04",
@@ -5757,56 +5807,6 @@
    [
     "Not Found",
     4
-   ]
-  ]
- },
- {
-  "name": "hyflock",
-  "total": 38,
-  "first_seen": "2026-10-13",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "US",
-    4
-   ],
-   [
-    "IN",
-    3
-   ],
-   [
-    "VN",
-    3
-   ],
-   [
-    "TR",
-    2
-   ],
-   [
-    "FR",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    6
-   ],
-   [
-    "Government & Defense",
-    6
-   ],
-   [
-    "Not Found",
-    6
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Financial Services",
-    3
    ]
   ]
  },
