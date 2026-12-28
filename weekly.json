@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 442,
+ "current_total": 458,
  "previous_total": 800,
- "change_pct": -44.8,
+ "change_pct": -42.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -11,12 +11,12 @@
    "count": 78
   },
   {
-   "name": "qilin",
-   "count": 30
+   "name": "n0n",
+   "count": 38
   },
   {
-   "name": "n0n",
-   "count": 23
+   "name": "qilin",
+   "count": 30
   },
   {
    "name": "redwire",
@@ -47,12 +47,12 @@
    "count": 10
   },
   {
-   "name": "silentvault",
+   "name": "incransom",
    "count": 9
   },
   {
-   "name": "incransom",
-   "count": 8
+   "name": "silentvault",
+   "count": 9
   },
   {
    "name": "lockbit5",
@@ -93,15 +93,15 @@
    "diff": 18
   },
   {
-   "name": "everest",
-   "current": 17,
-   "previous": 0,
-   "diff": 17
-  },
-  {
    "name": "safepay",
    "current": 18,
    "previous": 1,
+   "diff": 17
+  },
+  {
+   "name": "everest",
+   "current": 17,
+   "previous": 0,
    "diff": 17
   },
   {
@@ -109,6 +109,12 @@
    "current": 16,
    "previous": 0,
    "diff": 16
+  },
+  {
+   "name": "n0n",
+   "current": 38,
+   "previous": 24,
+   "diff": 14
   },
   {
    "name": "gunra",
@@ -141,22 +147,16 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "kn0tt",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "obsoft",
-   "current": 4,
+   "name": "vexy ransomware",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
   }
  ],
  "country_bias": [
@@ -180,9 +180,9 @@
   },
   {
    "name": "South Korea",
-   "current": 7,
+   "current": 8,
    "previous": 0,
-   "diff": 7
+   "diff": 8
   },
   {
    "name": "Russia",
@@ -191,33 +191,33 @@
    "diff": 7
   },
   {
-   "name": "Taiwan",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
-  },
-  {
    "name": "Netherlands",
    "current": 6,
    "previous": 0,
    "diff": 6
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
+   "name": "Taiwan",
+   "current": 6,
    "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "Canada",
-   "current": 10,
-   "previous": 6,
-   "diff": 4
+   "diff": 6
   },
   {
    "name": "Thailand",
    "current": 6,
    "previous": 2,
+   "diff": 4
+  },
+  {
+   "name": "France",
+   "current": 6,
+   "previous": 2,
+   "diff": 4
+  },
+  {
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -229,16 +229,16 @@
    "diff": 30
   },
   {
+   "name": "Healthcare",
+   "current": 73,
+   "previous": 48,
+   "diff": 25
+  },
+  {
    "name": "Professional Services",
    "current": 58,
    "previous": 42,
    "diff": 16
-  },
-  {
-   "name": "Retail & E-Commerce",
-   "current": 29,
-   "previous": 17,
-   "diff": 12
   },
   {
    "name": "Transportation",
@@ -247,10 +247,10 @@
    "diff": 12
   },
   {
-   "name": "Healthcare",
-   "current": 59,
-   "previous": 48,
-   "diff": 11
+   "name": "Retail & E-Commerce",
+   "current": 29,
+   "previous": 17,
+   "diff": 12
   },
   {
    "name": "Education",
@@ -260,9 +260,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 33,
+   "current": 35,
    "previous": 29,
-   "diff": 4
+   "diff": 6
   },
   {
    "name": "Agriculture and Food Production",

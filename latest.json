@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:46:01.451920+00:00",
+ "generated_at": "2026-12-28T02:26:50.033258+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-15",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-28",
-   "count": 5
+   "count": 21
   }
  ],
  "active_groups_7d": [
@@ -64,12 +64,12 @@
    "count": 78
   },
   {
-   "name": "qilin",
-   "count": 30
+   "name": "n0n",
+   "count": 38
   },
   {
-   "name": "n0n",
-   "count": 23
+   "name": "qilin",
+   "count": 30
   },
   {
    "name": "redwire",
@@ -100,12 +100,12 @@
    "count": 10
   },
   {
-   "name": "silentvault",
+   "name": "incransom",
    "count": 9
   },
   {
-   "name": "incransom",
-   "count": 8
+   "name": "silentvault",
+   "count": 9
   },
   {
    "name": "lockbit5",

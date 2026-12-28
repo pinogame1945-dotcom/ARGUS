@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2192,
+ "current_total": 2208,
  "previous_total": 1252,
- "change_pct": 75.1,
+ "change_pct": 76.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "n0n",
-   "count": 163
+   "count": 178
   },
   {
    "name": "2027 dataleaks",
@@ -36,7 +36,7 @@
   },
   {
    "name": "incransom",
-   "count": 46
+   "count": 47
   },
   {
    "name": "rhysida",
@@ -94,9 +94,9 @@
   },
   {
    "name": "n0n",
-   "current": 163,
+   "current": 178,
    "previous": 124,
-   "diff": 39
+   "diff": 54
   },
   {
    "name": "alduin",
@@ -147,15 +147,15 @@
    "diff": 19
   },
   {
-   "name": "emperador",
-   "current": 22,
-   "previous": 5,
+   "name": "booba project",
+   "current": 33,
+   "previous": 16,
    "diff": 17
   },
   {
-   "name": "sanguis",
-   "current": 17,
-   "previous": 0,
+   "name": "emperador",
+   "current": 22,
+   "previous": 5,
    "diff": 17
   }
  ],
@@ -198,9 +198,9 @@
   },
   {
    "name": "BR",
-   "current": 37,
+   "current": 38,
    "previous": 16,
-   "diff": 21
+   "diff": 22
   },
   {
    "name": "Brazil",
@@ -209,13 +209,13 @@
    "diff": 20
   },
   {
-   "name": "India",
-   "current": 16,
-   "previous": 0,
-   "diff": 16
+   "name": "US",
+   "current": 509,
+   "previous": 491,
+   "diff": 18
   },
   {
-   "name": "Canada",
+   "name": "India",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -230,9 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 230,
+   "current": 244,
    "previous": 152,
-   "diff": 78
+   "diff": 92
   },
   {
    "name": "Professional Services",
@@ -265,21 +265,21 @@
    "diff": 32
   },
   {
+   "name": "Financial Services",
+   "current": 108,
+   "previous": 78,
+   "diff": 30
+  },
+  {
    "name": "Technology",
    "current": 169,
    "previous": 140,
    "diff": 29
   },
   {
-   "name": "Financial Services",
-   "current": 106,
-   "previous": 78,
-   "diff": 28
-  },
-  {
-   "name": "Agriculture and Food Production",
-   "current": 42,
-   "previous": 21,
+   "name": "Manufacturing",
+   "current": 207,
+   "previous": 186,
    "diff": 21
   }
  ],
