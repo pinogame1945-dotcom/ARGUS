@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2241,
+ "current_total": 2242,
  "previous_total": 1252,
- "change_pct": 79.0,
+ "change_pct": 79.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -147,13 +147,13 @@
    "diff": 20
   },
   {
-   "name": "exodus",
-   "current": 19,
+   "name": "wasp",
+   "current": 20,
    "previous": 0,
-   "diff": 19
+   "diff": 20
   },
   {
-   "name": "wasp",
+   "name": "exodus",
    "current": 19,
    "previous": 0,
    "diff": 19
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 198,
+   "current": 199,
    "previous": 0,
-   "diff": 198
+   "diff": 199
   },
   {
    "name": "GB",
@@ -197,15 +197,15 @@
    "diff": 26
   },
   {
-   "name": "Brazil",
-   "current": 21,
-   "previous": 0,
-   "diff": 21
-  },
-  {
    "name": "BR",
    "current": 37,
    "previous": 16,
+   "diff": 21
+  },
+  {
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
    "diff": 21
   },
   {
@@ -260,9 +260,9 @@
   },
   {
    "name": "Technology",
-   "current": 172,
+   "current": 173,
    "previous": 140,
-   "diff": 32
+   "diff": 33
   },
   {
    "name": "Transportation",

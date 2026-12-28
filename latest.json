@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:21:55.442898+00:00",
+ "generated_at": "2026-12-28T23:22:21.431093+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-15",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-28",
-   "count": 54
+   "count": 55
   }
  ],
  "active_groups_7d": [
@@ -76,11 +76,11 @@
    "count": 22
   },
   {
-   "name": "exodus",
-   "count": 19
+   "name": "wasp",
+   "count": 20
   },
   {
-   "name": "wasp",
+   "name": "exodus",
    "count": 19
   },
   {
