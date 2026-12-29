@@ -111,13 +111,13 @@
    "diff": 9
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -147,15 +147,15 @@
    "diff": 5
   },
   {
-   "name": "booba team",
-   "current": 5,
-   "previous": 1,
+   "name": "nitrogen",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
-   "name": "team13",
-   "current": 4,
-   "previous": 0,
+   "name": "booba team",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   }
  ],
@@ -197,41 +197,41 @@
    "diff": 5
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "Hong Kong",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "Austria",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
   },
   {
    "name": "China",
    "current": 8,
    "previous": 5,
    "diff": 3
+  },
+  {
+   "name": "Austria",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
   }
  ],
  "sector_bias": [
   {
-   "name": "Retail & E-Commerce",
-   "current": 24,
-   "previous": 20,
-   "diff": 4
-  },
-  {
    "name": "Education",
    "current": 19,
    "previous": 15,
+   "diff": 4
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 24,
+   "previous": 20,
    "diff": 4
   },
   {
@@ -241,13 +241,13 @@
    "diff": 3
   },
   {
-   "name": "Real Estate",
+   "name": "Software Development",
    "current": 1,
    "previous": 0,
    "diff": 1
   },
   {
-   "name": "Software Development",
+   "name": "Real Estate",
    "current": 1,
    "previous": 0,
    "diff": 1
@@ -277,9 +277,9 @@
    "diff": -1
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
+   "name": "Government & Defense",
+   "current": 18,
+   "previous": 20,
    "diff": -2
   }
  ],
