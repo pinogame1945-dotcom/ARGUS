@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 387,
+ "current_total": 392,
  "previous_total": 843,
- "change_pct": -54.1,
+ "change_pct": -53.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "qilin",
-   "count": 30
+   "count": 33
   },
   {
    "name": "wasp",
@@ -35,12 +35,12 @@
    "count": 12
   },
   {
-   "name": "safepay",
+   "name": "rhysida",
    "count": 10
   },
   {
-   "name": "rhysida",
-   "count": 9
+   "name": "safepay",
+   "count": 10
   },
   {
    "name": "play",
@@ -76,9 +76,9 @@
   },
   {
    "name": "qilin",
-   "current": 30,
+   "current": 33,
    "previous": 11,
-   "diff": 19
+   "diff": 22
   },
   {
    "name": "exodus",
@@ -111,13 +111,13 @@
    "diff": 9
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -129,7 +129,7 @@
    "diff": 7
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -141,30 +141,30 @@
    "diff": 5
   },
   {
-   "name": "vexy",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "falcon",
-   "current": 6,
-   "previous": 2,
+   "name": "lockbit5",
+   "current": 8,
+   "previous": 4,
    "diff": 4
   },
   {
-   "name": "team13",
-   "current": 4,
-   "previous": 0,
+   "name": "booba team",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 142,
+   "current": 144,
    "previous": 58,
-   "diff": 84
+   "diff": 86
   },
   {
    "name": "Germany",
@@ -209,53 +209,47 @@
    "diff": 4
   },
   {
-   "name": "UAE",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
    "name": "China",
    "current": 8,
    "previous": 5,
+   "diff": 3
+  },
+  {
+   "name": "Austria",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
  "sector_bias": [
   {
    "name": "Retail & E-Commerce",
-   "current": 26,
+   "current": 27,
    "previous": 20,
-   "diff": 6
+   "diff": 7
   },
   {
    "name": "Education",
-   "current": 19,
+   "current": 20,
    "previous": 15,
-   "diff": 4
+   "diff": 5
   },
   {
    "name": "Professional Services",
-   "current": 51,
+   "current": 52,
    "previous": 48,
-   "diff": 3
-  },
-  {
-   "name": "Healthcare",
-   "current": 58,
-   "previous": 57,
-   "diff": 1
-  },
-  {
-   "name": "Transportation",
-   "current": 16,
-   "previous": 15,
-   "diff": 1
+   "diff": 4
   },
   {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
    "diff": 1
   },
   {
@@ -265,7 +259,19 @@
    "diff": 1
   },
   {
+   "name": "Transportation",
+   "current": 16,
+   "previous": 15,
+   "diff": 1
+  },
+  {
    "name": "Legal",
+   "current": 0,
+   "previous": 1,
+   "diff": -1
+  },
+  {
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
@@ -274,12 +280,6 @@
    "name": "Government & Defense",
    "current": 19,
    "previous": 20,
-   "diff": -1
-  },
-  {
-   "name": "Insurance",
-   "current": 0,
-   "previous": 1,
    "diff": -1
   }
  ],

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T11:44:28.554630+00:00",
+ "generated_at": "2026-12-29T12:27:12.929042+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32243,
-  "recent_30d": 2238,
+  "total": 32248,
+  "recent_30d": 2243,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 108
+    "count": 111
    },
    {
     "name": "medusalocker",
@@ -38,12 +38,12 @@
     "count": 47
    },
    {
-    "name": "alduin",
+    "name": "rhysida",
     "count": 39
    },
    {
-    "name": "rhysida",
-    "count": 38
+    "name": "alduin",
+    "count": 39
    },
    {
     "name": "play",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 700
+    "count": 702
    },
    {
     "name": "不明",
@@ -108,12 +108,12 @@
     "count": 39
    },
    {
-    "name": "オーストラリア",
+    "name": "スペイン",
     "count": 29
    },
    {
-    "name": "スペイン",
-    "count": 28
+    "name": "オーストラリア",
+    "count": 29
    },
    {
     "name": "メキシコ",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 657
+    "count": 658
    },
    {
     "name": "医療",
@@ -139,7 +139,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 223
+    "count": 224
    },
    {
     "name": "製造業",
@@ -151,7 +151,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 163
+    "count": 164
    },
    {
     "name": "その他",
@@ -171,7 +171,7 @@
    },
    {
     "name": "教育",
-    "count": 58
+    "count": 59
    },
    {
     "name": "宿泊・観光",
@@ -179,7 +179,7 @@
    },
    {
     "name": "エネルギー・公益",
-    "count": 46
+    "count": 47
    },
    {
     "name": "農業・食品",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2167
+    "count": 2172
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 74.4,
+  "country_known_pct": 74.5,
   "sector_known_pct": 78.6
  },
  "commercial_ok_only": {
-  "total": 17142,
-  "recent_30d": 1184,
+  "total": 17147,
+  "recent_30d": 1189,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -530,7 +530,7 @@
    },
    {
     "name": "qilin",
-    "count": 46
+    "count": 49
    },
    {
     "name": "braincipher",
@@ -538,7 +538,7 @@
    },
    {
     "name": "rhysida",
-    "count": 25
+    "count": 26
    },
    {
     "name": "memory hole",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 325
+    "count": 327
    },
    {
     "name": "ドイツ",
@@ -603,12 +603,12 @@
     "count": 18
    },
    {
-    "name": "インド",
+    "name": "スペイン",
     "count": 18
    },
    {
-    "name": "スペイン",
-    "count": 17
+    "name": "インド",
+    "count": 18
    },
    {
     "name": "イタリア",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 499
+    "count": 500
    },
    {
     "name": "医療",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 98
+    "count": 99
    },
    {
     "name": "製造業",
@@ -658,11 +658,11 @@
    },
    {
     "name": "金融",
-    "count": 61
+    "count": 62
    },
    {
     "name": "小売・EC",
-    "count": 44
+    "count": 45
    },
    {
     "name": "政府・防衛",
@@ -678,7 +678,7 @@
    },
    {
     "name": "教育",
-    "count": 28
+    "count": 29
    },
    {
     "name": "エネルギー・公益",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1184
+    "count": 1189
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 61.9,
-  "sector_known_pct": 62.2
+  "country_known_pct": 62.1,
+  "sector_known_pct": 62.4
  }
 }
