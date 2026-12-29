@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2243,
+ "current_total": 2244,
  "previous_total": 1223,
- "change_pct": 83.4,
+ "change_pct": 83.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 111
+   "count": 112
   },
   {
    "name": "medusalocker",
@@ -105,15 +105,15 @@
    "diff": 39
   },
   {
+   "name": "qilin",
+   "current": 112,
+   "previous": 75,
+   "diff": 37
+  },
+  {
    "name": "m3rx",
    "current": 36,
    "previous": 0,
-   "diff": 36
-  },
-  {
-   "name": "qilin",
-   "current": 111,
-   "previous": 75,
    "diff": 36
   },
   {
@@ -198,9 +198,9 @@
   },
   {
    "name": "US",
-   "current": 499,
+   "current": 500,
    "previous": 477,
-   "diff": 22
+   "diff": 23
   },
   {
    "name": "Brazil",

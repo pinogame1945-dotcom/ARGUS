@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 392,
+ "current_total": 393,
  "previous_total": 843,
- "change_pct": -53.5,
+ "change_pct": -53.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "qilin",
-   "count": 33
+   "count": 34
   },
   {
    "name": "wasp",
@@ -69,16 +69,16 @@
  ],
  "group_contribution": [
   {
+   "name": "qilin",
+   "current": 34,
+   "previous": 11,
+   "diff": 23
+  },
+  {
    "name": "wasp",
    "current": 23,
    "previous": 0,
    "diff": 23
-  },
-  {
-   "name": "qilin",
-   "current": 33,
-   "previous": 11,
-   "diff": 22
   },
   {
    "name": "exodus",
@@ -129,12 +129,6 @@
    "diff": 7
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "paradox",
    "current": 5,
    "previous": 0,
@@ -147,9 +141,15 @@
    "diff": 5
   },
   {
-   "name": "lockbit5",
-   "current": 8,
-   "previous": 4,
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "team13",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
@@ -209,13 +209,13 @@
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 5,
+   "name": "Australia",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
-   "name": "Austria",
+   "name": "UAE",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -265,12 +265,6 @@
    "diff": 1
   },
   {
-   "name": "Legal",
-   "current": 0,
-   "previous": 1,
-   "diff": -1
-  },
-  {
    "name": "Insurance",
    "current": 0,
    "previous": 1,
@@ -280,6 +274,12 @@
    "name": "Government & Defense",
    "current": 19,
    "previous": 20,
+   "diff": -1
+  },
+  {
+   "name": "Legal",
+   "current": 0,
+   "previous": 1,
    "diff": -1
   }
  ],
