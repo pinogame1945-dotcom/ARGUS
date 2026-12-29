@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CyberElements GateとCleanroomの認証不要コード実行・権限昇格の悪用が確認された。対象バージョン向けパッチは顧客サイトで提供され、版番号だけでなく適用状況の確認が必要だ。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261229-015.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Systanciaのリモートアクセス・特権管理製品で2件の悪用を確認　パッチ適用状況と接続先を調査 | ARGUS">
+<meta property="og:description" content="CyberElements GateとCleanroomの認証不要コード実行・権限昇格の悪用が確認された。対象バージョン向けパッチは顧客サイトで提供され、版番号だけでなく適用状況の確認が必要だ。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261229-015.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Systanciaのリモートアクセス・特権管理製品で2件の悪用を確認　パッチ適用状況と接続先を調査 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Systanciaのリモートアクセス・特権管理製品で2件の悪用を確認　パッチ適用状況と接続先を調査", "description": "CyberElements GateとCleanroomの認証不要コード実行・権限昇格の悪用が確認された。対象バージョン向けパッチは顧客サイトで提供され、版番号だけでなく適用状況の確認が必要だ。", "datePublished": "2026-12-29T14:43:40+09:00", "dateModified": "2026-12-29T13:00:13+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261229-015.html", "url": "https://argus-jp.com/articles/20261229-015.html", "keywords": ["\"Systancia\"", "\"CyberElements Gate\"", "\"CyberElements Cleanroom\"", "\"CVE-2026-145722\"", "\"CVE-2026-145723\"", "\"ZTNA\"", "\"PAM\""], "citation": ["https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145722.json", "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145723.json", "https://www.systancia.com/cyberelements-gate/", "https://www.systancia.com/cyberelements-cleanroom/", "https://www.twisa.org/en/news/2026-12-29-systancia-cyberelements-active-exploitation/"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>Systanciaのリモートアクセス・特権管理製品で2件の悪用を確認　パッチ適用状況と接続先を調査</h1>
+<div class="sub">2026-12-29　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#外部からの接続を仲介する基盤が対象">外部からの接続を仲介する基盤が対象</a></li><li><a href="#対象バージョンと修正パッチ">対象バージョンと修正パッチ</a></li><li><a href="#リモート保守の接続先も調査する">リモート保守の接続先も調査する</a></li></ul></aside><div class="article-content"><section class="article"><p>フランスのセキュリティ製品ベンダーSystanciaのCyberElements GateとCyberElements Cleanroomに、認証を必要としないリモートコード実行と権限昇格の脆弱性が見つかった。CVE採番機関であるOrange Cyberdefenseは12月28日、両方の脆弱性について実環境での悪用を報告した。対象バージョン向けの修正パッチが提供されている。</p>
+<h2 id="外部からの接続を仲介する基盤が対象">外部からの接続を仲介する基盤が対象</h2>
+<p>CyberElements Gate（旧IPdiva）は、社外の利用者から社内のアプリケーションへのアクセスを制御するゼロトラストネットワークアクセス（ZTNA）製品である。Cleanroomは、システム管理者や保守委託先などの特権アクセスを管理・記録する製品である。</p>
+<p>CVE-2026-145722は、接続を仲介するサーバーにおける、信頼できないファイルの取り込みに関する不備である。第三者がネットワーク経由で認証なしにサーバー上で任意のコマンドを実行できる。CVSS v4.0は10.0と評価されている。</p>
+<p>CVE-2026-145723は、特権で実行される処理の権限管理の不備である。既にサーバー上で低い権限を得た攻撃者が、OSの最高権限であるrootに昇格できる。CVSS v4.0は8.5である。2件を組み合わせた場合、外部からサーバーの最高権限を奪われるおそれがある。</p>
+<p>両CVEの公式記録は実際の悪用を明記している。被害組織、侵害の時期、内部システムへの影響については公表された記録から特定できない。</p>
+<h2 id="対象バージョンと修正パッチ">対象バージョンと修正パッチ</h2>
+<div class="table-wrap"><table><thead><tr><th>製品</th><th>影響を受けるバージョン</th><th>修正方法</th></tr></thead><tbody><tr><td>CyberElements Gate</td><td>8.9.1以前</td><td>8.9.1用パッチ</td></tr><tr><td>CyberElements Cleanroom</td><td>4.6.1以前</td><td>4.6.1用パッチ</td></tr></tbody></table></div>
+<p>パッチはSystanciaの顧客向けアカウントを通じて提供される。対象バージョンと同じ版番号のパッチであるため、資産台帳のバージョン表記だけで判断せず、適用履歴を確認する必要がある。旧版を使用している場合は、ベンダーに更新経路を確認する。</p>
+<h2 id="リモート保守の接続先も調査する">リモート保守の接続先も調査する</h2>
+<p>外部から到達できる仲介サーバーを優先して修正する。直ちに作業できない場合は、不要な公開を停止し、アクセス元を必要な範囲に制限する。冗長化した環境では待機系も含めて点検対象にする。</p>
+<p>接続基盤が侵害されれば、その基盤からアクセスできる業務システムや管理対象機器にも影響が及ぶ可能性がある。利用者の接続記録だけでなく、仲介サーバーのOSログ、管理操作、内部への通信記録を確認し、保守申請や実施予定と照合する。侵害の疑いがある環境は隔離し、影響範囲を特定する。接続先の認証情報へのアクセスが疑われる場合は失効・再発行を検討する。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145722.json" rel="noopener">CVE Program：Orange Cyberdefense CNA記録（CVE-2026-145722）</a></li><li><a href="https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145723.json" rel="noopener">CVE Program：Orange Cyberdefense CNA記録（CVE-2026-145723）</a></li><li><a href="https://www.systancia.com/cyberelements-gate/" rel="noopener">Systancia：CyberElements Gate 製品情報</a></li><li><a href="https://www.systancia.com/cyberelements-cleanroom/" rel="noopener">Systancia：CyberElements Cleanroom 製品情報</a></li><li><a href="https://www.twisa.org/en/news/2026-12-29-systancia-cyberelements-active-exploitation/" rel="noopener">台湾資訊安全協會（TWISA）：12月29日注意喚起</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261229-010.html">Apache ActiveMQ Classicに認証不要のコード実行と購読権限の不備　5.19.13・6.4.1へ更新</a></div><div class="meta">2026-12-29</div></div><div class="row"><div><a href="20261227-008.html">HAProxyのクライアント証明書検証にサービス停止の脆弱性　HTTP/2・QUIC関連の修正も確認を</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261227-004.html">Go言語向けPostgreSQLドライバーpgxにサーバーなりすましの脆弱性　TLS設定と接続先名を確認</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261227-001.html">Solace Event Brokerに認証不要のサービス停止脆弱性　11月の修正版に加え12月の別件修正も確認を</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261227-002.html">IPsec VPNのstrongSwanに脆弱性10件　証明書による認証回避や接続資格情報の流出に注意</a></div><div class="meta">2026-12-27</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a>　<a href="../privacy.html">プライバシーポリシー</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

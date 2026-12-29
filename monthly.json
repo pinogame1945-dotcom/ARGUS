@@ -203,15 +203,15 @@
    "diff": 22
   },
   {
-   "name": "BR",
-   "current": 37,
-   "previous": 16,
-   "diff": 21
-  },
-  {
    "name": "Brazil",
    "current": 21,
    "previous": 0,
+   "diff": 21
+  },
+  {
+   "name": "BR",
+   "current": 37,
+   "previous": 16,
    "diff": 21
   },
   {
@@ -265,15 +265,15 @@
    "diff": 36
   },
   {
-   "name": "Manufacturing",
-   "current": 210,
-   "previous": 178,
-   "diff": 32
-  },
-  {
    "name": "Technology",
    "current": 171,
    "previous": 139,
+   "diff": 32
+  },
+  {
+   "name": "Manufacturing",
+   "current": 210,
+   "previous": 178,
    "diff": 32
   },
   {

@@ -1,7 +1,126 @@
 {
- "generated_at": "2026-12-29T05:31:22.921640+00:00",
- "total": 196,
+ "generated_at": "2026-12-29T05:44:23.239863+00:00",
+ "total": 199,
  "articles": [
+  {
+   "id": "20261229-014",
+   "title": "CISAがSonicWall、Rocket、Movable Typeの3件をKEVに追加　公開環境の侵害調査と修正を",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "CISAの12月28日付KEV更新で、SonicWall SMA1000の認証回避、Rocket RTE Webの認証欠如、Movable Typeのコード実行が登録された。影響版と修正・調査のポイントを整理する。",
+   "tags": [
+    "CISA KEV",
+    "SonicWall",
+    "Rocket Software",
+    "Movable Type",
+    "脆弱性"
+   ],
+   "sources": [
+    {
+     "name": "CISA：Known Exploited Vulnerabilities Catalog公式データ（12月28日更新）",
+     "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+    },
+    {
+     "name": "SonicWall：SMA 1000 Series 12.4.3 Firmware affected by Vulnerability",
+     "url": "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+    },
+    {
+     "name": "Rocket Software：RTE WebおよびWDMの脆弱性対応（12月22日更新）",
+     "url": "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712"
+    },
+    {
+     "name": "シックス・アパート：Movable Typeセキュリティ更新（12月24日追記）",
+     "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+    }
+   ],
+   "created_at": "2026-12-29T12:00:13+09:00",
+   "updated_at": "2026-12-29T12:00:13+09:00",
+   "published_at": "2026-12-29T14:43:40+09:00",
+   "html": "<p>米サイバーセキュリティ・インフラセキュリティ庁（CISA）は12月28日、リモートアクセス機器SonicWall SMA1000、端末エミュレーターRocket RTE Web、CMSのMovable Typeに関する3件の脆弱性を悪用確認済みカタログ（KEV）に追加した。いずれも認証を受けていない第三者による侵害につながり得る問題であり、提供元から修正版が公開されている。</p>\n<h2 id=\"SonicWall-SMA1000-管理機能の認証回避\">SonicWall SMA1000：管理機能の認証回避</h2>\n<p>CVE-2026-152654（CVSS 9.8）は管理用APIの認証回避である。管理インターフェースに到達可能な第三者が認証なしで機器設定を読み取り、セキュリティに関する設定を書き換えられるおそれがある。SSHへの接続も可能な環境では、機器のOSを制御される危険性がある。12月17日のメーカー告知では悪用の疑いが示されていたが、今回CISAがKEVに登録した。</p>\n<p>対象は6210、7210、8200vの12.4.3-03670以前の12.4系、修正版は12.4.3-04052以降である。12.5系には今回の脆弱性の影響はない。SonicWallは更新と並行して、上流のファイアウォールで管理用通信とSSHを信頼できる管理端末・ネットワークに限定するよう推奨する。身に覚えのない設定変更、管理者認証を伴わない管理操作、設定の出力、不審なSSH接続を確認する。</p>\n<h2 id=\"Rocket-RTE-Web-接続中継機能の認証欠如\">Rocket RTE Web：接続中継機能の認証欠如</h2>\n<p>CVE-2026-155261は、Web版端末エミュレーターが提供する接続中継機能で認証が欠如する問題である。本来外部から直接アクセスできないネットワーク上の機器へ、侵害された製品を経由して接続されるおそれがある。</p>\n<p>影響対象は修正版より前のRTE Webである。Rocket Softwareは12月22日にRTE Web 10.3.1.5を公開し、悪用報告を受けているとして速やかな更新を求めている。RTE DesktopをWeb Deployment Manager（WDM）で管理する環境では、別途WDMを10.3.1.5へ更新する。RTE Desktopそのものの更新は不要と案内されている。更新状況にかかわらず、セッションに保存したメインフレームの認証情報を変更し、アクセス記録やネットワーク通信を調査する。</p>\n<h2 id=\"Movable-Type-一覧表示処理のコード実行\">Movable Type：一覧表示処理のコード実行</h2>\n<p>CVE-2026-139968は一覧表示機能におけるコードインジェクションであり、認証なしで任意のPerlコードを実行されるおそれがある。シックス・アパートは24日に攻撃を観測したことを公表していた。</p>\n<p>Movable Type 5.1以降の旧版とPremiumの旧版が対象となる。ソフトウェア版の修正版はMovable Type 9.3.3、9.0.13、8.8.9、Premium 9.3.3、9.0.13、2.21である。更新が困難な場合はData APIの無効化、管理・API機能へのアクセス制限を実施する。クラウド版は提供元による更新が完了している。ソフトウェア版とAMI版は公開されていた期間のアクセスログを点検する。</p>\n<p>今回、CISAはSonicWallとMovable Typeについて、侵害の痕跡を調べる初動調査も指定している。年末年始の少人数体制でも、外部公開の有無、対象バージョン、更新状況、侵害調査の担当を確定しておきたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\" rel=\"noopener\">CISA：Known Exploited Vulnerabilities Catalog公式データ（12月28日更新）</a></li><li><a href=\"https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE\" rel=\"noopener\">SonicWall：SMA 1000 Series 12.4.3 Firmware affected by Vulnerability</a></li><li><a href=\"https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712\" rel=\"noopener\">Rocket Software：RTE WebおよびWDMの脆弱性対応（12月22日更新）</a></li><li><a href=\"https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html\" rel=\"noopener\">シックス・アパート：Movable Typeセキュリティ更新（12月24日追記）</a></li></ul>"
+  },
+  {
+   "id": "20261229-015",
+   "title": "Systanciaのリモートアクセス・特権管理製品で2件の悪用を確認　パッチ適用状況と接続先を調査",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "CyberElements GateとCleanroomの認証不要コード実行・権限昇格の悪用が確認された。対象バージョン向けパッチは顧客サイトで提供され、版番号だけでなく適用状況の確認が必要だ。",
+   "tags": [
+    "\"Systancia\"",
+    "\"CyberElements Gate\"",
+    "\"CyberElements Cleanroom\"",
+    "\"CVE-2026-145722\"",
+    "\"CVE-2026-145723\"",
+    "\"ZTNA\"",
+    "\"PAM\""
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：Orange Cyberdefense CNA記録（CVE-2026-145722）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145722.json"
+    },
+    {
+     "name": "CVE Program：Orange Cyberdefense CNA記録（CVE-2026-145723）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145723.json"
+    },
+    {
+     "name": "Systancia：CyberElements Gate 製品情報",
+     "url": "https://www.systancia.com/cyberelements-gate/"
+    },
+    {
+     "name": "Systancia：CyberElements Cleanroom 製品情報",
+     "url": "https://www.systancia.com/cyberelements-cleanroom/"
+    },
+    {
+     "name": "台湾資訊安全協會（TWISA）：12月29日注意喚起",
+     "url": "https://www.twisa.org/en/news/2026-12-29-systancia-cyberelements-active-exploitation/"
+    }
+   ],
+   "created_at": "2026-12-29T13:00:13+09:00",
+   "updated_at": "2026-12-29T13:00:13+09:00",
+   "published_at": "2026-12-29T14:43:40+09:00",
+   "html": "<p>フランスのセキュリティ製品ベンダーSystanciaのCyberElements GateとCyberElements Cleanroomに、認証を必要としないリモートコード実行と権限昇格の脆弱性が見つかった。CVE採番機関であるOrange Cyberdefenseは12月28日、両方の脆弱性について実環境での悪用を報告した。対象バージョン向けの修正パッチが提供されている。</p>\n<h2 id=\"外部からの接続を仲介する基盤が対象\">外部からの接続を仲介する基盤が対象</h2>\n<p>CyberElements Gate（旧IPdiva）は、社外の利用者から社内のアプリケーションへのアクセスを制御するゼロトラストネットワークアクセス（ZTNA）製品である。Cleanroomは、システム管理者や保守委託先などの特権アクセスを管理・記録する製品である。</p>\n<p>CVE-2026-145722は、接続を仲介するサーバーにおける、信頼できないファイルの取り込みに関する不備である。第三者がネットワーク経由で認証なしにサーバー上で任意のコマンドを実行できる。CVSS v4.0は10.0と評価されている。</p>\n<p>CVE-2026-145723は、特権で実行される処理の権限管理の不備である。既にサーバー上で低い権限を得た攻撃者が、OSの最高権限であるrootに昇格できる。CVSS v4.0は8.5である。2件を組み合わせた場合、外部からサーバーの最高権限を奪われるおそれがある。</p>\n<p>両CVEの公式記録は実際の悪用を明記している。被害組織、侵害の時期、内部システムへの影響については公表された記録から特定できない。</p>\n<h2 id=\"対象バージョンと修正パッチ\">対象バージョンと修正パッチ</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>製品</th><th>影響を受けるバージョン</th><th>修正方法</th></tr></thead><tbody><tr><td>CyberElements Gate</td><td>8.9.1以前</td><td>8.9.1用パッチ</td></tr><tr><td>CyberElements Cleanroom</td><td>4.6.1以前</td><td>4.6.1用パッチ</td></tr></tbody></table></div>\n<p>パッチはSystanciaの顧客向けアカウントを通じて提供される。対象バージョンと同じ版番号のパッチであるため、資産台帳のバージョン表記だけで判断せず、適用履歴を確認する必要がある。旧版を使用している場合は、ベンダーに更新経路を確認する。</p>\n<h2 id=\"リモート保守の接続先も調査する\">リモート保守の接続先も調査する</h2>\n<p>外部から到達できる仲介サーバーを優先して修正する。直ちに作業できない場合は、不要な公開を停止し、アクセス元を必要な範囲に制限する。冗長化した環境では待機系も含めて点検対象にする。</p>\n<p>接続基盤が侵害されれば、その基盤からアクセスできる業務システムや管理対象機器にも影響が及ぶ可能性がある。利用者の接続記録だけでなく、仲介サーバーのOSログ、管理操作、内部への通信記録を確認し、保守申請や実施予定と照合する。侵害の疑いがある環境は隔離し、影響範囲を特定する。接続先の認証情報へのアクセスが疑われる場合は失効・再発行を検討する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145722.json\" rel=\"noopener\">CVE Program：Orange Cyberdefense CNA記録（CVE-2026-145722）</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145723.json\" rel=\"noopener\">CVE Program：Orange Cyberdefense CNA記録（CVE-2026-145723）</a></li><li><a href=\"https://www.systancia.com/cyberelements-gate/\" rel=\"noopener\">Systancia：CyberElements Gate 製品情報</a></li><li><a href=\"https://www.systancia.com/cyberelements-cleanroom/\" rel=\"noopener\">Systancia：CyberElements Cleanroom 製品情報</a></li><li><a href=\"https://www.twisa.org/en/news/2026-12-29-systancia-cyberelements-active-exploitation/\" rel=\"noopener\">台湾資訊安全協會（TWISA）：12月29日注意喚起</a></li></ul>"
+  },
+  {
+   "id": "20261229-016",
+   "title": "東京電力PG、不正アクセスの疑いで新増設のWeb申込を停止　年末年始の計画停止とは別に復旧未定",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "東京電力パワーグリッドは不正アクセスが疑われる事象を確認し、12月28日19時から新増設のWeb申込システムを停止した。別途予定していた年末年始の6サービス停止と異なり、復旧時期は未定である。",
+   "tags": [
+    "\"東京電力パワーグリッド\"",
+    "\"不正アクセス\"",
+    "\"重要インフラ\"",
+    "\"事業継続\"",
+    "\"年末年始\""
+   ],
+   "sources": [
+    {
+     "name": "東京電力パワーグリッド：12月28日付の不正アクセス疑いに伴う停止のお知らせ",
+     "url": "https://www.tepco.co.jp/pg/consignment/workshop/information/info_workshop/pdf/261228_notice.pdf#page=1"
+    },
+    {
+     "name": "東京電力パワーグリッド：新増設のお申込み",
+     "url": "https://www.tepco.co.jp/pg/consignment/workshop/application/demand/index-j.html"
+    },
+    {
+     "name": "東京電力パワーグリッド：12月24日付の年末年始における一部申込受付システム停止",
+     "url": "https://www4.tepco.co.jp/pg/consignment/workshop/information/info_workshop/20261224.html"
+    }
+   ],
+   "created_at": "2026-12-29T14:00:13+09:00",
+   "updated_at": "2026-12-29T14:00:13+09:00",
+   "published_at": "2026-12-29T14:43:40+09:00",
+   "html": "<p>東京電力パワーグリッド（PG）は12月28日、不正アクセスが疑われる事象を確認したと発表した。対象のシステムをネットワークから切り離し、同日19時から電気工事に関するWeb申込システムを停止している。復旧時期は未定で、影響範囲を調査中である。</p>\n<h2 id=\"電気の新設・増設に関する手続きが停止\">電気の新設・増設に関する手続きが停止</h2>\n<p>停止したWeb申込システムは、電気工事店、電気主任技術者、小売電気事業者が電気の新設や増設をオンラインで申し込むためのサービスである。高圧以上の新増設は小売電気事業者が申し込む。</p>\n<p>現在はシステムへのログイン、新増設の申請、既存の申込内容の確認ができない。サービスの案内ページにも停止中である旨が掲載されている。同社は情報漏えいの有無や不正アクセスの詳細を明らかにしていない。</p>\n<h2 id=\"年末年始の計画停止との違い\">年末年始の計画停止との違い</h2>\n<p>同社は12月24日、年末年始のセキュリティ対策として6つの申込関連サービスを一時停止する予定を公表していた。高圧Bルートやパルス提供、開閉器操作の申込みは1月4日10時まで、供給工事の進捗確認、供給事前協議、電柱移設などの設備改修受付は1月5日10時までの予定である。</p>\n<p>今回の新増設Web申込システムは、この6サービスとは別に不審な事象を受けて停止された。工事や設備の新設を予定する事業者は、休暇明けの再開予定と混同せず、同社の続報を確認するとともに、未処理の申込と工事日程への影響を整理しておく必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.tepco.co.jp/pg/consignment/workshop/information/info_workshop/pdf/261228_notice.pdf#page=1\" rel=\"noopener\">東京電力パワーグリッド：12月28日付の不正アクセス疑いに伴う停止のお知らせ</a></li><li><a href=\"https://www.tepco.co.jp/pg/consignment/workshop/application/demand/index-j.html\" rel=\"noopener\">東京電力パワーグリッド：新増設のお申込み</a></li><li><a href=\"https://www4.tepco.co.jp/pg/consignment/workshop/information/info_workshop/20261224.html\" rel=\"noopener\">東京電力パワーグリッド：12月24日付の年末年始における一部申込受付システム停止</a></li></ul>"
+  },
   {
    "id": "20261229-010",
    "title": "Apache ActiveMQ Classicに認証不要のコード実行と購読権限の不備　5.19.13・6.4.1へ更新",

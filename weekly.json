@@ -129,12 +129,6 @@
    "diff": 7
   },
   {
-   "name": "paradox",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
@@ -147,13 +141,19 @@
    "diff": 5
   },
   {
-   "name": "lockbit5",
-   "current": 8,
-   "previous": 4,
+   "name": "paradox",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "nitrogen",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
-   "name": "team13",
+   "name": "majinahanashi",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -209,9 +209,9 @@
    "diff": 4
   },
   {
-   "name": "UAE",
-   "current": 3,
-   "previous": 0,
+   "name": "China",
+   "current": 8,
+   "previous": 5,
    "diff": 3
   },
   {
@@ -223,15 +223,15 @@
  ],
  "sector_bias": [
   {
-   "name": "Education",
-   "current": 19,
-   "previous": 15,
-   "diff": 4
-  },
-  {
    "name": "Retail & E-Commerce",
    "current": 24,
    "previous": 20,
+   "diff": 4
+  },
+  {
+   "name": "Education",
+   "current": 19,
+   "previous": 15,
    "diff": 4
   },
   {
@@ -265,21 +265,21 @@
    "diff": 0
   },
   {
-   "name": "Insurance",
-   "current": 0,
-   "previous": 1,
-   "diff": -1
-  },
-  {
    "name": "Legal",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Government & Defense",
-   "current": 18,
-   "previous": 20,
+   "name": "Insurance",
+   "current": 0,
+   "previous": 1,
+   "diff": -1
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   }
  ],
