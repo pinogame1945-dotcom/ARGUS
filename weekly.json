@@ -129,7 +129,7 @@
    "diff": 7
   },
   {
-   "name": "paradox",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -141,21 +141,21 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "paradox",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
-   "current": 4,
-   "previous": 0,
+   "name": "booba team",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
-   "name": "lockbit5",
-   "current": 8,
-   "previous": 4,
+   "name": "team13",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -197,41 +197,41 @@
    "diff": 5
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 5,
-   "diff": 3
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "Austria",
    "current": 3,
    "previous": 0,
    "diff": 3
+  },
+  {
+   "name": "China",
+   "current": 8,
+   "previous": 5,
+   "diff": 3
   }
  ],
  "sector_bias": [
   {
-   "name": "Education",
-   "current": 19,
-   "previous": 15,
-   "diff": 4
-  },
-  {
    "name": "Retail & E-Commerce",
    "current": 24,
    "previous": 20,
+   "diff": 4
+  },
+  {
+   "name": "Education",
+   "current": 19,
+   "previous": 15,
    "diff": 4
   },
   {

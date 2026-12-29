@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:33:04.772400+00:00",
+ "generated_at": "2026-12-29T02:01:42.685529+00:00",
  "total": 1870,
  "recent_7d": 9,
  "items": [
@@ -14,7 +14,7 @@
    "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
    "ransomware": "Unknown",
    "epss": 0.01991,
-   "summary_ja": null
+   "summary_ja": "SonicWall SMA1000シリーズの管理コンソールREST APIに認証回避の脆弱性があり、管理インターフェースに到達できる認証なしのリモート攻撃者が機器設定を読み取り、セキュリティ関連設定を変更できる。SSHにも到達できる場合は基盤OSの乗っ取りにつながる恐れがある。"
   },
   {
    "cve": "CVE-2026-139968",
@@ -27,7 +27,7 @@
    "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
    "ransomware": "Unknown",
    "epss": 0.02231,
-   "summary_ja": null
+   "summary_ja": "Six Apart Movable TypeのListing Frameworkにコードインジェクションの脆弱性があり、認証なしのリモート攻撃者がサーバー上で任意のPerlコードを実行できる恐れがある。"
   },
   {
    "cve": "CVE-2026-155261",
@@ -40,7 +40,7 @@
    "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
    "ransomware": "Unknown",
    "epss": 0.00584,
-   "summary_ja": null
+   "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）に重要な機能に対する認証欠如の脆弱性があり、認証なしのリモート攻撃者が当該アプリケーションを経由して、通常は到達できないネットワークやホストへTCP接続できる恐れがある。"
   },
   {
    "cve": "CVE-2026-156442",
