@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -153,9 +153,9 @@
    "diff": 20
   },
   {
-   "name": "exodus",
-   "current": 19,
-   "previous": 0,
+   "name": "emperador",
+   "current": 23,
+   "previous": 4,
    "diff": 19
   }
  ],
@@ -203,15 +203,15 @@
    "diff": 23
   },
   {
-   "name": "Brazil",
-   "current": 21,
-   "previous": 0,
-   "diff": 21
-  },
-  {
    "name": "BR",
    "current": 37,
    "previous": 16,
+   "diff": 21
+  },
+  {
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
    "diff": 21
   },
   {
@@ -265,12 +265,6 @@
    "diff": 37
   },
   {
-   "name": "Technology",
-   "current": 171,
-   "previous": 139,
-   "diff": 32
-  },
-  {
    "name": "Manufacturing",
    "current": 210,
    "previous": 178,
@@ -280,6 +274,12 @@
    "name": "Financial Services",
    "current": 111,
    "previous": 79,
+   "diff": 32
+  },
+  {
+   "name": "Technology",
+   "current": 171,
+   "previous": 139,
    "diff": 32
   }
  ],
