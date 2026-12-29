@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:43:44.804078+00:00",
+ "generated_at": "2026-12-29T15:22:38.450741+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32249,
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 658
+    "count": 648
    },
    {
     "name": "医療",
@@ -139,11 +139,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 224
+    "count": 225
    },
    {
     "name": "製造業",
-    "count": 210
+    "count": 216
    },
    {
     "name": "テクノロジー",
@@ -155,7 +155,7 @@
    },
    {
     "name": "その他",
-    "count": 113
+    "count": 114
    },
    {
     "name": "金融",
@@ -163,7 +163,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 71
+    "count": 72
    },
    {
     "name": "運輸",
@@ -175,7 +175,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 48
+    "count": 49
    },
    {
     "name": "エネルギー・公益",
@@ -506,7 +506,7 @@
   ],
   "jp_total": 215,
   "country_known_pct": 74.5,
-  "sector_known_pct": 78.7
+  "sector_known_pct": 79.1
  },
  "commercial_ok_only": {
   "total": 17149,
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 500
+    "count": 490
    },
    {
     "name": "医療",
@@ -646,11 +646,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 99
+    "count": 100
    },
    {
     "name": "製造業",
-    "count": 90
+    "count": 96
    },
    {
     "name": "テクノロジー",
@@ -666,11 +666,11 @@
    },
    {
     "name": "政府・防衛",
-    "count": 37
+    "count": 38
    },
    {
     "name": "その他",
-    "count": 35
+    "count": 36
    },
    {
     "name": "運輸",
@@ -686,7 +686,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 24
+    "count": 25
    },
    {
     "name": "農業・食品",
@@ -945,6 +945,6 @@
   ],
   "jp_total": 5,
   "country_known_pct": 62.1,
-  "sector_known_pct": 62.5
+  "sector_known_pct": 63.3
  }
 }

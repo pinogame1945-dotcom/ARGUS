@@ -153,9 +153,9 @@
    "diff": 20
   },
   {
-   "name": "exodus",
-   "current": 19,
-   "previous": 0,
+   "name": "emperador",
+   "current": 23,
+   "previous": 4,
    "diff": 19
   }
  ],
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 479,
+   "current": 469,
    "previous": 1,
-   "diff": 478
+   "diff": 468
   },
   {
    "name": "Healthcare",
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 224,
+   "current": 225,
    "previous": 142,
-   "diff": 82
+   "diff": 83
   },
   {
    "name": "Not Found",
@@ -254,8 +254,14 @@
   },
   {
    "name": "Government & Defense",
-   "current": 71,
+   "current": 72,
    "previous": 33,
+   "diff": 39
+  },
+  {
+   "name": "Manufacturing",
+   "current": 216,
+   "previous": 178,
    "diff": 38
   },
   {
@@ -274,12 +280,6 @@
    "name": "Financial Services",
    "current": 111,
    "previous": 79,
-   "diff": 32
-  },
-  {
-   "name": "Manufacturing",
-   "current": 210,
-   "previous": 178,
    "diff": 32
   }
  ],
