@@ -1,7 +1,84 @@
 {
- "generated_at": "2026-12-29T17:22:38.254337+00:00",
- "total": 208,
+ "generated_at": "2026-12-29T17:44:26.468552+00:00",
+ "total": 210,
  "articles": [
+  {
+   "id": "20261230-001",
+   "title": "米FinCENがサイバー侵害後の復旧状況を公表　金融機関の報告期限、提出方式ごとに対応",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "米財務省金融犯罪取締ネットワーク（FinCEN）は12月28日、11月のサイバー侵害を受けた電子報告システムの復旧状況と提出期限を公表した。一部機能の停止が続く中、金融機関は提出経路と受付状態を確認する必要がある。",
+   "tags": [
+    "FinCEN",
+    "金融",
+    "インシデント対応",
+    "事業継続"
+   ],
+   "sources": [
+    {
+     "name": "FinCEN：12月28日付FAQ",
+     "url": "https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf#page=1"
+    },
+    {
+     "name": "FinCEN：11月24日付命令 FIN-2026-R002",
+     "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf#page=1"
+    },
+    {
+     "name": "FinCEN：12月23日付実質的支配者情報等の提出期限延長",
+     "url": "https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-beneficial-ownership-information-reports-fincen-id-submissions"
+    },
+    {
+     "name": "FinCEN：BSA E-Filingサービス案内",
+     "url": "https://www.fincen.gov/bsa-e-filing-system"
+    }
+   ],
+   "created_at": "2026-12-30T00:03:36+09:00",
+   "updated_at": "2026-12-30T00:03:36+09:00",
+   "published_at": "2026-12-30T02:43:32+09:00",
+   "html": "<p>米財務省金融犯罪取締ネットワーク（FinCEN）は12月28日、11月のサイバー侵害を受けた電子報告システムの復旧状況と提出期限を公表した。一部機能の停止が続く中、金融機関は提出経路と受付状態を確認する必要がある。</p>\n<h2 id=\"一括提出サービスは認証鍵の更新後に再開\">一括提出サービスは認証鍵の更新後に再開</h2>\n<p>米財務省は11月18日、FinCENの非機密系システムにおける不審な活動の報告を受け、一部機能を停止した。12月28日付のFAQでは、侵害は一部のシステムにとどまり、捜査機関や金融機関のシステムまで侵入が及んだ証拠はないとしている。</p>\n<p>金融機関の一括データ送信に使われるSDTMは、セキュリティ検証と提出者への新たな認証鍵の発行を経て12月14日に復旧した。Web版の電子報告システムは稼働を継続しており、金融機関向けの情報共有ポータル（FI Portal）は復旧作業中である。</p>\n<h2 id=\"提出済みと未提出を区別\">提出済みと未提出を区別</h2>\n<p>SDTMを利用していた金融機関への猶予措置では、11月18日から12月29日に提出期限を迎えた銀行秘密法（BSA）関連の報告を12月30日までに提出する。FI Portalの影響を受けた対象者には、2027年1月8日までの期限延長が通知されている。</p>\n<p>Web版では報告の受付後、識別番号を含む受領通知の発行に遅れが生じている。受付状態がAcceptedまたはTransmittedであれば受信済みであり、通知が遅いことだけを理由とした再送は不要とFinCENは説明している。</p>\n<p>金融機関のシステム障害対応では、接続の復旧に加え、提出の受付記録、未処理分、修正報告の扱いを業務担当者と突き合わせる必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf#page=1\" rel=\"noopener\">FinCEN：12月28日付FAQ</a></li><li><a href=\"https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf#page=1\" rel=\"noopener\">FinCEN：11月24日付命令 FIN-2026-R002</a></li><li><a href=\"https://www.fincen.gov/news/news-releases/temporary-limited-exceptive-relief-certain-beneficial-ownership-information-reports-fincen-id-submissions\" rel=\"noopener\">FinCEN：12月23日付実質的支配者情報等の提出期限延長</a></li><li><a href=\"https://www.fincen.gov/bsa-e-filing-system\" rel=\"noopener\">FinCEN：BSA E-Filingサービス案内</a></li></ul>"
+  },
+  {
+   "id": "20261230-003",
+   "title": "台湾の行政データ連携MyDataで45万8986世帯の戸籍情報流出のおそれ　本人確認の不備、事前診断でも見逃す",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "台湾のデジタル発展部は12月29日、行政機関の個人データを取得・連携するMyDataで本人確認が回避され、45万8986世帯の戸籍情報が不正に閲覧・取得された可能性があると発表した。同部はAIツールが攻撃に利用されたとみている。",
+   "tags": [
+    "台湾",
+    "行政システム",
+    "API",
+    "認証",
+    "AI"
+   ],
+   "sources": [
+    {
+     "name": "台湾デジタル発展部：12月29日記者会見発表",
+     "url": "https://moda.gov.tw/press/press-releases/21940"
+    },
+    {
+     "name": "台湾資通安全署：同日発表",
+     "url": "https://moda.gov.tw/ACS/press/news/press/21938"
+    },
+    {
+     "name": "MyData：サービスとプライバシー保護のFAQ",
+     "url": "https://mydata.nat.gov.tw/faq"
+    },
+    {
+     "name": "台湾デジタル発展部：記者会見資料",
+     "url": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/Bcs498D8hRbY7EA"
+    }
+   ],
+   "created_at": "2026-12-30T02:05:05+09:00",
+   "updated_at": "2026-12-30T02:05:05+09:00",
+   "published_at": "2026-12-30T02:43:32+09:00",
+   "html": "<p>台湾のデジタル発展部は12月29日、行政機関の個人データを取得・連携するMyDataで本人確認が回避され、45万8986世帯の戸籍情報が不正に閲覧・取得された可能性があると発表した。同部はAIツールが攻撃に利用されたとみている。</p>\n<h2 id=\"データを保有しない仲介基盤が悪用された\">データを保有しない仲介基盤が悪用された</h2>\n<p>MyDataは本人確認と同意を経て、行政機関が保有する本人のデータを取得し、証明書のダウンロードやオンライン申請に利用できる仕組みである。デジタル発展部によると、攻撃者は本人確認の不備を悪用し、内政部の戸籍データベースとのAPI連携から戸籍謄本に含まれる情報や国民身分証関連のデータを取得したとみられる。</p>\n<p>同部は12月16日にサービスの利用量の異常を検知し、攻撃を遮断した。ログ分析では11月初めから不審な読み取りが続いていた可能性が示された。対象は45万8986世帯で、カード・銀行口座情報や電話番号、メールアドレスは含まれないと説明している。</p>\n<h2 id=\"複数回の診断を通過した本人確認機能\">複数回の診断を通過した本人確認機能</h2>\n<p>問題の本人確認プログラムは外部企業が開発し、別の企業が運用を担当していた。7月の稼働前にコード診断を実施し、9月にも第三者による診断、11月には別の専門企業による侵入テストとAIを用いたコード検査を行ったが、弱点は特定できなかった。侵害後に別のAIツールで再検査した際には、高リスクと判定されたという。</p>\n<p>デジタル発展部は問題の認証機能を停止し、内政部とAPIの認証強化に着手した。30日には市民が自身への影響を確認できる窓口を開設する予定である。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>行政・企業間のデータ連携では、情報を保存しない中継サービスも重要なアクセス経路になる。接続元の認証だけでなく、取得対象が本人のデータであることを提供側でも検証する設計が重要だ。診断では認証とデータ取得の境界を横断する試験を組み込み、運用時には個々の要求と累積取得量の両方を監視する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://moda.gov.tw/press/press-releases/21940\" rel=\"noopener\">台湾デジタル発展部：12月29日記者会見発表</a></li><li><a href=\"https://moda.gov.tw/ACS/press/news/press/21938\" rel=\"noopener\">台湾資通安全署：同日発表</a></li><li><a href=\"https://mydata.nat.gov.tw/faq\" rel=\"noopener\">MyData：サービスとプライバシー保護のFAQ</a></li><li><a href=\"https://www-api.moda.gov.tw/File/Get/acs/zh-tw/Bcs498D8hRbY7EA\" rel=\"noopener\">台湾デジタル発展部：記者会見資料</a></li></ul>"
+  },
   {
    "id": "20261229-023",
    "title": "トレファクのEC決済画面が3度改ざん　1,951件の決済情報漏えいのおそれ、カード非保持化でも被害リスク",

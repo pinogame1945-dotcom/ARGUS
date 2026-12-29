@@ -105,13 +105,13 @@
    "diff": 12
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -123,13 +123,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -141,6 +141,12 @@
    "diff": 7
   },
   {
+   "name": "paradox",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "vexy",
    "current": 5,
    "previous": 0,
@@ -148,12 +154,6 @@
   },
   {
    "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "paradox",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -203,15 +203,15 @@
    "diff": 4
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "Hong Kong",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
@@ -223,15 +223,15 @@
  ],
  "sector_bias": [
   {
-   "name": "Retail & E-Commerce",
-   "current": 27,
-   "previous": 20,
-   "diff": 7
-  },
-  {
    "name": "Professional Services",
    "current": 55,
    "previous": 48,
+   "diff": 7
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 27,
+   "previous": 20,
    "diff": 7
   },
   {
@@ -247,27 +247,27 @@
    "diff": 3
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 20,
-   "diff": 2
-  },
-  {
    "name": "Other",
    "current": 23,
    "previous": 21,
    "diff": 2
   },
   {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 20,
+   "diff": 2
   },
   {
    "name": "Transportation",
    "current": 16,
    "previous": 15,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -277,7 +277,7 @@
    "diff": 1
   },
   {
-   "name": "Real Estate",
+   "name": "Software Development",
    "current": 1,
    "previous": 0,
    "diff": 1
