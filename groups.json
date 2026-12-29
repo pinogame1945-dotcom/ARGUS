@@ -3409,9 +3409,9 @@
  },
  {
   "name": "orova",
-  "total": 85,
+  "total": 86,
   "first_seen": "2026-08-04",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-29",
   "top_countries": [
    [
     "US",
@@ -3431,7 +3431,7 @@
    ],
    [
     "SG",
-    6
+    7
    ]
   ],
   "top_sectors": [
@@ -3452,8 +3452,8 @@
     10
    ],
    [
-    "Healthcare",
-    8
+    "Retail & E-Commerce",
+    9
    ]
   ]
  },

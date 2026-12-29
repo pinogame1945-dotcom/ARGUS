@@ -1,7 +1,130 @@
 {
- "generated_at": "2026-12-29T07:24:29.192118+00:00",
- "total": 199,
+ "generated_at": "2026-12-29T08:44:58.266090+00:00",
+ "total": 202,
  "articles": [
+  {
+   "id": "20261229-017",
+   "title": "NTT西日本の証明書発行サービスから9大学・約12万人の証明書が流出　年末年始も再開未定",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "NTT西日本が大学向け証明書発行サービスの侵害で9大学・約12万人分の発行済みPDFの漏えいを確認。東京大学は14,479人と報告し、年末年始の代替発行や通知対応が課題となっている。",
+   "tags": [
+    "\"情報漏えい\"",
+    "\"NTT西日本\"",
+    "\"大学\"",
+    "\"委託先管理\""
+   ],
+   "sources": [
+    {
+     "name": "NTT西日本：第三報（12月23日）",
+     "url": "https://www.ntt-west.co.jp/newscms/news/15636/3_20261223.pdf"
+    },
+    {
+     "name": "NTT西日本：第二報（12月17日）",
+     "url": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    },
+    {
+     "name": "NTT西日本：証明書発行サービスに関するお問い合わせ",
+     "url": "https://business.ntt-west.co.jp/service/assist/univcert/info202612.html"
+    },
+    {
+     "name": "東京大学：証明書発行サービス利用者への通知（12月25日）",
+     "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z1304_00219.html"
+    },
+    {
+     "name": "同志社大学：証明書発行のお知らせ・注意事項",
+     "url": "https://www.doshisha.ac.jp/education/certificate/information/index.html"
+    }
+   ],
+   "created_at": "2026-12-29T15:01:20+09:00",
+   "updated_at": "2026-12-29T15:01:20+09:00",
+   "published_at": "2026-12-29T17:44:02+09:00",
+   "html": "<p>NTT西日本の大学向け証明書発行サービスで、過去に発行された9大学・約12万人分の証明書PDFが外部に流出した。12月10日から続くサービス停止について、同社は再開時期を未定としている。年末年始の休暇に入るなか、被害者への通知に加え、就職・進学などのために証明書を必要とする利用者への対応が続いている。</p>\n<h2 id=\"発行済みのPDFが流出\">発行済みのPDFが流出</h2>\n<p>同社は12月10日にアクセス記録の異常を発見してサービスを停止。14日以降の調査で、システムの脆弱性を悪用した侵入により、発行済みの証明書が外部へ持ち出されたことを確認した。23日の第三報で影響を受けた大学を公表した。</p>\n<p>対象は愛知学院大学、大阪経済大学、金沢工業大学、関西大学、東京大学、同志社大学、長崎大学、名古屋大学、立教大学である。学生や卒業生がオンラインで申請し、コンビニなどで受け取る在学・卒業・成績証明書などが流出した。NTT西日本のFAQでは、未発行の証明書やPDF以外のデータについて漏えいは確認されていない。住所や生年月日などの情報は、発行された証明書の種類や記載内容によって影響が異なる。</p>\n<p>東京大学は25日、同大学の漏えい対象が14,479人に上ると発表した。重複を除いた実人数は精査中である。NTT西日本が24日から通知を行い、大学を離れたことで登録先のメールアドレスを利用できなくなった可能性がある人には、大学からメールや郵送で連絡した。</p>\n<h2 id=\"停止に伴う代替発行と提出期限\">停止に伴う代替発行と提出期限</h2>\n<p>NTT西日本は、停止前の申請が再開後には無効となるため、再申請が必要と案内している。支払済み料金の処理は各大学と協議する。</p>\n<p>同志社大学では、ビザや資格取得、入試など期限の迫った利用者のために臨時の証明書発行を実施している。学内支払いの受付は12月28日17時から2027年1月6日9時まで休止する。同大学は就職先企業や資格審査機関などに対して、提出期限の延長も呼び掛けている。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>今回の事案は、共通の外部サービスに複数の大学が業務を依存することで、情報漏えいと発行業務の停止が同時に広がる例である。大学側は委託先の復旧を待つ間も、緊急発行の対象と受付経路、卒業生への通知手段、申請・決済の残件管理を整える必要がある。企業の採用担当者も、証明書の提出期限や代替書類の受け入れを検討することで、応募者への影響を抑えられる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.ntt-west.co.jp/newscms/news/15636/3_20261223.pdf\" rel=\"noopener\">NTT西日本：第三報（12月23日）</a></li><li><a href=\"https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf\" rel=\"noopener\">NTT西日本：第二報（12月17日）</a></li><li><a href=\"https://business.ntt-west.co.jp/service/assist/univcert/info202612.html\" rel=\"noopener\">NTT西日本：証明書発行サービスに関するお問い合わせ</a></li><li><a href=\"https://www.u-tokyo.ac.jp/focus/ja/articles/z1304_00219.html\" rel=\"noopener\">東京大学：証明書発行サービス利用者への通知（12月25日）</a></li><li><a href=\"https://www.doshisha.ac.jp/education/certificate/information/index.html\" rel=\"noopener\">同志社大学：証明書発行のお知らせ・注意事項</a></li></ul>"
+  },
+  {
+   "id": "20261229-018",
+   "title": "Citrixの端末管理クラウドで顧客データ流出　XenMobileの悪用も確認、接続用認証情報を点検",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Citrix Endpoint Managementのクラウド本番環境でApache Axisの既知脆弱性が悪用され、顧客データが流出した。自社運用版XenMobile Serverにも同じ脆弱性の悪用が観測され、クラウドの認証情報更新と自社運用版の緊急修正が必要である。",
+   "tags": [
+    "\"Citrix\"",
+    "\"XenMobile\"",
+    "\"CVE-2026-90436\"",
+    "\"クラウド\"",
+    "\"情報漏えい\""
+   ],
+   "sources": [
+    {
+     "name": "Citrix：セキュリティ告知掲載情報（CEMクラウド事案）",
+     "url": "https://community.citrix.com/trending/?time=now"
+    },
+    {
+     "name": "Citrix：XenMobile Serverセキュリティ勧告 CTX697472",
+     "url": "https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html"
+    },
+    {
+     "name": "Apache CNA：CVE-2026-90436",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90436.json"
+    },
+    {
+     "name": "CISA：KEVカタログ",
+     "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+    },
+    {
+     "name": "Citrix：CEMの機能とセキュリティ構成",
+     "url": "https://docs.citrix.com/us/en/citrix-endpoint-management/about.html"
+    },
+    {
+     "name": "The Hacker News：12月29日報道",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html?hl=en&m=1"
+    }
+   ],
+   "created_at": "2026-12-29T16:02:32+09:00",
+   "updated_at": "2026-12-29T16:02:32+09:00",
+   "published_at": "2026-12-29T17:44:02+09:00",
+   "html": "<p>Citrixは12月28日、企業のスマートフォンやPCを管理するCitrix Endpoint Management（CEM）のクラウド本番環境が24日に侵害され、顧客データが持ち出されたと公表した。原因はApache Axis 1.4の既知の脆弱性（CVE-2026-90436）である。同日、顧客が自ら運用するXenMobile Serverでも同じ脆弱性の悪用が確認されたとして緊急修正を勧告した。</p>\n<h2 id=\"サポート終了済みの部品を経由した侵入\">サポート終了済みの部品を経由した侵入</h2>\n<p>Apache AxisはSOAP形式のWebサービスを実装するソフトウェアである。今回の脆弱性では、外部から受け取ったエラー情報を処理する際に、正規の認証確認より先に意図しないJavaクラスを読み込んでしまう。条件によっては認証を持たない攻撃者がサーバー上でコードを実行できる。11月6日の公開後、18日にCISAの悪用確認済み脆弱性一覧に登録されており、クラウドへの侵入はその36日後に起きた。</p>\n<p>Citrixの告知によれば、攻撃者は1台のクラウドサーバーを侵害し、サービスの認証情報、顧客データベース、バックアップを含む本番環境の他の部分にアクセスした。同社は不正アクセスを遮断し、新たなサーバーで環境を再構築して、自社の管理する認証情報を更新した。影響が確認された顧客には個別に通知している。</p>\n<h2 id=\"クラウド版の利用企業が確認すべきこと\">クラウド版の利用企業が確認すべきこと</h2>\n<p>The Hacker Newsが29日に報じた告知内容によると、Citrixは全クラウド顧客に、サービスに登録した資格情報の更新を推奨している。対象としてAPIキー、アクセストークン、端末管理用の証明書、Active DirectoryやMicrosoft Entra IDの連携用認証情報、端末に配布するWi-Fi・VPNのパスワードなどが挙げられている。</p>\n<p>CEMの公式技術文書では、クラウドの管理基盤が顧客のディレクトリからユーザーやグループの情報を取得するための認証情報を保持する構成が説明されている。利用企業はCEMに登録した外部接続先を洗い出し、資格情報の失効・再発行と、12月24日以降の接続先の認証ログや端末管理操作の確認を進める。証明書の交換や端末ポリシーの更新は、通信・端末登録への影響を考慮して管理する。</p>\n<h2 id=\"自社運用版の対策\">自社運用版の対策</h2>\n<p>Citrixの勧告CTX697472は、XenMobile Serverの10.15 Rolling Patch 15より前と10.16 Rolling Patch 10より前を影響範囲として挙げている。推奨する修正版は次のとおりである。</p>\n<ul><li>10.15系：Rolling Patch 15 Hotfix以降</li><li>10.16系：Rolling Patch 10 Hotfix以降</li></ul>\n<p>既に該当Rolling Patchを適用済みの環境もHotfixの有無を確認する。NetScaler向けには新しいWAFシグネチャが提供されている。外部公開状態の確認、緊急更新、侵害調査を並行して進める必要がある。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>今回のように製品に組み込まれたライブラリが原因となる場合、製品名だけを脆弱性情報と突き合わせても見落としが生じる。Apache Axis 1系はサポート終了済みであり、Apacheは別のSOAPエンジンへの移行または修正を取り込んだビルドの利用を勧めている。運用組織は自社開発システムだけでなく、導入製品・委託先サービスにおける組み込み部品の影響調査と対策状況も確認したい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://community.citrix.com/trending/?time=now\" rel=\"noopener\">Citrix：セキュリティ告知掲載情報（CEMクラウド事案）</a></li><li><a href=\"https://support.citrix.com/external/article/CTX697472/citrix-security-advisory-for-impact-of-c.html\" rel=\"noopener\">Citrix：XenMobile Serverセキュリティ勧告 CTX697472</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/90xxx/CVE-2026-90436.json\" rel=\"noopener\">Apache CNA：CVE-2026-90436</a></li><li><a href=\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\" rel=\"noopener\">CISA：KEVカタログ</a></li><li><a href=\"https://docs.citrix.com/us/en/citrix-endpoint-management/about.html\" rel=\"noopener\">Citrix：CEMの機能とセキュリティ構成</a></li><li><a href=\"https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html?hl=en&amp;m=1\" rel=\"noopener\">The Hacker News：12月29日報道</a></li></ul>"
+  },
+  {
+   "id": "20261229-019",
+   "title": "JAMSTECの研究船3隻と陸上サーバーから情報流出　未公開の観測データも、調査航海は継続",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "海洋研究開発機構は12月28日、研究船3隻の観測・事務系サーバーと横浜研究所の成果登録・公開サーバーへの不正アクセスを発表した。運航用ネットワークと地球シミュレータの運用には支障が発生していない。",
+   "tags": [
+    "\"JAMSTEC\"",
+    "\"情報漏えい\"",
+    "\"研究船\"",
+    "\"ネットワーク分離\""
+   ],
+   "sources": [
+    {
+     "name": "JAMSTEC：情報サーバーへの不正アクセスによる情報漏えい（12月28日）",
+     "url": "https://www.jamstec.go.jp/j/about/press_release/20261228/"
+    },
+    {
+     "name": "JAMSTEC：研究データベース",
+     "url": "https://www.jamstec.go.jp/j/database/"
+    },
+    {
+     "name": "JAMSTEC：地球シミュレータ産業利用",
+     "url": "https://www.jamstec.go.jp/es/jp/sangyo/index.html"
+    }
+   ],
+   "created_at": "2026-12-29T17:04:11+09:00",
+   "updated_at": "2026-12-29T17:04:11+09:00",
+   "published_at": "2026-12-29T17:44:02+09:00",
+   "html": "<p>国立研究開発法人海洋研究開発機構（JAMSTEC）は12月28日、研究船3隻の観測・事務向けサーバーと、横浜研究所の研究成果登録・公開サーバーへの不正アクセスにより、個人情報や観測データが流出したと発表した。船の運航やスーパーコンピュータ「地球シミュレータ」の稼働は継続している。</p>\n<h2 id=\"研究船の乗船者向けネットワークを遮断\">研究船の乗船者向けネットワークを遮断</h2>\n<p>12月21日に研究船「かいめい」「白鳳丸」「新青丸」、24日に横浜研究所のサーバーで不正アクセスが発生した。機構は船上の乗船者向けネットワークをインターネットから分離し、陸上の成果登録・公開サーバーについても当初の年末年始停止予定を1日早めて24日から外部公開を停止している。</p>\n<p>28日時点で漏えいを確認した情報は以下のとおりである。</p>\n<ul><li>調査航海の実施資料や船内報告書17報に含まれる267名分の個人情報（氏名、所属、役職、連絡先など）</li><li>公開済み論文2,016報に記載された1,040名分の氏名・所属</li><li>研究船で取得した観測データ118ファイル。重力、水中音速、測深、水蒸気量などのデータが含まれ、一部は公開前の情報である。</li></ul>\n<p>地球シミュレータによる解析データの漏えいは確認されていない。機構は個人情報保護委員会と警察に報告・情報提供し、対象者への連絡を順次行う。航海中の「かいめい」については31日の帰港後、船上の情報と陸上で調査した情報を照合する予定である。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>本件では、研究船の乗船者向け情報システムを切り離しても運航が続けられている。機器の制御や安全運行を担うネットワークと、業務連絡・研究データなどを扱う情報システムでは、求められる可用性や復旧手順が異なる。船舶や遠隔地の施設を持つ組織は、情報システムの遮断が主要業務に及ぼす影響を事前に確認し、現地での証拠保全と帰港・帰還後の調査を含む対応計画を整備しておくことが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.jamstec.go.jp/j/about/press_release/20261228/\" rel=\"noopener\">JAMSTEC：情報サーバーへの不正アクセスによる情報漏えい（12月28日）</a></li><li><a href=\"https://www.jamstec.go.jp/j/database/\" rel=\"noopener\">JAMSTEC：研究データベース</a></li><li><a href=\"https://www.jamstec.go.jp/es/jp/sangyo/index.html\" rel=\"noopener\">JAMSTEC：地球シミュレータ産業利用</a></li></ul>"
+  },
   {
    "id": "20261229-014",
    "title": "CISAがSonicWall、Rocket、Movable Typeの3件をKEVに追加　公開環境の侵害調査と修正を",
