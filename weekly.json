@@ -123,13 +123,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -141,13 +141,13 @@
    "diff": 7
   },
   {
-   "name": "vexy ransomware",
+   "name": "paradox",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "paradox",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -265,12 +265,6 @@
    "diff": 1
   },
   {
-   "name": "Healthcare",
-   "current": 58,
-   "previous": 57,
-   "diff": 1
-  },
-  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
@@ -280,6 +274,12 @@
    "name": "Software Development",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
    "diff": 1
   }
  ],

@@ -141,15 +141,15 @@
    "diff": 25
   },
   {
-   "name": "wasp",
-   "current": 23,
-   "previous": 0,
-   "diff": 23
-  },
-  {
    "name": "booba project",
    "current": 39,
    "previous": 16,
+   "diff": 23
+  },
+  {
+   "name": "wasp",
+   "current": 23,
+   "previous": 0,
    "diff": 23
   },
   {
