@@ -75,15 +75,15 @@
    "diff": 21
   },
   {
-   "name": "exodus",
-   "current": 19,
-   "previous": 0,
-   "diff": 19
-  },
-  {
    "name": "qilin",
    "current": 30,
    "previous": 11,
+   "diff": 19
+  },
+  {
+   "name": "exodus",
+   "current": 19,
+   "previous": 0,
    "diff": 19
   },
   {
@@ -129,12 +129,6 @@
    "diff": 7
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "paradox",
    "current": 5,
    "previous": 0,
@@ -147,13 +141,19 @@
    "diff": 5
   },
   {
-   "name": "majinahanashi",
-   "current": 4,
+   "name": "vexy",
+   "current": 5,
    "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "lockbit5",
+   "current": 8,
+   "previous": 4,
    "diff": 4
   },
   {
-   "name": "nitrogen",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -197,25 +197,25 @@
    "diff": 5
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "Austria",
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "UAE",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "UAE",
+   "name": "Austria",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -253,15 +253,15 @@
    "diff": 1
   },
   {
-   "name": "Healthcare",
-   "current": 57,
-   "previous": 57,
-   "diff": 0
-  },
-  {
    "name": "Transportation",
    "current": 15,
    "previous": 15,
+   "diff": 0
+  },
+  {
+   "name": "Healthcare",
+   "current": 57,
+   "previous": 57,
    "diff": 0
   },
   {
