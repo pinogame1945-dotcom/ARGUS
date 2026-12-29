@@ -1,26 +1,22 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 492,
- "previous_total": 800,
- "change_pct": -38.5,
+ "current_total": 380,
+ "previous_total": 843,
+ "change_pct": -54.9,
  "change_note": null,
  "group_ranking": [
-  {
-   "name": "thegentlemen",
-   "count": 86
-  },
   {
    "name": "n0n",
    "count": 38
   },
   {
-   "name": "qilin",
-   "count": 31
+   "name": "thegentlemen",
+   "count": 36
   },
   {
-   "name": "redwire",
-   "count": 22
+   "name": "qilin",
+   "count": 30
   },
   {
    "name": "wasp",
@@ -31,27 +27,23 @@
    "count": 19
   },
   {
-   "name": "safepay",
-   "count": 18
-  },
-  {
    "name": "everest",
    "count": 17
-  },
-  {
-   "name": "play",
-   "count": 12
   },
   {
    "name": "gunra",
    "count": 12
   },
   {
-   "name": "rhysida",
+   "name": "safepay",
    "count": 10
   },
   {
-   "name": "incransom",
+   "name": "rhysida",
+   "count": 9
+  },
+  {
+   "name": "play",
    "count": 9
   },
   {
@@ -65,21 +57,17 @@
   {
    "name": "payload",
    "count": 8
-  }
- ],
- "group_contribution": [
+  },
   {
-   "name": "thegentlemen",
-   "current": 86,
-   "previous": 31,
-   "diff": 55
+   "name": "mimori",
+   "count": 8
   },
   {
    "name": "redwire",
-   "current": 22,
-   "previous": 1,
-   "diff": 21
-  },
+   "count": 7
+  }
+ ],
+ "group_contribution": [
   {
    "name": "wasp",
    "current": 20,
@@ -88,8 +76,8 @@
   },
   {
    "name": "qilin",
-   "current": 31,
-   "previous": 12,
+   "current": 30,
+   "previous": 11,
    "diff": 19
   },
   {
@@ -97,12 +85,6 @@
    "current": 19,
    "previous": 0,
    "diff": 19
-  },
-  {
-   "name": "safepay",
-   "current": 18,
-   "previous": 1,
-   "diff": 17
   },
   {
    "name": "everest",
@@ -135,16 +117,22 @@
    "diff": 8
   },
   {
+   "name": "payload",
+   "current": 8,
+   "previous": 0,
+   "diff": 8
+  },
+  {
    "name": "vantacore",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "payload",
-   "current": 8,
-   "previous": 1,
-   "diff": 7
+   "name": "paradox",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "vexy",
@@ -153,24 +141,36 @@
    "diff": 5
   },
   {
-   "name": "kn0tt",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
+  },
+  {
+   "name": "majinahanashi",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "booba team",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 177,
-   "previous": 21,
-   "diff": 156
+   "current": 140,
+   "previous": 58,
+   "diff": 82
   },
   {
    "name": "Germany",
-   "current": 24,
-   "previous": 4,
-   "diff": 20
+   "current": 20,
+   "previous": 8,
+   "diff": 12
   },
   {
    "name": "Mexico",
@@ -185,28 +185,22 @@
    "diff": 9
   },
   {
-   "name": "Taiwan",
-   "current": 9,
-   "previous": 0,
-   "diff": 9
-  },
-  {
    "name": "Russia",
    "current": 7,
    "previous": 0,
    "diff": 7
   },
   {
-   "name": "Netherlands",
-   "current": 6,
-   "previous": 0,
-   "diff": 6
+   "name": "Taiwan",
+   "current": 7,
+   "previous": 2,
+   "diff": 5
   },
   {
-   "name": "Canada",
-   "current": 11,
-   "previous": 6,
-   "diff": 5
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
   },
   {
    "name": "Hong Kong",
@@ -215,72 +209,78 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
+   "name": "UAE",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "China",
+   "current": 8,
+   "previous": 5,
+   "diff": 3
   }
  ],
  "sector_bias": [
   {
-   "name": "Manufacturing",
-   "current": 68,
-   "previous": 35,
-   "diff": 33
-  },
-  {
-   "name": "Healthcare",
-   "current": 74,
-   "previous": 48,
-   "diff": 26
-  },
-  {
-   "name": "Professional Services",
-   "current": 64,
-   "previous": 42,
-   "diff": 22
-  },
-  {
    "name": "Retail & E-Commerce",
-   "current": 30,
-   "previous": 17,
-   "diff": 13
-  },
-  {
-   "name": "Transportation",
-   "current": 22,
-   "previous": 10,
-   "diff": 12
+   "current": 24,
+   "previous": 20,
+   "diff": 4
   },
   {
    "name": "Education",
-   "current": 22,
-   "previous": 13,
-   "diff": 9
-  },
-  {
-   "name": "Financial Services",
-   "current": 37,
-   "previous": 29,
-   "diff": 8
-  },
-  {
-   "name": "Other",
-   "current": 21,
-   "previous": 17,
+   "current": 19,
+   "previous": 15,
    "diff": 4
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 12,
-   "previous": 8,
-   "diff": 4
-  },
-  {
-   "name": "Energy & Utilities",
-   "current": 15,
-   "previous": 12,
+   "name": "Professional Services",
+   "current": 51,
+   "previous": 48,
    "diff": 3
+  },
+  {
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Transportation",
+   "current": 15,
+   "previous": 15,
+   "diff": 0
+  },
+  {
+   "name": "Healthcare",
+   "current": 57,
+   "previous": 57,
+   "diff": 0
+  },
+  {
+   "name": "Insurance",
+   "current": 0,
+   "previous": 1,
+   "diff": -1
+  },
+  {
+   "name": "Legal",
+   "current": 0,
+   "previous": 1,
+   "diff": -1
+  },
+  {
+   "name": "Government & Defense",
+   "current": 18,
+   "previous": 20,
+   "diff": -2
   }
  ],
  "new_groups": [
@@ -291,11 +291,8 @@
   "exfs team",
   "exodus",
   "ivy glimmer",
-  "kn0tt",
-  "leaknet",
   "paradox",
   "rooklocker",
-  "run some wares",
   "rx00rx",
   "samurai",
   "team13",

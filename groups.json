@@ -11173,6 +11173,36 @@
   ]
  },
  {
+  "name": "paradox",
+  "total": 5,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "vexy",
   "total": 5,
   "first_seen": "2026-12-23",
@@ -11408,36 +11438,6 @@
    ],
    [
     "Other",
-    1
-   ]
-  ]
- },
- {
-  "name": "paradox",
-  "total": 4,
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27",
-  "top_countries": [
-   [
-    "US",
-    2
-   ],
-   [
-    "USA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Not Found",
     1
    ]
   ]

@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-28T23:44:08.098620+00:00",
+ "generated_at": "2026-12-29T00:46:30.017916+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-15",
-   "count": 70
-  },
   {
    "date": "2026-12-16",
    "count": 141
@@ -56,24 +52,24 @@
   {
    "date": "2026-12-28",
    "count": 55
+  },
+  {
+   "date": "2026-12-29",
+   "count": 1
   }
  ],
  "active_groups_7d": [
-  {
-   "name": "thegentlemen",
-   "count": 86
-  },
   {
    "name": "n0n",
    "count": 38
   },
   {
-   "name": "qilin",
-   "count": 31
+   "name": "thegentlemen",
+   "count": 36
   },
   {
-   "name": "redwire",
-   "count": 22
+   "name": "qilin",
+   "count": 30
   },
   {
    "name": "wasp",
@@ -84,27 +80,23 @@
    "count": 19
   },
   {
-   "name": "safepay",
-   "count": 18
-  },
-  {
    "name": "everest",
    "count": 17
-  },
-  {
-   "name": "play",
-   "count": 12
   },
   {
    "name": "gunra",
    "count": 12
   },
   {
-   "name": "rhysida",
+   "name": "safepay",
    "count": 10
   },
   {
-   "name": "incransom",
+   "name": "rhysida",
+   "count": 9
+  },
+  {
+   "name": "play",
    "count": 9
   },
   {
@@ -118,6 +110,14 @@
   {
    "name": "payload",
    "count": 8
+  },
+  {
+   "name": "mimori",
+   "count": 8
+  },
+  {
+   "name": "redwire",
+   "count": 7
   }
  ]
 }
