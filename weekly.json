@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 385,
+ "current_total": 386,
  "previous_total": 843,
- "change_pct": -54.3,
+ "change_pct": -54.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -75,15 +75,15 @@
    "diff": 23
   },
   {
-   "name": "qilin",
-   "current": 30,
-   "previous": 11,
-   "diff": 19
-  },
-  {
    "name": "exodus",
    "current": 19,
    "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "qilin",
+   "current": 30,
+   "previous": 11,
    "diff": 19
   },
   {
@@ -135,36 +135,36 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "paradox",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "lockbit5",
-   "current": 8,
-   "previous": 4,
-   "diff": 4
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "majinahanashi",
    "current": 4,
    "previous": 0,
    "diff": 4
+  },
+  {
+   "name": "lockbit5",
+   "current": 8,
+   "previous": 4,
+   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 141,
+   "current": 142,
    "previous": 58,
-   "diff": 83
+   "diff": 84
   },
   {
    "name": "Germany",
@@ -197,21 +197,21 @@
    "diff": 5
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 5,
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "UAE",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "Retail & E-Commerce",
-   "current": 25,
+   "current": 26,
    "previous": 20,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "Education",
@@ -247,12 +247,6 @@
    "diff": 1
   },
   {
-   "name": "Healthcare",
-   "current": 58,
-   "previous": 57,
-   "diff": 1
-  },
-  {
    "name": "Software Development",
    "current": 1,
    "previous": 0,
@@ -265,10 +259,10 @@
    "diff": 1
   },
   {
-   "name": "Government & Defense",
-   "current": 19,
-   "previous": 20,
-   "diff": -1
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
+   "diff": 1
   },
   {
    "name": "Insurance",
@@ -280,6 +274,12 @@
    "name": "Legal",
    "current": 0,
    "previous": 1,
+   "diff": -1
+  },
+  {
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 20,
    "diff": -1
   }
  ],

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2236,
+ "current_total": 2237,
  "previous_total": 1223,
- "change_pct": 82.8,
+ "change_pct": 82.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 200,
+   "current": 201,
    "previous": 0,
-   "diff": 200
+   "diff": 201
   },
   {
    "name": "GB",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 162,
+   "current": 163,
    "previous": 113,
-   "diff": 49
+   "diff": 50
   },
   {
    "name": "Government & Defense",
@@ -265,15 +265,15 @@
    "diff": 37
   },
   {
-   "name": "Technology",
-   "current": 171,
-   "previous": 139,
-   "diff": 32
-  },
-  {
    "name": "Manufacturing",
    "current": 210,
    "previous": 178,
+   "diff": 32
+  },
+  {
+   "name": "Technology",
+   "current": 171,
+   "previous": 139,
    "diff": 32
   },
   {
