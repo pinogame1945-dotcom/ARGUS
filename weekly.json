@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 381,
+ "current_total": 383,
  "previous_total": 843,
- "change_pct": -54.8,
+ "change_pct": -54.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "wasp",
-   "count": 21
+   "count": 23
   },
   {
    "name": "exodus",
@@ -70,20 +70,20 @@
  "group_contribution": [
   {
    "name": "wasp",
-   "current": 21,
+   "current": 23,
    "previous": 0,
-   "diff": 21
-  },
-  {
-   "name": "qilin",
-   "current": 30,
-   "previous": 11,
-   "diff": 19
+   "diff": 23
   },
   {
    "name": "exodus",
    "current": 19,
    "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "qilin",
+   "current": 30,
+   "previous": 11,
    "diff": 19
   },
   {
@@ -111,13 +111,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -135,25 +135,25 @@
    "diff": 5
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "paradox",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nitrogen",
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "majinahanashi",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "majinahanashi",
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 140,
+   "current": 141,
    "previous": 58,
-   "diff": 82
+   "diff": 83
   },
   {
    "name": "Germany",
@@ -197,15 +197,15 @@
    "diff": 5
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "Hong Kong",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
@@ -223,15 +223,15 @@
  ],
  "sector_bias": [
   {
-   "name": "Retail & E-Commerce",
-   "current": 24,
-   "previous": 20,
-   "diff": 4
-  },
-  {
    "name": "Education",
    "current": 19,
    "previous": 15,
+   "diff": 4
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 24,
+   "previous": 20,
    "diff": 4
   },
   {
@@ -253,15 +253,15 @@
    "diff": 1
   },
   {
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
+   "diff": 1
+  },
+  {
    "name": "Transportation",
    "current": 15,
    "previous": 15,
-   "diff": 0
-  },
-  {
-   "name": "Healthcare",
-   "current": 57,
-   "previous": 57,
    "diff": 0
   },
   {
@@ -271,16 +271,16 @@
    "diff": -1
   },
   {
+   "name": "Government & Defense",
+   "current": 19,
+   "previous": 20,
+   "diff": -1
+  },
+  {
    "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
-  },
-  {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
   }
  ],
  "new_groups": [

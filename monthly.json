@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2232,
+ "current_total": 2234,
  "previous_total": 1223,
- "change_pct": 82.5,
+ "change_pct": 82.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,22 +129,22 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
-  },
-  {
    "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "wasp",
-   "current": 21,
+   "name": "ven0m",
+   "current": 25,
    "previous": 0,
-   "diff": 21
+   "diff": 25
+  },
+  {
+   "name": "wasp",
+   "current": 23,
+   "previous": 0,
+   "diff": 23
   },
   {
    "name": "play",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 199,
+   "current": 200,
    "previous": 0,
-   "diff": 199
+   "diff": 200
   },
   {
    "name": "GB",
@@ -203,15 +203,15 @@
    "diff": 22
   },
   {
-   "name": "Brazil",
-   "current": 21,
-   "previous": 0,
-   "diff": 21
-  },
-  {
    "name": "BR",
    "current": 37,
    "previous": 16,
+   "diff": 21
+  },
+  {
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
    "diff": 21
   },
   {
@@ -230,9 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 244,
+   "current": 245,
    "previous": 150,
-   "diff": 94
+   "diff": 95
   },
   {
    "name": "Professional Services",
@@ -254,9 +254,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 70,
+   "current": 71,
    "previous": 33,
-   "diff": 37
+   "diff": 38
   },
   {
    "name": "Transportation",
@@ -265,15 +265,15 @@
    "diff": 36
   },
   {
-   "name": "Technology",
-   "current": 171,
-   "previous": 139,
-   "diff": 32
-  },
-  {
    "name": "Manufacturing",
    "current": 210,
    "previous": 178,
+   "diff": 32
+  },
+  {
+   "name": "Technology",
+   "current": 171,
+   "previous": 139,
    "diff": 32
   },
   {
