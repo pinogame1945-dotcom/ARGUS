@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 413,
+ "current_total": 416,
  "previous_total": 843,
- "change_pct": -51.0,
+ "change_pct": -50.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -123,13 +123,13 @@
    "diff": 9
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -139,12 +139,6 @@
    "current": 7,
    "previous": 0,
    "diff": 7
-  },
-  {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
   },
   {
    "name": "vexy ransomware",
@@ -157,14 +151,20 @@
    "current": 5,
    "previous": 0,
    "diff": 5
+  },
+  {
+   "name": "vexy",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 154,
+   "current": 157,
    "previous": 58,
-   "diff": 96
+   "diff": 99
   },
   {
    "name": "Germany",
@@ -197,9 +197,9 @@
    "diff": 6
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
+   "name": "China",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   },
   {
@@ -209,13 +209,13 @@
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 9,
-   "previous": 5,
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   },
   {
-   "name": "Austria",
+   "name": "UAE",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -223,28 +223,28 @@
  ],
  "sector_bias": [
   {
+   "name": "Professional Services",
+   "current": 56,
+   "previous": 48,
+   "diff": 8
+  },
+  {
    "name": "Retail & E-Commerce",
    "current": 27,
    "previous": 20,
    "diff": 7
   },
   {
-   "name": "Professional Services",
-   "current": 55,
-   "previous": 48,
-   "diff": 7
+   "name": "Manufacturing",
+   "current": 56,
+   "previous": 51,
+   "diff": 5
   },
   {
    "name": "Education",
    "current": 20,
    "previous": 15,
    "diff": 5
-  },
-  {
-   "name": "Manufacturing",
-   "current": 55,
-   "previous": 51,
-   "diff": 4
   },
   {
    "name": "Government & Defense",
@@ -259,15 +259,9 @@
    "diff": 2
   },
   {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
+   "name": "Transportation",
+   "current": 16,
+   "previous": 15,
    "diff": 1
   },
   {
@@ -277,9 +271,15 @@
    "diff": 1
   },
   {
-   "name": "Transportation",
-   "current": 16,
-   "previous": 15,
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   }
  ],

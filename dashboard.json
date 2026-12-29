@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T21:22:04.083084+00:00",
+ "generated_at": "2026-12-29T22:21:54.900824+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32269,
-  "recent_30d": 2264,
+  "total": 32272,
+  "recent_30d": 2267,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -50,11 +50,11 @@
     "count": 39
    },
    {
-    "name": "play",
-    "count": 36
+    "name": "m3rx",
+    "count": 37
    },
    {
-    "name": "m3rx",
+    "name": "play",
     "count": 36
    },
    {
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 720
+    "count": 722
    },
    {
     "name": "不明",
@@ -139,11 +139,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 227
+    "count": 228
    },
    {
     "name": "製造業",
-    "count": 217
+    "count": 218
    },
    {
     "name": "テクノロジー",
@@ -175,7 +175,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 50
+    "count": 51
    },
    {
     "name": "エネルギー・公益",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2193
+    "count": 2196
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 74.7,
+  "country_known_pct": 74.8,
   "sector_known_pct": 79.3
  },
  "commercial_ok_only": {
-  "total": 17162,
-  "recent_30d": 1204,
+  "total": 17166,
+  "recent_30d": 1208,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 338
+    "count": 341
    },
    {
     "name": "ドイツ",
@@ -646,11 +646,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 102
+    "count": 103
    },
    {
     "name": "製造業",
-    "count": 96
+    "count": 98
    },
    {
     "name": "テクノロジー",
@@ -686,7 +686,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 26
+    "count": 27
    },
    {
     "name": "農業・食品",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1204
+    "count": 1208
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 62.5,
-  "sector_known_pct": 63.7
+  "country_known_pct": 62.7,
+  "sector_known_pct": 63.8
  }
 }
