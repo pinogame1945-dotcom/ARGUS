@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 393,
+ "current_total": 405,
  "previous_total": 843,
- "change_pct": -53.4,
+ "change_pct": -52.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -35,7 +35,15 @@
    "count": 12
   },
   {
+   "name": "booba project",
+   "count": 11
+  },
+  {
    "name": "rhysida",
+   "count": 10
+  },
+  {
+   "name": "booba team",
    "count": 10
   },
   {
@@ -57,14 +65,6 @@
   {
    "name": "payload",
    "count": 8
-  },
-  {
-   "name": "mimori",
-   "count": 8
-  },
-  {
-   "name": "redwire",
-   "count": 7
   }
  ],
  "group_contribution": [
@@ -105,19 +105,31 @@
    "diff": 12
   },
   {
+   "name": "booba project",
+   "current": 11,
+   "previous": 1,
+   "diff": 10
+  },
+  {
+   "name": "booba team",
+   "current": 10,
+   "previous": 1,
+   "diff": 9
+  },
+  {
    "name": "silentvault",
    "current": 9,
    "previous": 0,
    "diff": 9
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -127,6 +139,12 @@
    "current": 7,
    "previous": 0,
    "diff": 7
+  },
+  {
+   "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "vexy",
@@ -139,32 +157,14 @@
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "vexy ransomware",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "booba team",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
-   "name": "falcon",
-   "current": 6,
-   "previous": 2,
-   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 144,
+   "current": 149,
    "previous": 58,
-   "diff": 86
+   "diff": 91
   },
   {
    "name": "Germany",
@@ -197,9 +197,9 @@
    "diff": 5
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
+   "name": "China",
+   "current": 9,
+   "previous": 5,
    "diff": 4
   },
   {
@@ -209,10 +209,10 @@
    "diff": 4
   },
   {
-   "name": "Austria",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
   },
   {
    "name": "Australia",
@@ -229,15 +229,15 @@
    "diff": 7
   },
   {
+   "name": "Professional Services",
+   "current": 54,
+   "previous": 48,
+   "diff": 6
+  },
+  {
    "name": "Education",
    "current": 20,
    "previous": 15,
-   "diff": 5
-  },
-  {
-   "name": "Professional Services",
-   "current": 53,
-   "previous": 48,
    "diff": 5
   },
   {
@@ -247,21 +247,21 @@
    "diff": 3
   },
   {
-   "name": "Transportation",
-   "current": 16,
-   "previous": 15,
-   "diff": 1
-  },
-  {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 20,
+   "diff": 2
   },
   {
    "name": "Healthcare",
    "current": 58,
    "previous": 57,
+   "diff": 1
+  },
+  {
+   "name": "Other",
+   "current": 22,
+   "previous": 21,
    "diff": 1
   },
   {
@@ -271,16 +271,16 @@
    "diff": 1
   },
   {
-   "name": "Government & Defense",
-   "current": 20,
-   "previous": 20,
-   "diff": 0
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
-   "name": "Legal",
-   "current": 0,
-   "previous": 1,
-   "diff": -1
+   "name": "Transportation",
+   "current": 16,
+   "previous": 15,
+   "diff": 1
   }
  ],
  "new_groups": [

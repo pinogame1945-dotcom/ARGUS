@@ -2937,6 +2937,56 @@
   ]
  },
  {
+  "name": "booba project",
+  "total": 109,
+  "first_seen": "2026-07-06",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "US",
+    78
+   ],
+   [
+    "CA",
+    4
+   ],
+   [
+    "CH",
+    3
+   ],
+   [
+    "ES",
+    2
+   ],
+   [
+    "RU",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    33
+   ],
+   [
+    "Government & Defense",
+    22
+   ],
+   [
+    "Education",
+    13
+   ],
+   [
+    "Professional Services",
+    9
+   ],
+   [
+    "Other",
+    9
+   ]
+  ]
+ },
+ {
   "name": "payload",
   "total": 105,
   "first_seen": "2026-02-17",
@@ -3008,56 +3058,6 @@
    [
     "Healthcare",
     1
-   ]
-  ]
- },
- {
-  "name": "booba project",
-  "total": 103,
-  "first_seen": "2026-07-06",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "US",
-    72
-   ],
-   [
-    "CA",
-    4
-   ],
-   [
-    "CH",
-    3
-   ],
-   [
-    "ES",
-    2
-   ],
-   [
-    "RU",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    33
-   ],
-   [
-    "Government & Defense",
-    21
-   ],
-   [
-    "Education",
-    13
-   ],
-   [
-    "Professional Services",
-    9
-   ],
-   [
-    "Manufacturing",
-    7
    ]
   ]
  },
@@ -8944,6 +8944,56 @@
   ]
  },
  {
+  "name": "booba team",
+  "total": 13,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "USA",
+    8
+   ],
+   [
+    "US",
+    2
+   ],
+   [
+    "FR",
+    1
+   ],
+   [
+    "Luxembourg",
+    1
+   ],
+   [
+    "Netherlands",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Other",
+    3
+   ],
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "unsafe",
   "total": 12,
   "first_seen": "2026-06-29",
@@ -9229,6 +9279,56 @@
   ]
  },
  {
+  "name": "shiba",
+  "total": 11,
+  "first_seen": "2026-10-29",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "GB",
+    2
+   ],
+   [
+    "TH",
+    1
+   ],
+   [
+    "DE",
+    1
+   ],
+   [
+    "IT",
+    1
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    2
+   ],
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Agriculture and Food Production",
+    1
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "takahashi",
   "total": 11,
   "first_seen": "2026-12-01",
@@ -9460,56 +9560,6 @@
    ],
    [
     "Technology",
-    1
-   ]
-  ]
- },
- {
-  "name": "shiba",
-  "total": 10,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-19",
-  "top_countries": [
-   [
-    "GB",
-    2
-   ],
-   [
-    "TH",
-    1
-   ],
-   [
-    "DE",
-    1
-   ],
-   [
-    "IT",
-    1
-   ],
-   [
-    "USA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    2
-   ],
-   [
-    "Government & Defense",
-    2
-   ],
-   [
-    "Agriculture and Food Production",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Not Found",
     1
    ]
   ]
@@ -10035,56 +10085,6 @@
    ],
    [
     "Retail & E-Commerce",
-    1
-   ]
-  ]
- },
- {
-  "name": "booba team",
-  "total": 8,
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "USA",
-    3
-   ],
-   [
-    "US",
-    2
-   ],
-   [
-    "FR",
-    1
-   ],
-   [
-    "Luxembourg",
-    1
-   ],
-   [
-    "Netherlands",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Not Found",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Other",
-    1
-   ],
-   [
-    "Government & Defense",
     1
    ]
   ]
