@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:23:13.909557+00:00",
+ "generated_at": "2026-12-29T17:22:17.348758+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-16",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 26
+   "count": 28
   }
  ],
  "active_groups_7d": [
@@ -88,15 +88,15 @@
    "count": 12
   },
   {
+   "name": "booba team",
+   "count": 11
+  },
+  {
    "name": "booba project",
    "count": 11
   },
   {
    "name": "rhysida",
-   "count": 10
-  },
-  {
-   "name": "booba team",
    "count": 10
   },
   {

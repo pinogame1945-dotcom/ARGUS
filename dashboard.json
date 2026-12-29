@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T16:23:13.529464+00:00",
+ "generated_at": "2026-12-29T17:22:16.864731+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32261,
-  "recent_30d": 2256,
+  "total": 32263,
+  "recent_30d": 2258,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -38,15 +38,15 @@
     "count": 47
    },
    {
+    "name": "alduin",
+    "count": 40
+   },
+   {
     "name": "rhysida",
     "count": 39
    },
    {
     "name": "booba project",
-    "count": 39
-   },
-   {
-    "name": "alduin",
     "count": 39
    },
    {
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 714
+    "count": 715
    },
    {
     "name": "不明",
@@ -93,7 +93,7 @@
    },
    {
     "name": "フランス",
-    "count": 54
+    "count": 55
    },
    {
     "name": "スイス",
@@ -139,7 +139,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 226
+    "count": 227
    },
    {
     "name": "製造業",
@@ -155,7 +155,7 @@
    },
    {
     "name": "その他",
-    "count": 119
+    "count": 120
    },
    {
     "name": "金融",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2185
+    "count": 2187
    }
   ],
   "jp_total": 215,
-  "country_known_pct": 74.6,
+  "country_known_pct": 74.7,
   "sector_known_pct": 79.2
  },
  "commercial_ok_only": {
-  "total": 17155,
-  "recent_30d": 1197,
+  "total": 17157,
+  "recent_30d": 1199,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 333
+    "count": 334
    },
    {
     "name": "ドイツ",
@@ -624,7 +624,7 @@
    },
    {
     "name": "フランス",
-    "count": 12
+    "count": 13
    },
    {
     "name": "フィリピン",
@@ -646,7 +646,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 101
+    "count": 102
    },
    {
     "name": "製造業",
@@ -665,12 +665,12 @@
     "count": 45
    },
    {
-    "name": "政府・防衛",
+    "name": "その他",
     "count": 39
    },
    {
-    "name": "その他",
-    "count": 38
+    "name": "政府・防衛",
+    "count": 39
    },
    {
     "name": "運輸",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1197
+    "count": 1199
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 62.3,
-  "sector_known_pct": 63.5
+  "country_known_pct": 62.4,
+  "sector_known_pct": 63.6
  }
 }

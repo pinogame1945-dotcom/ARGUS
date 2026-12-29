@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 405,
+ "current_total": 407,
  "previous_total": 843,
- "change_pct": -52.0,
+ "change_pct": -51.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -35,15 +35,15 @@
    "count": 12
   },
   {
+   "name": "booba team",
+   "count": 11
+  },
+  {
    "name": "booba project",
    "count": 11
   },
   {
    "name": "rhysida",
-   "count": 10
-  },
-  {
-   "name": "booba team",
    "count": 10
   },
   {
@@ -105,16 +105,16 @@
    "diff": 12
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba team",
-   "current": 10,
+   "name": "booba project",
+   "current": 11,
    "previous": 1,
-   "diff": 9
+   "diff": 10
   },
   {
    "name": "silentvault",
@@ -141,13 +141,13 @@
    "diff": 7
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "vexy",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 149,
+   "current": 150,
    "previous": 58,
-   "diff": 91
+   "diff": 92
   },
   {
    "name": "Germany",
@@ -203,21 +203,21 @@
    "diff": 4
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "Australia",
+   "name": "Hong Kong",
    "current": 4,
-   "previous": 1,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "Austria",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   }
  ],
@@ -230,9 +230,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 54,
+   "current": 55,
    "previous": 48,
-   "diff": 6
+   "diff": 7
   },
   {
    "name": "Education",
@@ -253,16 +253,10 @@
    "diff": 2
   },
   {
-   "name": "Healthcare",
-   "current": 58,
-   "previous": 57,
-   "diff": 1
-  },
-  {
    "name": "Other",
-   "current": 22,
+   "current": 23,
    "previous": 21,
-   "diff": 1
+   "diff": 2
   },
   {
    "name": "Software Development",
@@ -271,15 +265,21 @@
    "diff": 1
   },
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Transportation",
    "current": 16,
    "previous": 15,
+   "diff": 1
+  },
+  {
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   }
  ],

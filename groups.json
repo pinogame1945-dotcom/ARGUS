@@ -5477,6 +5477,52 @@
   ]
  },
  {
+  "name": "alduin",
+  "total": 40,
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "FR",
+    34
+   ],
+   [
+    "Poland",
+    1
+   ],
+   [
+    "PL",
+    1
+   ],
+   [
+    "France",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Not Found",
+    5
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Manufacturing",
+    4
+   ],
+   [
+    "Financial Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "arvinclub",
   "total": 39,
   "first_seen": "2021-09-09",
@@ -5657,48 +5703,6 @@
    [
     "Not Found",
     6
-   ],
-   [
-    "Manufacturing",
-    4
-   ],
-   [
-    "Financial Services",
-    3
-   ]
-  ]
- },
- {
-  "name": "alduin",
-  "total": 39,
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "FR",
-    34
-   ],
-   [
-    "Poland",
-    1
-   ],
-   [
-    "PL",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    6
-   ],
-   [
-    "Not Found",
-    5
-   ],
-   [
-    "Other",
-    5
    ],
    [
     "Manufacturing",
@@ -8893,6 +8897,56 @@
   ]
  },
  {
+  "name": "booba team",
+  "total": 14,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "USA",
+    9
+   ],
+   [
+    "US",
+    2
+   ],
+   [
+    "FR",
+    1
+   ],
+   [
+    "Luxembourg",
+    1
+   ],
+   [
+    "Netherlands",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Other",
+    4
+   ],
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Not Found",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "mindware",
   "total": 13,
   "first_seen": "2022-05-05",
@@ -8939,56 +8993,6 @@
    ],
    [
     "Education",
-    1
-   ]
-  ]
- },
- {
-  "name": "booba team",
-  "total": 13,
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-29",
-  "top_countries": [
-   [
-    "USA",
-    8
-   ],
-   [
-    "US",
-    2
-   ],
-   [
-    "FR",
-    1
-   ],
-   [
-    "Luxembourg",
-    1
-   ],
-   [
-    "Netherlands",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Other",
-    3
-   ],
-   [
-    "Government & Defense",
-    2
-   ],
-   [
-    "Not Found",
-    1
-   ],
-   [
-    "Professional Services",
     1
    ]
   ]

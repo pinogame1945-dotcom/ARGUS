@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2256,
+ "current_total": 2258,
  "previous_total": 1223,
- "change_pct": 84.5,
+ "change_pct": 84.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -39,15 +39,15 @@
    "count": 47
   },
   {
+   "name": "alduin",
+   "count": 40
+  },
+  {
    "name": "rhysida",
    "count": 39
   },
   {
    "name": "booba project",
-   "count": 39
-  },
-  {
-   "name": "alduin",
    "count": 39
   },
   {
@@ -100,9 +100,9 @@
   },
   {
    "name": "alduin",
-   "current": 39,
+   "current": 40,
    "previous": 0,
-   "diff": 39
+   "diff": 40
   },
   {
    "name": "qilin",
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 208,
+   "current": 209,
    "previous": 0,
-   "diff": 208
+   "diff": 209
   },
   {
    "name": "GB",
@@ -203,15 +203,15 @@
    "diff": 26
   },
   {
-   "name": "Brazil",
-   "current": 21,
-   "previous": 0,
-   "diff": 21
-  },
-  {
    "name": "BR",
    "current": 37,
    "previous": 16,
+   "diff": 21
+  },
+  {
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
    "diff": 21
   },
   {
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 226,
+   "current": 227,
    "previous": 142,
-   "diff": 84
+   "diff": 85
   },
   {
    "name": "Not Found",
