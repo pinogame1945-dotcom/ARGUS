@@ -1,7 +1,121 @@
 {
- "generated_at": "2026-12-29T20:23:22.577237+00:00",
- "total": 210,
+ "generated_at": "2026-12-29T20:44:39.809480+00:00",
+ "total": 213,
  "articles": [
+  {
+   "id": "20261230-004",
+   "title": "水道DX事業者の天地人に不正アクセス　福島市で最大延べ12.9万件、委託データに不要な個人情報も",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "天地人の再委託先サーバーを起点にクラウドストレージへの認証情報が流出。自治体が渡した漏水調査用データの一部に氏名・住所などが含まれ、アクセスログの不足で取得の有無を判定できない。",
+   "tags": [
+    "サプライチェーン",
+    "クラウドストレージ",
+    "個人情報漏えい",
+    "自治体"
+   ],
+   "sources": [
+    {
+     "name": "天地人：不正アクセス第一報（12月25日）",
+     "url": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+    },
+    {
+     "name": "天地人：不正アクセス第二報（12月28日）",
+     "url": "https://tenchijin.co.jp/ja/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/"
+    },
+    {
+     "name": "福島市上下水道局：漏えいの可能性",
+     "url": "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html"
+    },
+    {
+     "name": "滋賀県：不要な個人情報の提供と不正アクセス 第2報",
+     "url": "https://www.pref.shiga.lg.jp/dd00/press-release/36162.html"
+    },
+    {
+     "name": "飯能市：漏水履歴情報等の漏えいの可能性",
+     "url": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/josuido/oshirase/14821.html"
+    },
+    {
+     "name": "福岡市水道局：漏水履歴情報等の漏えいの可能性",
+     "url": "https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html"
+    }
+   ],
+   "created_at": "2026-12-30T03:04:09+09:00",
+   "updated_at": "2026-12-30T03:04:09+09:00",
+   "published_at": "2026-12-30T05:43:51+09:00",
+   "html": "<p>株式会社天地人は12月28日、衛星画像とAIを活用した水道管路の漏水リスク評価サービス「宇宙水道局」に関連する不正アクセスの続報を公表した。自治体から受領したデータに個人情報が含まれていることが分かり、福島市は最大延べ12万9055件が流出した可能性を発表した。</p>\n<h2 id=\"委託先を起点としたクラウド認証情報の侵害\">委託先を起点としたクラウド認証情報の侵害</h2>\n<p>天地人の外部委託先が管理するサーバーが侵害され、天地人のサーバーにも被害が及んだ。クラウドストレージの認証情報が第三者に渡り、12月9日から11日まで一部の保存データにアクセスできる状態だった。同社は認証情報を失効・変更し、侵入元をネットワークから隔離した。詳細なアクセス記録の一部が残っていないため、第三者がデータを実際に取得したかは判明していない。</p>\n<p>サービス利用者のメールアドレスと、一部の利用者に発行された初期パスワードも漏えいのおそれがある。初期パスワードは変更済みで、同社は他サービスで同じパスワードを使用している利用者に変更を求めている。</p>\n<h2 id=\"自治体ごとに異なる対象データ\">自治体ごとに異なる対象データ</h2>\n<ul><li>福島市：水道使用者の氏名・住所が最大延べ12万8758件、修繕事業者の関係者名216件、市職員名81件。口座振替情報は対象外。</li><li>飯能市：2011年から2024年までの漏水修理等の記録5673件。住所に加え、一部に姓や連絡先が含まれる。</li><li>福岡市：2021～2025年度の漏水修理地点の住所8515件。氏名・電話番号は含まれない。</li><li>滋賀県：彦根市の修繕記録に加え、彦根市・東近江市の地理情報システム（GIS）用データにも使用者の氏名、住所、電話番号が含まれていた。県は提供時の確認不足を認めている。</li></ul>\n<p>天地人はクラウドストレージの権限の見直し、ログ設定の変更、保管データの整理を進めている。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>漏水のリスク評価に必要な管路や地理情報と、水道契約者の情報を分離して委託先に渡すことが重要となる。発注者はファイル名やデータの用途だけで判断せず、GISの属性項目や過去の修繕記録に個人情報が残っていないか確認する必要がある。委託先の管理では、再委託先とクラウドのアクセス権、データ参照・取得の監査ログ、業務終了時のデータ削除まで確認対象に含めたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/\" rel=\"noopener\">天地人：不正アクセス第一報（12月25日）</a></li><li><a href=\"https://tenchijin.co.jp/ja/notice/6993e84b-3b3e-4aa9-960c-03cc2383f3de/\" rel=\"noopener\">天地人：不正アクセス第二報（12月28日）</a></li><li><a href=\"https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html\" rel=\"noopener\">福島市上下水道局：漏えいの可能性</a></li><li><a href=\"https://www.pref.shiga.lg.jp/dd00/press-release/36162.html\" rel=\"noopener\">滋賀県：不要な個人情報の提供と不正アクセス 第2報</a></li><li><a href=\"https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/josuido/oshirase/14821.html\" rel=\"noopener\">飯能市：漏水履歴情報等の漏えいの可能性</a></li><li><a href=\"https://www.city.fukuoka.lg.jp/suido/gyoumuitakusakihenofuseiakusesu_2026.html\" rel=\"noopener\">福岡市水道局：漏水履歴情報等の漏えいの可能性</a></li></ul>"
+  },
+  {
+   "id": "20261230-005",
+   "title": "GoogleのAI試験環境に不正侵入、Gemini 4の2モデルのコードが流出　従業員認証情報に関わる弱点を悪用",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Googleは独立したクラウド試験環境への侵入により、Gemini 4 HydrogenとCarbonのコードが窃取されたと公表。顧客・利用者・学習データへの不正アクセスやモデル改ざんの兆候は確認されていない。",
+   "tags": [
+    "Google",
+    "Gemini",
+    "AIセキュリティ",
+    "不正アクセス"
+   ],
+   "sources": [
+    {
+     "name": "Google：Unauthorized exfiltration from a testing environment（12月29日）",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "name": "Alphabet：Form 8-K Item 1.05（12月29日提出）",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    }
+   ],
+   "created_at": "2026-12-30T04:00:10+09:00",
+   "updated_at": "2026-12-30T04:00:10+09:00",
+   "published_at": "2026-12-30T05:43:51+09:00",
+   "html": "<p>Googleは12月29日、生成AI「Gemini」のクラウド試験環境に第三者が侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーが窃取されたと発表した。親会社Alphabetも米証券取引委員会（SEC）への臨時報告書Form 8-Kで事案を開示した。</p>\n<h2 id=\"従業員の認証情報に関わる脆弱性\">従業員の認証情報に関わる脆弱性</h2>\n<p>不正侵入は12月24日から25日にかけて発生した。従業員の認証情報に関連する脆弱性が悪用され、独立した試験環境に置かれていた公開済み2モデルのコードが取得されたという。認証情報の種類や窃取されたコードの具体的な範囲は公表されていない。</p>\n<p>Googleは攻撃者のアクセスを遮断した。モデルの改ざん、内部関係者の関与、顧客・利用者・学習データへの不正アクセスを示す痕跡は見つかっていない。他のモデルや未公開の次世代モデルにアクセスされた形跡もなく、サービスの運用は継続している。捜査機関と協力して調査を進めている。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>GoogleはAIモデルのコードの窃取や蒸留を狙う試みが複数のAI企業で起きていると指摘する。独立した試験環境でも、製品に関わる機密コードが配置される場合は、アクセス権と資産の重要性に応じた監視が求められる。開発・試験環境の利用者権限、認証情報の管理、ソースコードやモデル関連資産へのアクセス履歴を、本番環境と併せて点検することが重要となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\" rel=\"noopener\">Google：Unauthorized exfiltration from a testing environment（12月29日）</a></li><li><a href=\"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm\" rel=\"noopener\">Alphabet：Form 8-K Item 1.05（12月29日提出）</a></li></ul>"
+  },
+  {
+   "id": "20261230-006",
+   "title": "小学館IDに不正アクセス、約228万人に情報漏えいのおそれ　管理者の認証情報が悪用される",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "小学館は管理者認証情報を悪用した侵入により、共通IDと関連システムの顧客情報が不正に参照されたと発表。影響の可能性は約228万人に及び、サーバー再構築と対策を経てIDサービスを再開した。",
+   "tags": [
+    "個人情報漏えい",
+    "小学館",
+    "認証情報",
+    "特権管理"
+   ],
+   "sources": [
+    {
+     "name": "小学館：不正アクセスによる個人情報漏えいのおそれ（12月29日）",
+     "url": "https://www.shogakukan.co.jp/news/477810"
+    },
+    {
+     "name": "小学館：詳細報告PDF",
+     "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf#page=1"
+    },
+    {
+     "name": "小学館eコミックストア：サービス障害・復旧状況",
+     "url": "https://e-comi.shogakukan.co.jp/announcements/service-failure-20261225"
+    },
+    {
+     "name": "小学館ID：共通アカウントの概要",
+     "url": "https://id.shogakukan.co.jp/"
+    }
+   ],
+   "created_at": "2026-12-30T05:03:23+09:00",
+   "updated_at": "2026-12-30T05:03:23+09:00",
+   "published_at": "2026-12-30T05:43:51+09:00",
+   "html": "<p>小学館は12月29日、各種サービスの共通アカウント「小学館ID」や関連システムに対する不正アクセスで、約228万人の利用者に個人情報漏えいのおそれがあると発表した。対象人数は現時点の推計で、外部に流出したデータの範囲は調査中である。</p>\n<h2 id=\"管理者権限による侵入-複数サービスに影響\">管理者権限による侵入、複数サービスに影響</h2>\n<p>25日に異常なアクセスを確認し、調査の結果、第三者が入手した管理者の認証情報でサーバーに侵入していたことが判明した。対象情報には会員の氏名やメールアドレス、一部サービスの購入・配送情報が含まれる。クレジットカード情報の流出はないとしている。</p>\n<p>共通IDの停止に伴い、小学館eコミックストアでは25日午後からログインや新規登録ができなくなった。購入機能にも一時的に障害が発生した。小学館は管理者認証情報の変更、アクセス制限の強化、被害サーバーの再構築を実施。eコミックストアは29日13時ごろにIDの復旧が完了したと案内している。</p>\n<p>同社は個人情報保護委員会への報告等を進め、対象者には個別に通知する方針である。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>共通IDを軸に複数のサービスを運営する場合、認証基盤だけでなく関連サービスの管理権限やデータアクセス範囲を整理しておく必要がある。管理者アカウントには多要素認証や最小権限を適用し、侵害時にセッションの失効と関連サービスの調査を一括して行える体制を整備したい。サービス復旧計画では、すでにログインしている利用者や認証基盤に依存する購入機能への影響も検討対象となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.shogakukan.co.jp/news/477810\" rel=\"noopener\">小学館：不正アクセスによる個人情報漏えいのおそれ（12月29日）</a></li><li><a href=\"https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf#page=1\" rel=\"noopener\">小学館：詳細報告PDF</a></li><li><a href=\"https://e-comi.shogakukan.co.jp/announcements/service-failure-20261225\" rel=\"noopener\">小学館eコミックストア：サービス障害・復旧状況</a></li><li><a href=\"https://id.shogakukan.co.jp/\" rel=\"noopener\">小学館ID：共通アカウントの概要</a></li></ul>"
+  },
   {
    "id": "20261230-001",
    "title": "米FinCENがサイバー侵害後の復旧状況を公表　金融機関の報告期限、提出方式ごとに対応",
