@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:44:01.391740+00:00",
+ "generated_at": "2026-12-29T18:25:52.232346+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-16",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-29",
-   "count": 28
+   "count": 30
   }
  ],
  "active_groups_7d": [
@@ -69,7 +69,7 @@
   },
   {
    "name": "qilin",
-   "count": 34
+   "count": 35
   },
   {
    "name": "wasp",
@@ -88,16 +88,16 @@
    "count": 12
   },
   {
+   "name": "rhysida",
+   "count": 11
+  },
+  {
    "name": "booba team",
    "count": 11
   },
   {
    "name": "booba project",
    "count": 11
-  },
-  {
-   "name": "rhysida",
-   "count": 10
   },
   {
    "name": "safepay",

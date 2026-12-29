@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T17:44:00.940326+00:00",
+ "generated_at": "2026-12-29T18:25:51.950136+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32263,
-  "recent_30d": 2258,
+  "total": 32265,
+  "recent_30d": 2260,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 112
+    "count": 113
    },
    {
     "name": "medusalocker",
@@ -38,12 +38,12 @@
     "count": 47
    },
    {
-    "name": "alduin",
+    "name": "rhysida",
     "count": 40
    },
    {
-    "name": "rhysida",
-    "count": 39
+    "name": "alduin",
+    "count": 40
    },
    {
     "name": "booba project",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 715
+    "count": 716
    },
    {
     "name": "不明",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 648
+    "count": 649
    },
    {
     "name": "医療",
@@ -163,7 +163,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 74
+    "count": 75
    },
    {
     "name": "運輸",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2187
+    "count": 2189
    }
   ],
   "jp_total": 215,
@@ -509,8 +509,8 @@
   "sector_known_pct": 79.2
  },
  "commercial_ok_only": {
-  "total": 17157,
-  "recent_30d": 1199,
+  "total": 17159,
+  "recent_30d": 1201,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -530,7 +530,7 @@
    },
    {
     "name": "qilin",
-    "count": 50
+    "count": 51
    },
    {
     "name": "braincipher",
@@ -538,7 +538,7 @@
    },
    {
     "name": "rhysida",
-    "count": 26
+    "count": 27
    },
    {
     "name": "memory hole",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 334
+    "count": 335
    },
    {
     "name": "ドイツ",
@@ -627,18 +627,18 @@
     "count": 13
    },
    {
-    "name": "フィリピン",
+    "name": "台湾",
     "count": 12
    },
    {
-    "name": "スイス",
+    "name": "フィリピン",
     "count": 12
    }
   ],
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 490
+    "count": 491
    },
    {
     "name": "医療",
@@ -665,11 +665,11 @@
     "count": 45
    },
    {
-    "name": "その他",
-    "count": 39
+    "name": "政府・防衛",
+    "count": 40
    },
    {
-    "name": "政府・防衛",
+    "name": "その他",
     "count": 39
    },
    {
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1199
+    "count": 1201
    }
   ],
   "jp_total": 5,
   "country_known_pct": 62.4,
-  "sector_known_pct": 63.6
+  "sector_known_pct": 63.5
  }
 }

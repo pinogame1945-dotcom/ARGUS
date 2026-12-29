@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 407,
+ "current_total": 409,
  "previous_total": 843,
- "change_pct": -51.7,
+ "change_pct": -51.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "qilin",
-   "count": 34
+   "count": 35
   },
   {
    "name": "wasp",
@@ -35,16 +35,16 @@
    "count": 12
   },
   {
+   "name": "rhysida",
+   "count": 11
+  },
+  {
    "name": "booba team",
    "count": 11
   },
   {
    "name": "booba project",
    "count": 11
-  },
-  {
-   "name": "rhysida",
-   "count": 10
   },
   {
    "name": "safepay",
@@ -70,9 +70,9 @@
  "group_contribution": [
   {
    "name": "qilin",
-   "current": 34,
+   "current": 35,
    "previous": 11,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "wasp",
@@ -105,13 +105,13 @@
    "diff": 12
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -141,12 +141,6 @@
    "diff": 7
   },
   {
-   "name": "paradox",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "vexy",
    "current": 5,
    "previous": 0,
@@ -157,14 +151,20 @@
    "current": 5,
    "previous": 0,
    "diff": 5
+  },
+  {
+   "name": "paradox",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 150,
+   "current": 151,
    "previous": 58,
-   "diff": 92
+   "diff": 93
   },
   {
    "name": "Germany",
@@ -192,20 +192,14 @@
   },
   {
    "name": "Taiwan",
-   "current": 7,
+   "current": 8,
    "previous": 2,
-   "diff": 5
+   "diff": 6
   },
   {
    "name": "China",
    "current": 9,
    "previous": 5,
-   "diff": 4
-  },
-  {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
    "diff": 4
   },
   {
@@ -215,9 +209,15 @@
    "diff": 4
   },
   {
-   "name": "Austria",
-   "current": 3,
+   "name": "Hong Kong",
+   "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "France",
+   "current": 6,
+   "previous": 3,
    "diff": 3
   }
  ],
@@ -247,22 +247,16 @@
    "diff": 3
   },
   {
+   "name": "Government & Defense",
+   "current": 23,
+   "previous": 20,
+   "diff": 3
+  },
+  {
    "name": "Other",
    "current": 23,
    "previous": 21,
    "diff": 2
-  },
-  {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 20,
-   "diff": 2
-  },
-  {
-   "name": "Transportation",
-   "current": 16,
-   "previous": 15,
-   "diff": 1
   },
   {
    "name": "Real Estate",
@@ -274,6 +268,12 @@
    "name": "Healthcare",
    "current": 58,
    "previous": 57,
+   "diff": 1
+  },
+  {
+   "name": "Transportation",
+   "current": 16,
+   "previous": 15,
    "diff": 1
   },
   {

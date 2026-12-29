@@ -1,8 +1,60 @@
 {
- "generated_at": "2026-12-29T17:44:24.967531+00:00",
- "total": 1870,
- "recent_7d": 9,
+ "generated_at": "2026-12-29T18:26:06.475031+00:00",
+ "total": 1874,
+ "recent_7d": 13,
  "items": [
+  {
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "date_added": "2026-12-29",
+   "due": "2027-01-01",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "ransomware": "Unknown",
+   "epss": 0.02955,
+   "summary_ja": null
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "date_added": "2026-12-29",
+   "due": "2027-01-01",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+   "ransomware": "Unknown",
+   "epss": 0.00685,
+   "summary_ja": null
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "date_added": "2026-12-29",
+   "due": "2027-01-01",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "ransomware": "Unknown",
+   "epss": 0.69859,
+   "summary_ja": null
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "date_added": "2026-12-29",
+   "due": "2027-01-01",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+   "ransomware": "Unknown",
+   "epss": null,
+   "summary_ja": null
+  },
   {
    "cve": "CVE-2026-152654",
    "vendor": "SonicWall",
@@ -1250,58 +1302,6 @@
    "ransomware": "Unknown",
    "epss": 0.73397,
    "summary_ja": "Barracuda Networks Email Security Gateway（ESG）における代替経路による認証回避により、認証なしのリモート攻撃者が設定インポート機能を呼び出して細工した互換性のあるバックアップアーカイブを復元し、機器の全体設定を不正に変更できる脆弱性。CVE-2026-111560と連鎖させられる。"
-  },
-  {
-   "cve": "CVE-2026-125350",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Use-After-Free Vulnerability",
-   "date_added": "2026-11-10",
-   "due": "2026-11-24",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "desc": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-   "ransomware": "Unknown",
-   "epss": 0.06206,
-   "summary_ja": "Google ChromiumのXMLコンポーネントにおける解放済みメモリ使用（Use-After-Free）により、リモート攻撃者が細工したウェブページを通じてサンドボックス内で任意のコードを実行できる脆弱性。Google Chrome、Microsoft Edge、OperaなどChromiumを利用する複数のブラウザに影響するおそれがある。"
-  },
-  {
-   "cve": "CVE-2026-102895",
-   "vendor": "GPUStack",
-   "product": "GPUStack",
-   "name": "GPUStack Improper Authentication Vulnerability",
-   "date_added": "2026-11-09",
-   "due": "2026-11-12",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "desc": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
-   "ransomware": "Unknown",
-   "epss": 0.2177,
-   "summary_ja": "GPUStackにおける不適切な認証により、認証なしで管理者アクセスが可能となり、ユーザーやモデルの変更、永続的な管理者APIキーの作成、ワーカーやクラウド事業者の秘密情報の開示、さらには推論バックエンド登録経由のコード実行につながるおそれがある脆弱性。"
-  },
-  {
-   "cve": "CVE-2026-123158",
-   "vendor": "OpenBSD",
-   "product": "OpenSSH",
-   "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-   "date_added": "2026-11-09",
-   "due": "2026-11-12",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "desc": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-   "ransomware": "Unknown",
-   "epss": 0.91529,
-   "summary_ja": "Linux上のOpenBSD OpenSSH（10.6p2未満）で、musl libcをPAMなしで使う環境（Alpine Linuxなど）ではパスワードハッシュ文字列の解釈を誤り、一部のアカウント設定では256〜1024文字の任意のパスワードで認証を回避できる脆弱性。"
-  },
-  {
-   "cve": "CVE-2026-116779",
-   "vendor": "SignalWire",
-   "product": "FreeSwitch",
-   "name": "SignalWire FreeSwitch Code Injection Vulnerability",
-   "date_added": "2026-11-09",
-   "due": "2026-11-12",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "desc": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
-   "ransomware": "Unknown",
-   "epss": 0.45142,
-   "summary_ja": "SignalWire FreeSwitchにおけるコードインジェクションにより、設定情報や認証情報の開示、任意の通話制御、コマンド実行が可能になる脆弱性。"
   }
  ]
 }

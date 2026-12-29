@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2258,
+ "current_total": 2260,
  "previous_total": 1223,
- "change_pct": 84.6,
+ "change_pct": 84.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 112
+   "count": 113
   },
   {
    "name": "medusalocker",
@@ -39,12 +39,12 @@
    "count": 47
   },
   {
-   "name": "alduin",
+   "name": "rhysida",
    "count": 40
   },
   {
-   "name": "rhysida",
-   "count": 39
+   "name": "alduin",
+   "count": 40
   },
   {
    "name": "booba project",
@@ -106,9 +106,9 @@
   },
   {
    "name": "qilin",
-   "current": 112,
+   "current": 113,
    "previous": 75,
-   "diff": 37
+   "diff": 38
   },
   {
    "name": "m3rx",
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 209,
+   "current": 210,
    "previous": 0,
-   "diff": 209
+   "diff": 210
   },
   {
    "name": "GB",
@@ -203,15 +203,15 @@
    "diff": 26
   },
   {
-   "name": "BR",
-   "current": 37,
-   "previous": 16,
-   "diff": 21
-  },
-  {
    "name": "Brazil",
    "current": 21,
    "previous": 0,
+   "diff": 21
+  },
+  {
+   "name": "BR",
+   "current": 37,
+   "previous": 16,
    "diff": 21
   },
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 469,
+   "current": 470,
    "previous": 1,
-   "diff": 468
+   "diff": 469
   },
   {
    "name": "Healthcare",
@@ -254,9 +254,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 74,
+   "current": 75,
    "previous": 33,
-   "diff": 41
+   "diff": 42
   },
   {
    "name": "Manufacturing",
