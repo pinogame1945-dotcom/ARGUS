@@ -7598,6 +7598,56 @@
   ]
  },
  {
+  "name": "wasp",
+  "total": 21,
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "US",
+    9
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "IT",
+    1
+   ],
+   [
+    "GB",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    7
+   ],
+   [
+    "Healthcare",
+    5
+   ],
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
   "name": "avoslocker",
   "total": 20,
   "first_seen": "2021-01-01",
@@ -7704,56 +7754,6 @@
    [
     "Energy & Utilities",
     2
-   ]
-  ]
- },
- {
-  "name": "wasp",
-  "total": 20,
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28",
-  "top_countries": [
-   [
-    "US",
-    9
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "IT",
-    1
-   ],
-   [
-    "GB",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    7
-   ],
-   [
-    "Healthcare",
-    5
-   ],
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Education",
-    1
-   ],
-   [
-    "Financial Services",
-    1
    ]
   ]
  },

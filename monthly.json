@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2231,
+ "current_total": 2232,
  "previous_total": 1223,
- "change_pct": 82.4,
+ "change_pct": 82.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,27 +129,27 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
-  },
-  {
    "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "play",
-   "current": 36,
-   "previous": 16,
-   "diff": 20
+   "name": "ven0m",
+   "current": 25,
+   "previous": 0,
+   "diff": 25
   },
   {
    "name": "wasp",
-   "current": 20,
+   "current": 21,
    "previous": 0,
+   "diff": 21
+  },
+  {
+   "name": "play",
+   "current": 36,
+   "previous": 16,
    "diff": 20
   },
   {
@@ -265,22 +265,22 @@
    "diff": 36
   },
   {
-   "name": "Technology",
-   "current": 171,
-   "previous": 139,
-   "diff": 32
-  },
-  {
    "name": "Manufacturing",
    "current": 210,
    "previous": 178,
    "diff": 32
   },
   {
+   "name": "Technology",
+   "current": 171,
+   "previous": 139,
+   "diff": 32
+  },
+  {
    "name": "Financial Services",
-   "current": 109,
+   "current": 110,
    "previous": 79,
-   "diff": 30
+   "diff": 31
   }
  ],
  "new_groups": [

@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 380,
+ "current_total": 381,
  "previous_total": 843,
- "change_pct": -54.9,
+ "change_pct": -54.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "wasp",
-   "count": 20
+   "count": 21
   },
   {
    "name": "exodus",
@@ -70,9 +70,9 @@
  "group_contribution": [
   {
    "name": "wasp",
-   "current": 20,
+   "current": 21,
    "previous": 0,
-   "diff": 20
+   "diff": 21
   },
   {
    "name": "qilin",
@@ -153,9 +153,9 @@
    "diff": 4
   },
   {
-   "name": "booba team",
-   "current": 5,
-   "previous": 1,
+   "name": "lockbit5",
+   "current": 8,
+   "previous": 4,
    "diff": 4
   }
  ],
@@ -197,41 +197,41 @@
    "diff": 5
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "Hong Kong",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "UAE",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
+   "diff": 4
   },
   {
    "name": "China",
    "current": 8,
    "previous": 5,
    "diff": 3
+  },
+  {
+   "name": "Austria",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
   }
  ],
  "sector_bias": [
   {
-   "name": "Retail & E-Commerce",
-   "current": 24,
-   "previous": 20,
-   "diff": 4
-  },
-  {
    "name": "Education",
    "current": 19,
    "previous": 15,
+   "diff": 4
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 24,
+   "previous": 20,
    "diff": 4
   },
   {
@@ -241,13 +241,13 @@
    "diff": 3
   },
   {
-   "name": "Software Development",
+   "name": "Real Estate",
    "current": 1,
    "previous": 0,
    "diff": 1
   },
   {
-   "name": "Real Estate",
+   "name": "Software Development",
    "current": 1,
    "previous": 0,
    "diff": 1
@@ -265,21 +265,21 @@
    "diff": 0
   },
   {
-   "name": "Insurance",
-   "current": 0,
-   "previous": 1,
-   "diff": -1
-  },
-  {
    "name": "Legal",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Government & Defense",
-   "current": 18,
-   "previous": 20,
+   "name": "Insurance",
+   "current": 0,
+   "previous": 1,
+   "diff": -1
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   }
  ],
