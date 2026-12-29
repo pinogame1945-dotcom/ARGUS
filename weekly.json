@@ -75,15 +75,15 @@
    "diff": 21
   },
   {
-   "name": "qilin",
-   "current": 30,
-   "previous": 11,
-   "diff": 19
-  },
-  {
    "name": "exodus",
    "current": 19,
    "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "qilin",
+   "current": 30,
+   "previous": 11,
    "diff": 19
   },
   {
@@ -111,13 +111,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -127,6 +127,12 @@
    "current": 7,
    "previous": 0,
    "diff": 7
+  },
+  {
+   "name": "paradox",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "vexy ransomware",
@@ -141,21 +147,15 @@
    "diff": 5
   },
   {
-   "name": "paradox",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "booba team",
-   "current": 5,
-   "previous": 1,
+   "name": "team13",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -197,27 +197,27 @@
    "diff": 5
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 5,
-   "diff": 3
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "Austria",
    "current": 3,
    "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "China",
+   "current": 8,
+   "previous": 5,
    "diff": 3
   }
  ],
@@ -265,13 +265,13 @@
    "diff": 0
   },
   {
-   "name": "Legal",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Insurance",
+   "name": "Legal",
    "current": 0,
    "previous": 1,
    "diff": -1
