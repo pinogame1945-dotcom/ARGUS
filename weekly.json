@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 412,
+ "current_total": 413,
  "previous_total": 843,
- "change_pct": -51.1,
+ "change_pct": -51.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -105,13 +105,13 @@
    "diff": 12
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 152,
+   "current": 154,
    "previous": 58,
-   "diff": 94
+   "diff": 96
   },
   {
    "name": "Germany",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Manufacturing",
-   "current": 54,
+   "current": 55,
    "previous": 51,
-   "diff": 3
+   "diff": 4
   },
   {
    "name": "Government & Defense",
@@ -265,9 +265,9 @@
    "diff": 1
   },
   {
-   "name": "Transportation",
-   "current": 16,
-   "previous": 15,
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -277,9 +277,9 @@
    "diff": 1
   },
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
+   "name": "Transportation",
+   "current": 16,
+   "previous": 15,
    "diff": 1
   }
  ],

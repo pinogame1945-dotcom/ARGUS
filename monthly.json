@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2263,
+ "current_total": 2264,
  "previous_total": 1223,
- "change_pct": 85.0,
+ "change_pct": 85.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 211,
+   "current": 213,
    "previous": 0,
-   "diff": 211
+   "diff": 213
   },
   {
    "name": "GB",
@@ -179,16 +179,16 @@
    "diff": 59
   },
   {
-   "name": "US",
-   "current": 508,
-   "previous": 477,
-   "diff": 31
-  },
-  {
    "name": "CH",
    "current": 43,
    "previous": 12,
    "diff": 31
+  },
+  {
+   "name": "US",
+   "current": 507,
+   "previous": 477,
+   "diff": 30
   },
   {
    "name": "Germany",
@@ -203,15 +203,15 @@
    "diff": 26
   },
   {
-   "name": "BR",
-   "current": 37,
-   "previous": 16,
-   "diff": 21
-  },
-  {
    "name": "Brazil",
    "current": 21,
    "previous": 0,
+   "diff": 21
+  },
+  {
+   "name": "BR",
+   "current": 37,
+   "previous": 16,
    "diff": 21
   },
   {
@@ -260,9 +260,9 @@
   },
   {
    "name": "Manufacturing",
-   "current": 216,
+   "current": 217,
    "previous": 178,
-   "diff": 38
+   "diff": 39
   },
   {
    "name": "Transportation",
