@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T06:31:34.613922+00:00",
+ "generated_at": "2026-12-29T07:24:05.537457+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32239,
-  "recent_30d": 2234,
+  "total": 32240,
+  "recent_30d": 2235,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -73,7 +73,7 @@
    },
    {
     "name": "不明",
-    "count": 572
+    "count": 573
    },
    {
     "name": "イギリス",
@@ -167,7 +167,7 @@
    },
    {
     "name": "運輸",
-    "count": 68
+    "count": 69
    },
    {
     "name": "教育",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2163
+    "count": 2164
    }
   ],
   "jp_total": 215,
@@ -509,8 +509,8 @@
   "sector_known_pct": 78.6
  },
  "commercial_ok_only": {
-  "total": 17138,
-  "recent_30d": 1180,
+  "total": 17141,
+  "recent_30d": 1183,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -545,11 +545,11 @@
     "count": 25
    },
    {
-    "name": "play",
-    "count": 21
+    "name": "wasp",
+    "count": 23
    },
    {
-    "name": "wasp",
+    "name": "play",
     "count": 21
    },
    {
@@ -576,11 +576,11 @@
   "by_country_30d": [
    {
     "name": "不明",
-    "count": 451
+    "count": 452
    },
    {
     "name": "アメリカ",
-    "count": 323
+    "count": 324
    },
    {
     "name": "ドイツ",
@@ -642,7 +642,7 @@
    },
    {
     "name": "医療",
-    "count": 113
+    "count": 114
    },
    {
     "name": "専門サービス",
@@ -666,7 +666,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 36
+    "count": 37
    },
    {
     "name": "その他",
@@ -674,7 +674,7 @@
    },
    {
     "name": "運輸",
-    "count": 30
+    "count": 31
    },
    {
     "name": "教育",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1180
+    "count": 1183
    }
   ],
   "jp_total": 5,
   "country_known_pct": 61.8,
-  "sector_known_pct": 62.1
+  "sector_known_pct": 62.2
  }
 }

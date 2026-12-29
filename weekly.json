@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 383,
+ "current_total": 384,
  "previous_total": 843,
- "change_pct": -54.6,
+ "change_pct": -54.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -147,15 +147,15 @@
    "diff": 5
   },
   {
-   "name": "majinahanashi",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "nitrogen",
-   "current": 4,
-   "previous": 0,
+   "name": "booba project",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   }
  ],
@@ -197,27 +197,27 @@
    "diff": 5
   },
   {
-   "name": "Hong Kong",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 5,
-   "diff": 3
+   "name": "Hong Kong",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "Austria",
    "current": 3,
    "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "China",
+   "current": 8,
+   "previous": 5,
    "diff": 3
   }
  ],
@@ -247,9 +247,9 @@
    "diff": 1
   },
   {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
+   "name": "Transportation",
+   "current": 16,
+   "previous": 15,
    "diff": 1
   },
   {
@@ -259,10 +259,10 @@
    "diff": 1
   },
   {
-   "name": "Transportation",
-   "current": 15,
-   "previous": 15,
-   "diff": 0
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
    "name": "Legal",
