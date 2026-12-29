@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2260,
+ "current_total": 2263,
  "previous_total": 1223,
- "change_pct": 84.8,
+ "change_pct": 85.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 113
+   "count": 114
   },
   {
    "name": "medusalocker",
@@ -40,7 +40,7 @@
   },
   {
    "name": "rhysida",
-   "count": 40
+   "count": 41
   },
   {
    "name": "alduin",
@@ -106,9 +106,9 @@
   },
   {
    "name": "qilin",
-   "current": 113,
+   "current": 114,
    "previous": 75,
-   "diff": 38
+   "diff": 39
   },
   {
    "name": "m3rx",
@@ -141,15 +141,15 @@
    "diff": 25
   },
   {
-   "name": "booba project",
-   "current": 39,
-   "previous": 16,
-   "diff": 23
-  },
-  {
    "name": "wasp",
    "current": 23,
    "previous": 0,
+   "diff": 23
+  },
+  {
+   "name": "booba project",
+   "current": 39,
+   "previous": 16,
    "diff": 23
   },
   {
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 210,
+   "current": 211,
    "previous": 0,
-   "diff": 210
+   "diff": 211
   },
   {
    "name": "GB",
@@ -179,16 +179,16 @@
    "diff": 59
   },
   {
+   "name": "US",
+   "current": 508,
+   "previous": 477,
+   "diff": 31
+  },
+  {
    "name": "CH",
    "current": 43,
    "previous": 12,
    "diff": 31
-  },
-  {
-   "name": "US",
-   "current": 506,
-   "previous": 477,
-   "diff": 29
   },
   {
    "name": "Germany",
@@ -203,15 +203,15 @@
    "diff": 26
   },
   {
-   "name": "Brazil",
-   "current": 21,
-   "previous": 0,
-   "diff": 21
-  },
-  {
    "name": "BR",
    "current": 37,
    "previous": 16,
+   "diff": 21
+  },
+  {
+   "name": "Brazil",
+   "current": 21,
+   "previous": 0,
    "diff": 21
   },
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 470,
+   "current": 469,
    "previous": 1,
-   "diff": 469
+   "diff": 468
   },
   {
    "name": "Healthcare",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Not Found",
-   "current": 179,
+   "current": 181,
    "previous": 122,
-   "diff": 57
+   "diff": 59
   },
   {
    "name": "Retail & E-Commerce",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Technology",
-   "current": 171,
+   "current": 172,
    "previous": 139,
-   "diff": 32
+   "diff": 33
   }
  ],
  "new_groups": [

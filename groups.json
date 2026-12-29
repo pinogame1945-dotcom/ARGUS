@@ -1,13 +1,13 @@
 [
  {
   "name": "qilin",
-  "total": 2385,
+  "total": 2386,
   "first_seen": "2022-10-08",
   "last_seen": "2026-12-29",
   "top_countries": [
    [
     "US",
-    850
+    851
    ],
    [
     "GB",
@@ -37,7 +37,7 @@
    ],
    [
     "Technology",
-    231
+    232
    ],
    [
     "Retail & E-Commerce",
@@ -883,13 +883,13 @@
  },
  {
   "name": "rhysida",
-  "total": 383,
+  "total": 384,
   "first_seen": "2023-06-17",
   "last_seen": "2026-12-29",
   "top_countries": [
    [
     "US",
-    70
+    71
    ],
    [
     "DE",
@@ -10539,6 +10539,48 @@
   ]
  },
  {
+  "name": "obsoft",
+  "total": 6,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "AE",
+    1
+   ],
+   [
+    "UAE",
+    1
+   ],
+   [
+    "South Korea",
+    1
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    2
+   ],
+   [
+    "Retail & E-Commerce",
+    1
+   ],
+   [
+    "Real Estate",
+    1
+   ],
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
   "name": "osiris2026",
   "total": 6,
   "first_seen": "2026-12-15",
@@ -11078,44 +11120,6 @@
    ],
    [
     "Healthcare",
-    1
-   ]
-  ]
- },
- {
-  "name": "obsoft",
-  "total": 5,
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "AE",
-    1
-   ],
-   [
-    "UAE",
-    1
-   ],
-   [
-    "South Korea",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
-    1
-   ],
-   [
-    "Not Found",
-    1
-   ],
-   [
-    "Real Estate",
-    1
-   ],
-   [
-    "Education",
     1
    ]
   ]

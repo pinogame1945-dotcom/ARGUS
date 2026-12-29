@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T18:25:51.950136+00:00",
+ "generated_at": "2026-12-29T20:23:03.863935+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32265,
-  "recent_30d": 2260,
+  "total": 32268,
+  "recent_30d": 2263,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 113
+    "count": 114
    },
    {
     "name": "medusalocker",
@@ -39,7 +39,7 @@
    },
    {
     "name": "rhysida",
-    "count": 40
+    "count": 41
    },
    {
     "name": "alduin",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 716
+    "count": 719
    },
    {
     "name": "不明",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 649
+    "count": 650
    },
    {
     "name": "医療",
@@ -147,7 +147,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 171
+    "count": 172
    },
    {
     "name": "小売・EC",
@@ -175,7 +175,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 49
+    "count": 50
    },
    {
     "name": "エネルギー・公益",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2189
+    "count": 2192
    }
   ],
   "jp_total": 215,
   "country_known_pct": 74.7,
-  "sector_known_pct": 79.2
+  "sector_known_pct": 79.3
  },
  "commercial_ok_only": {
-  "total": 17159,
-  "recent_30d": 1201,
+  "total": 17160,
+  "recent_30d": 1202,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 335
+    "count": 336
    },
    {
     "name": "ドイツ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 491
+    "count": 492
    },
    {
     "name": "医療",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1201
+    "count": 1202
    }
   ],
   "jp_total": 5,
-  "country_known_pct": 62.4,
-  "sector_known_pct": 63.5
+  "country_known_pct": 62.5,
+  "sector_known_pct": 63.6
  }
 }
