@@ -1,7 +1,122 @@
 {
- "generated_at": "2026-12-29T14:22:45.947501+00:00",
- "total": 205,
+ "generated_at": "2026-12-29T14:44:09.733156+00:00",
+ "total": 208,
  "articles": [
+  {
+   "id": "20261229-023",
+   "title": "トレファクのEC決済画面が3度改ざん　1,951件の決済情報漏えいのおそれ、カード非保持化でも被害リスク",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "トレジャー・ファクトリーのECサイト2件で注文・決済画面の改ざんが判明した。カード情報を含む1,261件とその他の決済690件に漏えいのおそれがある。",
+   "tags": [
+    "e-commerce",
+    "data-breach",
+    "payment-security",
+    "japan"
+   ],
+   "sources": [
+    {
+     "name": "トレジャー・ファクトリー：12月29日付適時開示",
+     "url": "https://tdnet-pdf.kabutan.jp/20261229/140120261229504936.pdf#page=1"
+    },
+    {
+     "name": "TREFAC FASHION：顧客向け告知（12月29日）",
+     "url": "https://www.trefac.jp/"
+    },
+    {
+     "name": "トレファクONLINE：顧客向け告知・決済停止案内",
+     "url": "https://ec.treasure-f.com/top"
+    }
+   ],
+   "created_at": "2026-12-29T21:02:42+09:00",
+   "updated_at": "2026-12-29T21:02:42+09:00",
+   "published_at": "2026-12-29T23:43:16+09:00",
+   "html": "<p>トレジャー・ファクトリーは12月29日、通販サイト「トレファクONLINE」と「TREFAC FASHION」の注文・決済画面が不正アクセスで改変されたと発表した。計1,951件の決済に関する個人情報が漏えいした可能性があり、うち1,261件はカード情報を含む。別途、顧客1人分の情報がデータベースから読み出されたことを確認した。</p>\n<h2 id=\"サイト更新後も改ざんが再発\">サイト更新後も改ざんが再発</h2>\n<p>12月7日にWebサーバーの脆弱性を悪用した侵入があり、16日までに注文・決済画面が3度改ざんされた。通常のサイト更新によって不正なプログラムは正規のものに置き換わったが、再び改変されていた。25日の自主点検で不審なファイルを発見したため、調査に至った。</p>\n<p>対象は7～10日、10～14日、16日の各改ざん期間中の決済で、正確な時間帯はサイトごとに異なる。TREFAC FASHIONはPC版が対象である。カード番号、有効期限、セキュリティコード、配送先や連絡先などが影響範囲に含まれる。改ざんされたプログラムと外部送信に関する記録が残っていないため、決済画面からの実際の流出は特定できていない。</p>\n<h2 id=\"カード情報をサーバーに保存しないECの監視\">カード情報をサーバーに保存しないECの監視</h2>\n<p>両サイトはカード情報を自社サーバーに保管しない決済方式を採用していたが、利用者が入力する画面自体が改ざんされた。EC運営者には、保存データの保護に加え、決済画面のスクリプトの変更管理と改ざん検知が重要となる。通常更新でファイルが上書きされる環境では、変更履歴や検知時の証拠を別途保存することも有効である。</p>\n<p>同社は26日未明までに脆弱性の修正などを行い、28日からカード決済を停止した。外部専門機関による調査を予定しており、再開日は未定である。対象者には29日中に個別連絡する方針で、カード決済利用者には明細を確認するよう求めている。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://tdnet-pdf.kabutan.jp/20261229/140120261229504936.pdf#page=1\" rel=\"noopener\">トレジャー・ファクトリー：12月29日付適時開示</a></li><li><a href=\"https://www.trefac.jp/\" rel=\"noopener\">TREFAC FASHION：顧客向け告知（12月29日）</a></li><li><a href=\"https://ec.treasure-f.com/top\" rel=\"noopener\">トレファクONLINE：顧客向け告知・決済停止案内</a></li></ul>"
+  },
+  {
+   "id": "20261229-024",
+   "title": "mailcowのSOGoで認証不要のファイル読み取りが悪用　全メールボックスへのアクセスを防ぐ緊急更新",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "mailcowが12月28日に緊急修正版2026-12bを公開した。標準で有効なSOGoの認証不要ファイル読み取りにより、全メールボックスが影響を受けるおそれがあり、悪用の報告も受けている。",
+   "tags": [
+    "mailcow",
+    "SOGo",
+    "Dovecot",
+    "email-security"
+   ],
+   "sources": [
+    {
+     "name": "mailcow：2026-12bリリース告知",
+     "url": "https://mailcow.email/posts/2026/release-2026-12/"
+    },
+    {
+     "name": "mailcow：2026-12bリリース",
+     "url": "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b"
+    },
+    {
+     "name": "mailcow：SOGo認証の技術文書",
+     "url": "https://docs.mailcow.email/troubleshooting/debug-admin_login_sogo/"
+    },
+    {
+     "name": "mailcow：更新手順",
+     "url": "https://docs.mailcow.email/maintenance/update/"
+    }
+   ],
+   "created_at": "2026-12-29T22:00:16+09:00",
+   "updated_at": "2026-12-29T22:00:16+09:00",
+   "published_at": "2026-12-29T23:43:16+09:00",
+   "html": "<p>オープンソースのメールサーバー基盤mailcowは12月28日、Webメール機能SOGoの重大な脆弱性を修正した2026-12bを公開した。ログインしていない第三者がSOGoのコンテナ内のファイルを読み取ることができ、サーバー上のすべてのメールボックスへの不正アクセスにつながるおそれがある。開発チームは既に悪用の報告を受けているとして、緊急更新を求めている。</p>\n<h2 id=\"メールボックス単位の認証を越える影響\">メールボックス単位の認証を越える影響</h2>\n<p>SOGoはメール閲覧に加え、予定表や連絡先の同期を担う。mailcowでは標準で有効となっている。今回の弱点は通常のメール閲覧権限を持たない第三者によるファイル読み取りである。SOGoとメールストレージを管理するDovecotの間では、複数のメールボックスにアクセスできる内部認証情報が使われているため、SOGo側の情報漏えいが個々の利用者の権限を越えた侵害に結びつく。</p>\n<p>mailcowは悪用の報告を受けたと公表したが、被害サーバー数や実際に閲覧されたメールの範囲は明らかにしていない。組織のメール基盤を共同利用する環境では、単一ユーザーのパスワード漏えいより広い範囲を調査対象とする必要がある。</p>\n<h2 id=\"12月の更新済み環境も対象\">12月の更新済み環境も対象</h2>\n<p>12月16日の2026-12と17日の2026-12aには今回の修正が含まれていない。SOGoの開発元では修正コードが既に公開されていたものの、mailcowの発表時点では修正版の正式リリースが出ていなかった。このためmailcow側で修正を取り込み、2026-12bにSOGoのファイル読み取り対策とDovecotの内部特権認証の制限を導入した。</p>\n<h2 id=\"対応策\">対応策</h2>\n<p>SOGoを有効にしているmailcow環境は2026-12bに更新する。固定のDovecotマスターパスワードを設定している場合、開発チームは更新後の変更も求めている。</p>\n<p>即時更新できない場合は、SOGoの無効化または公式告知に示されたnginxのリクエスト制限を検討する。SOGoを停止するとWebメールのほか、CalDAV・CardDAV・ActiveSyncによる同期にも影響する。利用者への案内と代替のメール利用方法を準備したうえで実施する。</p>\n<p>外部公開していたサーバーではWebアクセスとメール認証の記録を保全し、異常なファイル読み取りや通常とは異なるメールボックスへのアクセスがなかったか調査する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://mailcow.email/posts/2026/release-2026-12/\" rel=\"noopener\">mailcow：2026-12bリリース告知</a></li><li><a href=\"https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b\" rel=\"noopener\">mailcow：2026-12bリリース</a></li><li><a href=\"https://docs.mailcow.email/troubleshooting/debug-admin_login_sogo/\" rel=\"noopener\">mailcow：SOGo認証の技術文書</a></li><li><a href=\"https://docs.mailcow.email/maintenance/update/\" rel=\"noopener\">mailcow：更新手順</a></li></ul>"
+  },
+  {
+   "id": "20261229-025",
+   "title": "AIエージェントUI-TARSのMCPサーバーで認証不要のコマンド実行が悪用　npm配布版に修正未反映",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ByteDanceのUI-TARS Desktopに含まれるMCPサーバーの認証欠如が悪用されている。ソースの修正はnpm配布版に反映されておらず、実行中のサーバーの停止や通信方式の変更が必要だ。",
+   "tags": [
+    "MCP",
+    "AI",
+    "UI-TARS",
+    "CVE-2026-81735",
+    "npm"
+   ],
+   "sources": [
+    {
+     "name": "Pluto Security：12月28日の調査報告",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+    },
+    {
+     "name": "VulnCheck：CVE-2026-81735",
+     "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution"
+    },
+    {
+     "name": "ByteDance：UI-TARS Desktopリポジトリ",
+     "url": "https://github.com/bytedance/UI-TARS-desktop"
+    },
+    {
+     "name": "ByteDance：修正の取り込み記録",
+     "url": "https://github.com/bytedance/UI-TARS-desktop/pull/1918"
+    },
+    {
+     "name": "MCP TypeScript SDK：DNSリバインディング対策の勧告",
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-w48q-cv73-mx4w"
+    }
+   ],
+   "created_at": "2026-12-29T23:05:06+09:00",
+   "updated_at": "2026-12-29T23:05:06+09:00",
+   "published_at": "2026-12-29T23:43:16+09:00",
+   "html": "<p>ByteDanceのUI-TARS Desktopに含まれるMCPサーバーの認証欠如が悪用されている。ソースの修正はnpm配布版に反映されておらず、実行中のサーバーの停止や通信方式の変更が必要だ。</p>\n<h2 id=\"AIの操作権限がネットワーク上に露出\">AIの操作権限がネットワーク上に露出</h2>\n<p>セキュリティ企業Pluto Securityは12月28日、ByteDanceのオープンソースAIエージェントUI-TARS Desktopに関連する脆弱性の調査結果を公表した。VulnCheckはCVE-2026-81735を悪用確認済みの脆弱性データベースに追加している。CVSS v4.0は10.0である。</p>\n<p>対象のMCPサーバーは、AIに端末上のコマンド実行やファイル操作などの機能を提供する。問題のHTTP通信方式では、接続先を端末内に限定するつもりでも、既定の設定によって外部のネットワークから接続できる状態になり得る。コマンド実行とファイル操作を担うサーバーに認証がないため、接続可能な第三者は実行ユーザーの権限で端末を操作できる。</p>\n<p>Pluto Securityによると、同脆弱性は12月26日にVulnCheckの悪用確認済みリストに登録された。悪用による具体的な被害組織や件数は公表されていない。</p>\n<h2 id=\"ソースと配布パッケージに差\">ソースと配布パッケージに差</h2>\n<p>7月1日にGitHub上で接続の既定範囲を端末内に限定する修正が取り込まれた。しかしPluto Securityの12月28日の調査では、npmの最新版にも旧コードが残っていた。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>対象パッケージ</th><th>12月28日時点のnpm最新版</th></tr></thead><tbody><tr><td>mcp-http-server</td><td>1.2.4</td></tr><tr><td>@agent-infra/mcp-server-commands</td><td>1.2.29</td></tr><tr><td>@agent-infra/mcp-server-filesystem</td><td>1.2.29</td></tr></tbody></table></div>\n<p>共通ライブラリの修正前後でバージョン番号が1.2.4のままであるため、バージョン番号による照合では修正済みのソースと未修正の配布物を区別できない。リポジトリは既にアーカイブされている。</p>\n<p>また、同社は端末内に接続を限定しても、ブラウザー経由でローカルのHTTPサーバーにアクセスされるDNSリバインディングへの保護が不足していると報告した。</p>\n<h2 id=\"開発端末の実行状況を確認\">開発端末の実行状況を確認</h2>\n<p>UI-TARS関連のMCPサーバーを利用する組織では、HTTPで起動しているプロセス、依存パッケージ、開発ツールのキャッシュを確認する。HTTP通信を停止し、標準入出力（stdio）による端末内の連携へ変更するか、利用を停止する。HTTPが必要なシステムでは、接続範囲の制限に加えて認証と接続元の検証を実装した代替手段への移行を検討する。</p>\n<p>外部から接続可能だった端末は、不審な子プロセスやファイル更新、外部通信を調べ、実行ユーザーがアクセス可能だったSSH鍵、クラウド認証情報、APIトークンを必要に応じ失効・再発行する。特に開発端末では、端末の操作権限を通じてソース管理やクラウド環境にも影響が及ぶおそれがある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://pluto.security/blog/cvss-10-in-bytedance/\" rel=\"noopener\">Pluto Security：12月28日の調査報告</a></li><li><a href=\"https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution\" rel=\"noopener\">VulnCheck：CVE-2026-81735</a></li><li><a href=\"https://github.com/bytedance/UI-TARS-desktop\" rel=\"noopener\">ByteDance：UI-TARS Desktopリポジトリ</a></li><li><a href=\"https://github.com/bytedance/UI-TARS-desktop/pull/1918\" rel=\"noopener\">ByteDance：修正の取り込み記録</a></li><li><a href=\"https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-w48q-cv73-mx4w\" rel=\"noopener\">MCP TypeScript SDK：DNSリバインディング対策の勧告</a></li></ul>"
+  },
   {
    "id": "20261229-020",
    "title": "アルファの販促システム侵害、249企画・3万340人の情報流出と判断　電子ギフト3万1,759件も",

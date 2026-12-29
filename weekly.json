@@ -69,15 +69,15 @@
  ],
  "group_contribution": [
   {
-   "name": "qilin",
-   "current": 34,
-   "previous": 11,
-   "diff": 23
-  },
-  {
    "name": "wasp",
    "current": 23,
    "previous": 0,
+   "diff": 23
+  },
+  {
+   "name": "qilin",
+   "current": 34,
+   "previous": 11,
    "diff": 23
   },
   {
@@ -111,13 +111,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -129,12 +129,6 @@
    "diff": 7
   },
   {
-   "name": "vexy",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "paradox",
    "current": 5,
    "previous": 0,
@@ -142,6 +136,12 @@
   },
   {
    "name": "vexy ransomware",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -209,15 +209,15 @@
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 5,
+   "name": "Australia",
+   "current": 4,
+   "previous": 1,
    "diff": 3
   },
   {
-   "name": "UAE",
-   "current": 3,
-   "previous": 0,
+   "name": "China",
+   "current": 8,
+   "previous": 5,
    "diff": 3
   }
  ],
@@ -241,6 +241,12 @@
    "diff": 4
   },
   {
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
+   "diff": 1
+  },
+  {
    "name": "Transportation",
    "current": 16,
    "previous": 15,
@@ -250,12 +256,6 @@
    "name": "Software Development",
    "current": 1,
    "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Healthcare",
-   "current": 58,
-   "previous": 57,
    "diff": 1
   },
   {

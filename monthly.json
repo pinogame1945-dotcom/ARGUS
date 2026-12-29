@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -153,9 +153,9 @@
    "diff": 20
   },
   {
-   "name": "emperador",
-   "current": 23,
-   "previous": 4,
+   "name": "exodus",
+   "current": 19,
+   "previous": 0,
    "diff": 19
   }
  ],
@@ -265,9 +265,9 @@
    "diff": 37
   },
   {
-   "name": "Manufacturing",
-   "current": 210,
-   "previous": 178,
+   "name": "Technology",
+   "current": 171,
+   "previous": 139,
    "diff": 32
   },
   {
@@ -277,9 +277,9 @@
    "diff": 32
   },
   {
-   "name": "Technology",
-   "current": 171,
-   "previous": 139,
+   "name": "Manufacturing",
+   "current": 210,
+   "previous": 178,
    "diff": 32
   }
  ],

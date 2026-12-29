@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:22:45.027681+00:00",
+ "generated_at": "2026-12-29T14:44:08.670716+00:00",
  "total": 1870,
  "recent_7d": 9,
  "items": [
@@ -13,7 +13,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
    "ransomware": "Unknown",
-   "epss": 0.01991,
+   "epss": 0.02665,
    "summary_ja": "SonicWall SMA1000シリーズの管理コンソールREST APIに認証回避の脆弱性があり、管理インターフェースに到達できる認証なしのリモート攻撃者が機器設定を読み取り、セキュリティ関連設定を変更できる。SSHにも到達できる場合は基盤OSの乗っ取りにつながる恐れがある。"
   },
   {
@@ -26,7 +26,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
    "ransomware": "Unknown",
-   "epss": 0.02231,
+   "epss": 0.08812,
    "summary_ja": "Six Apart Movable TypeのListing Frameworkにコードインジェクションの脆弱性があり、認証なしのリモート攻撃者がサーバー上で任意のPerlコードを実行できる恐れがある。"
   },
   {
@@ -39,7 +39,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
    "ransomware": "Unknown",
-   "epss": 0.00584,
+   "epss": 0.01396,
    "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）に重要な機能に対する認証欠如の脆弱性があり、認証なしのリモート攻撃者が当該アプリケーションを経由して、通常は到達できないネットワークやホストへTCP接続できる恐れがある。"
   },
   {
@@ -663,7 +663,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
    "ransomware": "Unknown",
-   "epss": 0.99906,
+   "epss": 0.98558,
    "summary_ja": "Microsoft Windows IISにおけるパス等価性の不適切な解決により、認証なしの攻撃者がネットワーク経由でコードを実行できる脆弱性。悪用にはASP.NET Forms認証と構成ベースのアクセス制限を使う対象アプリケーションが必要。"
   },
   {
@@ -1144,7 +1144,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "ransomware": "Unknown",
-   "epss": 0.71864,
+   "epss": 0.99476,
    "summary_ja": "Apache Axisの安全でないリフレクションにより、認証なしのリモート攻撃者が細工したSOAP Faultメッセージで、クラスパス上に適切なクラスがある場合に攻撃者指定のクラスを読み込み生成させ、任意のコードを実行できる脆弱性。対象製品はサポート終了の可能性があり、使用中止または移行が推奨されている。"
   },
   {
