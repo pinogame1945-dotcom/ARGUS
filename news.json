@@ -1,7 +1,130 @@
 {
- "generated_at": "2026-12-29T10:22:42.278821+00:00",
- "total": 202,
+ "generated_at": "2026-12-29T11:44:53.713976+00:00",
+ "total": 205,
  "articles": [
+  {
+   "id": "20261229-020",
+   "title": "アルファの販促システム侵害、249企画・3万340人の情報流出と判断　電子ギフト3万1,759件も",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "販促支援会社アルファが12月28日の第三報で、複数の脆弱性を悪用した侵害による情報流出の対象を3万340人と判断した。電子ギフトコードは3万1,759件が流出し、一部の不正使用を確認。新環境での再構築を進める。",
+   "tags": [
+    "\"アルファ\"",
+    "\"情報漏えい\"",
+    "\"電子ギフト\"",
+    "\"APIキー\""
+   ],
+   "sources": [
+    {
+     "name": "アルファ：不正アクセスに関する第三報（12月28日）",
+     "url": "https://www.popalpha.co.jp/news/post-5366/"
+    },
+    {
+     "name": "アルファ：第二報（12月24日）",
+     "url": "https://www.popalpha.co.jp/news/post-5335/"
+    },
+    {
+     "name": "アルファ：問い合わせ窓口（12月28日）",
+     "url": "https://www.popalpha.co.jp/news/post-5354/"
+    }
+   ],
+   "created_at": "2026-12-29T18:01:50+09:00",
+   "updated_at": "2026-12-29T18:01:50+09:00",
+   "published_at": "2026-12-29T20:44:02+09:00",
+   "html": "<p>販促支援会社のアルファは12月28日、キャンペーンシステムへの不正アクセスに関する第三報を公表した。27日に受領した外部専門機関の調査結果を踏まえ、249件のキャンペーンで応募者ら3万340人の個人情報が流出したと判断した。電子ギフトコードの流出総数も3万1,759件に上り、一部が第三者に不正使用されたことを確認している。</p>\n<h2 id=\"複数の脆弱性が悪用\">複数の脆弱性が悪用</h2>\n<p>24日の第二報では、247件のキャンペーンで2万3,548人分の入力記録が読み出されたことと、特定の1企画の応募データ1万件が流出したことを別々に公表していた。今回は重複の除外と追加調査を経た人数である。氏名や連絡先、アンケート回答、レシート画像などが対象となり、システム内部で利用者を識別するLINEユーザーIDも別途流出した。</p>\n<p>同社は複数の脆弱性が組み合わせて悪用されたことを確認した。ギフト発行用APIキーに加え、LINE連携、管理画面、データベースなどの認証情報も流出している。特に同じ認証情報を利用する関連キャンペーンにも影響が及ぶため、個別の企画を停止するだけでなく、共有する連携設定全体の確認が必要となる。</p>\n<h2 id=\"新環境で再構築へ\">新環境で再構築へ</h2>\n<p>ギフト発行用APIキーは16日中に変更済みで、その他の認証情報も失効・再発行を進めている。同社は対象サーバーの停止を継続し、既存環境を再公開せず、新たな環境に再構築したうえでシステム全体の脆弱性診断を実施する。</p>\n<p>最終的な対象範囲は2027年1月に改めて公表する予定である。電子ギフトの不正使用によって当選者が利用できなかった場合の救済受付も開始した。年末年始の問い合わせは同社公式の案内ページから確認できる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.popalpha.co.jp/news/post-5366/\" rel=\"noopener\">アルファ：不正アクセスに関する第三報（12月28日）</a></li><li><a href=\"https://www.popalpha.co.jp/news/post-5335/\" rel=\"noopener\">アルファ：第二報（12月24日）</a></li><li><a href=\"https://www.popalpha.co.jp/news/post-5354/\" rel=\"noopener\">アルファ：問い合わせ窓口（12月28日）</a></li></ul>"
+  },
+  {
+   "id": "20261229-021",
+   "title": "GTNの家賃保証システムで契約者情報4万1,400件流出　年末年始は全機能を停止",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "GTNのHONESTで契約者情報4万1,400件が流出し、契約関連データへの不正操作6件も確認された。12月28日に対象者へのメール通知完了を公表し、年末年始は全機能を停止する。",
+   "tags": [
+    "\"GTN\"",
+    "\"情報漏えい\"",
+    "\"不正アクセス\"",
+    "\"二段階認証\""
+   ],
+   "sources": [
+    {
+     "name": "GTN：第三報（12月28日）",
+     "url": "https://www.gtn.co.jp/news/20261228"
+    },
+    {
+     "name": "GTN：第二報（12月25日）",
+     "url": "https://www.gtn.co.jp/news/20261225"
+    },
+    {
+     "name": "GTN：第一報（12月18日）",
+     "url": "https://www.gtn.co.jp/news/20261218"
+    },
+    {
+     "name": "GTN：二段階認証導入と契約書ダウンロード機能の移設",
+     "url": "https://www.gtn.co.jp/news/20261224"
+    },
+    {
+     "name": "GTN：年末年始の稼働停止",
+     "url": "https://www.gtn.co.jp/news/20261224-2"
+    }
+   ],
+   "created_at": "2026-12-29T19:00:10+09:00",
+   "updated_at": "2026-12-29T19:00:10+09:00",
+   "published_at": "2026-12-29T20:44:02+09:00",
+   "html": "<p>グローバルトラストネットワークス（GTN）は12月28日、家賃保証事業の不動産会社向け業務システム「HONEST」の侵害について、連絡先メールアドレスを把握している対象者への個別通知を終えたと発表した。25日の調査報告によると、契約者情報4万1,400件の漏えいと、契約関連データへの不正操作6件が確認されている。</p>\n<h2 id=\"従業員アカウントを不正利用\">従業員アカウントを不正利用</h2>\n<p>12月10日に不審なアクセスが発生し、翌11日にGTNは該当アカウントを停止した。その後、14日夜から15日朝にかけて従業員アカウントが不正利用され、情報が流出した。認証情報を第三者が入手した経緯は調査中である。</p>\n<p>漏えいした契約者情報には氏名、物件名と部屋番号、賃料・管理費の請求情報などが含まれる。うち349人では住所や12月分の支払状況にも流出のおそれがある。別の契約者103人の情報と、個人の賃貸人40人の振込先口座情報なども漏えいの可能性がある。GTNによると、不正なデータ操作6件による実害や流出情報の不正利用は確認されていない。</p>\n<h2 id=\"取引先の認証も強化\">取引先の認証も強化</h2>\n<p>GTNは従業員の接続元と利用者を制限し、代理店・仲介会社のアカウントには24日からメールの認証コードを用いる二段階認証を導入した。契約書ダウンロード機能もログイン後の画面へ移している。取引先は継続して受信可能な認証用メールアドレスを登録し、初回ログイン時にパスワードを再設定する必要がある。</p>\n<p>安全確保のため、HONESTは12月29日19時から2027年1月4日10時まで全機能を停止する。通常時も当面は19時から翌10時まで利用できない。不動産会社は年末年始の契約業務や問い合わせの対応方法を事前に確認しておきたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.gtn.co.jp/news/20261228\" rel=\"noopener\">GTN：第三報（12月28日）</a></li><li><a href=\"https://www.gtn.co.jp/news/20261225\" rel=\"noopener\">GTN：第二報（12月25日）</a></li><li><a href=\"https://www.gtn.co.jp/news/20261218\" rel=\"noopener\">GTN：第一報（12月18日）</a></li><li><a href=\"https://www.gtn.co.jp/news/20261224\" rel=\"noopener\">GTN：二段階認証導入と契約書ダウンロード機能の移設</a></li><li><a href=\"https://www.gtn.co.jp/news/20261224-2\" rel=\"noopener\">GTN：年末年始の稼働停止</a></li></ul>"
+  },
+  {
+   "id": "20261229-022",
+   "title": "Pexip Infinityの会議ノードに認証不要のコード実行リスク　11月の修正版も再更新が必要",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Pexip Infinityの会議ノードには認証不要のコード実行につながる脆弱性があり、11月修正版も12月の別の2件に影響される。42.2への更新と全ノードの確認が必要となる。",
+   "tags": [
+    "\"Pexip Infinity\"",
+    "\"CVE-2026-138599\"",
+    "\"CVE-2026-156884\"",
+    "\"CVE-2026-138585\"",
+    "\"脆弱性\""
+   ],
+   "sources": [
+    {
+     "name": "Pexip：セキュリティ情報",
+     "url": "https://docs.pexip.com/admin/security_bulletins.htm"
+    },
+    {
+     "name": "CVE Program：CVE-2026-138599",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138599.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-138588",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138588.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-145753",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145753.json"
+    },
+    {
+     "name": "Pexip：42.2へのアップグレード手順",
+     "url": "https://docs.pexip.com/admin/upgrading.htm"
+    },
+    {
+     "name": "Pexip：バージョン42の変更点",
+     "url": "https://docs.pexip.com/admin/whats_new.htm"
+    }
+   ],
+   "created_at": "2026-12-29T20:00:09+09:00",
+   "updated_at": "2026-12-29T20:00:09+09:00",
+   "published_at": "2026-12-29T20:44:02+09:00",
+   "html": "<p>ビデオ会議基盤Pexip Infinityで、会議の音声・映像処理や接続を担うConferencing Nodeに複数の重大な脆弱性が見つかっている。12月28日に公表されたCVE-2026-138599は、認証を受けていない第三者がネットワーク経由でコードを実行できる脆弱性で、CVSS 3.1は9.8である。さらに12月のベンダー勧告では、11月の修正版にも残る別の脆弱性2件について、追加更新を求めている。</p>\n<h2 id=\"会議ノードそのものが攻撃対象\">会議ノードそのものが攻撃対象</h2>\n<p>CVE-2026-138599は外部から受け取った入力の検証に不備があり、メモリの許容範囲外への書き込みが発生する。悪用されると会議ノード上で一般ユーザー権限のコード実行が可能となる。同じ11月勧告には、ノード内でコードを実行できる攻撃者がroot権限を取得できるCVE-2026-138588（7.8）も含まれる。</p>\n<p>Pexipは12月、入力検証の不備によるサービス停止やコード実行につながるCVE-2026-156884（9.8）とCVE-2026-138585を公表した。外部から接続できる会議ノードは優先して更新する必要がある。ベンダー勧告ではこれらの実際の悪用に関する報告は示されていない。</p>\n<h2 id=\"修正版と影響範囲\">修正版と影響範囲</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>脆弱性</th><th>影響を受ける版</th><th>修正版</th></tr></thead><tbody><tr><td>CVE-2026-138599、138588</td><td>41.2未満、42.0</td><td>41.2、42.1</td></tr><tr><td>CVE-2026-156884、138585</td><td>41.3未満、42.0、42.1</td><td>41.3、42.2</td></tr><tr><td>CVE-2026-138584（通信処理のリソース消費によるDoS）</td><td>42.2未満</td><td>42.2</td></tr><tr><td>CVE-2026-145753（旧Webapp2の会議チャット）</td><td>42.1未満</td><td>42.1</td></tr></tbody></table></div>\n<p>旧Webapp2のCVE-2026-145753は、チャットの表示処理の不備により別の会議参加者のブラウザー内でコードを実行できる。Webapp3への移行やチャット機能の無効化が対策となる。</p>\n<h2 id=\"更新は会議ノード単位で確認する\">更新は会議ノード単位で確認する</h2>\n<p>上記すべてへの対応には42.2への更新が必要である。12月のコード実行につながる2件について、Pexipは代替の緩和策を案内していない。管理用のManagement Nodeは信頼できるネットワークと管理者からのみアクセスできる構成に見直す。</p>\n<p>41.x以降からは42.2に直接更新できるが、35.1～40.xでは41.2を経由する。更新中は異なるバージョンのノードが混在して会議が分断される場合があり、39.x・40.x・41.0からの更新では通話中のノードが再起動される可能性もある。保守時間を確保し、管理ノードと全会議ノードの更新状態・導入済みバージョンを確認することが重要である。Microsoft Teams連携用のTeams Connectorを運用する場合、同じバージョンに更新する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://docs.pexip.com/admin/security_bulletins.htm\" rel=\"noopener\">Pexip：セキュリティ情報</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138599.json\" rel=\"noopener\">CVE Program：CVE-2026-138599</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138588.json\" rel=\"noopener\">CVE Program：CVE-2026-138588</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145753.json\" rel=\"noopener\">CVE Program：CVE-2026-145753</a></li><li><a href=\"https://docs.pexip.com/admin/upgrading.htm\" rel=\"noopener\">Pexip：42.2へのアップグレード手順</a></li><li><a href=\"https://docs.pexip.com/admin/whats_new.htm\" rel=\"noopener\">Pexip：バージョン42の変更点</a></li></ul>"
+  },
   {
    "id": "20261229-017",
    "title": "NTT西日本の証明書発行サービスから9大学・約12万人の証明書が流出　年末年始も再開未定",

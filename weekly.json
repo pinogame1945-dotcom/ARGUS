@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 386,
+ "current_total": 387,
  "previous_total": 843,
- "change_pct": -54.2,
+ "change_pct": -54.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -75,15 +75,15 @@
    "diff": 23
   },
   {
-   "name": "exodus",
-   "current": 19,
-   "previous": 0,
-   "diff": 19
-  },
-  {
    "name": "qilin",
    "current": 30,
    "previous": 11,
+   "diff": 19
+  },
+  {
+   "name": "exodus",
+   "current": 19,
+   "previous": 0,
    "diff": 19
   },
   {
@@ -111,13 +111,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -129,7 +129,7 @@
    "diff": 7
   },
   {
-   "name": "vexy",
+   "name": "vexy ransomware",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -141,21 +141,21 @@
    "diff": 5
   },
   {
-   "name": "vexy ransomware",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
-   "current": 4,
-   "previous": 0,
+   "name": "falcon",
+   "current": 6,
+   "previous": 2,
    "diff": 4
   },
   {
-   "name": "lockbit5",
-   "current": 8,
-   "previous": 4,
+   "name": "team13",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -197,15 +197,15 @@
    "diff": 5
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "Hong Kong",
    "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
@@ -215,9 +215,9 @@
    "diff": 3
   },
   {
-   "name": "Austria",
-   "current": 3,
-   "previous": 0,
+   "name": "China",
+   "current": 8,
+   "previous": 5,
    "diff": 3
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 3
   },
   {
-   "name": "Transportation",
-   "current": 16,
-   "previous": 15,
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
    "diff": 1
   },
   {
-   "name": "Software Development",
-   "current": 1,
-   "previous": 0,
+   "name": "Transportation",
+   "current": 16,
+   "previous": 15,
    "diff": 1
   },
   {
@@ -259,16 +259,10 @@
    "diff": 1
   },
   {
-   "name": "Healthcare",
-   "current": 58,
-   "previous": 57,
+   "name": "Software Development",
+   "current": 1,
+   "previous": 0,
    "diff": 1
-  },
-  {
-   "name": "Insurance",
-   "current": 0,
-   "previous": 1,
-   "diff": -1
   },
   {
    "name": "Legal",
@@ -280,6 +274,12 @@
    "name": "Government & Defense",
    "current": 19,
    "previous": 20,
+   "diff": -1
+  },
+  {
+   "name": "Insurance",
+   "current": 0,
+   "previous": 1,
    "diff": -1
   }
  ],
