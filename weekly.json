@@ -75,15 +75,15 @@
    "diff": 21
   },
   {
-   "name": "qilin",
-   "current": 30,
-   "previous": 11,
-   "diff": 19
-  },
-  {
    "name": "exodus",
    "current": 19,
    "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "qilin",
+   "current": 30,
+   "previous": 11,
    "diff": 19
   },
   {
@@ -129,13 +129,13 @@
    "diff": 7
   },
   {
-   "name": "paradox",
+   "name": "vexy",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "vexy",
+   "name": "paradox",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -153,9 +153,9 @@
    "diff": 4
   },
   {
-   "name": "booba project",
-   "current": 5,
-   "previous": 1,
+   "name": "nitrogen",
+   "current": 4,
+   "previous": 0,
    "diff": 4
   }
  ],
@@ -223,15 +223,15 @@
  ],
  "sector_bias": [
   {
-   "name": "Retail & E-Commerce",
-   "current": 24,
-   "previous": 20,
-   "diff": 4
-  },
-  {
    "name": "Education",
    "current": 19,
    "previous": 15,
+   "diff": 4
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 24,
+   "previous": 20,
    "diff": 4
   },
   {
@@ -253,15 +253,15 @@
    "diff": 1
   },
   {
-   "name": "Transportation",
-   "current": 15,
-   "previous": 15,
-   "diff": 0
-  },
-  {
    "name": "Healthcare",
    "current": 57,
    "previous": 57,
+   "diff": 0
+  },
+  {
+   "name": "Transportation",
+   "current": 15,
+   "previous": 15,
    "diff": 0
   },
   {
