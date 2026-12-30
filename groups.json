@@ -927,7 +927,7 @@
    ],
    [
     "Manufacturing",
-    21
+    22
    ]
   ]
  },
@@ -1702,9 +1702,9 @@
  },
  {
   "name": "braincipher",
-  "total": 163,
+  "total": 164,
   "first_seen": "2024-11-18",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "top_countries": [
    [
     "US",
@@ -1723,14 +1723,14 @@
     6
    ],
    [
-    "ES",
-    3
+    "USA",
+    4
    ]
   ],
   "top_sectors": [
    [
     "Professional Services",
-    33
+    34
    ],
    [
     "Healthcare",

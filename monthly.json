@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2240,
+ "current_total": 2241,
  "previous_total": 1210,
- "change_pct": 85.1,
+ "change_pct": 85.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "name": "braincipher",
-   "count": 51
+   "count": 52
   },
   {
    "name": "rhysida",
@@ -112,9 +112,9 @@
   },
   {
    "name": "braincipher",
-   "current": 51,
+   "current": 52,
    "previous": 17,
-   "diff": 34
+   "diff": 35
   },
   {
    "name": "qilin",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 230,
+   "current": 231,
    "previous": 0,
-   "diff": 230
+   "diff": 231
   },
   {
    "name": "GB",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 472,
+   "current": 471,
    "previous": 1,
-   "diff": 471
+   "diff": 470
   },
   {
    "name": "Healthcare",
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 221,
+   "current": 222,
    "previous": 147,
-   "diff": 74
+   "diff": 75
   },
   {
    "name": "Not Found",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Manufacturing",
-   "current": 206,
+   "current": 207,
    "previous": 180,
-   "diff": 26
+   "diff": 27
   }
  ],
  "new_groups": [
