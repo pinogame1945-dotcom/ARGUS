@@ -99,13 +99,13 @@
    "diff": 12
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -135,19 +135,19 @@
    "diff": 7
   },
   {
-   "name": "lockbit5",
-   "current": 9,
-   "previous": 4,
-   "diff": 5
-  },
-  {
    "name": "memory hole",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "team13",
+   "name": "lockbit5",
+   "current": 9,
+   "previous": 4,
+   "diff": 5
+  },
+  {
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -209,29 +209,29 @@
    "diff": 3
   },
   {
-   "name": "Nigeria",
+   "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Germany",
-   "current": 15,
-   "previous": 13,
+   "name": "Thailand",
+   "current": 5,
+   "previous": 3,
    "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 54,
-   "diff": 1
-  },
-  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 21,
    "diff": 1
   },
   {
@@ -241,9 +241,9 @@
    "diff": 1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 21,
+   "name": "Healthcare",
+   "current": 55,
+   "previous": 54,
    "diff": 1
   },
   {

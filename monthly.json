@@ -185,15 +185,15 @@
    "diff": 32
   },
   {
-   "name": "Germany",
-   "current": 28,
-   "previous": 0,
-   "diff": 28
-  },
-  {
    "name": "FR",
    "current": 46,
    "previous": 18,
+   "diff": 28
+  },
+  {
+   "name": "Germany",
+   "current": 28,
+   "previous": 0,
    "diff": 28
   },
   {
