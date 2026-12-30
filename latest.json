@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:44:43.306767+00:00",
+ "generated_at": "2026-12-30T18:25:10.485613+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-17",
@@ -55,13 +55,13 @@
   },
   {
    "date": "2026-12-30",
-   "count": 34
+   "count": 39
   }
  ],
  "active_groups_7d": [
   {
    "name": "qilin",
-   "count": 33
+   "count": 37
   },
   {
    "name": "thegentlemen",
@@ -85,7 +85,7 @@
   },
   {
    "name": "red john",
-   "count": 15
+   "count": 16
   },
   {
    "name": "gunra",

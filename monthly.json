@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2234,
+ "current_total": 2239,
  "previous_total": 1210,
- "change_pct": 84.6,
+ "change_pct": 85.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 109
+   "count": 113
   },
   {
    "name": "medusalocker",
@@ -117,25 +117,25 @@
    "diff": 34
   },
   {
+   "name": "qilin",
+   "current": 113,
+   "previous": 80,
+   "diff": 33
+  },
+  {
    "name": "redwire",
    "current": 31,
    "previous": 0,
    "diff": 31
   },
   {
-   "name": "qilin",
-   "current": 109,
-   "previous": 80,
-   "diff": 29
-  },
-  {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -162,15 +162,15 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 573,
+   "current": 574,
    "previous": 159,
-   "diff": 414
+   "diff": 415
   },
   {
    "name": "USA",
-   "current": 226,
+   "current": 229,
    "previous": 0,
-   "diff": 226
+   "diff": 229
   },
   {
    "name": "GB",
@@ -215,18 +215,18 @@
    "diff": 17
   },
   {
-   "name": "AU",
-   "current": 25,
-   "previous": 10,
+   "name": "BR",
+   "current": 34,
+   "previous": 19,
    "diff": 15
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 471,
+   "current": 475,
    "previous": 1,
-   "diff": 470
+   "diff": 474
   },
   {
    "name": "Healthcare",
@@ -272,9 +272,9 @@
   },
   {
    "name": "Technology",
-   "current": 166,
+   "current": 167,
    "previous": 137,
-   "diff": 29
+   "diff": 30
   },
   {
    "name": "Manufacturing",

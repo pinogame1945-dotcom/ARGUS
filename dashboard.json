@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T17:44:42.937784+00:00",
+ "generated_at": "2026-12-30T18:25:10.095179+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32310,
-  "recent_30d": 2234,
+  "total": 32315,
+  "recent_30d": 2239,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 109
+    "count": 113
    },
    {
     "name": "medusalocker",
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 706
+    "count": 709
    },
    {
     "name": "不明",
-    "count": 573
+    "count": 574
    },
    {
     "name": "イギリス",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 649
+    "count": 653
    },
    {
     "name": "医療",
@@ -147,7 +147,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 166
+    "count": 167
    },
    {
     "name": "小売・EC",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2234
+    "count": 2239
    }
   ],
   "jp_total": 221,
   "country_known_pct": 74.4,
-  "sector_known_pct": 78.9
+  "sector_known_pct": 78.8
  },
  "commercial_ok_only": {
-  "total": 17194,
-  "recent_30d": 1236,
+  "total": 17198,
+  "recent_30d": 1240,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -530,7 +530,7 @@
    },
    {
     "name": "qilin",
-    "count": 53
+    "count": 57
    },
    {
     "name": "rhysida",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 353
+    "count": 356
    },
    {
     "name": "ドイツ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 494
+    "count": 498
    },
    {
     "name": "医療",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1236
+    "count": 1240
    }
   ],
   "jp_total": 9,
-  "country_known_pct": 63.3,
-  "sector_known_pct": 64.5
+  "country_known_pct": 63.4,
+  "sector_known_pct": 64.3
  }
 }
