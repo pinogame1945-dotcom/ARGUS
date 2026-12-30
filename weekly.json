@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 354,
+ "current_total": 355,
  "previous_total": 777,
- "change_pct": -54.4,
+ "change_pct": -54.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,6 +135,12 @@
    "diff": 7
   },
   {
+   "name": "majinahanashi",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "lockbit5",
    "current": 9,
    "previous": 4,
@@ -147,13 +153,7 @@
    "diff": 5
   },
   {
-   "name": "team13",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "majinahanashi",
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 126,
+   "current": 127,
    "previous": 95,
-   "diff": 31
+   "diff": 32
   },
   {
    "name": "Mexico",
@@ -197,27 +197,27 @@
    "diff": 4
   },
   {
-   "name": "France",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
    "name": "Austria",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "Hong Kong",
-   "current": 3,
-   "previous": 1,
+   "name": "France",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "Thailand",
+   "current": 5,
+   "previous": 3,
    "diff": 2
   },
   {
-   "name": "Germany",
-   "current": 15,
-   "previous": 13,
+   "name": "Hong Kong",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   }
  ],
@@ -229,6 +229,12 @@
    "diff": 2
   },
   {
+   "name": "Education",
+   "current": 18,
+   "previous": 17,
+   "diff": 1
+  },
+  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
@@ -238,12 +244,6 @@
    "name": "Government & Defense",
    "current": 22,
    "previous": 21,
-   "diff": 1
-  },
-  {
-   "name": "Education",
-   "current": 18,
-   "previous": 17,
    "diff": 1
   },
   {
