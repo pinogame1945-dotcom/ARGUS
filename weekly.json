@@ -105,13 +105,13 @@
    "diff": 12
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -141,13 +141,13 @@
    "diff": 7
   },
   {
-   "name": "memory hole",
+   "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
+   "name": "memory hole",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -191,15 +191,15 @@
    "diff": 5
   },
   {
-   "name": "France",
-   "current": 7,
-   "previous": 3,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "France",
+   "current": 7,
+   "previous": 3,
    "diff": 4
   },
   {
@@ -209,15 +209,15 @@
    "diff": 3
   },
   {
-   "name": "Germany",
-   "current": 15,
-   "previous": 13,
+   "name": "Norway",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 3,
+   "name": "ID",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
@@ -247,13 +247,13 @@
    "diff": 1
   },
   {
-   "name": "Insurance",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
@@ -265,15 +265,15 @@
    "diff": -2
   },
   {
-   "name": "Construction",
-   "current": 0,
-   "previous": 3,
-   "diff": -3
-  },
-  {
    "name": "Other",
    "current": 21,
    "previous": 24,
+   "diff": -3
+  },
+  {
+   "name": "Construction",
+   "current": 0,
+   "previous": 3,
    "diff": -3
   },
   {
