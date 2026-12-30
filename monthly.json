@@ -129,13 +129,13 @@
    "diff": 28
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 473,
+   "current": 470,
    "previous": 1,
-   "diff": 472
+   "diff": 469
   },
   {
    "name": "Healthcare",
@@ -254,9 +254,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 73,
+   "current": 75,
    "previous": 32,
-   "diff": 41
+   "diff": 43
   },
   {
    "name": "Financial Services",
@@ -266,9 +266,9 @@
   },
   {
    "name": "Transportation",
-   "current": 66,
+   "current": 67,
    "previous": 34,
-   "diff": 32
+   "diff": 33
   },
   {
    "name": "Technology",
