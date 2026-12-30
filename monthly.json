@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2229,
+ "current_total": 2231,
  "previous_total": 1210,
- "change_pct": 84.2,
+ "change_pct": 84.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 220,
+   "current": 221,
    "previous": 147,
-   "diff": 73
+   "diff": 74
   },
   {
    "name": "Not Found",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Manufacturing",
-   "current": 205,
+   "current": 206,
    "previous": 180,
-   "diff": 25
+   "diff": 26
   }
  ],
  "new_groups": [
@@ -310,6 +310,7 @@
   "leaknet",
   "memory hole",
   "nothing",
+  "nullset",
   "obsoft",
   "onslaught",
   "osiris2026",
