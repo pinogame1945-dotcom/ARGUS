@@ -1,7 +1,76 @@
 {
- "generated_at": "2026-12-30T17:22:19.181225+00:00",
- "total": 232,
+ "generated_at": "2026-12-30T17:45:01.734742+00:00",
+ "total": 234,
  "articles": [
+  {
+   "id": "20261231-001",
+   "title": "東証の施設見学予約サイトに不正アクセス　最大1870件の予約者情報が取得された可能性",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "東京証券取引所は12月29日、施設見学の予約サイトで複数回の不正アクセスを確認したと発表した。最大1870件の予約者情報が影響を受けた可能性がある。",
+   "tags": [
+    "東京証券取引所",
+    "JPX",
+    "不正アクセス",
+    "情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "東京証券取引所：12月29日公表",
+     "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html"
+    },
+    {
+     "name": "JPX総研：12月18日公表",
+     "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261218-01.html"
+    }
+   ],
+   "created_at": "2026-12-31T00:01:06+09:00",
+   "updated_at": "2026-12-31T00:01:06+09:00",
+   "published_at": "2026-12-31T02:44:14+09:00",
+   "html": "<p>東京証券取引所は12月29日、施設見学の予約を受け付けるウェブサービスで不正アクセスが発生し、最大1,870件の個人情報が第三者に取得された可能性があると発表した。28日に複数回の不正アクセスの記録を見つけ、同日中にサイトを閉鎖した。</p>\n<p>取得された可能性がある情報は、予約者や代表者の氏名、メールアドレス、電話番号、代表者の所在地（国・地域・都道府県）、見学日や団体名、参加人数などである。実際に情報が取得されたかどうかは調査中で、侵入の原因は公表されていない。</p>\n<p>東証はサイトの安全対策を見直し、影響が疑われる利用者に個別にメールで知らせるとしている。他のサービスでは同様の不正アクセスを確認していない。</p>\n<h2 id=\"JPX総研でも別のサービスで不正アクセス\">JPX総研でも別のサービスで不正アクセス</h2>\n<p>同じ日本取引所グループのJPX総研は18日、データ販売サービス「J-Quants DataCube」の決済用APIキーが不正利用され、決済代行事業者のシステムから最大延べ200件の決済情報が取得された可能性があると発表していた。カード番号の下4桁や有効期限などが対象で、キーは17日に停止した。両事案の関連性は公表されていない。</p>\n<p>予約・決済などの個別サービスにも顧客情報が存在するため、事業者は基幹システムに加え、周辺のウェブサービスと外部連携を資産管理や監視の範囲に含めることが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.jpx.co.jp/corporate/news/news-releases/0060/20261229-01.html\" rel=\"noopener\">東京証券取引所：12月29日公表</a></li><li><a href=\"https://www.jpx.co.jp/corporate/news/news-releases/0060/20261218-01.html\" rel=\"noopener\">JPX総研：12月18日公表</a></li></ul>"
+  },
+  {
+   "id": "20261231-003",
+   "title": "ネットワーク監視ソフトCacti、認証なしで管理者アカウントを作成できる脆弱性　nginxの設定確認を",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Cactiの開発プロジェクトは12月27日、nginxとPHP-FPMの特定構成で認証を回避し、管理者アカウントを作成できる問題を公開した。修正版は未提供で、実行対象ファイルの存在確認を行う設定が必要となる。",
+   "tags": [
+    "Cacti",
+    "nginx",
+    "PHP-FPM",
+    "認証回避",
+    "GHSA-qpc4-4j9q-wc9g"
+   ],
+   "sources": [
+    {
+     "name": "Cacti：セキュリティアドバイザリ GHSA-qpc4-4j9q-wc9g",
+     "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g"
+    },
+    {
+     "name": "ガイアナ国家CIRT：AL2026_134",
+     "url": "https://cirt.gy/article/al2026_134-critical-cacti-vulnerability-allows-unauthenticated-administrator-account-creation-december-28th-2026/"
+    },
+    {
+     "name": "Cacti：リリース一覧",
+     "url": "https://github.com/Cacti/cacti/releases"
+    },
+    {
+     "name": "PHP公式マニュアル：NginxとPHP-FPMの構成",
+     "url": "https://www.php.net/manual/ja/install.unix.nginx.php"
+    }
+   ],
+   "created_at": "2026-12-31T02:00:10+09:00",
+   "updated_at": "2026-12-31T02:00:10+09:00",
+   "published_at": "2026-12-31T02:44:14+09:00",
+   "html": "<p>ネットワーク機器の稼働状況や通信量などを監視・可視化するオープンソースソフトウェアCactiに、認証を回避して管理者アカウントを作成できる脆弱性がある。開発プロジェクトは12月27日、セキュリティアドバイザリGHSA-qpc4-4j9q-wc9gを公開した。該当するサーバー構成での深刻度はCVSS v3.1で9.8と評価されている。</p>\n<h2 id=\"Webサーバーと認証処理の判定の食い違い\">Webサーバーと認証処理の判定の食い違い</h2>\n<p>Cactiはアクセス先のページに応じてログインの必要性を判定している。nginxとPHP-FPMを組み合わせた環境で、WebサーバーがPHPファイルの存在を事前に確認しない設定になっている場合、Cactiが認証の判定に使うページ名とPHPが実際に実行するファイルが一致しないことがある。その結果、ログインしていない第三者が管理機能にアクセスし、不正な管理者アカウントを作成するおそれがある。</p>\n<p>管理者権限を奪われると、ネットワーク機器の監視情報やSNMPの設定情報を参照される可能性があり、監視対象や利用者の設定を変更・削除される危険もある。監視業務そのものにも影響が及び得る。</p>\n<h2 id=\"影響範囲と暫定対策\">影響範囲と暫定対策</h2>\n<p>対象はCacti 1.2.0～1.2.31および開発版で、nginxでPHP-FPMを使用し、存在しないPHPファイルへのリクエストも処理に渡す構成が該当する。Rocky Linux 9のパッケージ既定設定や、同様のPHP設定を利用するFedora、CentOS Stream、AlmaLinuxなどの環境は確認を優先する。</p>\n<p>12月30日時点で公式の修正版は公開されていない。報告者は管理者アカウントの作成が可能であることを検証環境で確認しているが、実際の攻撃による被害は公開資料に記載されていない。</p>\n<p>暫定対策として、nginxが実在するPHPファイルだけをPHP-FPMに渡す構成へ変更する。Cacti用の仮想ホストだけでなく、初期設定のまま残っている既定の仮想ホストも確認し、同じ公開ディレクトリへの迂回経路をなくす。PHP公式マニュアルは、PHP側の `cgi.fix_pathinfo` を `0` に設定する対策を案内している。変更時には既存のアプリケーションへの影響を確認する。</p>\n<p>管理画面への接続元を管理ネットワークや許可済み端末に限定し、不明な管理者アカウント、権限変更、監視対象の追加・削除を点検する。侵害が疑われる場合はアクセスログを保全し、監視設定に含まれる認証情報の更新を検討する。公式の修正版が提供され次第、適用する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g\" rel=\"noopener\">Cacti：セキュリティアドバイザリ GHSA-qpc4-4j9q-wc9g</a></li><li><a href=\"https://cirt.gy/article/al2026_134-critical-cacti-vulnerability-allows-unauthenticated-administrator-account-creation-december-28th-2026/\" rel=\"noopener\">ガイアナ国家CIRT：AL2026_134</a></li><li><a href=\"https://github.com/Cacti/cacti/releases\" rel=\"noopener\">Cacti：リリース一覧</a></li><li><a href=\"https://www.php.net/manual/ja/install.unix.nginx.php\" rel=\"noopener\">PHP公式マニュアル：NginxとPHP-FPMの構成</a></li></ul>"
+  },
   {
    "id": "20261230-023",
    "title": "TOKIUMの請求書アップロードサイトで情報漏えい　取引先の登録約47万件に影響、9月の不正アクセスも判明",

@@ -123,13 +123,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -141,6 +141,12 @@
    "diff": 7
   },
   {
+   "name": "lockbit5",
+   "current": 9,
+   "previous": 4,
+   "diff": 5
+  },
+  {
    "name": "majinahanashi",
    "current": 5,
    "previous": 0,
@@ -150,12 +156,6 @@
    "name": "memory hole",
    "current": 5,
    "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "lockbit5",
-   "current": 9,
-   "previous": 4,
    "diff": 5
   }
  ],
@@ -191,15 +191,15 @@
    "diff": 5
   },
   {
-   "name": "France",
-   "current": 7,
-   "previous": 3,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
+   "diff": 4
+  },
+  {
+   "name": "France",
+   "current": 7,
+   "previous": 3,
    "diff": 4
   },
   {
@@ -209,15 +209,15 @@
    "diff": 3
   },
   {
-   "name": "ID",
+   "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 3,
+   "name": "Cambodia",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
@@ -247,13 +247,13 @@
    "diff": 1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Insurance",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
@@ -277,9 +277,9 @@
    "diff": -3
   },
   {
-   "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 17,
+   "name": "Manufacturing",
+   "current": 51,
+   "previous": 56,
    "diff": -5
   }
  ],
