@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T13:23:14.272190+00:00",
+ "generated_at": "2026-12-30T14:24:07.958143+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32307,
-  "recent_30d": 2231,
+  "total": 32308,
+  "recent_30d": 2232,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -23,7 +23,7 @@
    },
    {
     "name": "qilin",
-    "count": 108
+    "count": 109
    },
    {
     "name": "medusalocker",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 703
+    "count": 704
    },
    {
     "name": "不明",
@@ -171,7 +171,7 @@
    },
    {
     "name": "教育",
-    "count": 58
+    "count": 59
    },
    {
     "name": "エネルギー・公益",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2231
+    "count": 2232
    }
   ],
   "jp_total": 221,
