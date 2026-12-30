@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 386,
+ "current_total": 392,
  "previous_total": 777,
- "change_pct": -50.3,
+ "change_pct": -49.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -55,29 +55,29 @@
    "count": 10
   },
   {
+   "name": "payload",
+   "count": 10
+  },
+  {
    "name": "lockbit5",
    "count": 9
   },
   {
    "name": "silentvault",
    "count": 9
-  },
-  {
-   "name": "payload",
-   "count": 8
   }
  ],
  "group_contribution": [
   {
-   "name": "qilin",
-   "current": 37,
-   "previous": 13,
-   "diff": 24
-  },
-  {
    "name": "wasp",
    "current": 24,
    "previous": 0,
+   "diff": 24
+  },
+  {
+   "name": "qilin",
+   "current": 37,
+   "previous": 13,
    "diff": 24
   },
   {
@@ -117,6 +117,12 @@
    "diff": 10
   },
   {
+   "name": "payload",
+   "current": 10,
+   "previous": 0,
+   "diff": 10
+  },
+  {
    "name": "silentvault",
    "current": 9,
    "previous": 0,
@@ -129,16 +135,16 @@
    "diff": 8
   },
   {
-   "name": "payload",
-   "current": 8,
-   "previous": 0,
-   "diff": 8
-  },
-  {
    "name": "vantacore",
    "current": 7,
    "previous": 0,
    "diff": 7
+  },
+  {
+   "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "majinahanashi",
@@ -151,20 +157,14 @@
    "current": 9,
    "previous": 4,
    "diff": 5
-  },
-  {
-   "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 135,
+   "current": 138,
    "previous": 95,
-   "diff": 40
+   "diff": 43
   },
   {
    "name": "Mexico",
@@ -197,27 +197,27 @@
    "diff": 4
   },
   {
-   "name": "Austria",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 1,
    "diff": 4
   },
   {
-   "name": "Bermuda",
-   "current": 2,
+   "name": "Austria",
+   "current": 4,
    "previous": 0,
-   "diff": 2
+   "diff": 4
   },
   {
    "name": "Thailand",
    "current": 5,
    "previous": 3,
+   "diff": 2
+  },
+  {
+   "name": "Bermuda",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
@@ -259,16 +259,16 @@
    "diff": -1
   },
   {
+   "name": "Manufacturing",
+   "current": 55,
+   "previous": 56,
+   "diff": -1
+  },
+  {
    "name": "Automotive",
    "current": 0,
    "previous": 2,
    "diff": -2
-  },
-  {
-   "name": "Other",
-   "current": 21,
-   "previous": 24,
-   "diff": -3
   },
   {
    "name": "Construction",
@@ -277,16 +277,17 @@
    "diff": -3
   },
   {
-   "name": "Manufacturing",
-   "current": 52,
-   "previous": 56,
-   "diff": -4
+   "name": "Other",
+   "current": 21,
+   "previous": 24,
+   "diff": -3
   }
  ],
  "new_groups": [
   "abyss-data",
   "ammit",
   "atlas",
+  "cuckleaks",
   "exfs",
   "exfs team",
   "exodus",

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2241,
+ "current_total": 2247,
  "previous_total": 1210,
- "change_pct": 85.2,
+ "change_pct": 85.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 231,
+   "current": 234,
    "previous": 0,
-   "diff": 231
+   "diff": 234
   },
   {
    "name": "GB",
@@ -215,9 +215,9 @@
    "diff": 17
   },
   {
-   "name": "BR",
-   "current": 34,
-   "previous": 19,
+   "name": "China",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   }
  ],
@@ -236,9 +236,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 222,
+   "current": 223,
    "previous": 147,
-   "diff": 75
+   "diff": 76
   },
   {
    "name": "Not Found",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 163,
+   "current": 164,
    "previous": 110,
-   "diff": 53
+   "diff": 54
   },
   {
    "name": "Government & Defense",
@@ -260,9 +260,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 115,
+   "current": 116,
    "previous": 77,
-   "diff": 38
+   "diff": 39
   },
   {
    "name": "Transportation",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Manufacturing",
-   "current": 207,
+   "current": 210,
    "previous": 180,
-   "diff": 27
+   "diff": 30
   }
  ],
  "new_groups": [
@@ -296,6 +296,7 @@
   "black nevas",
   "booba team",
   "climax",
+  "cuckleaks",
   "exfs",
   "exfs team",
   "exodus",

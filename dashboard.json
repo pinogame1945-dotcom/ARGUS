@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T22:21:52.739797+00:00",
+ "generated_at": "2026-12-30T23:22:14.258444+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32317,
-  "recent_30d": 2241,
+  "total": 32323,
+  "recent_30d": 2247,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 711
+    "count": 714
    },
    {
     "name": "不明",
@@ -81,7 +81,7 @@
    },
    {
     "name": "ドイツ",
-    "count": 83
+    "count": 85
    },
    {
     "name": "カナダ",
@@ -109,7 +109,7 @@
    },
    {
     "name": "オーストラリア",
-    "count": 30
+    "count": 31
    },
    {
     "name": "メキシコ",
@@ -139,11 +139,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 222
+    "count": 223
    },
    {
     "name": "製造業",
-    "count": 207
+    "count": 210
    },
    {
     "name": "テクノロジー",
@@ -151,11 +151,11 @@
    },
    {
     "name": "小売・EC",
-    "count": 163
+    "count": 164
    },
    {
     "name": "金融",
-    "count": 115
+    "count": 116
    },
    {
     "name": "その他",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2241
+    "count": 2247
    }
   ],
   "jp_total": 221,
-  "country_known_pct": 74.4,
+  "country_known_pct": 74.5,
   "sector_known_pct": 79.0
  },
  "commercial_ok_only": {
-  "total": 17200,
-  "recent_30d": 1242,
+  "total": 17204,
+  "recent_30d": 1246,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 358
+    "count": 361
    },
    {
     "name": "ドイツ",
@@ -646,11 +646,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 107
+    "count": 108
    },
    {
     "name": "製造業",
-    "count": 99
+    "count": 100
    },
    {
     "name": "テクノロジー",
@@ -658,11 +658,11 @@
    },
    {
     "name": "金融",
-    "count": 65
+    "count": 66
    },
    {
     "name": "小売・EC",
-    "count": 48
+    "count": 49
    },
    {
     "name": "政府・防衛",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1242
+    "count": 1246
    }
   ],
   "jp_total": 9,
-  "country_known_pct": 63.4,
-  "sector_known_pct": 64.7
+  "country_known_pct": 63.6,
+  "sector_known_pct": 64.8
  }
 }

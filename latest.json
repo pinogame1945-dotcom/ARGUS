@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:21:53.112147+00:00",
+ "generated_at": "2026-12-30T23:22:14.582929+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-17",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-30",
-   "count": 41
+   "count": 47
   }
  ],
  "active_groups_7d": [
@@ -108,16 +108,16 @@
    "count": 10
   },
   {
+   "name": "payload",
+   "count": 10
+  },
+  {
    "name": "lockbit5",
    "count": 9
   },
   {
    "name": "silentvault",
    "count": 9
-  },
-  {
-   "name": "payload",
-   "count": 8
   }
  ]
 }
