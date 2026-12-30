@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2267,
- "previous_total": 1223,
- "change_pct": 85.4,
+ "current_total": 2207,
+ "previous_total": 1210,
+ "change_pct": 82.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,19 +12,19 @@
   },
   {
    "name": "thegentlemen",
-   "count": 232
+   "count": 205
   },
   {
    "name": "n0n",
-   "count": 178
+   "count": 182
   },
   {
    "name": "2027 dataleaks",
-   "count": 147
+   "count": 149
   },
   {
    "name": "qilin",
-   "count": 114
+   "count": 108
   },
   {
    "name": "medusalocker",
@@ -36,14 +36,14 @@
   },
   {
    "name": "incransom",
-   "count": 47
-  },
-  {
-   "name": "rhysida",
-   "count": 41
+   "count": 40
   },
   {
    "name": "alduin",
+   "count": 40
+  },
+  {
+   "name": "rhysida",
    "count": 40
   },
   {
@@ -76,15 +76,15 @@
   },
   {
    "name": "2027 dataleaks",
-   "current": 147,
+   "current": 149,
    "previous": 0,
-   "diff": 147
+   "diff": 149
   },
   {
    "name": "thegentlemen",
-   "current": 232,
-   "previous": 133,
-   "diff": 99
+   "current": 205,
+   "previous": 110,
+   "diff": 95
   },
   {
    "name": "medusalocker",
@@ -94,21 +94,15 @@
   },
   {
    "name": "n0n",
-   "current": 178,
-   "previous": 123,
-   "diff": 55
+   "current": 182,
+   "previous": 122,
+   "diff": 60
   },
   {
    "name": "alduin",
    "current": 40,
    "previous": 0,
    "diff": 40
-  },
-  {
-   "name": "qilin",
-   "current": 114,
-   "previous": 75,
-   "diff": 39
   },
   {
    "name": "m3rx",
@@ -129,6 +123,12 @@
    "diff": 31
   },
   {
+   "name": "qilin",
+   "current": 108,
+   "previous": 80,
+   "diff": 28
+  },
+  {
    "name": "memory hole",
    "current": 25,
    "previous": 0,
@@ -141,72 +141,60 @@
    "diff": 25
   },
   {
+   "name": "wasp",
+   "current": 24,
+   "previous": 0,
+   "diff": 24
+  },
+  {
    "name": "booba project",
    "current": 39,
    "previous": 16,
    "diff": 23
   },
   {
-   "name": "wasp",
+   "name": "emperador",
    "current": 23,
-   "previous": 0,
-   "diff": 23
-  },
-  {
-   "name": "play",
-   "current": 36,
-   "previous": 16,
-   "diff": 20
+   "previous": 2,
+   "diff": 21
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 572,
-   "previous": 161,
-   "diff": 411
+   "current": 568,
+   "previous": 159,
+   "diff": 409
   },
   {
    "name": "USA",
-   "current": 216,
+   "current": 217,
    "previous": 0,
-   "diff": 216
+   "diff": 217
   },
   {
    "name": "GB",
-   "current": 98,
-   "previous": 39,
-   "diff": 59
+   "current": 94,
+   "previous": 43,
+   "diff": 51
   },
   {
    "name": "CH",
    "current": 43,
-   "previous": 12,
-   "diff": 31
+   "previous": 11,
+   "diff": 32
   },
   {
-   "name": "US",
-   "current": 506,
-   "previous": 477,
-   "diff": 29
+   "name": "FR",
+   "current": 46,
+   "previous": 18,
+   "diff": 28
   },
   {
    "name": "Germany",
    "current": 28,
    "previous": 0,
    "diff": 28
-  },
-  {
-   "name": "FR",
-   "current": 46,
-   "previous": 20,
-   "diff": 26
-  },
-  {
-   "name": "BR",
-   "current": 37,
-   "previous": 16,
-   "diff": 21
   },
   {
    "name": "Brazil",
@@ -219,6 +207,18 @@
    "current": 19,
    "previous": 0,
    "diff": 19
+  },
+  {
+   "name": "Canada",
+   "current": 17,
+   "previous": 0,
+   "diff": 17
+  },
+  {
+   "name": "BR",
+   "current": 34,
+   "previous": 19,
+   "diff": 15
   }
  ],
  "sector_bias": [
@@ -230,57 +230,57 @@
   },
   {
    "name": "Healthcare",
-   "current": 245,
-   "previous": 150,
-   "diff": 95
+   "current": 240,
+   "previous": 152,
+   "diff": 88
   },
   {
    "name": "Professional Services",
-   "current": 228,
-   "previous": 142,
-   "diff": 86
+   "current": 219,
+   "previous": 147,
+   "diff": 72
   },
   {
    "name": "Not Found",
-   "current": 181,
-   "previous": 122,
-   "diff": 59
+   "current": 178,
+   "previous": 112,
+   "diff": 66
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 164,
-   "previous": 113,
-   "diff": 51
+   "current": 162,
+   "previous": 110,
+   "diff": 52
   },
   {
    "name": "Government & Defense",
-   "current": 75,
-   "previous": 33,
-   "diff": 42
-  },
-  {
-   "name": "Manufacturing",
-   "current": 218,
-   "previous": 178,
-   "diff": 40
-  },
-  {
-   "name": "Transportation",
-   "current": 69,
+   "current": 73,
    "previous": 32,
-   "diff": 37
+   "diff": 41
   },
   {
    "name": "Financial Services",
    "current": 113,
-   "previous": 79,
-   "diff": 34
+   "previous": 77,
+   "diff": 36
+  },
+  {
+   "name": "Transportation",
+   "current": 66,
+   "previous": 34,
+   "diff": 32
   },
   {
    "name": "Technology",
-   "current": 172,
-   "previous": 139,
-   "diff": 33
+   "current": 165,
+   "previous": 137,
+   "diff": 28
+  },
+  {
+   "name": "Manufacturing",
+   "current": 205,
+   "previous": 180,
+   "diff": 25
   }
  ],
  "new_groups": [
@@ -294,7 +294,6 @@
   "azur group",
   "bavacai",
   "black nevas",
-  "black-eris",
   "booba team",
   "climax",
   "exfs",
@@ -335,5 +334,5 @@
   "wasp",
   "x corp"
  ],
- "jp_current": 14
+ "jp_current": 15
 }

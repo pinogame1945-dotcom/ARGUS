@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T23:22:14.388792+00:00",
+ "generated_at": "2026-12-30T03:29:55.365776+00:00",
  "total": 1874,
- "recent_7d": 13,
+ "recent_7d": 11,
  "items": [
   {
    "cve": "CVE-2026-161211",
@@ -14,7 +14,7 @@
    "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
    "ransomware": "Unknown",
    "epss": 0.02955,
-   "summary_ja": null
+   "summary_ja": "Validator Nu.Validatorのコード生成制御の不備により、認証なしのリモート攻撃者がチェッカーのWebサービスへ悪意のあるスキーマを送り、サービス実行ユーザーの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
    "cve": "CVE-2026-52728",
@@ -27,7 +27,7 @@
    "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
    "ransomware": "Unknown",
    "epss": 0.00685,
-   "summary_ja": null
+   "summary_ja": "pluginsGLPI GenericObjectのオブジェクト種別名の処理におけるコード生成制御の不備により、オブジェクト種別を更新できる認証済みユーザーが生成されるロケールファイルへPHPコードを注入し、Webサーバーの権限で任意のコードを実行できる脆弱性。別の認可の弱点と組み合わせて認証なしのリモートコード実行に至る悪用が確認されている。"
   },
   {
    "cve": "CVE-2020-15175",
@@ -40,7 +40,7 @@
    "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
    "ransomware": "Unknown",
    "epss": 0.69859,
-   "summary_ja": null
+   "summary_ja": "Teclib GLPIのpluginimage.send.phpエンドポイントにおける外部からアクセス可能なファイル・ディレクトリの脆弱性により、認証なしのリモート攻撃者が細工したパラメータでファイルディレクトリを保護する.htaccessを削除し、ログやユーザーセッションなどの機密ファイルが露出して管理者セッション資格情報が盗まれるおそれがある。"
   },
   {
    "cve": "CVE-2026-149358",
@@ -53,7 +53,7 @@
    "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
    "ransomware": "Unknown",
    "epss": null,
-   "summary_ja": null
+   "summary_ja": "CAREL boss監視装置における弱い資格情報の使用により、Web管理インターフェースへアクセスできるリモート攻撃者が組み込み特権アカウントの推測可能な資格情報を使って管理者アクセスを取得し、監視データの露出や設定値・スケジュール・アラームの変更により冷蔵・空調監視が妨害されるおそれがある。"
   },
   {
    "cve": "CVE-2026-152654",

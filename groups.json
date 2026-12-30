@@ -649,9 +649,9 @@
  },
  {
   "name": "lockbit5",
-  "total": 429,
+  "total": 430,
   "first_seen": "2025-12-07",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "top_countries": [
    [
     "US",
@@ -663,7 +663,7 @@
    ],
    [
     "IT",
-    31
+    32
    ],
    [
     "DE",
@@ -677,7 +677,7 @@
   "top_sectors": [
    [
     "Professional Services",
-    69
+    70
    ],
    [
     "Manufacturing",
@@ -783,24 +783,24 @@
  },
  {
   "name": "n0n",
-  "total": 402,
+  "total": 406,
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "top_countries": [
    [
     "US",
-    149
+    152
    ],
    [
     "GB",
     57
    ],
    [
-    "CA",
-    24
+    "USA",
+    25
    ],
    [
-    "USA",
+    "CA",
     24
    ],
    [
@@ -815,7 +815,7 @@
    ],
    [
     "Healthcare",
-    55
+    59
    ],
    [
     "Financial Services",
@@ -1972,6 +1972,56 @@
   ]
  },
  {
+  "name": "2027 dataleaks",
+  "total": 149,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "US",
+    18
+   ],
+   [
+    "AU",
+    17
+   ],
+   [
+    "GB",
+    7
+   ],
+   [
+    "DE",
+    7
+   ],
+   [
+    "NZ",
+    5
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    25
+   ],
+   [
+    "Professional Services",
+    22
+   ],
+   [
+    "Financial Services",
+    8
+   ],
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Not Found",
+    3
+   ]
+  ]
+ },
+ {
   "name": "blackbyte",
   "total": 148,
   "first_seen": "2021-10-04",
@@ -2018,56 +2068,6 @@
    [
     "Financial Services",
     4
-   ]
-  ]
- },
- {
-  "name": "2027 dataleaks",
-  "total": 147,
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "AU",
-    17
-   ],
-   [
-    "US",
-    16
-   ],
-   [
-    "GB",
-    7
-   ],
-   [
-    "DE",
-    7
-   ],
-   [
-    "NZ",
-    5
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    25
-   ],
-   [
-    "Professional Services",
-    21
-   ],
-   [
-    "Financial Services",
-    8
-   ],
-   [
-    "Technology",
-    6
-   ],
-   [
-    "Not Found",
-    3
    ]
   ]
  },
@@ -6681,6 +6681,56 @@
   ]
  },
  {
+  "name": "climax inc",
+  "total": 27,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-30",
+  "top_countries": [
+   [
+    "US",
+    6
+   ],
+   [
+    "JP",
+    3
+   ],
+   [
+    "IN",
+    3
+   ],
+   [
+    "KR",
+    2
+   ],
+   [
+    "CN",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Retail & E-Commerce",
+    4
+   ],
+   [
+    "Other",
+    4
+   ],
+   [
+    "Hospitality",
+    3
+   ],
+   [
+    "Not Found",
+    2
+   ]
+  ]
+ },
+ {
   "name": "kelvinsecurity",
   "total": 26,
   "first_seen": "2022-04-01",
@@ -6860,56 +6910,6 @@
    ],
    [
     "Government & Defense",
-    2
-   ]
-  ]
- },
- {
-  "name": "climax inc",
-  "total": 26,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "US",
-    6
-   ],
-   [
-    "IN",
-    3
-   ],
-   [
-    "KR",
-    2
-   ],
-   [
-    "JP",
-    2
-   ],
-   [
-    "CN",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    5
-   ],
-   [
-    "Retail & E-Commerce",
-    4
-   ],
-   [
-    "Other",
-    4
-   ],
-   [
-    "Hospitality",
-    3
-   ],
-   [
-    "Not Found",
     2
    ]
   ]
@@ -7359,6 +7359,56 @@
   ]
  },
  {
+  "name": "wasp",
+  "total": 24,
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-29",
+  "top_countries": [
+   [
+    "US",
+    9
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "USA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "IT",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    8
+   ],
+   [
+    "Healthcare",
+    6
+   ],
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
   "name": "lockbit3cronos",
   "total": 23,
   "first_seen": "2024-02-20",
@@ -7413,56 +7463,6 @@
    [
     "Hospitality",
     2
-   ]
-  ]
- },
- {
-  "name": "wasp",
-  "total": 23,
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
-  "top_countries": [
-   [
-    "US",
-    9
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "USA",
-    2
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "IT",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    8
-   ],
-   [
-    "Healthcare",
-    6
-   ],
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Education",
-    1
    ]
   ]
  },
@@ -10585,6 +10585,32 @@
   ]
  },
  {
+  "name": "sub-rosa",
+  "total": 6,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-30",
+  "top_countries": [
+   [
+    "US",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Not Found",
+    2
+   ],
+   [
+    "Healthcare",
+    1
+   ]
+  ]
+ },
+ {
   "name": "osiris2026",
   "total": 6,
   "first_seen": "2026-12-15",
@@ -11129,27 +11155,47 @@
   ]
  },
  {
-  "name": "sub-rosa",
+  "name": "climax",
   "total": 5,
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-19",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-30",
   "top_countries": [
    [
-    "US",
-    2
+    "Philippines",
+    1
+   ],
+   [
+    "USA",
+    1
+   ],
+   [
+    "Italy",
+    1
+   ],
+   [
+    "Thailand",
+    1
+   ],
+   [
+    "Japan",
+    1
    ]
   ],
   "top_sectors": [
    [
-    "Professional Services",
-    3
+    "Technology",
+    2
    ],
    [
-    "Healthcare",
+    "Hospitality",
     1
    ],
    [
-    "Not Found",
+    "Manufacturing",
+    1
+   ],
+   [
+    "Other",
     1
    ]
   ]
@@ -11413,48 +11459,6 @@
    [
     "Professional Services",
     2
-   ]
-  ]
- },
- {
-  "name": "climax",
-  "total": 4,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-26",
-  "top_countries": [
-   [
-    "Philippines",
-    1
-   ],
-   [
-    "USA",
-    1
-   ],
-   [
-    "Italy",
-    1
-   ],
-   [
-    "Thailand",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Manufacturing",
-    1
-   ],
-   [
-    "Other",
-    1
    ]
   ]
  },

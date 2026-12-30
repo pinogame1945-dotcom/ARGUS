@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-29T23:21:58.159584+00:00",
+ "generated_at": "2026-12-30T03:29:32.693692+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-16",
-   "count": 141
-  },
   {
    "date": "2026-12-17",
    "count": 182
@@ -55,25 +51,29 @@
   },
   {
    "date": "2026-12-29",
-   "count": 37
+   "count": 41
+  },
+  {
+   "date": "2026-12-30",
+   "count": 7
   }
  ],
  "active_groups_7d": [
   {
-   "name": "n0n",
-   "count": 38
+   "name": "qilin",
+   "count": 32
   },
   {
    "name": "thegentlemen",
-   "count": 36
-  },
-  {
-   "name": "qilin",
-   "count": 36
+   "count": 26
   },
   {
    "name": "wasp",
-   "count": 23
+   "count": 24
+  },
+  {
+   "name": "n0n",
+   "count": 20
   },
   {
    "name": "exodus",
@@ -82,10 +82,6 @@
   {
    "name": "everest",
    "count": 17
-  },
-  {
-   "name": "rhysida",
-   "count": 12
   },
   {
    "name": "gunra",
@@ -100,11 +96,15 @@
    "count": 11
   },
   {
+   "name": "rhysida",
+   "count": 10
+  },
+  {
    "name": "safepay",
    "count": 10
   },
   {
-   "name": "play",
+   "name": "lockbit5",
    "count": 9
   },
   {
@@ -112,11 +112,11 @@
    "count": 9
   },
   {
-   "name": "lockbit5",
+   "name": "payload",
    "count": 8
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "count": 8
   }
  ]

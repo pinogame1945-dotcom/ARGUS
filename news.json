@@ -1,7 +1,238 @@
 {
- "generated_at": "2026-12-29T23:22:15.072092+00:00",
- "total": 213,
+ "generated_at": "2026-12-30T03:29:56.567565+00:00",
+ "total": 219,
  "articles": [
+  {
+   "id": "20261230-010",
+   "title": "QEMUの仮想マシン隔離を破る脆弱性、独netcupが完全停止・再起動を要請　ゲストOSの再起動だけでは更新されず",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "仮想化ソフトQEMUのネットワーク処理にゲストからホストのコード実行につながる脆弱性CVE-2026-137688が見つかった。Proxmoxは修正版を公開し、netcupは利用者に仮想サーバーの完全停止と再起動を求めた。",
+   "tags": [
+    "QEMU",
+    "CVE-2026-137688",
+    "仮想化",
+    "Proxmox",
+    "脆弱性",
+    "パッチ管理"
+   ],
+   "sources": [
+    {
+     "name": "netcup：CVE-2026-137688に関する安全対策（12月28日）",
+     "url": "https://www.netcup-status.de/2026/12/wichtige-sicherheitsmassnahme-cve-2026-137688-important-security-measure-cve-2026-137688/"
+    },
+    {
+     "name": "Red Hat：CVE-2026-137688",
+     "url": "https://access.redhat.com/security/cve/cve-2026-137688"
+    },
+    {
+     "name": "CVE Program：Red Hat CNAレコード",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137688.json"
+    },
+    {
+     "name": "Proxmox：PSA-2026-00148-1（12月23日）",
+     "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/page-7"
+    },
+    {
+     "name": "Proxmox：更新適用と追加修正版に関する公式スタッフ案内",
+     "url": "https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/page-2"
+    },
+    {
+     "name": "Debian：CVE-2026-137688修正状況",
+     "url": "https://security-tracker.debian.org/tracker/CVE-2026-137688"
+    },
+    {
+     "name": "Canonical：Ubuntuの影響評価",
+     "url": "https://ubuntu.com/security/CVE-2026-137688"
+    }
+   ],
+   "created_at": "2026-12-30T09:00:17+09:00",
+   "updated_at": "2026-12-30T09:00:17+09:00",
+   "published_at": "2026-12-30T11:44:48+09:00",
+   "html": "<p>ドイツのホスティング事業者netcupは12月28日、QEMUの脆弱性CVE-2026-137688への対応として、利用者に仮想サーバーの電源を完全に切り、管理画面から再び起動するよう要請した。期限までに対応しない仮想サーバーについては事業者が停止・起動を行う。仮想化基盤の更新に伴う業務停止を考慮する必要がある。</p>\n<h2 id=\"仮想マシン内の管理者権限からホストへの侵害\">仮想マシン内の管理者権限からホストへの侵害</h2>\n<p>QEMUは仮想マシン（VM）の仮想デバイスを管理するソフトウェアである。今回の欠陥は仮想ネットワークカードの通信処理を高速化するvhost-netにある。解放済みのメモリが再利用されることでホスト側のQEMUプロセスのメモリが破壊され、VM内部で高い権限を得た攻撃者が仮想マシンの隔離を越えてコードを実行するおそれがある。Red HatはホストのQEMUプロセスでのコード実行が実証されたと報告しており、CVSSは8.2である。</p>\n<p>Proxmox VEではホストのroot権限でコードが実行される可能性がある。一方、RHELの標準的なlibvirt管理下ではQEMUプロセスを非特権ユーザーとSELinuxのVM別の制限下で実行するため、侵害時に利用できる権限はその制限の範囲となる。複数の利用者のVMを同一ホストに収容する環境では、ホスト側の実行権限と隔離設定も重要である。</p>\n<h2 id=\"製品別の対応\">製品別の対応</h2>\n<ul><li>Proxmox VE：pve-qemu-kvm 11.1.3-5で修正された。UEFIとvirtiofsを併用する一部構成の起動不具合に対応する11.1.3-7もテスト用リポジトリで案内されている。提供元の修正済みパッケージを適用する。</li><li>RHEL：8（8.4を除く）、9、10のqemu-kvmが影響対象。Red Hatは信頼できないVMや複数テナント向けVMでvhost-netを無効化する暫定対策を公開した。通信性能の低下やホストCPU使用量の増加に留意する。</li><li>Debian：12、13のqemuパッケージは脆弱性管理ページ上で影響ありとされている。</li><li>Ubuntu：26.10、26.04 LTS、24.04 LTS、22.04 LTSなどのqemuパッケージについて影響評価中である。</li></ul>\n<h2 id=\"修正の完了は稼働中プロセスで確認\">修正の完了は稼働中プロセスで確認</h2>\n<p>Proxmoxは、更新後も起動したままのVMが古いQEMUプロセスを利用し続けると説明している。ホスト側パッケージを更新した後、各VMを完全に停止して起動するか、更新済みホストへライブマイグレーションする必要がある。</p>\n<p>仮想化基盤の運用担当者は、ホストの更新履歴に加え、各仮想マシンが修正済みQEMUで稼働していることを確認する。外部のVPS利用者も、事業者からの停止予定や作業指示を確認し、必要な業務調整と復旧確認を行う。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.netcup-status.de/2026/12/wichtige-sicherheitsmassnahme-cve-2026-137688-important-security-measure-cve-2026-137688/\" rel=\"noopener\">netcup：CVE-2026-137688に関する安全対策（12月28日）</a></li><li><a href=\"https://access.redhat.com/security/cve/cve-2026-137688\" rel=\"noopener\">Red Hat：CVE-2026-137688</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137688.json\" rel=\"noopener\">CVE Program：Red Hat CNAレコード</a></li><li><a href=\"https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/page-7\" rel=\"noopener\">Proxmox：PSA-2026-00148-1（12月23日）</a></li><li><a href=\"https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/page-2\" rel=\"noopener\">Proxmox：更新適用と追加修正版に関する公式スタッフ案内</a></li><li><a href=\"https://security-tracker.debian.org/tracker/CVE-2026-137688\" rel=\"noopener\">Debian：CVE-2026-137688修正状況</a></li><li><a href=\"https://ubuntu.com/security/CVE-2026-137688\" rel=\"noopener\">Canonical：Ubuntuの影響評価</a></li></ul>"
+  },
+  {
+   "id": "20261230-011",
+   "title": "Laravel Livewireに認証不要のコード実行脆弱性　一覧のページ切り替え機能が影響、4.4.14へ更新",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "PHPのWebアプリ開発用フレームワークLivewire 4で、認証前の利用者が到達できるページ分割機能から任意のPHPコードが実行されるおそれがある。修正版4.4.14が公開され、侵害が疑われる場合はアプリ暗号鍵や接続用認証情報の交換も推奨される。",
+   "tags": [
+    "Laravel",
+    "Livewire",
+    "PHP",
+    "脆弱性",
+    "RCE",
+    "GHSA"
+   ],
+   "sources": [
+    {
+     "name": "Livewire：GHSA-cj62-77f8-5j8p（12月29日）",
+     "url": "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p"
+    },
+    {
+     "name": "Livewire：v4.4.14リリース",
+     "url": "https://github.com/livewire/livewire/releases/tag/v4.4.14"
+    },
+    {
+     "name": "Livewire 4公式ドキュメント：Pagination",
+     "url": "https://livewire.laravel.com/docs/4.x/pagination"
+    },
+    {
+     "name": "Laravel 13公式ドキュメント：Encryption",
+     "url": "https://laravel.com/php/docs/13.x/encryption"
+    }
+   ],
+   "created_at": "2026-12-30T10:05:03+09:00",
+   "updated_at": "2026-12-30T10:05:03+09:00",
+   "published_at": "2026-12-30T11:44:48+09:00",
+   "html": "<p>PHPフレームワークLaravel向けの対話型Web画面を構築するライブラリLivewireは12月29日、ページ分割機能に関する重大な脆弱性（GHSA-cj62-77f8-5j8p）を公表し、修正版4.4.14をリリースした。認証を受けていない第三者が、サーバー上で任意のPHPコードを実行できるおそれがある。</p>\n<h2 id=\"ページ切り替え機能の入力処理に不備\">ページ切り替え機能の入力処理に不備</h2>\n<p>Livewireは、画面の一部をサーバー側のPHPと連携させ、ページ全体を読み直さずに更新できる。商品の検索結果、記事一覧、管理画面のデータ一覧などを複数ページに分ける機能が今回の対象である。</p>\n<p>脆弱性は、画面更新に使うデータの検証とオブジェクト生成の処理にある。本来許可された種類のデータだけを処理すべき箇所で、不正な外部入力をサーバーが信頼してしまう。Laravelに標準で含まれる機能を通じて、アプリケーションの暗号鍵（APP_KEY）や設定、データベース内の情報へのアクセス、PHPコードの実行につながり得る。</p>\n<h2 id=\"影響を受ける環境\">影響を受ける環境</h2>\n<p>対象パッケージはComposerのlivewire/livewireで、影響バージョンは4.3.2以上4.4.14未満である。本件は3.xおよび4.0.0～4.3.1には該当しない。</p>\n<p>WithPaginationを使用するLivewireコンポーネントへ攻撃者がアクセスできる構成が対象となる。一般利用者向けの一覧や、誰でも会員登録できるサービスの会員向け一覧にも注意する。特殊な設定を必要とせず、本番モードでも影響を受ける。</p>\n<h2 id=\"早期更新と認証情報の点検\">早期更新と認証情報の点検</h2>\n<p>4.4.14以降へ更新する。開発元は更新以外の回避策を案内していない。12月29日の公式勧告に実環境での悪用事例は記載されておらず、CVE番号は未付与である。運用担当者はCVE番号に基づく監視に加え、依存パッケージの実際のバージョンを確認する。</p>\n<p>更新前に攻撃を受けた疑いがある場合は、Webアクセスログ、アプリケーションログ、ファイルの変更履歴を保全・調査する。開発元はAPP_KEYとデータベース、メール、外部サービスの認証情報の交換を推奨している。Laravelの暗号鍵の変更は既存セッションや暗号化済みデータの復号に影響するため、復旧時は必要なデータの再暗号化と利用者の再認証を計画する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p\" rel=\"noopener\">Livewire：GHSA-cj62-77f8-5j8p（12月29日）</a></li><li><a href=\"https://github.com/livewire/livewire/releases/tag/v4.4.14\" rel=\"noopener\">Livewire：v4.4.14リリース</a></li><li><a href=\"https://livewire.laravel.com/docs/4.x/pagination\" rel=\"noopener\">Livewire 4公式ドキュメント：Pagination</a></li><li><a href=\"https://laravel.com/php/docs/13.x/encryption\" rel=\"noopener\">Laravel 13公式ドキュメント：Encryption</a></li></ul>"
+  },
+  {
+   "id": "20261230-012",
+   "title": "IRIAMの配信用モデルなど3万4008人分が不正取得　退会者3143人、削除済み・差し替え済みモデルも対象",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "IRIAMは12月29日、配信表示用のモデルデータやプロフィール情報が不正取得されたと公表した。Live2Dは配信の有無にかかわらず登録モデルのほぼ全体が対象となり、退会時の削除漏れも判明した。",
+   "tags": [
+    "IRIAM",
+    "不正アクセス",
+    "データ管理",
+    "APIセキュリティ"
+   ],
+   "sources": [
+    {
+     "name": "IRIAM：モデル関連データなどの不正取得に関する報告（2026年12月29日）",
+     "url": "https://iriam.com/news/notice-20261229"
+    }
+   ],
+   "created_at": "2026-12-30T11:04:48+09:00",
+   "updated_at": "2026-12-30T11:04:48+09:00",
+   "published_at": "2026-12-30T11:44:48+09:00",
+   "html": "<p>IRIAMは12月29日、配信表示用のモデルデータやプロフィール情報が不正取得されたと公表した。Live2Dは配信の有無にかかわらず登録モデルのほぼ全体が対象となり、退会時の削除漏れも判明した。</p>\n<h2 id=\"視聴アプリ向けのデータ供給が悪用された\">視聴アプリ向けのデータ供給が悪用された</h2>\n<p>IRIAMは、スマートフォン上でキャラクターを動かしながらライブ配信できるサービスである。配信を再生する際には、キャラクターを画面上で動かすための画像やモデル情報が、運営側のサーバーから視聴者のアプリへ送られる。第三者はこのデータ供給の仕組みを通常の視聴以外の方法で利用し、データを取得していた。</p>\n<p>不正取得が記録された期間は2026年10月2日から12月27日までで、運営会社は12月23日の内部調査で事象を把握した。技術的な原因は調査中である。利用者の端末からデータが盗まれた事案ではなく、サーバーが配信に用いるデータが取得された。</p>\n<h2 id=\"取得されたデータと対象範囲\">取得されたデータと対象範囲</h2>\n<p>12月27日までの確認結果では、モデル関連データが2万7020人分、プロフィール等の情報が3万2241人分で、重複を除く対象者は3万4008人である。モデル関連データの種類ごとの人数と内容は次の通り。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>配信方式</th><th>対象者数</th><th>取得されたデータ</th></tr></thead><tbody><tr><td>日本向けイラスト配信</td><td>22,799人</td><td>描画用に分割された画像や配置情報</td></tr><tr><td>米国・カナダ向けPNG Streaming</td><td>1,693人</td><td>元の立ち絵画像（最大4枚）</td></tr><tr><td>Live2D</td><td>3,283人</td><td>配信用に変換した画像、形状、動きの情報</td></tr></tbody></table></div>\n<p>各方式の人数には重複がある。イラスト配信の2方式では調査対象期間中に実際に配信に使われたモデルが対象となった。一方、Live2Dでは期間中の使用実績に関係なく、登録されていたモデルのほぼすべてが対象であり、過去に差し替えたモデルも含まれる。Live2Dの編集用ファイル（cmo3）や、提出したmoc3ファイルそのものは取得対象に含まれていない。</p>\n<p>モデル以外ではユーザーID、ニックネーム、アイコン、配信タイトルなどが取得された。非公開の氏名、住所、メールアドレス、ログイン用のID・パスワード、決済情報が取得された記録は確認されていない。12月29日時点で取得データの公開や販売、なりすまし配信も確認されていない。</p>\n<h2 id=\"退会時に消えていなかった配信データ\">退会時に消えていなかった配信データ</h2>\n<p>対象者には退会済みの3143人が含まれる。一部のモデル関連データが退会時の削除処理から漏れており、退会後も保存されていた。Live2Dでは不正取得の開始前に退会した利用者のモデルも対象となった。</p>\n<p>IRIAMは不正取得に使われたアカウントの停止、監視・遮断の強化、関係当局への報告を実施した。モデルへのアクセス条件を厳格化し、現在の配信に使われていないモデルを外部から取得できなくする措置を進めている。退会者への個別通知は連絡先を把握できる範囲で行い、不要な残存データの削除と退会処理の見直しにも着手する。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>配信用コンテンツのように、正規利用者のアプリへデータを渡すこと自体がサービスの中核である場合、外部からアクセスできることだけを検査しても、アクセス制御の適否は判断できない。対象リソースが現時点で利用可能な配信に属するか、要求側がそのデータを受け取る条件を満たすかを、サーバー側で確認する設計が必要である。</p>\n<p>特に、ユーザーが削除したり差し替えたりしたコンテンツについて、画面上で非表示になった時点と配信用データへのアクセスが無効になる時点を分けて管理していないか確認したい。元ファイルだけでなく、変換済み画像や派生データも削除・失効の対象に含めることが重要になる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://iriam.com/news/notice-20261229\" rel=\"noopener\">IRIAM：モデル関連データなどの不正取得に関する報告（12月29日）</a></li></ul>"
+  },
+  {
+   "id": "20261230-007",
+   "title": "シンガポールのSingapore Poolsで49.4万人の個人情報に不正アクセス　本人確認用システムが侵害",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "口座開設・再開時の本人確認を担う独立システムが侵害され、約49.4万人の個人情報と約500点の提出書類が不正に参照された。国のデジタルIDによる本人確認経路は影響を受けていない。",
+   "tags": [
+    "シンガポール",
+    "本人確認",
+    "KYC",
+    "個人情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "Singapore Pools：本人確認システムのセキュリティ事案とFAQ（12月29日）",
+     "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx"
+    },
+    {
+     "name": "Reuters：Singapore Pools, Advancer Global join growing list of cyberattack targets（12月29日）",
+     "url": "https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/"
+    }
+   ],
+   "created_at": "2026-12-30T06:01:11+09:00",
+   "updated_at": "2026-12-30T06:01:11+09:00",
+   "published_at": "2026-12-30T08:43:15+09:00",
+   "html": "<p>シンガポールの公営くじ事業者Singapore Poolsは12月29日、口座開設や再開の際に利用者の本人確認を行うシステムで不正アクセスが発生し、約49万4000人の個人情報が影響を受けたと発表した。</p>\n<h2 id=\"本人確認経路によって影響が異なる\">本人確認経路によって影響が異なる</h2>\n<p>対象は窓口またはオンラインのビデオ通話で本人確認を行った利用者で、氏名、身分証番号、住所、生年月日、国籍などの情報と、申請時の提出書類約500点が不正に参照された。国のデジタルID「Singpass」を使って本人確認を済ませた利用者は対象外である。</p>\n<p>12月26日に異常を把握し、同日中にアクセスを遮断した。侵害された本人確認用システムを停止し、調査を続けている。同システムは取引システムから独立しており、通常のログインには使用されない。同社によると、口座のパスワードや残高、不正取引への影響を示す証拠は見つかっていない。</p>\n<p>対象者には12月30日にメールで通知する予定で、同社は電話やSMSでの通知や個人情報の聞き取りは行わないと案内している。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>本人確認と取引を分離した構成により、本人確認システムの停止中も取引業務は継続できた。金融機関や本人確認を伴うサービスでは、認証・本人確認・取引の機能別に権限を分離したうえで、本人確認後も保有する身分証番号や提出書類の保存期間、アクセスログの範囲を点検することが重要となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx\" rel=\"noopener\">Singapore Pools：本人確認システムのセキュリティ事案とFAQ（12月29日）</a></li><li><a href=\"https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/\" rel=\"noopener\">Reuters：Singapore Pools, Advancer Global join growing list of cyberattack targets（12月29日）</a></li></ul>"
+  },
+  {
+   "id": "20261230-008",
+   "title": "ソフマップの問い合わせシステムで11万798件漏えい　会員番号欄にカード番号とみられる情報も14件",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ソフマップは12月29日、PKSHA FAQへの不正アクセスで2017年からの問い合わせ関連情報11万798件が漏えいしたと発表した。",
+   "tags": [
+    "\"情報漏えい\"",
+    "\"ソフマップ\"",
+    "\"PKSHA FAQ\"",
+    "\"委託先\"",
+    "\"問い合わせフォーム\"",
+    "\"クレジットカード\""
+   ],
+   "sources": [
+    {
+     "name": "ソフマップ：2026年12月29日公表資料",
+     "url": "https://www.sofmap.co.jp/media/2744"
+    },
+    {
+     "name": "ソフマップ：問い合わせフォーム",
+     "url": "https://www.sofmap.com/inquiry/"
+    },
+    {
+     "name": "PKSHA：FAQと問い合わせ管理の導入事例",
+     "url": "https://aisaas.pkshatech.com/success/euglena/"
+    }
+   ],
+   "created_at": "2026-12-30T07:02:38+09:00",
+   "updated_at": "2026-12-30T07:02:38+09:00",
+   "published_at": "2026-12-30T08:43:15+09:00",
+   "html": "<p>ソフマップは2026年12月29日、顧客の問い合わせ対応に利用するPKSHA Technologyの「PKSHA FAQ」への不正アクセスにより、顧客情報11万798件が漏えいしたと公表した。問い合わせの会員番号欄には、クレジットカード番号とみられる情報も14件残っていた。</p>\n<h2 id=\"管理画面への不正ログインとフォーム機能の悪用\">管理画面への不正ログインとフォーム機能の悪用</h2>\n<p>11月6〜7日には管理画面に不正ログインされ、個人情報を含むデータが取得された。12月3日と9日には問い合わせフォーム機能を悪用した別の不正アクセスがあり、管理画面の情報が取得された。PKSHAは不正ログインに用いられたアカウントの無効化、管理画面へのアクセス制限、12月のアクセス遮断とアプリケーション改修を実施した。</p>\n<p>対象情報の期間は2017年9月26日から2026年11月6日までである。内訳は次の通り。</p>\n<ul><li>メールアドレス、氏名、ポイントカード番号欄：82,187件</li><li>メールアドレス、氏名：6,214件</li><li>メールアドレスのみ：22,396件</li><li>氏名のみ：1件</li></ul>\n<p>82,187件のうち56,255件ではカード番号欄が初期値の3桁のみで、番号欄の実質的な対象は25,932件である。カード番号とみられる14件について、同社は関係するカード会社への連絡と対象顧客への個別通知を進めている。セキュリティコード、住所、電話番号、通販サイトのログインパスワードは当該システムに保有されていなかった。</p>\n<h2 id=\"問い合わせフォームもカード情報の管理対象に\">問い合わせフォームもカード情報の管理対象に</h2>\n<p>決済システムのカード情報を非保持化していても、顧客対応システムに別経路でカード番号が残る場合がある。ソフマップの現行フォームでは、ポイントカード番号は特定の3桁から始まる13桁と案内されている。入力時に番号の形式をサーバー側で検証し、想定外の情報の保存を防ぐことが重要だ。運用担当者はフォームの自由記述欄や問い合わせ履歴も含め、機密情報の混入、保存期間、管理画面のアクセス権限、ダウンロード履歴を点検する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.sofmap.co.jp/media/2744\" rel=\"noopener\">ソフマップ：2026年12月29日公表資料</a></li><li><a href=\"https://www.sofmap.com/inquiry/\" rel=\"noopener\">ソフマップ：問い合わせフォーム</a></li><li><a href=\"https://aisaas.pkshatech.com/success/euglena/\" rel=\"noopener\">PKSHA：FAQと問い合わせ管理の導入事例</a></li></ul>"
+  },
+  {
+   "id": "20261230-009",
+   "title": "ベネッセ、2万2863件の会員番号に不正アクセス　61件でパスワード変更、教育サービスは段階的に復旧",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "進研ゼミ中学講座の会員サイトの弱点を悪用した不正アクセスで、会員番号2万2863件が対象となった。61件では不正なパスワード変更も確認。学校向け連絡ツールtetoruや小学講座の一部が再開した。",
+   "tags": [
+    "不正アクセス",
+    "個人情報漏えい",
+    "ベネッセ",
+    "教育",
+    "事業継続"
+   ],
+   "sources": [
+    {
+     "name": "ベネッセコーポレーション：不正アクセスによる情報漏えいとサービス再開（第二報、12月28日21時追記）",
+     "url": "https://company.benesse.co.jp/notice/007.html"
+    },
+    {
+     "name": "ベネッセコーポレーション：デジタルサービス停止の第一報",
+     "url": "https://company.benesse.co.jp/notice/post.html"
+    },
+    {
+     "name": "tetoru：サービス復旧のお知らせ（12月29日12時06分更新）",
+     "url": "https://support.tetoru.jp/hc/ja/articles/18925445228943-tetoru%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%BE%A9%E6%97%A7%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-26-12-29-12-06%E6%9B%B4%E6%96%B0"
+    },
+    {
+     "name": "ベネッセ：小学講座チャレンジタッチの一部再開",
+     "url": "https://faq.benesse.co.jp/info_and_news/show/1850?site_domain=sho"
+    },
+    {
+     "name": "岸和田市：学習支援ソフトの停止に伴う対応",
+     "url": "https://www.city.kishiwada.lg.jp/page/081228mirai.html"
+    },
+    {
+     "name": "ベネッセ：停止中の代替学習コンテンツ",
+     "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help"
+    }
+   ],
+   "created_at": "2026-12-30T08:03:52+09:00",
+   "updated_at": "2026-12-30T08:03:52+09:00",
+   "published_at": "2026-12-30T08:43:15+09:00",
+   "html": "<p>ベネッセコーポレーションは12月28日、24日に検知した不正アクセスの調査結果を公表した。進研ゼミ中学講座の会員サイトでプログラムの脆弱性が悪用され、通信教育講座の会員番号2万2863件に外部からアクセスがあった。61件でパスワードの不正変更も確認された。停止していた教育関連サービスについては、28日夜から29日にかけて一部が再開した。</p>\n<h2 id=\"パスワードの不正変更も確認\">パスワードの不正変更も確認</h2>\n<p>外部からアクセスされた会員番号のうち、2万2690件は会員番号だけが参照された。114件では、本人と保護者の氏名、生年月日、性別、電話番号、メールアドレス、受講履歴、学校に関する情報なども閲覧された可能性がある。パスワードを変更された61件は、ベネッセが初期化した。各区分には一部重複がある。</p>\n<p>同社は24日の検知後、攻撃元を遮断して当該サイトを停止した。外部の専門機関と調査・修正を進め、個人情報保護委員会に報告するとともに警察に相談している。対象となった利用者には個別に連絡する予定である。脆弱性の具体的な種類や不正アクセスの開始時期は公表されていない。</p>\n<h2 id=\"学校連絡と家庭学習への影響\">学校連絡と家庭学習への影響</h2>\n<p>中学講座以外で不正アクセスは検知されていないが、同社は安全確認のため個人・学校向けデジタルサービスを広く停止した。岸和田市は28日、市立小中学校で導入する学習支援サービス「ミライシード」が利用できず、保護者連絡ツール「tetoru」を通じた学校からの配信も止まったと説明している。</p>\n<p>tetoruは28日20時25分に復旧し、29日の更新で学校向けサービスの個人情報漏えいは現時点で確認されていないと報告した。小学講座の「チャレンジタッチ」も29日にレッスンやまとめテストなど一部機能を再開した。ただし、添削答案の閲覧など引き続き利用できない機能がある。</p>\n<p>ベネッセは停止中の代替教材を用意し、調査と必要な対策を終えたサービスから順次再開する方針である。</p>\n<h2 id=\"復旧単位とアカウント保護\">復旧単位とアカウント保護</h2>\n<p>今回のように侵害箇所とは別のサービスも安全確認の対象となる場合、サービスごとに調査・修正・再開の判断を分ける必要がある。学校などの利用組織では、平時から保護者への連絡手段を複数確保し、停止時にも重要な連絡を届けられるようにしておくことが重要だ。</p>\n<p>パスワードが不正変更されたアカウントでは、初期化と本人への通知に加え、事業者側で既存セッションや登録情報の変更履歴を確認し、アカウントの利用状況を把握することが有効である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://company.benesse.co.jp/notice/007.html\" rel=\"noopener\">ベネッセコーポレーション：不正アクセスによる情報漏えいとサービス再開（第二報、12月28日21時追記）</a></li><li><a href=\"https://company.benesse.co.jp/notice/post.html\" rel=\"noopener\">ベネッセコーポレーション：デジタルサービス停止の第一報</a></li><li><a href=\"https://support.tetoru.jp/hc/ja/articles/18925445228943-tetoru%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%BE%A9%E6%97%A7%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-26-12-29-12-06%E6%9B%B4%E6%96%B0\" rel=\"noopener\">tetoru：サービス復旧のお知らせ（12月29日12時06分更新）</a></li><li><a href=\"https://faq.benesse.co.jp/info_and_news/show/1850?site_domain=sho\" rel=\"noopener\">ベネッセ：小学講座チャレンジタッチの一部再開</a></li><li><a href=\"https://www.city.kishiwada.lg.jp/page/081228mirai.html\" rel=\"noopener\">岸和田市：学習支援ソフトの停止に伴う対応</a></li><li><a href=\"https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help\" rel=\"noopener\">ベネッセ：停止中の代替学習コンテンツ</a></li></ul>"
+  },
   {
    "id": "20261230-004",
    "title": "水道DX事業者の天地人に不正アクセス　福島市で最大延べ12.9万件、委託データに不要な個人情報も",

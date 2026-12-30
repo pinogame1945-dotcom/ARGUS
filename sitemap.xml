@@ -63,8 +63,8 @@
   <url><loc>https://argus-jp.com/group.html?name=shinyhunters</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=killsecurity</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=nova</loc></url>
-  <url><loc>https://argus-jp.com/group.html?name=blackbyte</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=2027%20dataleaks</loc></url>
+  <url><loc>https://argus-jp.com/group.html?name=blackbyte</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=genesis</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=snatch</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=devman</loc></url>
@@ -175,11 +175,11 @@
   <url><loc>https://argus-jp.com/group.html?name=dispossessor</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=l%20group</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=inception</loc></url>
+  <url><loc>https://argus-jp.com/group.html?name=climax%20inc</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=kelvinsecurity</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=alphalocker</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=titan</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=scarlettgroup</loc></url>
-  <url><loc>https://argus-jp.com/group.html?name=climax%20inc</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=daixin</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=vect</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=doommageddon</loc></url>
@@ -190,9 +190,9 @@
   <url><loc>https://argus-jp.com/group.html?name=radar</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=shadowbyt3</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=black%20x</loc></url>
+  <url><loc>https://argus-jp.com/group.html?name=wasp</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=lockbit3cronos</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=byod</loc></url>
-  <url><loc>https://argus-jp.com/group.html?name=wasp</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=global</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=xinglocker</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=trinity</loc></url>
@@ -219,9 +219,12 @@
   <url><loc>https://argus-jp.com/group.html?name=alp-001</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=netrunner</loc></url>
   <url><loc>https://argus-jp.com/group.html?name=everstake</loc></url>
+  <url><loc>https://argus-jp.com/victim.html?name=Fujifilm</loc></url>
+  <url><loc>https://argus-jp.com/victim.html?name=Co-op%20Kyushu</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=kokensha.jp</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Towa%20Elex%20Co.%2C%20Ltd.</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Iwatani%20Corporation</loc></url>
+  <url><loc>https://argus-jp.com/victim.html?name=SNK%20Home%20%28Japanese%20food%20manufacturer%29</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Tokyo%20Century</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Shionogi%20%26%20Co.%2C%20Ltd.</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Business%20Engineering%20Corporation</loc></url>
@@ -400,7 +403,6 @@
   <url><loc>https://argus-jp.com/victim.html?name=Mandom%20Corporation</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Asahi%20Group%20Holdings%2C%20Ltd.</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=ASICS</loc></url>
-  <url><loc>https://argus-jp.com/victim.html?name=Fujifilm</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Toyota%20Motor%20Corporations</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=Petro-Diamond%20%28petrodiamond.com%29%20-%20subsidiary%20of%20Mitsubishi%20Corporation</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=raimore.com</loc></url>
@@ -431,6 +433,12 @@
   <url><loc>https://argus-jp.com/victim.html?name=www.ogr-jp.com</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=JIEI%20CO.%2C%20LTD</loc></url>
   <url><loc>https://argus-jp.com/victim.html?name=DENSO</loc></url>
+  <url><loc>https://argus-jp.com/articles/20261230-010.html</loc></url>
+  <url><loc>https://argus-jp.com/articles/20261230-011.html</loc></url>
+  <url><loc>https://argus-jp.com/articles/20261230-012.html</loc></url>
+  <url><loc>https://argus-jp.com/articles/20261230-007.html</loc></url>
+  <url><loc>https://argus-jp.com/articles/20261230-008.html</loc></url>
+  <url><loc>https://argus-jp.com/articles/20261230-009.html</loc></url>
   <url><loc>https://argus-jp.com/articles/20261230-004.html</loc></url>
   <url><loc>https://argus-jp.com/articles/20261230-005.html</loc></url>
   <url><loc>https://argus-jp.com/articles/20261230-006.html</loc></url>
