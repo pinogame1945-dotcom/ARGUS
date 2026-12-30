@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 355,
+ "current_total": 356,
  "previous_total": 777,
- "change_pct": -54.3,
+ "change_pct": -54.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "exodus",
-   "count": 19
+   "count": 20
   },
   {
    "name": "everest",
@@ -76,9 +76,9 @@
   },
   {
    "name": "exodus",
-   "current": 19,
+   "current": 20,
    "previous": 0,
-   "diff": 19
+   "diff": 20
   },
   {
    "name": "qilin",
@@ -99,13 +99,13 @@
    "diff": 12
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -117,13 +117,13 @@
    "diff": 9
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -192,15 +192,9 @@
   },
   {
    "name": "MX",
-   "current": 5,
+   "current": 6,
    "previous": 1,
-   "diff": 4
-  },
-  {
-   "name": "Austria",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
+   "diff": 5
   },
   {
    "name": "France",
@@ -209,13 +203,19 @@
    "diff": 3
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 3,
+   "name": "Austria",
+   "current": 3,
+   "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "Vietnam",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
-   "name": "Hong Kong",
+   "name": "Norway",
    "current": 3,
    "previous": 1,
    "diff": 2
@@ -229,12 +229,6 @@
    "diff": 2
   },
   {
-   "name": "Education",
-   "current": 18,
-   "previous": 17,
-   "diff": 1
-  },
-  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
@@ -244,6 +238,12 @@
    "name": "Government & Defense",
    "current": 22,
    "previous": 21,
+   "diff": 1
+  },
+  {
+   "name": "Education",
+   "current": 18,
+   "previous": 17,
    "diff": 1
   },
   {
