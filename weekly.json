@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 377,
+ "current_total": 378,
  "previous_total": 777,
- "change_pct": -51.5,
+ "change_pct": -51.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -39,16 +39,16 @@
    "count": 12
   },
   {
+   "name": "rhysida",
+   "count": 11
+  },
+  {
    "name": "booba team",
    "count": 11
   },
   {
    "name": "booba project",
    "count": 11
-  },
-  {
-   "name": "rhysida",
-   "count": 10
   },
   {
    "name": "safepay",
@@ -141,12 +141,6 @@
    "diff": 7
   },
   {
-   "name": "majinahanashi",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "memory hole",
    "current": 5,
    "previous": 0,
@@ -157,14 +151,20 @@
    "current": 9,
    "previous": 4,
    "diff": 5
+  },
+  {
+   "name": "majinahanashi",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 127,
+   "current": 129,
    "previous": 95,
-   "diff": 32
+   "diff": 34
   },
   {
    "name": "Mexico",
@@ -191,15 +191,15 @@
    "diff": 5
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "France",
    "current": 7,
    "previous": 3,
+   "diff": 4
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
@@ -215,7 +215,7 @@
    "diff": 2
   },
   {
-   "name": "Vietnam",
+   "name": "Bermuda",
    "current": 2,
    "previous": 0,
    "diff": 2
@@ -230,9 +230,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 24,
+   "current": 25,
    "previous": 21,
-   "diff": 3
+   "diff": 4
   },
   {
    "name": "Education",
@@ -247,13 +247,13 @@
    "diff": 1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Insurance",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1

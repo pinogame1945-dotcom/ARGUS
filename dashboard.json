@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T14:45:02.884585+00:00",
+ "generated_at": "2026-12-30T15:22:49.375329+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32308,
-  "recent_30d": 2232,
+  "total": 32309,
+  "recent_30d": 2233,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -34,15 +34,15 @@
     "count": 51
    },
    {
+    "name": "rhysida",
+    "count": 41
+   },
+   {
     "name": "incransom",
     "count": 40
    },
    {
     "name": "alduin",
-    "count": 40
-   },
-   {
-    "name": "rhysida",
     "count": 40
    },
    {
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 704
+    "count": 705
    },
    {
     "name": "不明",
@@ -163,7 +163,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 75
+    "count": 76
    },
    {
     "name": "運輸",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2232
+    "count": 2233
    }
   ],
   "jp_total": 221,
   "country_known_pct": 74.3,
-  "sector_known_pct": 78.9
+  "sector_known_pct": 79.0
  },
  "commercial_ok_only": {
-  "total": 17191,
-  "recent_30d": 1233,
+  "total": 17193,
+  "recent_30d": 1235,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -530,14 +530,14 @@
    },
    {
     "name": "qilin",
-    "count": 52
-   },
-   {
-    "name": "braincipher",
-    "count": 28
+    "count": 53
    },
    {
     "name": "rhysida",
+    "count": 29
+   },
+   {
+    "name": "braincipher",
     "count": 28
    },
    {
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 350
+    "count": 352
    },
    {
     "name": "ドイツ",
@@ -666,7 +666,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 42
+    "count": 43
    },
    {
     "name": "その他",
@@ -678,7 +678,7 @@
    },
    {
     "name": "教育",
-    "count": 29
+    "count": 30
    },
    {
     "name": "エネルギー・公益",
@@ -940,7 +940,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1233
+    "count": 1235
    }
   ],
   "jp_total": 9,

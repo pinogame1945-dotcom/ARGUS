@@ -7,7 +7,7 @@
   "top_countries": [
    [
     "US",
-    851
+    850
    ],
    [
     "GB",
@@ -883,20 +883,20 @@
  },
  {
   "name": "rhysida",
-  "total": 384,
+  "total": 385,
   "first_seen": "2023-06-17",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "top_countries": [
    [
     "US",
     70
    ],
    [
-    "DE",
-    8
+    "USA",
+    9
    ],
    [
-    "USA",
+    "DE",
     8
    ],
    [
@@ -923,7 +923,7 @@
    ],
    [
     "Government & Defense",
-    21
+    22
    ],
    [
     "Manufacturing",
