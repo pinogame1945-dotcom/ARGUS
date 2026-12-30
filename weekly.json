@@ -75,15 +75,15 @@
    "diff": 24
   },
   {
-   "name": "qilin",
-   "current": 32,
-   "previous": 13,
-   "diff": 19
-  },
-  {
    "name": "exodus",
    "current": 19,
    "previous": 0,
+   "diff": 19
+  },
+  {
+   "name": "qilin",
+   "current": 32,
+   "previous": 13,
    "diff": 19
   },
   {
@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "nitrogen",
+   "name": "majinahanashi",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "majinahanashi",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -209,9 +209,9 @@
    "diff": 3
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "Hong Kong",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
@@ -222,18 +222,6 @@
   }
  ],
  "sector_bias": [
-  {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 21,
-   "diff": 1
-  },
   {
    "name": "Education",
    "current": 18,
@@ -247,13 +235,25 @@
    "diff": 1
   },
   {
-   "name": "Insurance",
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 21,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
