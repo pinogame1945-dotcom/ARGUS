@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 384,
+ "current_total": 385,
  "previous_total": 777,
- "change_pct": -50.6,
+ "change_pct": -50.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -35,12 +35,12 @@
    "count": 16
   },
   {
-   "name": "gunra",
+   "name": "rhysida",
    "count": 12
   },
   {
-   "name": "rhysida",
-   "count": 11
+   "name": "gunra",
+   "count": 12
   },
   {
    "name": "booba team",
@@ -69,15 +69,15 @@
  ],
  "group_contribution": [
   {
-   "name": "qilin",
-   "current": 37,
-   "previous": 13,
-   "diff": 24
-  },
-  {
    "name": "wasp",
    "current": 24,
    "previous": 0,
+   "diff": 24
+  },
+  {
+   "name": "qilin",
+   "current": 37,
+   "previous": 13,
    "diff": 24
   },
   {
@@ -141,12 +141,6 @@
    "diff": 7
   },
   {
-   "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "majinahanashi",
    "current": 5,
    "previous": 0,
@@ -157,14 +151,20 @@
    "current": 9,
    "previous": 4,
    "diff": 5
+  },
+  {
+   "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   }
  ],
  "country_bias": [
   {
    "name": "USA",
-   "current": 133,
+   "current": 134,
    "previous": 95,
-   "diff": 38
+   "diff": 39
   },
   {
    "name": "Mexico",
@@ -197,21 +197,21 @@
    "diff": 4
   },
   {
-   "name": "Austria",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "France",
    "current": 7,
    "previous": 3,
    "diff": 4
   },
   {
-   "name": "Cambodia",
-   "current": 2,
+   "name": "Austria",
+   "current": 4,
    "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "Germany",
+   "current": 15,
+   "previous": 13,
    "diff": 2
   },
   {
@@ -247,13 +247,13 @@
    "diff": 1
   },
   {
-   "name": "Insurance",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1

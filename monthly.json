@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2239,
+ "current_total": 2240,
  "previous_total": 1210,
- "change_pct": 85.0,
+ "change_pct": 85.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -36,7 +36,7 @@
   },
   {
    "name": "rhysida",
-   "count": 41
+   "count": 42
   },
   {
    "name": "incransom",
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 229,
+   "current": 230,
    "previous": 0,
-   "diff": 229
+   "diff": 230
   },
   {
    "name": "GB",
@@ -215,18 +215,18 @@
    "diff": 17
   },
   {
-   "name": "BR",
-   "current": 34,
-   "previous": 19,
+   "name": "AU",
+   "current": 25,
+   "previous": 10,
    "diff": 15
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 475,
+   "current": 472,
    "previous": 1,
-   "diff": 474
+   "diff": 471
   },
   {
    "name": "Healthcare",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 162,
+   "current": 163,
    "previous": 110,
-   "diff": 52
+   "diff": 53
   },
   {
    "name": "Government & Defense",
@@ -266,15 +266,15 @@
   },
   {
    "name": "Transportation",
-   "current": 67,
+   "current": 68,
    "previous": 34,
-   "diff": 33
+   "diff": 34
   },
   {
    "name": "Technology",
-   "current": 167,
+   "current": 168,
    "previous": 137,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "Manufacturing",

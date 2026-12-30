@@ -37,11 +37,11 @@
    ],
    [
     "Technology",
-    232
+    233
    ],
    [
     "Retail & E-Commerce",
-    166
+    167
    ],
    [
     "Healthcare",
@@ -883,7 +883,7 @@
  },
  {
   "name": "rhysida",
-  "total": 385,
+  "total": 386,
   "first_seen": "2023-06-17",
   "last_seen": "2026-12-30",
   "top_countries": [
@@ -893,7 +893,7 @@
    ],
    [
     "USA",
-    9
+    10
    ],
    [
     "DE",
@@ -6293,6 +6293,10 @@
    ],
    [
     "Construction",
+    1
+   ],
+   [
+    "Retail & E-Commerce",
     1
    ]
   ]

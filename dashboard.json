@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T18:25:10.095179+00:00",
+ "generated_at": "2026-12-30T20:44:12.358421+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32315,
-  "recent_30d": 2239,
+  "total": 32316,
+  "recent_30d": 2240,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -35,7 +35,7 @@
    },
    {
     "name": "rhysida",
-    "count": 41
+    "count": 42
    },
    {
     "name": "incransom",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 709
+    "count": 710
    },
    {
     "name": "不明",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 653
+    "count": 650
    },
    {
     "name": "医療",
@@ -147,11 +147,11 @@
    },
    {
     "name": "テクノロジー",
-    "count": 167
+    "count": 168
    },
    {
     "name": "小売・EC",
-    "count": 162
+    "count": 163
    },
    {
     "name": "金融",
@@ -167,7 +167,7 @@
    },
    {
     "name": "運輸",
-    "count": 67
+    "count": 68
    },
    {
     "name": "教育",
@@ -179,7 +179,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 47
+    "count": 48
    },
    {
     "name": "農業・食品",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2239
+    "count": 2240
    }
   ],
   "jp_total": 221,
   "country_known_pct": 74.4,
-  "sector_known_pct": 78.8
+  "sector_known_pct": 78.9
  },
  "commercial_ok_only": {
-  "total": 17198,
-  "recent_30d": 1240,
+  "total": 17199,
+  "recent_30d": 1241,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -534,7 +534,7 @@
    },
    {
     "name": "rhysida",
-    "count": 29
+    "count": 30
    },
    {
     "name": "braincipher",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 356
+    "count": 357
    },
    {
     "name": "ドイツ",
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 498
+    "count": 495
    },
    {
     "name": "医療",
@@ -654,7 +654,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 72
+    "count": 73
    },
    {
     "name": "金融",
@@ -662,7 +662,7 @@
    },
    {
     "name": "小売・EC",
-    "count": 47
+    "count": 48
    },
    {
     "name": "政府・防衛",
@@ -674,7 +674,7 @@
    },
    {
     "name": "運輸",
-    "count": 32
+    "count": 33
    },
    {
     "name": "教育",
@@ -686,7 +686,7 @@
    },
    {
     "name": "宿泊・観光",
-    "count": 27
+    "count": 28
    },
    {
     "name": "農業・食品",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1240
+    "count": 1241
    }
   ],
   "jp_total": 9,
   "country_known_pct": 63.4,
-  "sector_known_pct": 64.3
+  "sector_known_pct": 64.5
  }
 }
