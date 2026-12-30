@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:24:26.234295+00:00",
+ "generated_at": "2026-12-30T14:45:24.538264+00:00",
  "total": 1874,
  "recent_7d": 11,
  "items": [
@@ -13,7 +13,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
    "ransomware": "Unknown",
-   "epss": 0.02955,
+   "epss": 0.06258,
    "summary_ja": "Validator Nu.Validatorのコード生成制御の不備により、認証なしのリモート攻撃者がチェッカーのWebサービスへ悪意のあるスキーマを送り、サービス実行ユーザーの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -26,7 +26,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
    "ransomware": "Unknown",
-   "epss": 0.00685,
+   "epss": 0.02113,
    "summary_ja": "pluginsGLPI GenericObjectのオブジェクト種別名の処理におけるコード生成制御の不備により、オブジェクト種別を更新できる認証済みユーザーが生成されるロケールファイルへPHPコードを注入し、Webサーバーの権限で任意のコードを実行できる脆弱性。別の認可の弱点と組み合わせて認証なしのリモートコード実行に至る悪用が確認されている。"
   },
   {
@@ -39,7 +39,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
    "ransomware": "Unknown",
-   "epss": 0.69859,
+   "epss": 0.69753,
    "summary_ja": "Teclib GLPIのpluginimage.send.phpエンドポイントにおける外部からアクセス可能なファイル・ディレクトリの脆弱性により、認証なしのリモート攻撃者が細工したパラメータでファイルディレクトリを保護する.htaccessを削除し、ログやユーザーセッションなどの機密ファイルが露出して管理者セッション資格情報が盗まれるおそれがある。"
   },
   {
@@ -65,7 +65,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
    "ransomware": "Unknown",
-   "epss": 0.02665,
+   "epss": 0.02702,
    "summary_ja": "SonicWall SMA1000シリーズの管理コンソールREST APIに認証回避の脆弱性があり、管理インターフェースに到達できる認証なしのリモート攻撃者が機器設定を読み取り、セキュリティ関連設定を変更できる。SSHにも到達できる場合は基盤OSの乗っ取りにつながる恐れがある。"
   },
   {
@@ -78,7 +78,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
    "ransomware": "Unknown",
-   "epss": 0.08812,
+   "epss": 0.09362,
    "summary_ja": "Six Apart Movable TypeのListing Frameworkにコードインジェクションの脆弱性があり、認証なしのリモート攻撃者がサーバー上で任意のPerlコードを実行できる恐れがある。"
   },
   {
@@ -91,7 +91,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
    "ransomware": "Unknown",
-   "epss": 0.01396,
+   "epss": 0.01601,
    "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）に重要な機能に対する認証欠如の脆弱性があり、認証なしのリモート攻撃者が当該アプリケーションを経由して、通常は到達できないネットワークやホストへTCP接続できる恐れがある。"
   },
   {
@@ -455,7 +455,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
    "ransomware": "Unknown",
-   "epss": 0.0086,
+   "epss": 0.00879,
    "summary_ja": "F5 BIG-IPのiControl RESTにおける特権APIの不適切な使用により、Manager以上の権限を持つ認証済み攻撃者が不正な設定オブジェクトを作成できる脆弱性。"
   },
   {
@@ -1066,7 +1066,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
    "ransomware": "Unknown",
-   "epss": 0.93866,
+   "epss": 0.94233,
    "summary_ja": "Drupal Coreが安全側に失敗しないため、特定条件下で認証なしの攻撃者がインストーラー（install.php）から再インストールを試み、既存サイトの乗っ取りや任意のコード実行ができる脆弱性。"
   },
   {
@@ -1196,7 +1196,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "ransomware": "Unknown",
-   "epss": 0.99476,
+   "epss": 0.99685,
    "summary_ja": "Apache Axisの安全でないリフレクションにより、認証なしのリモート攻撃者が細工したSOAP Faultメッセージで、クラスパス上に適切なクラスがある場合に攻撃者指定のクラスを読み込み生成させ、任意のコードを実行できる脆弱性。対象製品はサポート終了の可能性があり、使用中止または移行が推奨されている。"
   },
   {
