@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2211,
+ "current_total": 2223,
  "previous_total": 1210,
- "change_pct": 82.7,
+ "change_pct": 83.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 568,
+   "current": 572,
    "previous": 159,
-   "diff": 409
+   "diff": 413
   },
   {
    "name": "USA",
@@ -198,9 +198,9 @@
   },
   {
    "name": "Brazil",
-   "current": 21,
+   "current": 22,
    "previous": 0,
-   "diff": 21
+   "diff": 22
   },
   {
    "name": "India",
@@ -215,18 +215,18 @@
    "diff": 17
   },
   {
-   "name": "BR",
-   "current": 34,
-   "previous": 19,
+   "name": "China",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 470,
+   "current": 482,
    "previous": 1,
-   "diff": 469
+   "diff": 481
   },
   {
    "name": "Healthcare",
@@ -304,6 +304,7 @@
   "iah647",
   "ivy glimmer",
   "kn0tt",
+  "kodot",
   "kotik",
   "leakeddata",
   "leaknet",
@@ -312,6 +313,7 @@
   "onslaught",
   "osiris2026",
   "paradox",
+  "red john",
   "redwire",
   "rooklocker",
   "run some wares",
@@ -334,5 +336,5 @@
   "wasp",
   "x corp"
  ],
- "jp_current": 15
+ "jp_current": 16
 }

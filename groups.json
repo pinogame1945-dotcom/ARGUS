@@ -7823,11 +7823,11 @@
   "top_countries": [
    [
     "Mexico",
-    11
+    12
    ],
    [
     "MX",
-    5
+    4
    ],
    [
     "Brazil",
@@ -9806,6 +9806,35 @@
     1
    ]
   ]
+ },
+ {
+  "name": "red john",
+  "total": 9,
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "top_countries": [
+   [
+    "France",
+    1
+   ],
+   [
+    "Japan",
+    1
+   ],
+   [
+    "UK",
+    1
+   ],
+   [
+    "Italy",
+    1
+   ],
+   [
+    "China",
+    1
+   ]
+  ],
+  "top_sectors": []
  },
  {
   "name": "cryptbb",
@@ -11944,6 +11973,23 @@
     3
    ]
   ]
+ },
+ {
+  "name": "kodot",
+  "total": 3,
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "top_countries": [
+   [
+    "Cambodia",
+    2
+   ],
+   [
+    "Brazil",
+    1
+   ]
+  ],
+  "top_sectors": []
  },
  {
   "name": "ragnarok",

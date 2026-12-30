@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 356,
+ "current_total": 368,
  "previous_total": 777,
- "change_pct": -54.2,
+ "change_pct": -52.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -59,11 +59,11 @@
    "count": 9
   },
   {
-   "name": "payload",
-   "count": 8
+   "name": "red john",
+   "count": 9
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "count": 8
   }
  ],
@@ -117,6 +117,12 @@
    "diff": 9
   },
   {
+   "name": "red john",
+   "current": 9,
+   "previous": 0,
+   "diff": 9
+  },
+  {
    "name": "payload",
    "current": 8,
    "previous": 0,
@@ -151,12 +157,6 @@
    "current": 5,
    "previous": 0,
    "diff": 5
-  },
-  {
-   "name": "nitrogen",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
   }
  ],
  "country_bias": [
@@ -168,9 +168,9 @@
   },
   {
    "name": "Mexico",
-   "current": 11,
+   "current": 12,
    "previous": 1,
-   "diff": 10
+   "diff": 11
   },
   {
    "name": "Russia",
@@ -192,15 +192,15 @@
   },
   {
    "name": "MX",
-   "current": 6,
+   "current": 5,
    "previous": 1,
-   "diff": 5
+   "diff": 4
   },
   {
    "name": "France",
-   "current": 6,
+   "current": 7,
    "previous": 3,
-   "diff": 3
+   "diff": 4
   },
   {
    "name": "Austria",
@@ -209,15 +209,15 @@
    "diff": 3
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "Hong Kong",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
+   "name": "ID",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
@@ -235,15 +235,15 @@
    "diff": 1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 21,
-   "diff": 1
-  },
-  {
    "name": "Education",
    "current": 18,
    "previous": 17,
+   "diff": 1
+  },
+  {
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 21,
    "diff": 1
   },
   {
@@ -290,11 +290,13 @@
   "exfs",
   "exfs team",
   "exodus",
+  "kodot",
+  "red john",
   "rx00rx",
   "samurai",
   "team13",
   "vantacore",
   "wasp"
  ],
- "jp_current": 4
+ "jp_current": 5
 }
