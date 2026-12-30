@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 352,
+ "current_total": 353,
  "previous_total": 777,
- "change_pct": -54.7,
+ "change_pct": -54.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "name": "n0n",
-   "count": 20
+   "count": 21
   },
   {
    "name": "exodus",
@@ -75,15 +75,15 @@
    "diff": 24
   },
   {
-   "name": "exodus",
-   "current": 19,
-   "previous": 0,
-   "diff": 19
-  },
-  {
    "name": "qilin",
    "current": 32,
    "previous": 13,
+   "diff": 19
+  },
+  {
+   "name": "exodus",
+   "current": 19,
+   "previous": 0,
    "diff": 19
   },
   {
@@ -99,13 +99,13 @@
    "diff": 12
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -117,13 +117,13 @@
    "diff": 9
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -135,25 +135,25 @@
    "diff": 7
   },
   {
-   "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "lockbit5",
    "current": 9,
    "previous": 4,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
+   "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "team13",
+   "name": "majinahanashi",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 121,
+   "current": 125,
    "previous": 95,
-   "diff": 26
+   "diff": 30
   },
   {
    "name": "Mexico",
@@ -197,41 +197,41 @@
    "diff": 4
   },
   {
-   "name": "France",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
    "name": "Austria",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "Bermuda",
+   "name": "France",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "Nigeria",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
+   "name": "Germany",
+   "current": 15,
+   "previous": 13,
    "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
+   "name": "Healthcare",
+   "current": 55,
+   "previous": 54,
    "diff": 1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 21,
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -241,19 +241,19 @@
    "diff": 1
   },
   {
-   "name": "Healthcare",
-   "current": 54,
-   "previous": 54,
-   "diff": 0
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 21,
+   "diff": 1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Insurance",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1

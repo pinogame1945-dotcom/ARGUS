@@ -783,13 +783,13 @@
  },
  {
   "name": "n0n",
-  "total": 406,
+  "total": 407,
   "first_seen": "2026-09-18",
   "last_seen": "2026-12-30",
   "top_countries": [
    [
     "US",
-    152
+    149
    ],
    [
     "GB",
@@ -797,7 +797,7 @@
    ],
    [
     "USA",
-    25
+    29
    ],
    [
     "CA",
@@ -815,7 +815,7 @@
    ],
    [
     "Healthcare",
-    59
+    60
    ],
    [
     "Financial Services",

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T03:29:32.229526+00:00",
+ "generated_at": "2026-12-30T04:24:49.996142+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32283,
-  "recent_30d": 2207,
+  "total": 32284,
+  "recent_30d": 2208,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -15,7 +15,7 @@
    },
    {
     "name": "n0n",
-    "count": 182
+    "count": 183
    },
    {
     "name": "2027 dataleaks",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 699
+    "count": 700
    },
    {
     "name": "不明",
@@ -135,7 +135,7 @@
    },
    {
     "name": "医療",
-    "count": 240
+    "count": 241
    },
    {
     "name": "専門サービス",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2207
+    "count": 2208
    }
   ],
   "jp_total": 219,
   "country_known_pct": 74.3,
-  "sector_known_pct": 78.7
+  "sector_known_pct": 78.8
  },
  "commercial_ok_only": {
-  "total": 17172,
-  "recent_30d": 1214,
+  "total": 17176,
+  "recent_30d": 1218,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -526,7 +526,7 @@
    },
    {
     "name": "n0n",
-    "count": 64
+    "count": 68
    },
    {
     "name": "qilin",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 344
+    "count": 348
    },
    {
     "name": "ドイツ",
@@ -642,7 +642,7 @@
    },
    {
     "name": "医療",
-    "count": 115
+    "count": 119
    },
    {
     "name": "専門サービス",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1214
+    "count": 1218
    }
   ],
   "jp_total": 8,
-  "country_known_pct": 62.9,
-  "sector_known_pct": 64.0
+  "country_known_pct": 63.1,
+  "sector_known_pct": 64.1
  }
 }
