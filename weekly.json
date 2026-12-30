@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 368,
+ "current_total": 374,
  "previous_total": 777,
- "change_pct": -52.6,
+ "change_pct": -51.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -31,6 +31,10 @@
    "count": 17
   },
   {
+   "name": "red john",
+   "count": 14
+  },
+  {
    "name": "gunra",
    "count": 12
   },
@@ -56,10 +60,6 @@
   },
   {
    "name": "silentvault",
-   "count": 9
-  },
-  {
-   "name": "red john",
    "count": 9
   },
   {
@@ -93,6 +93,12 @@
    "diff": 17
   },
   {
+   "name": "red john",
+   "current": 14,
+   "previous": 0,
+   "diff": 14
+  },
+  {
    "name": "gunra",
    "current": 12,
    "previous": 0,
@@ -117,12 +123,6 @@
    "diff": 9
   },
   {
-   "name": "red john",
-   "current": 9,
-   "previous": 0,
-   "diff": 9
-  },
-  {
    "name": "payload",
    "current": 8,
    "previous": 0,
@@ -141,12 +141,6 @@
    "diff": 7
   },
   {
-   "name": "majinahanashi",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "lockbit5",
    "current": 9,
    "previous": 4,
@@ -154,6 +148,12 @@
   },
   {
    "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -191,15 +191,15 @@
    "diff": 5
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 1,
-   "diff": 4
-  },
-  {
    "name": "France",
    "current": 7,
    "previous": 3,
+   "diff": 4
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 1,
    "diff": 4
   },
   {
@@ -209,13 +209,13 @@
    "diff": 3
   },
   {
-   "name": "Hong Kong",
-   "current": 3,
-   "previous": 1,
+   "name": "Cambodia",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
-   "name": "ID",
+   "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
@@ -224,8 +224,14 @@
  "sector_bias": [
   {
    "name": "Healthcare",
-   "current": 56,
+   "current": 66,
    "previous": 54,
+   "diff": 12
+  },
+  {
+   "name": "Education",
+   "current": 19,
+   "previous": 17,
    "diff": 2
   },
   {
@@ -235,25 +241,19 @@
    "diff": 1
   },
   {
-   "name": "Education",
-   "current": 18,
-   "previous": 17,
-   "diff": 1
-  },
-  {
    "name": "Government & Defense",
    "current": 22,
    "previous": 21,
    "diff": 1
   },
   {
-   "name": "Insurance",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
@@ -272,9 +272,9 @@
   },
   {
    "name": "Other",
-   "current": 20,
+   "current": 21,
    "previous": 24,
-   "diff": -4
+   "diff": -3
   },
   {
    "name": "Energy & Utilities",
@@ -291,6 +291,7 @@
   "exfs team",
   "exodus",
   "kodot",
+  "nothing",
   "red john",
   "rx00rx",
   "samurai",
@@ -298,5 +299,5 @@
   "vantacore",
   "wasp"
  ],
- "jp_current": 5
+ "jp_current": 6
 }

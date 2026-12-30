@@ -8951,6 +8951,52 @@
   ]
  },
  {
+  "name": "red john",
+  "total": 14,
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "top_countries": [
+   [
+    "France",
+    1
+   ],
+   [
+    "Japan",
+    1
+   ],
+   [
+    "UK",
+    1
+   ],
+   [
+    "Italy",
+    1
+   ],
+   [
+    "China",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    10
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Professional Services",
+    1
+   ],
+   [
+    "Other",
+    1
+   ]
+  ]
+ },
+ {
   "name": "mindware",
   "total": 13,
   "first_seen": "2022-05-05",
@@ -9806,35 +9852,6 @@
     1
    ]
   ]
- },
- {
-  "name": "red john",
-  "total": 9,
-  "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
-  "top_countries": [
-   [
-    "France",
-    1
-   ],
-   [
-    "Japan",
-    1
-   ],
-   [
-    "UK",
-    1
-   ],
-   [
-    "Italy",
-    1
-   ],
-   [
-    "China",
-    1
-   ]
-  ],
-  "top_sectors": []
  },
  {
   "name": "cryptbb",
@@ -12807,6 +12824,24 @@
   "top_sectors": [
    [
     "Manufacturing",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "nothing",
+  "total": 1,
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "top_countries": [
+   [
+    "MM",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Education",
     1
    ]
   ]

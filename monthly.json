@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2223,
+ "current_total": 2229,
  "previous_total": 1210,
- "change_pct": 83.7,
+ "change_pct": 84.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 572,
+   "current": 573,
    "previous": 159,
-   "diff": 413
+   "diff": 414
   },
   {
    "name": "USA",
@@ -174,9 +174,9 @@
   },
   {
    "name": "GB",
-   "current": 94,
+   "current": 95,
    "previous": 43,
-   "diff": 51
+   "diff": 52
   },
   {
    "name": "CH",
@@ -186,9 +186,9 @@
   },
   {
    "name": "FR",
-   "current": 46,
+   "current": 47,
    "previous": 18,
-   "diff": 28
+   "diff": 29
   },
   {
    "name": "Germany",
@@ -224,21 +224,21 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 482,
+   "current": 473,
    "previous": 1,
-   "diff": 481
+   "diff": 472
   },
   {
    "name": "Healthcare",
-   "current": 242,
+   "current": 252,
    "previous": 152,
-   "diff": 90
+   "diff": 100
   },
   {
    "name": "Professional Services",
-   "current": 219,
+   "current": 220,
    "previous": 147,
-   "diff": 72
+   "diff": 73
   },
   {
    "name": "Not Found",
@@ -260,9 +260,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 113,
+   "current": 115,
    "previous": 77,
-   "diff": 36
+   "diff": 38
   },
   {
    "name": "Transportation",
@@ -309,6 +309,7 @@
   "leakeddata",
   "leaknet",
   "memory hole",
+  "nothing",
   "obsoft",
   "onslaught",
   "osiris2026",
@@ -336,5 +337,5 @@
   "wasp",
   "x corp"
  ],
- "jp_current": 16
+ "jp_current": 17
 }
