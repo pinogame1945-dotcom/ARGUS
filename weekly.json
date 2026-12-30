@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 353,
+ "current_total": 354,
  "previous_total": 777,
- "change_pct": -54.6,
+ "change_pct": -54.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -99,13 +99,13 @@
    "diff": 12
   },
   {
-   "name": "booba team",
+   "name": "booba project",
    "current": 11,
    "previous": 1,
    "diff": 10
   },
   {
-   "name": "booba project",
+   "name": "booba team",
    "current": 11,
    "previous": 1,
    "diff": 10
@@ -117,13 +117,13 @@
    "diff": 9
   },
   {
-   "name": "payload",
+   "name": "mimori",
    "current": 8,
    "previous": 0,
    "diff": 8
   },
   {
-   "name": "mimori",
+   "name": "payload",
    "current": 8,
    "previous": 0,
    "diff": 8
@@ -135,25 +135,25 @@
    "diff": 7
   },
   {
-   "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "lockbit5",
    "current": 9,
    "previous": 4,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
+   "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "team13",
+   "name": "majinahanashi",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "USA",
-   "current": 125,
+   "current": 126,
    "previous": 95,
-   "diff": 30
+   "diff": 31
   },
   {
    "name": "Mexico",
@@ -197,15 +197,15 @@
    "diff": 4
   },
   {
-   "name": "Austria",
-   "current": 3,
-   "previous": 0,
-   "diff": 3
-  },
-  {
    "name": "France",
    "current": 6,
    "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "Austria",
+   "current": 3,
+   "previous": 0,
    "diff": 3
   },
   {
@@ -215,23 +215,23 @@
    "diff": 2
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 3,
+   "name": "Germany",
+   "current": 15,
+   "previous": 13,
    "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Education",
-   "current": 18,
-   "previous": 17,
-   "diff": 1
+   "name": "Healthcare",
+   "current": 56,
+   "previous": 54,
+   "diff": 2
   },
   {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 54,
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -241,19 +241,19 @@
    "diff": 1
   },
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
+   "name": "Education",
+   "current": 18,
+   "previous": 17,
    "diff": 1
   },
   {
-   "name": "Software Development",
+   "name": "Insurance",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Insurance",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
