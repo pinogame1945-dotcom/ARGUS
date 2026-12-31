@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-30T23:44:39.402809+00:00",
+ "generated_at": "2026-12-31T00:37:41.213278+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-17",
-   "count": 182
-  },
   {
    "date": "2026-12-18",
    "count": 233
@@ -56,16 +52,20 @@
   {
    "date": "2026-12-30",
    "count": 47
+  },
+  {
+   "date": "2026-12-31",
+   "count": 0
   }
  ],
  "active_groups_7d": [
   {
    "name": "qilin",
-   "count": 37
+   "count": 35
   },
   {
    "name": "thegentlemen",
-   "count": 26
+   "count": 25
   },
   {
    "name": "wasp",
@@ -80,27 +80,15 @@
    "count": 20
   },
   {
-   "name": "everest",
-   "count": 17
-  },
-  {
    "name": "red john",
    "count": 16
-  },
-  {
-   "name": "rhysida",
-   "count": 12
   },
   {
    "name": "gunra",
    "count": 12
   },
   {
-   "name": "booba team",
-   "count": 11
-  },
-  {
-   "name": "booba project",
+   "name": "rhysida",
    "count": 11
   },
   {
@@ -112,12 +100,24 @@
    "count": 10
   },
   {
-   "name": "lockbit5",
+   "name": "silentvault",
    "count": 9
   },
   {
-   "name": "silentvault",
-   "count": 9
+   "name": "lockbit5",
+   "count": 8
+  },
+  {
+   "name": "mimori",
+   "count": 8
+  },
+  {
+   "name": "vantacore",
+   "count": 7
+  },
+  {
+   "name": "booba team",
+   "count": 6
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2247,
- "previous_total": 1210,
- "change_pct": 85.7,
+ "current_total": 2205,
+ "previous_total": 1237,
+ "change_pct": 78.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "name": "qilin",
-   "count": 113
+   "count": 110
   },
   {
    "name": "medusalocker",
@@ -39,32 +39,32 @@
    "count": 42
   },
   {
-   "name": "incransom",
-   "count": 40
-  },
-  {
    "name": "alduin",
    "count": 40
-  },
-  {
-   "name": "booba project",
-   "count": 39
   },
   {
    "name": "m3rx",
    "count": 37
   },
   {
-   "name": "play",
-   "count": 36
+   "name": "incransom",
+   "count": 34
   },
   {
    "name": "vortex",
    "count": 34
   },
   {
+   "name": "booba project",
+   "count": 34
+  },
+  {
    "name": "redwire",
    "count": 31
+  },
+  {
+   "name": "play",
+   "count": 29
   }
  ],
  "group_contribution": [
@@ -111,16 +111,16 @@
    "diff": 37
   },
   {
+   "name": "qilin",
+   "current": 110,
+   "previous": 74,
+   "diff": 36
+  },
+  {
    "name": "braincipher",
    "current": 52,
    "previous": 17,
    "diff": 35
-  },
-  {
-   "name": "qilin",
-   "current": 113,
-   "previous": 80,
-   "diff": 33
   },
   {
    "name": "redwire",
@@ -147,24 +147,24 @@
    "diff": 24
   },
   {
-   "name": "booba project",
-   "current": 39,
-   "previous": 16,
-   "diff": 23
-  },
-  {
    "name": "emperador",
    "current": 23,
    "previous": 2,
    "diff": 21
+  },
+  {
+   "name": "exodus",
+   "current": 20,
+   "previous": 0,
+   "diff": 20
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 574,
-   "previous": 159,
-   "diff": 415
+   "current": 573,
+   "previous": 160,
+   "diff": 413
   },
   {
    "name": "USA",
@@ -174,27 +174,27 @@
   },
   {
    "name": "GB",
-   "current": 95,
-   "previous": 43,
-   "diff": 52
+   "current": 94,
+   "previous": 44,
+   "diff": 50
   },
   {
    "name": "CH",
-   "current": 43,
-   "previous": 11,
-   "diff": 32
-  },
-  {
-   "name": "FR",
-   "current": 47,
-   "previous": 18,
-   "diff": 29
+   "current": 41,
+   "previous": 13,
+   "diff": 28
   },
   {
    "name": "Germany",
    "current": 28,
    "previous": 0,
    "diff": 28
+  },
+  {
+   "name": "FR",
+   "current": 46,
+   "previous": 19,
+   "diff": 27
   },
   {
    "name": "Brazil",
@@ -230,27 +230,27 @@
   },
   {
    "name": "Healthcare",
-   "current": 252,
-   "previous": 152,
-   "diff": 100
+   "current": 245,
+   "previous": 158,
+   "diff": 87
   },
   {
    "name": "Professional Services",
-   "current": 223,
+   "current": 219,
    "previous": 147,
-   "diff": 76
+   "diff": 72
   },
   {
    "name": "Not Found",
-   "current": 178,
-   "previous": 112,
+   "current": 177,
+   "previous": 111,
    "diff": 66
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 164,
-   "previous": 110,
-   "diff": 54
+   "current": 160,
+   "previous": 112,
+   "diff": 48
   },
   {
    "name": "Government & Defense",
@@ -266,21 +266,21 @@
   },
   {
    "name": "Transportation",
-   "current": 68,
+   "current": 67,
    "previous": 34,
-   "diff": 34
+   "diff": 33
   },
   {
    "name": "Technology",
-   "current": 168,
-   "previous": 137,
-   "diff": 31
+   "current": 162,
+   "previous": 140,
+   "diff": 22
   },
   {
-   "name": "Manufacturing",
-   "current": 210,
-   "previous": 180,
-   "diff": 30
+   "name": "Agriculture and Food Production",
+   "current": 40,
+   "previous": 22,
+   "diff": 18
   }
  ],
  "new_groups": [
@@ -306,7 +306,6 @@
   "ivy glimmer",
   "kn0tt",
   "kodot",
-  "kotik",
   "leakeddata",
   "leaknet",
   "memory hole",
@@ -327,7 +326,6 @@
   "soul",
   "space bears",
   "sub-rosa",
-  "takahashi",
   "takeover",
   "team13",
   "tempest",
