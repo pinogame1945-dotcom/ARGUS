@@ -1,7 +1,124 @@
 {
- "generated_at": "2026-12-31T08:25:30.853015+00:00",
- "total": 245,
+ "generated_at": "2026-12-31T08:44:58.137697+00:00",
+ "total": 248,
  "articles": [
+  {
+   "id": "20261231-017",
+   "title": "NTTPC、WebARENA SuiteX・SuiteSの全サーバーを停止　バックアップも利用できず",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "NTTPCはWebARENA SuiteXの一部サーバーで不正アクセスを確認し、SuiteX・SuiteSの全サーバーを停止した。メールやバックアップも利用できない。28日には別サービスのVPSクラウドでも不正アクセスが発生している。",
+   "tags": [
+    "NTTPC",
+    "WebARENA",
+    "ホスティング",
+    "不正アクセス",
+    "事業継続"
+   ],
+   "sources": [
+    {
+     "name": "NTTPC：SuiteX / SuiteSの不正アクセスとサービス停止（12月30日）",
+     "url": "https://www.nttpc.co.jp/press/important/2026/12/202612302101.html"
+    },
+    {
+     "name": "NTTPC：SuiteX / SuiteSの利用者向け案内とFAQ",
+     "url": "https://help.arena.ne.jp/hc/ja/articles/46200792355607"
+    },
+    {
+     "name": "NTTPC：VPSクラウドの不正アクセス（12月29日）",
+     "url": "https://www.nttpc.co.jp/press/important/2026/12/202612291001.html"
+    },
+    {
+     "name": "NTTPC：災害・工事・故障情報",
+     "url": "https://support.nttpc.co.jp/csm?id=services_status"
+    }
+   ],
+   "created_at": "2026-12-31T15:00:10+09:00",
+   "updated_at": "2026-12-31T15:00:10+09:00",
+   "published_at": "2026-12-31T17:44:04+09:00",
+   "html": "<p>NTTPCコミュニケーションズは12月30日、レンタルサーバー「WebARENA SuiteX」の一部で不正アクセスを確認したと発表した。調査のためSuiteXとSuiteSの全サーバーを停止し、利用企業のWebサイトやメール送受信、管理機能に影響が及んでいる。有料のバックアップ機能も利用できず、再開時期は未定である。</p>\n<h2 id=\"一部の顧客コンテンツへのアクセスを確認\">一部の顧客コンテンツへのアクセスを確認</h2>\n<p>同社は30日午前0時28分にSuiteXの一部サーバーへの侵入を確認し、午前1時40分に該当サーバーを停止した。調査で一部顧客のコンテンツへの不正アクセスが判明したため、正午にはSuiteXとSuiteSの全サーバーを止め、他の設備も調査対象とした。侵入経路、漏えいの有無、他サーバーへの影響は調査中である。対象顧客には個別に連絡する。</p>\n<p>利用者向けFAQによれば、停止したサーバーと有料オプションのバックアップデータは保全されている。改ざんの有無は調査中で、利用者自身によるデータ取り出しもできない。</p>\n<h2 id=\"VPSクラウドでも管理システムに侵入\">VPSクラウドでも管理システムに侵入</h2>\n<p>同社は29日にも、別サービスのWebARENA VPSクラウドで28日に不正アクセスを受けたと公表した。731契約について、監視通知先のメールアドレス、サービスの認証情報、サーバーのIPアドレスや名称などが漏えいした可能性がある。カード情報は対象に含まれない。両事案の関連性は公表されていない。</p>\n<p>VPSクラウドも28日から停止し、オプションのバックアップデータの提供可否を調べている。同サービスは2027年1月31日に終了予定であり、移行準備中の顧客にも影響する。</p>\n<h2 id=\"利用企業が優先して確認すること\">利用企業が優先して確認すること</h2>\n<p>年末年始に受注、問い合わせ、障害連絡などをSuiteX・SuiteSのメールで受け付ける企業は、代替窓口を確保し、取引先へ周知する必要がある。停止中のメールは送信元の再送期間を過ぎると配送できなくなるため、重要な連絡は別のアドレスへの再送を依頼する。利用者向け案内ではドメインのDNS変更手続きも示されている。別環境へ移行する場合は、既存のDNS設定や手元のデータを確認してから切り替える。</p>\n<p>同じパスワードを他サービスで使っている場合は変更する。復旧後はWebコンテンツ、アカウント、メール転送などに意図しない変更がないか確認する。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>事業継続計画では、バックアップが存在するかだけでなく、提供事業者がシステム全体を遮断した状態でも復旧に使えるかを確認したい。今回、サービス停止と同時にバックアップへのアクセスも失われた。ホスティングに依存する業務では、事業者側の停止に影響されないデータの保管先と、代替環境への移行手順を用意することが重要になる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.nttpc.co.jp/press/important/2026/12/202612302101.html\" rel=\"noopener\">NTTPC：SuiteX / SuiteSの不正アクセスとサービス停止（12月30日）</a></li><li><a href=\"https://help.arena.ne.jp/hc/ja/articles/46200792355607\" rel=\"noopener\">NTTPC：SuiteX / SuiteSの利用者向け案内とFAQ</a></li><li><a href=\"https://www.nttpc.co.jp/press/important/2026/12/202612291001.html\" rel=\"noopener\">NTTPC：VPSクラウドの不正アクセス（12月29日）</a></li><li><a href=\"https://support.nttpc.co.jp/csm?id=services_status\" rel=\"noopener\">NTTPC：災害・工事・故障情報</a></li></ul>"
+  },
+  {
+   "id": "20261231-018",
+   "title": "Node.js 26のJSON解析に重大な脆弱性　Microsoft、サービス停止リスクを優先し更新を勧告",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Microsoftは12月30日、Node.js 26のJSON解析に存在するCVE-2026-143945について、実環境での悪用は確認していないものの、サービス停止のリスクを優先して対処するよう呼びかけた。26.15.1以降への更新と全プロセスの再起動が必要である。",
+   "tags": [
+    "Node.js",
+    "CVE-2026-143945",
+    "V8",
+    "JSON",
+    "サービス妨害"
+   ],
+   "sources": [
+    {
+     "name": "Microsoft：12月30日の脅威動向と防御指針",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+    },
+    {
+     "name": "Node.js Project：CVE-2026-143945の告知",
+     "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+    },
+    {
+     "name": "Microsoft：12月22日のNode.js脆弱性分析",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+    },
+    {
+     "name": "CVE Program：CNA・CISA ADP記録",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143945.json"
+    }
+   ],
+   "created_at": "2026-12-31T16:04:08+09:00",
+   "updated_at": "2026-12-31T16:04:08+09:00",
+   "published_at": "2026-12-31T17:44:04+09:00",
+   "html": "<p>Microsoftは12月30日、Node.jsのJSON解析機能に存在する重大な脆弱性（CVE-2026-143945）への対応を改めて勧告した。認証を受けていない第三者が、インターネット上の対象アプリケーションを停止させるおそれがある。条件によってはサーバー上でコードを実行される可能性もある。Microsoftは同日時点で実環境での悪用や顧客環境の侵害を確認していないが、直近ではサービス妨害のリスクが高いと評価している。</p>\n<h2 id=\"エラー処理では防げないメモリー破損\">エラー処理では防げないメモリー破損</h2>\n<p>Node.jsに組み込まれるJavaScript実行エンジンV8のJSON解析機能で、形式が不正なデータを処理した際のメモリー管理に不備がある。解析処理がエラーを返す一方で、解放済みのメモリーにアクセスする状態が生じ、実行中のプロセスが異常終了するおそれがある。</p>\n<p>Webアプリケーション側で例外処理を実装していても、この問題は回避できない。APIが利用するフレームワークにJSON解析を任せている場合も対象になる。Node.jsプロジェクトは、特定の構成では遠隔からコードが実行されることを検証している。また、サービス停止を引き起こせる検証コードが公開されている。対象アプリケーションの攻撃成立条件は構成によって異なる。</p>\n<h2 id=\"対象バージョンと修正版\">対象バージョンと修正版</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>対象</th><th>対応</th></tr></thead><tbody><tr><td>Node.js 26.0.0〜26.15.0</td><td>26.15.1以降へ更新</td></tr><tr><td>Node.js 27アルファ版（27.0.0-alpha.0.3.0まで）</td><td>27.0.0-alpha.0.4.0以降へ更新</td></tr><tr><td>Node.js 22・24</td><td>本脆弱性の影響なし</td></tr></tbody></table></div>\n<p>修正版の26.15.1は12月17日に通常のリリースとして提供されたが、その後に重大なセキュリティ上の影響が確認された。12月9日のセキュリティ更新で26.15.0を適用済みの環境も更新が必要である。</p>\n<h2 id=\"公開APIと実行中のコンテナを確認する\">公開APIと実行中のコンテナを確認する</h2>\n<p>外部からJSONを受け付けるAPI、特に停止時の影響が大きい業務サービスを優先する。更新が難しい場合は接続元を必要な相手に限定し、不要なAPIを停止する。リバースプロキシやWAFだけではメモリー破損の原因を解消できない。</p>\n<p>Node.jsを単独でインストールしたサーバーに加え、コンテナイメージ、クラウド実行環境、CI/CD環境、Node.jsを内包する製品も調査する。実行中の旧プロセスを更新後に再起動し、コンテナは修正済みのベースイメージで再構築・再配備してから稼働バージョンを確認する。</p>\n<p>Microsoftは不意のプロセス停止、不正なJSON要求の繰り返し、予期しない子プロセスや外部通信を調査の手掛かりに挙げている。既に異常が発生している場合は、更新と併せてアクセス記録・プロセスの動作記録を確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/\" rel=\"noopener\">Microsoft：12月30日の脅威動向と防御指針</a></li><li><a href=\"https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\" rel=\"noopener\">Node.js Project：CVE-2026-143945の告知</a></li><li><a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/\" rel=\"noopener\">Microsoft：12月22日のNode.js脆弱性分析</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143945.json\" rel=\"noopener\">CVE Program：CNA・CISA ADP記録</a></li></ul>"
+  },
+  {
+   "id": "20261231-019",
+   "title": "アニコム損保、動物病院のアカウントを悪用され他院のレセプトも閲覧　年始まで一部サービスを停止",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "アニコム損保が契約者用と医療機関用の2つのシステムへの不正ログインを公表。契約者用54アカウント、医療機関用では顧客510人が対象。年末年始の停止に伴い継続手続き期限も延長した。",
+   "tags": [
+    "\"不正ログイン\"",
+    "\"個人情報漏えい\"",
+    "\"保険\"",
+    "\"アクセス制御\"",
+    "\"事業継続\""
+   ],
+   "sources": [
+    {
+     "name": "アニコム損保：12月29日の不正アクセスに関する発表",
+     "url": "https://www.anicom-sompo.co.jp/news-release/2026/20261228/"
+    },
+    {
+     "name": "アニコム損保：不正アクセス・情報漏えいに関するFAQ",
+     "url": "https://www.anicom-sompo.co.jp/news-release/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%99%BA%E7%94%9F%E3%81%8A%E3%82%88%E3%81%B3%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8BFAQ.pdf"
+    },
+    {
+     "name": "アニコム損保：年末年始の一部Webサービス停止（12月30日追記）",
+     "url": "https://www.anicom-sompo.co.jp/topics/2026/topics_0261229.html"
+    },
+    {
+     "name": "OWASP：Authorization Cheat Sheet",
+     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+    }
+   ],
+   "created_at": "2026-12-31T17:01:51+09:00",
+   "updated_at": "2026-12-31T17:01:51+09:00",
+   "published_at": "2026-12-31T17:44:04+09:00",
+   "html": "<p>アニコム損害保険は12月29日、契約者用のマイページと動物病院向けの保険契約確認システムで不正ログインを確認し、一部顧客の個人情報が漏えいしたと発表した。病院のアカウントを使ったアクセスでは、他の病院の診療報酬明細（レセプト）も閲覧されていた。情報保護のため年末年始に一部サービスを停止しており、30日には契約の継続手続き期限を延長した。</p>\n<h2 id=\"2つのシステムで12月5日以降に不正ログイン\">2つのシステムで12月5日以降に不正ログイン</h2>\n<p>同社は25日にマイページへの不審な通信を検知し、28日には病院向けシステムで不正アクセスを確認した。調査では双方とも5日以降の不正ログインが判明した。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>対象システム</th><th>対象範囲</th></tr></thead><tbody><tr><td>契約者用マイページ</td><td>不正ログイン確認45アカウント、可能性のある9アカウント（計54）</td></tr><tr><td>医療機関向け契約有効性確認システム</td><td>顧客510人、攻撃に関係したとみられる16施設</td></tr></tbody></table></div>\n<p>マイページでは契約内容や氏名、住所、連絡先、口座名義などが閲覧された可能性がある。同画面に表示する銀行口座番号は末尾3桁、カード番号は末尾4桁である。一方、医療機関向けシステムは窓口精算に使用され、対象情報には契約者の姓、ペットの病名や診療日、診療費、保険金請求・支払額などが含まれる。両サービスの対象者が重複する可能性があるため、被害人数の合計は調査中である。</p>\n<p>原因や個々の顧客の閲覧範囲は調査が続く。29日時点の発表では、情報の悪用による二次被害は確認されていない。</p>\n<h2 id=\"年末年始の対応と業務継続\">年末年始の対応と業務継続</h2>\n<p>保険会社は不正アクセスに関連するとみられる通信を遮断し、対象顧客や関係医療機関への個別連絡を進めた。マイページを12月30日20時から2027年1月4日8時まで、病院検索や代理店向けWebサービスなどを30日18時から1月4日9時30分まで停止する。病院での窓口精算は継続する。</p>\n<p>マイページでのパスワード変更は再開後に行う。他サービスで同じパスワードを使っている場合はそちらも変更し、身に覚えのない請求や登録口座の変更がないか確認する。3月に契約更新を迎える顧客のオンライン継続手続きは、従来の12月31日から1月5日まで期限が延長された。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>医療機関用アカウントから他院のレセプトを閲覧できた点は、複数組織で共有する業務システムの権限設計を点検する上で重要である。OWASPの認可指針は、最小権限とリクエストごとの権限確認、認可のテストを推奨している。複数の取引先が利用するポータルでは、契約確認や精算に必要な権限がどの施設・どのデータまで及ぶのかを整理し、正規アカウントが侵害された場合の影響範囲を抑える設計が求められる。また、監査ログから閲覧主体と対象施設、対象レコードを関連付けられるようにしておくと、侵害調査で対象者を特定する際に役立つ。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.anicom-sompo.co.jp/news-release/2026/20261228/\" rel=\"noopener\">アニコム損保：12月29日の不正アクセスに関する発表</a></li><li><a href=\"https://www.anicom-sompo.co.jp/news-release/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%99%BA%E7%94%9F%E3%81%8A%E3%82%88%E3%81%B3%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8BFAQ.pdf\" rel=\"noopener\">アニコム損保：不正アクセス・情報漏えいに関するFAQ</a></li><li><a href=\"https://www.anicom-sompo.co.jp/topics/2026/topics_0261229.html\" rel=\"noopener\">アニコム損保：年末年始の一部Webサービス停止（12月30日追記）</a></li><li><a href=\"https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html\" rel=\"noopener\">OWASP：Authorization Cheat Sheet</a></li></ul>"
+  },
   {
    "id": "20261231-014",
    "title": "W3Cが26日に二度目の侵入を確認　仕様書の公開ツールも停止、HTML検証ソフトの脆弱性はKEVに",
