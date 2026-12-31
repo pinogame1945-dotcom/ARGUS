@@ -135,25 +135,25 @@
    "diff": 5
   },
   {
-   "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nitrogen",
+   "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "kodot",
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -247,15 +247,15 @@
    "diff": -1
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
-  },
-  {
    "name": "Government & Defense",
    "current": 22,
    "previous": 24,
+   "diff": -2
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   },
   {
