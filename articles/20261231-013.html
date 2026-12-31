@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NemesIISを巡る国内被害とSophosの観測、QEMUの更新を比較し、更新の導入・有効化・侵害調査を分けて管理する方法を検討する。">
+<link rel="canonical" href="https://argus-jp.com/articles/20261231-013.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="12台中7台に更新、修正が有効だったのは0台　NemesIISとQEMUから考える脆弱性対応の完了条件 | ARGUS">
+<meta property="og:description" content="NemesIISを巡る国内被害とSophosの観測、QEMUの更新を比較し、更新の導入・有効化・侵害調査を分けて管理する方法を検討する。">
+<meta property="og:url" content="https://argus-jp.com/articles/20261231-013.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>12台中7台に更新、修正が有効だったのは0台　NemesIISとQEMUから考える脆弱性対応の完了条件 | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "12台中7台に更新、修正が有効だったのは0台　NemesIISとQEMUから考える脆弱性対応の完了条件", "description": "NemesIISを巡る国内被害とSophosの観測、QEMUの更新を比較し、更新の導入・有効化・侵害調査を分けて管理する方法を検討する。", "datePublished": "2026-12-31T11:46:41+09:00", "dateModified": "2026-12-31T11:40:47+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20261231-013.html", "url": "https://argus-jp.com/articles/20261231-013.html", "keywords": ["パッチ管理", "NemesIIS", "IIS", "QEMU", "脆弱性管理", "IT監査"], "citation": ["https://www2.hyogo-c.ed.jp/hpe/uploads/2026/12/261229%EF%BC%88%E4%BA%BA%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8%EF%BC%89%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84.pdf", "https://www.niigata-u.ac.jp/news/2026/1312237/", "https://www.jpcert.or.jp/at/2026/at260039.html", "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-Microsoft-defender-guidance/", "https://www.sophos.com/en-us/x-ops/nemesiis-defense-resources", "https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-deploy", "https://www.netcup-status.de/2026/12/wichtige-sicherheitsmassnahme-cve-2026-137688-important-security-measure-cve-2026-137688/", "https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/page-2", "https://access.redhat.com/security/cve/cve-2026-137688", "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf", "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>12台中7台に更新、修正が有効だったのは0台　NemesIISとQEMUから考える脆弱性対応の完了条件<span class="badge">深堀り</span></h1>
+<div class="sub">2026-12-31　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#1-修正公開から5日後-博物館のデータベースに不正アクセス">1. 修正公開から5日後、博物館のデータベースに不正アクセス</a></li><li><a href="#2-12台のうち-修正が有効なサーバーはゼロだった">2. 12台のうち、修正が有効なサーバーはゼロだった</a></li><li><a href="#3-仮想サーバーでは-どの層を再起動するかが問題となる">3. 仮想サーバーでは、どの層を再起動するかが問題となる</a></li><li><a href="#4-完了-の定義を-段階と証跡に分解する">4. 「完了」の定義を、段階と証跡に分解する</a></li><li><a href="#5-変更管理の承認と-侵害調査の完了は別に行う">5. 変更管理の承認と、侵害調査の完了は別に行う</a></li><li><a href="#6-ARGUSの見方-経営に報告すべき-パッチ適用率-を変える">6. ARGUSの見方：経営に報告すべき「パッチ適用率」を変える</a></li></ul></aside><div class="article-content"><section class="article"><p>「更新済み」とされたサーバーは、実際に脆弱性から守られているのか。兵庫県立人と自然の博物館が12月29日に公表した情報漏えいでは、Microsoftの修正プログラムが正常に適用されなかったことが原因とみられている。海外では更新を導入済みのIISサーバーが再起動されず、修正が効いていなかった事例も報告された。仮想化基盤QEMUでも、更新後の稼働プロセスの入れ替えが問題になっている。</p>
+<p>年末の緊急対応を題材として、パッチの配信から有効化、侵害調査までをどう管理し、実際の防御状態をどのように証明するかを考える。</p>
+<h2 id="1-修正公開から5日後-博物館のデータベースに不正アクセス">1. 修正公開から5日後、博物館のデータベースに不正アクセス</h2>
+<p>MicrosoftがNemesIIS（CVE-2026-142748）の修正を公開したのは12月8日（日本での脆弱性公表は9日）。兵庫県立人と自然の博物館の発表によると、13日にデータベースへの不正アクセスがあった。異常が明らかになったのは24日で、ホームページからセミナーへの申込みができなくなったことをきっかけに、委託事業者が中継サーバーを隔離した。28日夜に漏えいが確認され、29日に対象情報が公表された。[1]</p>
+<p>対象は受講者・団体登録情報26,324件と職員等のシステム利用者情報300件で、いずれもパスワードが含まれる。重複のある延べ件数である。発表では、NemesIISの修正プログラムが適切に適用されなかったことで侵入を許したとみられているが、その原因がインストール失敗、再起動の不足、対象の選定漏れのどれであったかは明らかにされていない。</p>
+<p>同じ脆弱性を巡っては、教育機関が利用する英語学習システムにも被害が発生した。新潟大学は9日から10日にかけて不正アクセスがあり、提供事業者が10日からサービスを停止したと公表している。25,027件の利用アカウントが影響調査の対象となったが、利用者情報を不正に読み出した痕跡は確認されていない。[2] 両事案では情報漏えいの確認状況が異なる。</p>
+<p>JPCERT/CCは12月10日の注意喚起を15日に更新し、脆弱性公開後、国内を含む攻撃が急速に広がっている状況を報告した。Microsoftも15日には自動的に感染を拡大するワームの観測を追記した。[3][4] 既報で扱ったAIを利用した攻撃だけでなく、自動伝播するマルウェアも確認されているため、管理者が手動で順次更新を進めている間にも、未対策の稼働サーバーへの攻撃は続く。公開時点から実際に脆弱な処理が止まるまでの期間を短くすることが重要となる。</p>
+<h2 id="2-12台のうち-修正が有効なサーバーはゼロだった">2. 12台のうち、修正が有効なサーバーはゼロだった</h2>
+<p>NemesIISは、Windows上の従来型ASP.NETが実行時にプログラムを生成・コンパイルする際の欠陥である。該当する.NET Frameworkを使用する環境では、外部の第三者が認証を経ずにアプリケーションの権限でコードを実行できる可能性がある。IISという製品名は同じでも、実際にホストされているアプリケーションやランタイムの構成で影響が変わるため、OSだけの資産一覧では対応対象を正確に特定できない。[3][4]</p>
+<p>また、Microsoftは12月10日に別のIIS脆弱性CVE-2026-105519の定例外修正を公開した。こちらはアプリケーションのアクセス制限に関わる欠陥で、構成によって機密情報へのアクセスやコード実行に至り得る。NemesIISと別の弱点であり、どちらか一方の更新記録で対応終了とはできない。Microsoftの案内では、必要な両方の更新を導入してからサーバー全体を一度再起動できる。IISだけを再起動しても足りない。[4]</p>
+<p>Sophosが対応したある組織では、IISサーバー12台を調べた結果、修正が有効になっていたものは1台もなかった。[5]</p>
+<div class="table-wrap"><table><thead><tr><th>確認された状態</th><th>台数</th><th>構成比</th></tr></thead><tbody><tr><td>更新を導入したが未再起動</td><td>7</td><td>58.3%</td></tr><tr><td>修正未提供のWindows Server 2012 R2</td><td>3</td><td>25.0%</td></tr><tr><td>更新未導入</td><td>2</td><td>16.7%</td></tr><tr><td>修正が有効</td><td>0</td><td>0%</td></tr></tbody></table></div>
+<p>この1組織の観測を例に、更新の成功率を計算してみる。更新が入った機器を7台、全対象を12台とするなら58.3%。修正が提供されている9台だけを分母とするなら77.8%になる。どちらの数値もインストールの進捗としては意味がある。しかし、このケースの調査時点では、実際にNemesIISの修正が効いている割合は0%である。</p>
+<p>さらに、3台は一般的な修正手順では対応できない。Windows Server 2012 R2では通常の延長サポートが2023年に終了し、3年間のExtended Security Updates（拡張セキュリティ更新プログラム）も2026年10月13日に終了したとMicrosoftは説明している。[6] 12月に新たに公表された弱点への対応を、以前と同じ更新スケジュールで待ち続けるわけにはいかない。代替の基盤への移行、利用機能の廃止、アクセス範囲の制限などを別の是正計画として扱う必要がある。</p>
+<p>7台の問題は更新の実行後に残る工程、2台の問題は配信・導入の工程、3台の問題は技術の寿命と更改計画にある。施策はそれぞれ異なり、担当者も同じとは限らない。</p>
+<h2 id="3-仮想サーバーでは-どの層を再起動するかが問題となる">3. 仮想サーバーでは、どの層を再起動するかが問題となる</h2>
+<p>12月28日、ドイツのホスティング事業者netcupは利用者に仮想サーバーの完全な停止と起動を求めた。理由は仮想化ソフトウェアQEMUの脆弱性CVE-2026-137688である。ゲストOSの通常の再起動では不十分であり、対応期限を過ぎたサーバーは事業者側で停止・起動する方針も示した。[7]</p>
+<p>QEMUは仮想マシンによるデバイス利用をホスト側で管理する。問題の欠陥はネットワーク処理に関係し、ゲスト内部で高い権限を得た攻撃者が仮想化基盤の隔離を越えるおそれがある。[9] 更新後も稼働中の仮想マシンを管理するプロセスが古い版のQEMUのままであれば、ゲストのOS内の再起動ではホスト側のプロセスは入れ替わらない。Proxmoxの公式スタッフは12月24日、VMを停止して起動し直すか、更新済みノードへライブマイグレーションする方法を案内した。[8]</p>
+<p>この事例が示すのは、更新対象と停止・再起動の対象の境界を把握する必要性である。ホストOSの更新、仮想デバイスの更新、ゲストOSの更新、ゲスト内のアプリケーション更新は別の操作であり、管理権限も異なる。QEMUに対する今回の修正では、ホスティング事業者の更新と利用者側のVM停止が関連する。</p>
+<p>自社の仮想化基盤なら、クラスター内の全ノードが更新されているか、各VMが更新済みのプロセスで稼働しているかを追跡する。サービス事業者に委託しているなら、事業者が行う作業と利用者側に残された作業を区別し、完了報告と停止・起動の記録を組み合わせる。基盤の更新とゲスト側の操作が別々のチケットで管理される場合、片方が閉じられた時点で全体の是正を終了させないことが肝心である。</p>
+<p>更新に伴う業務影響にも注意が必要だ。Proxmoxは修正版に関連する一部のUEFI・virtiofs構成での起動不具合に対応する追加版を案内した。緊急性の高い更新でも、対象の構成を把握し、必要な停止時間や復旧手段を用意しておくことには意味がある。</p>
+<h2 id="4-完了-の定義を-段階と証跡に分解する">4. 「完了」の定義を、段階と証跡に分解する</h2>
+<p>NIST SP 800-40 Rev.4はパッチ管理を、パッチの特定・優先付け・取得・導入・検証まで含む活動として位置付ける。2.2節および2.3節では、対策が実行されて効果を発揮したことを確認し、その状態が維持されているかを監視することも扱っている。[10]</p>
+<p>これを実務の台帳に落とし込むため、ARGUSでは脆弱性と対象資産の組み合わせごとに、次の四つの判定を分けることを提案する。</p>
+<div class="table-wrap"><table><thead><tr><th>判定</th><th>確認する情報・証跡</th></tr></thead><tbody><tr><td>影響判定</td><td>資産ID、実際の構成・版、ベンダー勧告、公開範囲、判定日時</td></tr><tr><td>更新導入</td><td>適用した更新識別子、実行結果、対象端末の更新履歴</td></tr><tr><td>修正有効化</td><td>必要な再起動やプロセス更新の記録、再評価の結果、確認日時</td></tr><tr><td>侵害対応</td><td>未修正で稼働した期間の調査、ログ保全、必要な隔離・復旧措置</td></tr></tbody></table></div>
+<p>第一に、資産IDは調査中も追跡できるものを使う。IPアドレスの変更やVMの移動があっても、どの資産を評価したか判別する。アプリケーションの資産台帳だけでなく、実際のインフラ、クラウドの構成、EDRの観測対象などと照合する。廃止予定や試験用という名称のサーバーも、稼働しているなら確認する。</p>
+<p>第二に、配信対象数と完了対象数を混同しない。更新管理システムが返す成功、失敗、保留、最終通信日時を確認する。通信できない端末を成功扱いしたり、古い確認結果を最新の状態として表示したりすると、見えていない資産のリスクを取りこぼす。</p>
+<p>第三に、有効化に必要な条件を製品の修正案内から取り出し、機器ごとの作業に組み込む。NemesIISなら対象.NET FrameworkとWindowsの更新、OS再起動、その後の再評価。QEMUなら対象パッケージとVMの稼働状態を照合する。確認は通常の管理機能や構成情報で行う。攻撃を実際に試す必要はない。</p>
+<p>第四に、未修正で外部からアクセスできた期間を残す。たとえば更新の適用日時を12月10日、有効化日時を13日と記録すれば、公開から13日までの期間についてログの調査を指示できる。これは架空の管理例である。更新結果の集計だけでは調査範囲の基準となる時刻が失われる。</p>
+<h2 id="5-変更管理の承認と-侵害調査の完了は別に行う">5. 変更管理の承認と、侵害調査の完了は別に行う</h2>
+<p>MicrosoftはNemesIISへの対処として、未更新で公開されていたサーバーで不審なプロセス実行やファイルの生成、ASP.NETの鍵の漏えいなどを調べるよう求める。侵害が疑われる場合の鍵交換も案内している。[4] Sophosはさらに、脆弱な状態でインターネットに公開されていた該当サーバーについて、侵害の痕跡の有無にかかわらず鍵を再生成し、既存セッションを無効化することを推奨している。[5]</p>
+<p>修正によって脆弱だった処理が取り除かれても、侵害時点の影響は残り得る。アプリケーションが保有する資格情報、データベース接続情報、セッション、外部サービスとの連携権限などは、侵害調査で扱うべき資産である。複数台のWebサーバーが同じ認証に関わる鍵を使用している場合には、鍵の寿命と交換範囲を確認し、必要なら認証セッションへの影響を考慮して切り替える。</p>
+<p>また、不正な操作が起きた疑いのある機器では、単に再起動してサービスを再開するだけでなく、証拠を保全し、影響範囲を調査する。アクセスログ、ホストの監視データ、アプリケーション側の監査記録、データベースへのアクセス履歴を照合する。監視されていなかった機器や保存期間を過ぎたログは、調査時の制約として残す。</p>
+<p>この作業の責任者はパッチを適用する運用担当者と兼務でもよいが、判定の基準は分ける。更新の成功と、侵害の影響範囲・残存するリスクの調査は別々に確認したうえで、事業の復旧を判断する。</p>
+<h2 id="6-ARGUSの見方-経営に報告すべき-パッチ適用率-を変える">6. ARGUSの見方：経営に報告すべき「パッチ適用率」を変える</h2>
+<p>Sophosの事例をインストール数だけで集計すると、対応が進んでいるように見える。ここから得られる教訓は、セキュリティ部門が導入数だけをKPIにすると、システムの実際の保護状態と報告が乖離するという点である。</p>
+<p>重大な脆弱性では、影響対象の全資産を分母として、修正が有効になった資産、未導入、導入済みだが有効化待ち、修正が未提供、構成・状態を確認できない資産を分けて表示するとよい。影響判定自体ができていない資産も「未確認」として別に把握する。暫定的なアクセス遮断や代替統制を講じた資産は、修正済みと区別して、いつ恒久対策を行うのかを明示する。経営者や業務責任者はこの情報を見て、停止を伴う対応の優先順位を決められる。</p>
+<p>年末年始についてIPAと国家サイバー統括室は、重要システムや外部公開機器の確認、緊急時の連絡・対応体制の整備を求めている。[11] 委託運用でも利用組織が確認すべきなのは、事業者が更新作業を実施したという報告書の存在だけではない。どの機器について、いつ、何を根拠に、弱点の解消を確認したのか。その結果が自社の影響判定やサービス再開の判断につながっているかを確かめる。</p>
+<p>パッチ適用は一つの変更作業だが、脆弱性対応はリスクを評価し、対策の有効性を確認するまでの管理活動である。完了の条件を先に定義しておけば、未再起動のサーバー、更新不能な旧基盤、委託先に残った作業、調査すべき過去の侵害を区別できる。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://www2.hyogo-c.ed.jp/hpe/uploads/2026/12/261229%EF%BC%88%E4%BA%BA%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8%EF%BC%89%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84.pdf" rel="noopener">兵庫県教育委員会・人と自然の博物館：12月29日公表</a></li><li><a href="https://www.niigata-u.ac.jp/news/2026/1312237/" rel="noopener">新潟大学：英語学習システムの不正アクセス（12月25日）</a></li><li><a href="https://www.jpcert.or.jp/at/2026/at260039.html" rel="noopener">JPCERT/CC：CVE-2026-142748注意喚起（12月15日更新）</a></li><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-Microsoft-defender-guidance/" rel="noopener">Microsoft：ASP.NET・IIS脆弱性の観測と防御策（12月15日更新）</a></li><li><a href="https://www.sophos.com/en-us/x-ops/nemesiis-defense-resources" rel="noopener">Sophos：NemesIIS Defense Resource Center（Patching and recovery）</a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-deploy" rel="noopener">Microsoft Learn：Windows Server 2012/2012 R2のESU提供期間</a></li><li><a href="https://www.netcup-status.de/2026/12/wichtige-sicherheitsmassnahme-cve-2026-137688-important-security-measure-cve-2026-137688/" rel="noopener">netcup：CVE-2026-137688の安全対策（12月28日）</a></li><li><a href="https://forum.proxmox.com/threads/cve-2026-137688-any-eta-for-a-patched-pve-qemu-kvm-package.188223/page-2" rel="noopener">Proxmox公式スタッフ：更新適用と稼働中VMの扱い（12月24日）</a></li><li><a href="https://access.redhat.com/security/cve/cve-2026-137688" rel="noopener">Red Hat：CVE-2026-137688</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf" rel="noopener">NIST SP 800-40 Rev.4：組織のパッチ管理計画（2.2・2.3節）</a></li><li><a href="https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html" rel="noopener">IPA・国家サイバー統括室：2026年度 年末年始におけるセキュリティ対策</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261223-014.html">AIによる攻撃は検知を待たない　ARTEXの観測とMicrosoftの新防御機能から考える対応時間の設計</a></div><div class="meta">2026-12-23</div></div><div class="row"><div><a href="20261230-010.html">QEMUの仮想マシン隔離を破る脆弱性、独netcupが完全停止・再起動を要請　ゲストOSの再起動だけでは更新されず</a></div><div class="meta">2026-12-30</div></div><div class="row"><div><a href="20261230-025.html">兵庫県立人と自然の博物館で2万6624件の情報漏えい　NemesIISの修正が正常に適用されず</a></div><div class="meta">2026-12-30</div></div><div class="row"><div><a href="20261227-022.html">英語学習サービスで.NET Frameworkの脆弱性悪用　新潟大学の2万5027アカウントに漏えいのおそれ</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261226-014.html">警察に出せるログは残っているか　クラウド時代の証拠保全と記録設計</a></div><div class="meta">2026-12-26</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a>　<a href="../privacy.html">プライバシーポリシー</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
