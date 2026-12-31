@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:44:02.481336+00:00",
+ "generated_at": "2026-12-31T18:23:53.996937+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32333,
@@ -509,8 +509,8 @@
   "sector_known_pct": 78.7
  },
  "commercial_ok_only": {
-  "total": 17215,
-  "recent_30d": 1257,
+  "total": 17216,
+  "recent_30d": 1258,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -592,7 +592,7 @@
    },
    {
     "name": "ブラジル",
-    "count": 23
+    "count": 24
    },
    {
     "name": "イギリス",
@@ -678,7 +678,7 @@
    },
    {
     "name": "教育",
-    "count": 30
+    "count": 31
    },
    {
     "name": "エネルギー・公益",
@@ -940,7 +940,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1257
+    "count": 1258
    }
   ],
   "jp_total": 10,

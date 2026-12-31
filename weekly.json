@@ -129,13 +129,13 @@
    "diff": 6
   },
   {
-   "name": "nullset",
+   "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,7 +147,7 @@
    "diff": 5
   },
   {
-   "name": "team13",
+   "name": "kodot",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -209,13 +209,13 @@
    "diff": 3
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "Japan",
+   "current": 4,
+   "previous": 2,
    "diff": 2
   },
   {
-   "name": "Bermuda",
+   "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
@@ -271,15 +271,15 @@
    "diff": -4
   },
   {
-   "name": "Manufacturing",
-   "current": 50,
-   "previous": 55,
-   "diff": -5
-  },
-  {
    "name": "Healthcare",
    "current": 55,
    "previous": 60,
+   "diff": -5
+  },
+  {
+   "name": "Manufacturing",
+   "current": 50,
+   "previous": 55,
    "diff": -5
   }
  ],
