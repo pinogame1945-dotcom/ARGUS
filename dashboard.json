@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T03:25:15.688301+00:00",
+ "generated_at": "2026-12-31T04:24:45.873422+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32326,
-  "recent_30d": 2208,
+  "total": 32327,
+  "recent_30d": 2209,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -147,7 +147,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 162
+    "count": 163
    },
    {
     "name": "小売・EC",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2250
+    "count": 2251
    }
   ],
   "jp_total": 221,
-  "country_known_pct": 74.1,
+  "country_known_pct": 74.2,
   "sector_known_pct": 78.7
  },
  "commercial_ok_only": {
-  "total": 17207,
-  "recent_30d": 1249,
+  "total": 17210,
+  "recent_30d": 1252,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -546,7 +546,7 @@
    },
    {
     "name": "wasp",
-    "count": 24
+    "count": 25
    },
    {
     "name": "play",
@@ -557,16 +557,16 @@
     "count": 19
    },
    {
+    "name": "everest",
+    "count": 19
+   },
+   {
     "name": "incransom",
     "count": 18
    },
    {
     "name": "sanguis",
     "count": 18
-   },
-   {
-    "name": "everest",
-    "count": 17
    },
    {
     "name": "redwire",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 362
+    "count": 363
    },
    {
     "name": "ドイツ",
@@ -627,11 +627,11 @@
     "count": 14
    },
    {
-    "name": "台湾",
-    "count": 12
+    "name": "スイス",
+    "count": 13
    },
    {
-    "name": "フィリピン",
+    "name": "台湾",
     "count": 12
    }
   ],
@@ -642,7 +642,7 @@
    },
    {
     "name": "医療",
-    "count": 125
+    "count": 126
    },
    {
     "name": "専門サービス",
@@ -654,7 +654,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 73
+    "count": 74
    },
    {
     "name": "金融",
@@ -666,7 +666,7 @@
    },
    {
     "name": "政府・防衛",
-    "count": 43
+    "count": 44
    },
    {
     "name": "その他",
@@ -940,7 +940,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1249
+    "count": 1252
    }
   ],
   "jp_total": 9,

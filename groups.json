@@ -561,7 +561,7 @@
  },
  {
   "name": "everest",
-  "total": 488,
+  "total": 489,
   "first_seen": "2021-09-09",
   "last_seen": "2026-12-31",
   "top_countries": [
@@ -589,7 +589,7 @@
   "top_sectors": [
    [
     "Technology",
-    66
+    67
    ],
    [
     "Healthcare",
