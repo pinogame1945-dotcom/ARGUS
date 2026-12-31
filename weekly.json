@@ -129,13 +129,13 @@
    "diff": 6
   },
   {
-   "name": "nullset",
+   "name": "memory hole",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "memory hole",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -179,15 +179,15 @@
    "diff": 6
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "South Korea",
    "current": 7,
    "previous": 2,
+   "diff": 5
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
@@ -203,31 +203,25 @@
    "diff": 3
   },
   {
-   "name": "Bermuda",
+   "name": "Nigeria",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "Norway",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
-   "name": "Cambodia",
-   "current": 2,
-   "previous": 0,
+   "name": "Australia",
+   "current": 4,
+   "previous": 2,
    "diff": 2
   }
  ],
  "sector_bias": [
-  {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
   {
    "name": "Education",
    "current": 18,
@@ -235,15 +229,21 @@
    "diff": 1
   },
   {
-   "name": "Software Development",
-   "current": 0,
-   "previous": 1,
-   "diff": -1
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
    "name": "Retail & E-Commerce",
    "current": 21,
    "previous": 22,
+   "diff": -1
+  },
+  {
+   "name": "Software Development",
+   "current": 0,
+   "previous": 1,
    "diff": -1
   },
   {
@@ -271,9 +271,9 @@
    "diff": -4
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 5,
-   "previous": 11,
+   "name": "Healthcare",
+   "current": 54,
+   "previous": 60,
    "diff": -6
   },
   {
