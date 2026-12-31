@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 344,
+ "current_total": 346,
  "previous_total": 653,
- "change_pct": -47.3,
+ "change_pct": -47.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "team13",
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "nitrogen",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -179,15 +179,15 @@
    "diff": 6
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "South Korea",
    "current": 7,
    "previous": 2,
+   "diff": 5
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
@@ -197,27 +197,27 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
    "name": "Australia",
    "current": 5,
    "previous": 2,
    "diff": 3
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
+   "name": "Thailand",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "Nigeria",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "Japan",
+   "current": 4,
+   "previous": 2,
    "diff": 2
   }
  ],
@@ -229,16 +229,16 @@
    "diff": 2
   },
   {
+   "name": "Retail & E-Commerce",
+   "current": 23,
+   "previous": 22,
+   "diff": 1
+  },
+  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
    "diff": 1
-  },
-  {
-   "name": "Retail & E-Commerce",
-   "current": 22,
-   "previous": 22,
-   "diff": 0
   },
   {
    "name": "Software Development",
@@ -247,15 +247,15 @@
    "diff": -1
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
-  },
-  {
    "name": "Government & Defense",
    "current": 22,
    "previous": 24,
+   "diff": -2
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   },
   {
@@ -271,21 +271,22 @@
    "diff": -4
   },
   {
-   "name": "Manufacturing",
-   "current": 50,
-   "previous": 55,
-   "diff": -5
-  },
-  {
    "name": "Healthcare",
    "current": 55,
    "previous": 60,
+   "diff": -5
+  },
+  {
+   "name": "Manufacturing",
+   "current": 50,
+   "previous": 55,
    "diff": -5
   }
  ],
  "new_groups": [
   "ammit",
   "atlas",
+  "blackledger",
   "cuckleaks",
   "exfs",
   "exfs team",

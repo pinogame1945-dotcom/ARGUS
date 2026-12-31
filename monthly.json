@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2215,
+ "current_total": 2217,
  "previous_total": 1237,
- "change_pct": 79.1,
+ "change_pct": 79.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "wasp",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "wasp",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -210,23 +210,23 @@
   },
   {
    "name": "Canada",
-   "current": 17,
+   "current": 18,
    "previous": 0,
-   "diff": 17
+   "diff": 18
   },
   {
-   "name": "AU",
-   "current": 25,
-   "previous": 10,
+   "name": "China",
+   "current": 15,
+   "previous": 0,
    "diff": 15
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 472,
+   "current": 473,
    "previous": 1,
-   "diff": 471
+   "diff": 472
   },
   {
    "name": "Healthcare",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 161,
+   "current": 162,
    "previous": 112,
-   "diff": 49
+   "diff": 50
   },
   {
    "name": "Government & Defense",
@@ -294,6 +294,7 @@
   "azur group",
   "bavacai",
   "black nevas",
+  "blackledger",
   "booba team",
   "climax",
   "cuckleaks",

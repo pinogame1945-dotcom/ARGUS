@@ -1091,6 +1091,10 @@
    [
     "US",
     5
+   ],
+   [
+    "Canada",
+    1
    ]
   ],
   "top_sectors": [
@@ -12489,6 +12493,28 @@
    ],
    [
     "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "blackledger",
+  "total": 2,
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "top_countries": [
+   [
+    "Belgium",
+    1
+   ],
+   [
+    "Canada",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
     1
    ]
   ]
