@@ -135,25 +135,25 @@
    "diff": 5
   },
   {
-   "name": "majinahanashi",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "team13",
+   "name": "majinahanashi",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "nitrogen",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -197,41 +197,41 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
    "name": "Australia",
    "current": 5,
    "previous": 2,
    "diff": 3
   },
   {
-   "name": "Cambodia",
+   "name": "Thailand",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "Nigeria",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "Norway",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Education",
    "current": 18,
    "previous": 17,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -247,15 +247,15 @@
    "diff": -1
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
-  },
-  {
    "name": "Government & Defense",
    "current": 22,
    "previous": 24,
+   "diff": -2
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   },
   {
@@ -271,15 +271,15 @@
    "diff": -4
   },
   {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 60,
-   "diff": -5
-  },
-  {
    "name": "Manufacturing",
    "current": 50,
    "previous": 55,
+   "diff": -5
+  },
+  {
+   "name": "Healthcare",
+   "current": 55,
+   "previous": 60,
    "diff": -5
   }
  ],
