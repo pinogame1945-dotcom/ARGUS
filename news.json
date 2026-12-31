@@ -1,7 +1,191 @@
 {
- "generated_at": "2026-12-31T05:23:26.191437+00:00",
- "total": 242,
+ "generated_at": "2026-12-31T05:48:06.690057+00:00",
+ "total": 245,
  "articles": [
+  {
+   "id": "20261231-014",
+   "title": "W3Cが26日に二度目の侵入を確認　仕様書の公開ツールも停止、HTML検証ソフトの脆弱性はKEVに",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "W3Cは12月26日に追加の侵入を検知し、自動公開・仕様書生成などのツールを停止した。CISAは29日、最初の侵入経路となったNu HTML Checkerの脆弱性をKEVに追加した。",
+   "tags": [
+    "W3C",
+    "Nu HTML Checker",
+    "CVE-2026-161211",
+    "不正アクセス",
+    "KEV"
+   ],
+   "sources": [
+    {
+     "name": "W3C：12月19〜20日のセキュリティ事案（26日の追記）",
+     "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+    },
+    {
+     "name": "W3C：サービス稼働状況",
+     "url": "https://status.w3.org/"
+    },
+    {
+     "name": "Nu HTML Checker：開発元セキュリティ勧告 GHSA-h42g-x9f9-rgvr",
+     "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+    },
+    {
+     "name": "CISA：KEVカタログ公式データ",
+     "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+    }
+   ],
+   "created_at": "2026-12-31T12:00:25+09:00",
+   "updated_at": "2026-12-31T12:00:25+09:00",
+   "published_at": "2026-12-31T14:47:04+09:00",
+   "html": "<p>Web標準化団体W3Cは、12月19〜20日の不正アクセスに続き、26日にも侵入を確認したことを公式報告に追記した。追加の侵入は最初の事案より範囲と影響が小さいとしているが、新たに複数の開発者向けサービスを停止した。米CISAは29日、最初の侵入経路となったNu HTML Checkerの脆弱性CVE-2026-161211を悪用確認済み脆弱性（KEV）に追加した。</p>\n<h2 id=\"仕様書の公開・生成に使うサービスを停止\">仕様書の公開・生成に使うサービスを停止</h2>\n<p>最初の侵入では、HTML検証サービスで不正にコマンドが実行された後、内部の認証情報を利用して別のシステムへアクセスされた。影響範囲には会員・参加者の記録、職員等のメール、ソースコード、サーバー間の認証情報が含まれる。W3Cは、この事案で公開済みの仕様書が変更されていないことを確認していた。</p>\n<p>26日の追加侵入を受け、W3Cは自動公開ツール、仕様書の生成ツール、公開ルールの検査ツール、コミュニティが管理するlabs.w3.orgのツール、HTML文書の差分比較サービスを一時停止した。再開は2027年1月上旬を見込む。今回の追加侵入の経路や具体的な影響は公表していない。</p>\n<h2 id=\"自社で検証サービスを運用する場合の対応\">自社で検証サービスを運用する場合の対応</h2>\n<p>Nu HTML Checkerは、HTML文書が仕様に適合するかを検証するソフトウェアである。Webサービスとして運用する際に、外部利用者が与える検証定義の制限が不十分だった。実行環境によって、認証を経ずにサービスの権限でコードの実行やファイルの読み取りに至る。開発元の評価はCVSS 9.8で、Maven・npm配布版とも26.12.22未満が対象となる。</p>\n<p>修正版26.12.22以降へ更新する。更新まで信頼できない利用者からのアクセスを制限し、検証サービスから内部ネットワークへの通信範囲を点検する。CISAも侵害の痕跡の調査を求めており、外部から利用可能だった環境ではアクセス記録とサーバーの状態を確認し、サービスが使用できた資格情報を交換する。通常のコマンドライン利用と、外部入力を処理するサービスを区別して対象を確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/\" rel=\"noopener\">W3C：12月19〜20日のセキュリティ事案（26日の追記）</a></li><li><a href=\"https://status.w3.org/\" rel=\"noopener\">W3C：サービス稼働状況</a></li><li><a href=\"https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr\" rel=\"noopener\">Nu HTML Checker：開発元セキュリティ勧告 GHSA-h42g-x9f9-rgvr</a></li><li><a href=\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\" rel=\"noopener\">CISA：KEVカタログ公式データ</a></li></ul>"
+  },
+  {
+   "id": "20261231-015",
+   "title": "IT資産管理GLPI、6年前の欠陥も悪用確認　拡張機能GenericObjectは2.14.16以降へ",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "CISAが12月29日、GLPI本体の情報露出とGenericObjectのコード実行の2件をKEVに追加した。旧版の残存とプラグインの修正状況を別々に確認する必要がある。",
+   "tags": [
+    "\"GLPI\"",
+    "\"GenericObject\"",
+    "\"KEV\"",
+    "\"CVE-2020-15175\"",
+    "\"CVE-2026-52728\"",
+    "\"脆弱性\""
+   ],
+   "sources": [
+    {
+     "name": "CISA：悪用確認済み脆弱性カタログ（2026年12月30日版）",
+     "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+    },
+    {
+     "name": "GLPI Project：CVE-2020-15175の勧告",
+     "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+    },
+    {
+     "name": "CVE Program：CVE-2020-15175",
+     "url": "https://www.cve.org/CVERecord?id=CVE-2020-15175"
+    },
+    {
+     "name": "GenericObject：CVE-2026-52728の勧告",
+     "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+    },
+    {
+     "name": "CVE Program：CVE-2026-52728",
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-52728"
+    },
+    {
+     "name": "GenericObject：認可不備の勧告（2.14.16で修正）",
+     "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-5wjf-f35v-r98r"
+    },
+    {
+     "name": "GenericObject：SQLインジェクションの勧告（2.14.16で修正）",
+     "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-q5rg-ghpp-92cp"
+    },
+    {
+     "name": "フランスデジタルヘルス庁：12月30日の注意喚起",
+     "url": "https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/glpi-genericobject-cve-2026-52728-2026-12-30"
+    },
+    {
+     "name": "GLPI Project：GLPI 12と旧版のサポート状況",
+     "url": "https://www.glpi-project.org/en/glpi-12/"
+    },
+    {
+     "name": "GLPI Project：9.5系サポート終了",
+     "url": "https://www.glpi-project.org/es/glpi-9-5-x-will-be-discontinued/"
+    },
+    {
+     "name": "GLPI公式導入文書：Webサーバーの公開範囲",
+     "url": "https://glpi-install.readthedocs.io/en/latest/prerequisites.html"
+    }
+   ],
+   "created_at": "2026-12-31T13:05:44+09:00",
+   "updated_at": "2026-12-31T13:05:44+09:00",
+   "published_at": "2026-12-31T14:47:04+09:00",
+   "html": "<p>米サイバーセキュリティ・インフラセキュリティ庁（CISA）は12月29日、オープンソースのIT資産管理・ヘルプデスク製品GLPIとその拡張機能GenericObjectに関する2件の脆弱性を悪用確認済みリスト（KEV）に追加した。GLPI本体の問題は2020年に修正されたもので、修正から6年が経過した現在も悪用対象となっている。フランスのデジタルヘルス庁も30日にGenericObjectの更新を呼びかけた。</p>\n<h2 id=\"本体と拡張機能では影響が異なる\">本体と拡張機能では影響が異なる</h2>\n<p><strong>CVE-2020-15175（GLPI本体）</strong> は、サーバー上のファイル保管領域を保護するアクセス制御ファイルが、認証を受けていない第三者によって削除される脆弱性である。保管領域がWebから公開される構成では、ログや利用者のセッション情報が露出し、管理者になりすまされるおそれがある。対象は9.5.2未満で、開発元は2020年10月に9.5.2を公開している。</p>\n<p><strong>CVE-2026-52728（GenericObject）</strong> は、組織独自の機器・資産種別を登録できる拡張機能のコード注入の脆弱性である。資産種別の名称を安全に処理できず、サーバー側のプログラムとして実行されるおそれがある。単独では資産種別の変更権限が必要だが、CISAによれば、別の認可不備との組み合わせで認証を必要とせずコードを実行する実際の悪用が確認されている。GLPI 10対応のGenericObject 2.12.0～2.14.14が対象で、2.14.15で修正された。</p>\n<p>開発元はさらに11月16日に2.14.15に存在する別の認可不備とSQLインジェクションを公表し、2.14.16で修正した。フランスのデジタルヘルス庁はこのため2.14.16を推奨している。CISAが確認した悪用について、個別の被害組織や侵害範囲は公表されていない。</p>\n<h2 id=\"対応は本体の移行とプラグインの更新を分ける\">対応は本体の移行とプラグインの更新を分ける</h2>\n<p>GLPI 9.5系の公式サポートは2023年6月末に終了した。GLPI 12公開後は10系も延長サポート契約を除き通常サポートの対象外となったため、11または12のサポート対象版への移行を計画する。移行に際しては既存の資産種別・拡張機能の互換性を確認する。</p>\n<p>GenericObjectを継続使用する環境では2.14.16以降へ更新し、更新できるまで外部からのアクセスを制限する。資産管理サーバーのバージョン確認では、GLPI本体に加えて導入済みプラグインも棚卸しする必要がある。</p>\n<p>CISAは両件とも侵害痕跡の初動調査を求めている。外部公開していた環境を優先し、Webサーバーのアクセス記録、アクセス制御ファイルの状態、意図しない管理者操作、サーバー上の不審なファイル変更を調べる。侵害が疑われる場合にはログを保全し、セッションを失効させて関連する認証情報を交換する。GLPIは端末やネットワーク機器の構成情報を集約するため、保有する資産情報や連携先への影響も調査対象となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\" rel=\"noopener\">CISA：悪用確認済み脆弱性カタログ（2026年12月30日版）</a></li><li><a href=\"https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp\" rel=\"noopener\">GLPI Project：CVE-2020-15175の勧告</a></li><li><a href=\"https://www.cve.org/CVERecord?id=CVE-2020-15175\" rel=\"noopener\">CVE Program：CVE-2020-15175</a></li><li><a href=\"https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5\" rel=\"noopener\">GenericObject：CVE-2026-52728の勧告</a></li><li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-52728\" rel=\"noopener\">CVE Program：CVE-2026-52728</a></li><li><a href=\"https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-5wjf-f35v-r98r\" rel=\"noopener\">GenericObject：認可不備の勧告（2.14.16で修正）</a></li><li><a href=\"https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-q5rg-ghpp-92cp\" rel=\"noopener\">GenericObject：SQLインジェクションの勧告（2.14.16で修正）</a></li><li><a href=\"https://esante.gouv.fr/produits-services/cybersecurite/cyberveille/alertes/glpi-genericobject-cve-2026-52728-2026-12-30\" rel=\"noopener\">フランスデジタルヘルス庁：12月30日の注意喚起</a></li><li><a href=\"https://www.glpi-project.org/en/glpi-12/\" rel=\"noopener\">GLPI Project：GLPI 12と旧版のサポート状況</a></li><li><a href=\"https://www.glpi-project.org/es/glpi-9-5-x-will-be-discontinued/\" rel=\"noopener\">GLPI Project：9.5系サポート終了</a></li><li><a href=\"https://glpi-install.readthedocs.io/en/latest/prerequisites.html\" rel=\"noopener\">GLPI公式導入文書：Webサーバーの公開範囲</a></li></ul>"
+  },
+  {
+   "id": "20261231-016",
+   "title": "UniFi OSに10件の脆弱性、外部ディレクトリの利用者情報改変や認証回避のおそれ",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "UbiquitiがUniFi OSの10件の脆弱性を公表した。ネットワーク機器やNAS、録画装置、自己運用型サーバーが対象となり、外部ディレクトリ連携にも影響が及ぶ。製品別の修正版と確認すべき権限を整理する。",
+   "tags": [
+    "unifi",
+    "vulnerability",
+    "identity"
+   ],
+   "sources": [
+    {
+     "name": "Ubiquiti：Security Advisory Bulletin 075",
+     "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162355（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162355.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162356（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162356.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162357（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162358（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162358.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162359（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162359.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162360（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162360.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162361（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162361.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162362（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162362.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162363（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162363.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-162364（Ubiquiti CNA、CISA ADP）",
+     "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162364.json"
+    },
+    {
+     "name": "Ubiquiti：UniFi OS Server 6.0.27",
+     "url": "https://community.ui.com/releases/UniFi-OS-Server-6-0-27/87a46868-6e77-4300-acae-42f2d6d0d7c9"
+    },
+    {
+     "name": "Ubiquiti：UniFi OS Express 4.0.28",
+     "url": "https://community.ui.com/releases/UniFi-OS-Express-4-0-28/01ee8252-2a48-4e29-a05a-33460730a98e"
+    },
+    {
+     "name": "Ubiquiti：UniFiのID基盤連携",
+     "url": "https://help.ui.com/hc/en-us/articles/30967924245527-Binding-an-Identity-Provider-IdP-To-A-UniFi-Fabric"
+    }
+   ],
+   "created_at": "2026-12-31T14:00:12+09:00",
+   "updated_at": "2026-12-31T14:00:12+09:00",
+   "published_at": "2026-12-31T14:47:04+09:00",
+   "html": "<p>Ubiquitiは12月30日、ネットワーク機器やストレージなどの管理基盤であるUniFi OSについて、10件の脆弱性を公表した。うち3件はCVSS 9.0以上で、外部ディレクトリの利用者アカウントを不正に変更するための情報の取得や、認証を回避した機器へのアクセスにつながる。対象はゲートウェイに限らず、録画装置やNAS、自己運用型のUniFi OS Serverにも広がる。</p>\n<h2 id=\"外部の認証基盤にも影響\">外部の認証基盤にも影響</h2>\n<p>CVE-2026-162355とCVE-2026-162356（いずれもCVSS 9.6）は、ネットワーク経由でアクセスできる低権限の利用者が、機密情報を取得できる問題である。前者はファイルやパスの指定に対する制御、後者は操作を許可する権限の確認に不備がある。取得した情報が、連携する外部ディレクトリのアカウント改変に使われるおそれがある。</p>\n<p>CVE-2026-162357（CVSS 9.0）はセッションの分離に不備があり、一定の条件下で認証を経ずにホスト機器へアクセスできる。ほかにも、ディレクトリの設定変更や復元操作を不正に行える問題、権限の取り消し後もアクセスが残る問題が含まれる。</p>\n<p>CVE-2026-162362は、既に機器へローカルアクセスできる高権限の利用者が、初期化やファームウェア復旧後も特権アクセスを維持できる可能性がある。CISAの12月30日付の評価では、10件とも悪用は確認されていない。</p>\n<h2 id=\"対象製品と修正版\">対象製品と修正版</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>製品</th><th>修正版</th></tr></thead><tbody><tr><td>Cloud Keys、Dream Machines、Dream Routers、Dream Wall、Cloud Gateways、Enterprise Firewalls</td><td>6.1.13</td></tr><tr><td>Network Video Recorders、Enterprise Network Video Recorders、Network Attached Storage、Enterprise Network Attached Storage</td><td>6.1.13</td></tr><tr><td>Express 7</td><td>5.2.18</td></tr><tr><td>UniFi OS Server</td><td>6.0.27</td></tr><tr><td>Express</td><td>4.0.28（CVE-2026-162357）</td></tr></tbody></table></div>\n<p>各製品を表の版以降へ更新する。UniFi OS Serverは工場出荷時リセット後の権限残存の問題（CVE-2026-162362）の対象には含まれない。更新版は段階的に配信されているため、管理画面で実際に稼働するOSの版を確認する。</p>\n<h2 id=\"管理ネットワークと連携権限の確認\">管理ネットワークと連携権限の確認</h2>\n<p>UniFiはMicrosoft Entra、Google Workspace、LDAPなどのID基盤との連携を提供している。VPN、Wi-Fi、入退室管理などに利用者情報を連動させている組織では、管理機器の更新と併せて、外部ディレクトリへの連携権限やアカウントの変更履歴を確認したい。</p>\n<p>更新までの間は管理インターフェースへの接続元を管理ネットワークなど必要な範囲に制限する。侵害が疑われる場合は、管理者・利用者アカウントの変更、権限取り消しの反映状況、設定の変更履歴を調べる。初期化で復旧した機器についても、修正版の導入後に管理者権限と設定を改めて点検することが有用である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6\" rel=\"noopener\">Ubiquiti：Security Advisory Bulletin 075</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162355.json\" rel=\"noopener\">CVE Program：CVE-2026-162355（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162356.json\" rel=\"noopener\">CVE Program：CVE-2026-162356（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162357.json\" rel=\"noopener\">CVE Program：CVE-2026-162357（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162358.json\" rel=\"noopener\">CVE Program：CVE-2026-162358（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162359.json\" rel=\"noopener\">CVE Program：CVE-2026-162359（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162360.json\" rel=\"noopener\">CVE Program：CVE-2026-162360（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162361.json\" rel=\"noopener\">CVE Program：CVE-2026-162361（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162362.json\" rel=\"noopener\">CVE Program：CVE-2026-162362（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162363.json\" rel=\"noopener\">CVE Program：CVE-2026-162363（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162364.json\" rel=\"noopener\">CVE Program：CVE-2026-162364（Ubiquiti CNA、CISA ADP）</a></li><li><a href=\"https://community.ui.com/releases/UniFi-OS-Server-6-0-27/87a46868-6e77-4300-acae-42f2d6d0d7c9\" rel=\"noopener\">Ubiquiti：UniFi OS Server 6.0.27</a></li><li><a href=\"https://community.ui.com/releases/UniFi-OS-Express-4-0-28/01ee8252-2a48-4e29-a05a-33460730a98e\" rel=\"noopener\">Ubiquiti：UniFi OS Express 4.0.28</a></li><li><a href=\"https://help.ui.com/hc/en-us/articles/30967924245527-Binding-an-Identity-Provider-IdP-To-A-UniFi-Fabric\" rel=\"noopener\">Ubiquiti：UniFiのID基盤連携</a></li></ul>"
+  },
   {
    "id": "20261231-010",
    "title": "プエンテの複数Webサービスに不正アクセス　管理者権限を取得され263名の情報漏えいのおそれ",
