@@ -3875,6 +3875,56 @@
   ]
  },
  {
+  "name": "vortex",
+  "total": 69,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-31",
+  "top_countries": [
+   [
+    "US",
+    47
+   ],
+   [
+    "DE",
+    4
+   ],
+   [
+    "USA",
+    2
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "IE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    36
+   ],
+   [
+    "Manufacturing",
+    7
+   ],
+   [
+    "Professional Services",
+    5
+   ],
+   [
+    "Not Found",
+    4
+   ],
+   [
+    "Financial Services",
+    2
+   ]
+  ]
+ },
+ {
   "name": "quantum",
   "total": 67,
   "first_seen": "2021-09-09",
@@ -3950,52 +4000,6 @@
    [
     "Professional Services",
     6
-   ]
-  ]
- },
- {
-  "name": "vortex",
-  "total": 67,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    47
-   ],
-   [
-    "DE",
-    4
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "IE",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    35
-   ],
-   [
-    "Manufacturing",
-    7
-   ],
-   [
-    "Professional Services",
-    5
-   ],
-   [
-    "Not Found",
-    3
-   ],
-   [
-    "Financial Services",
-    2
    ]
   ]
  },
@@ -5064,7 +5068,7 @@
  },
  {
   "name": "whitearmor",
-  "total": 45,
+  "total": 46,
   "first_seen": "2026-10-23",
   "last_seen": "2026-12-31",
   "top_countries": [
@@ -5081,11 +5085,11 @@
     3
    ],
    [
-    "CN",
-    2
+    "USA",
+    3
    ],
    [
-    "USA",
+    "CN",
     2
    ]
   ],
@@ -8001,6 +8005,44 @@
    [
     "Technology",
     2
+   ]
+  ]
+ },
+ {
+  "name": "bluewhale",
+  "total": 19,
+  "first_seen": "2026-08-14",
+  "last_seen": "2026-12-31",
+  "top_countries": [
+   [
+    "India",
+    3
+   ],
+   [
+    "China",
+    2
+   ],
+   [
+    "Spain",
+    1
+   ],
+   [
+    "Mexico",
+    1
+   ],
+   [
+    "South Africa",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Legal",
+    1
    ]
   ]
  },
@@ -12279,19 +12321,6 @@
    [
     "Retail & E-Commerce",
     1
-   ]
-  ]
- },
- {
-  "name": "bluewhale",
-  "total": 2,
-  "first_seen": "2026-08-14",
-  "last_seen": "2026-08-14",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Technology",
-    2
    ]
   ]
  },

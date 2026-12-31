@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2219,
+ "current_total": 2239,
  "previous_total": 1237,
- "change_pct": 79.4,
+ "change_pct": 81.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -47,11 +47,11 @@
    "count": 38
   },
   {
-   "name": "incransom",
-   "count": 34
+   "name": "vortex",
+   "count": 36
   },
   {
-   "name": "vortex",
+   "name": "incransom",
    "count": 34
   },
   {
@@ -111,15 +111,15 @@
    "diff": 38
   },
   {
-   "name": "qilin",
-   "current": 110,
-   "previous": 74,
-   "diff": 36
-  },
-  {
    "name": "braincipher",
    "current": 53,
    "previous": 17,
+   "diff": 36
+  },
+  {
+   "name": "qilin",
+   "current": 110,
+   "previous": 74,
    "diff": 36
   },
   {
@@ -129,6 +129,12 @@
    "diff": 31
   },
   {
+   "name": "memory hole",
+   "current": 25,
+   "previous": 0,
+   "diff": 25
+  },
+  {
    "name": "wasp",
    "current": 25,
    "previous": 0,
@@ -136,12 +142,6 @@
   },
   {
    "name": "ven0m",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
-  },
-  {
-   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -162,15 +162,15 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 571,
+   "current": 577,
    "previous": 160,
-   "diff": 411
+   "diff": 417
   },
   {
    "name": "USA",
-   "current": 239,
+   "current": 242,
    "previous": 0,
-   "diff": 239
+   "diff": 242
   },
   {
    "name": "GB",
@@ -179,15 +179,15 @@
    "diff": 50
   },
   {
-   "name": "Germany",
-   "current": 28,
-   "previous": 0,
-   "diff": 28
-  },
-  {
    "name": "CH",
    "current": 41,
    "previous": 13,
+   "diff": 28
+  },
+  {
+   "name": "Germany",
+   "current": 28,
+   "previous": 0,
    "diff": 28
   },
   {
@@ -204,9 +204,9 @@
   },
   {
    "name": "India",
-   "current": 19,
+   "current": 22,
    "previous": 0,
-   "diff": 19
+   "diff": 22
   },
   {
    "name": "Canada",
@@ -215,24 +215,24 @@
    "diff": 18
   },
   {
-   "name": "AU",
-   "current": 25,
-   "previous": 10,
-   "diff": 15
+   "name": "China",
+   "current": 17,
+   "previous": 0,
+   "diff": 17
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 473,
+   "current": 489,
    "previous": 1,
-   "diff": 472
+   "diff": 488
   },
   {
    "name": "Healthcare",
-   "current": 247,
+   "current": 248,
    "previous": 158,
-   "diff": 89
+   "diff": 90
   },
   {
    "name": "Professional Services",
@@ -242,9 +242,9 @@
   },
   {
    "name": "Not Found",
-   "current": 177,
+   "current": 178,
    "previous": 111,
-   "diff": 66
+   "diff": 67
   },
   {
    "name": "Retail & E-Commerce",
@@ -272,9 +272,9 @@
   },
   {
    "name": "Technology",
-   "current": 163,
+   "current": 164,
    "previous": 140,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "Agriculture and Food Production",

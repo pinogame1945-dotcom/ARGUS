@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 348,
+ "current_total": 368,
  "previous_total": 653,
- "change_pct": -46.7,
+ "change_pct": -43.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -25,6 +25,10 @@
   {
    "name": "exodus",
    "count": 20
+  },
+  {
+   "name": "bluewhale",
+   "count": 17
   },
   {
    "name": "red john",
@@ -61,10 +65,6 @@
   {
    "name": "vantacore",
    "count": 7
-  },
-  {
-   "name": "booba team",
-   "count": 6
   }
  ],
  "group_contribution": [
@@ -85,6 +85,12 @@
    "current": 20,
    "previous": 0,
    "diff": 20
+  },
+  {
+   "name": "bluewhale",
+   "current": 17,
+   "previous": 0,
+   "diff": 17
   },
   {
    "name": "red john",
@@ -129,7 +135,7 @@
    "diff": 6
   },
   {
-   "name": "majinahanashi",
+   "name": "memory hole",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -141,7 +147,7 @@
    "diff": 5
   },
   {
-   "name": "memory hole",
+   "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -151,20 +157,14 @@
    "current": 4,
    "previous": 0,
    "diff": 4
-  },
-  {
-   "name": "team13",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
   }
  ],
  "country_bias": [
   {
    "name": "Mexico",
-   "current": 12,
+   "current": 13,
    "previous": 1,
-   "diff": 11
+   "diff": 12
   },
   {
    "name": "Russia",
@@ -209,15 +209,15 @@
    "diff": 3
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
+   "name": "USA",
+   "current": 121,
+   "previous": 119,
    "diff": 2
   },
   {
-   "name": "Bermuda",
-   "current": 2,
-   "previous": 0,
+   "name": "Norway",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   }
  ],
@@ -227,6 +227,12 @@
    "current": 19,
    "previous": 17,
    "diff": 2
+  },
+  {
+   "name": "Legal",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
   },
   {
    "name": "Real Estate",
@@ -247,15 +253,15 @@
    "diff": -1
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
-  },
-  {
    "name": "Government & Defense",
    "current": 22,
    "previous": 24,
+   "diff": -2
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   },
   {
@@ -265,9 +271,9 @@
    "diff": -3
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 7,
-   "previous": 11,
+   "name": "Healthcare",
+   "current": 56,
+   "previous": 60,
    "diff": -4
   },
   {
@@ -275,12 +281,6 @@
    "current": 11,
    "previous": 15,
    "diff": -4
-  },
-  {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 60,
-   "diff": -5
   }
  ],
  "new_groups": [
