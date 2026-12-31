@@ -10390,6 +10390,36 @@
   ]
  },
  {
+  "name": "sub-rosa",
+  "total": 7,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-31",
+  "top_countries": [
+   [
+    "US",
+    2
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    4
+   ],
+   [
+    "Not Found",
+    2
+   ],
+   [
+    "Healthcare",
+    1
+   ]
+  ]
+ },
+ {
   "name": "x corp",
   "total": 7,
   "first_seen": "2026-12-20",
@@ -10643,32 +10673,6 @@
    ],
    [
     "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
-  "name": "sub-rosa",
-  "total": 6,
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-30",
-  "top_countries": [
-   [
-    "US",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Not Found",
-    2
-   ],
-   [
-    "Healthcare",
     1
    ]
   ]
