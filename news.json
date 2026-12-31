@@ -1,7 +1,87 @@
 {
- "generated_at": "2026-12-31T20:23:01.050544+00:00",
- "total": 255,
+ "generated_at": "2026-12-31T20:44:38.925836+00:00",
+ "total": 257,
  "articles": [
+  {
+   "id": "20270101-004",
+   "title": "スペインサッカー連盟の選手登録システムにサイバー攻撃　冬の登録期間直前に段階復旧",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "スペインサッカー連盟（RFEF）は選手のライセンス管理システムFénixへのサイバー攻撃を公表した。2027年1月2日から男子1〜3部の選手登録期間が始まるなか、段階的な復旧を進める。",
+   "tags": [
+    "incident",
+    "business-continuity",
+    "sports",
+    "Spain"
+   ],
+   "sources": [
+    {
+     "name": "RFEF：Fénixへのサイバー攻撃に関する声明",
+     "url": "https://rfef.es/es/noticias/la-rfef-pone-en-conocimiento-de-la-agencia-de-proteccion-de-datos-un-incidente-de"
+    },
+    {
+     "name": "RFEF：2026〜27年男子1部・2部競技規則 第23条",
+     "url": "https://rfef.es/sites/default/files/2026-06/1._CNL_Primera_y_Segunda_Division.pdf#page=13"
+    },
+    {
+     "name": "RFEF：2026〜27年Primera Federación競技規則 第23条",
+     "url": "https://rfef.es/sites/default/files/2026-06/2._CNL_Primera_Federacion_FINAL.pdf#page=16"
+    },
+    {
+     "name": "日本サッカー協会：WEB登録システム（KICKOFF）",
+     "url": "https://www.jfa.jp/registration/kickoff/"
+    },
+    {
+     "name": "日本サッカー協会：JFA Passport選手証の利用案内",
+     "url": "https://www.jfa.jp/jfapassport/kickoff/howto/"
+    }
+   ],
+   "created_at": "2027-01-01T03:00:11+09:00",
+   "updated_at": "2027-01-01T03:00:11+09:00",
+   "published_at": "2027-01-01T05:43:49+09:00",
+   "html": "<p>スペインサッカー連盟（RFEF）は2026年12月30日、選手のライセンス管理システム「Fénix」がサイバー攻撃の影響を受けたと発表した。スペインの個人情報保護当局などに報告し、フォレンジック調査を外部に委託した。今後数日間はシステムの利用が一時的に制限される可能性があり、段階的に復旧を進める。侵入経路や個人情報の流出状況、全面復旧の時期は公表していない。</p>\n<h2 id=\"1月2日から選手登録が始まる\">1月2日から選手登録が始まる</h2>\n<p>RFEFの2026〜27年シーズン競技規則では、男子1部と2部の冬の選手登録期間を2027年1月2日から2月1日までと定めている。プロリーグのラ・リーガが登録内容を審査して暫定ライセンスを発行し、その後RFEFが要件を確認して正式なライセンスを発行する仕組みである。3部にあたるPrimera Federaciónも同じ登録期間で、地域連盟によるライセンス発行にはRFEFの承認が必要となる。</p>\n<p>登録開始直前の障害だけに、クラブからの申請受付と正式承認の処理がどの段階まで復旧するかが重要となる。</p>\n<h2 id=\"登録業務の継続と記録の整合性\">登録業務の継続と記録の整合性</h2>\n<p>日本でも日本サッカー協会（JFA）は選手・チームの登録業務をKICKOFFで管理し、公式試合に必要な電子選手証を発行している。複数組織をまたぐ資格登録の基盤では、障害時の申請受付方法、暫定的な承認の権限、受付時刻の証跡を定めておく必要がある。復旧後には停止中の申請と既存記録を照合し、重複登録や未承認の登録が生じていないか確認することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://rfef.es/es/noticias/la-rfef-pone-en-conocimiento-de-la-agencia-de-proteccion-de-datos-un-incidente-de\" rel=\"noopener\">RFEF：Fénixへのサイバー攻撃に関する声明</a></li><li><a href=\"https://rfef.es/sites/default/files/2026-06/1._CNL_Primera_y_Segunda_Division.pdf#page=13\" rel=\"noopener\">RFEF：2026〜27年男子1部・2部競技規則 第23条</a></li><li><a href=\"https://rfef.es/sites/default/files/2026-06/2._CNL_Primera_Federacion_FINAL.pdf#page=16\" rel=\"noopener\">RFEF：2026〜27年Primera Federación競技規則 第23条</a></li><li><a href=\"https://www.jfa.jp/registration/kickoff/\" rel=\"noopener\">日本サッカー協会：WEB登録システム（KICKOFF）</a></li><li><a href=\"https://www.jfa.jp/jfapassport/kickoff/howto/\" rel=\"noopener\">日本サッカー協会：JFA Passport選手証の利用案内</a></li></ul>"
+  },
+  {
+   "id": "20270101-006",
+   "title": "ゆりかもめ公式サイトに不正アクセス　2019年以降の問い合わせ3,137件に漏えいのおそれ",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ゆりかもめは、公式サイトの管理システムの脆弱性が悪用され、問い合わせフォームの情報が閲覧された可能性を公表した。利用を終えた個人情報の削除も再発防止策に盛り込む。",
+   "tags": [
+    "鉄道",
+    "個人情報",
+    "脆弱性",
+    "Webサイト"
+   ],
+   "sources": [
+    {
+     "name": "ゆりかもめ：個人情報漏えいの可能性について（12月29日）",
+     "url": "https://www.yurikamome.co.jp/company/news/e5bcf34f8b744a8955f78788dd5e833d_2.pdf"
+    },
+    {
+     "name": "ゆりかもめ：公式サイトの一部機能停止（12月26日）",
+     "url": "https://www.yurikamome.co.jp/company/news/20261226_3801.html"
+    },
+    {
+     "name": "IPA：安全なウェブサイトの運用管理に向けての20ヶ条",
+     "url": "https://www.ipa.go.jp/security/vuln/websecurity/sitecheck.html"
+    },
+    {
+     "name": "個人情報保護委員会：取得した個人情報は、いつ廃棄しなければなりませんか",
+     "url": "https://www.ppc.go.jp/all_faq_index/faq1-q5-2/"
+    }
+   ],
+   "created_at": "2027-01-01T05:02:06+09:00",
+   "updated_at": "2027-01-01T05:02:06+09:00",
+   "published_at": "2027-01-01T05:43:49+09:00",
+   "html": "<p>東京の臨海部を走る新交通システムの運営会社、ゆりかもめは12月29日、公式サイトの管理システムへの不正アクセスを公表した。問い合わせフォームで受け付けた3,137件の情報が漏えいしたおそれがある。保守管理会社が脆弱性情報の公表を受けて調査し、不審なアクセスを発見した。</p>\n<h2 id=\"脆弱性情報の公表から3日後に発覚\">脆弱性情報の公表から3日後に発覚</h2>\n<p>12月22日、管理システムの開発元が脆弱性を公表した。保守管理会社が調査を進め、25日に不審なアクセスの痕跡を特定。問い合わせページの一部をネットワークから隔離した。26日にはFAQと問い合わせフォームの停止が案内された。</p>\n<p>同社によると、管理システムには最新のセキュリティパッチが導入されていたが、脆弱性を悪用した不正アクセスが確認された。製品名や欠陥の種類、不正アクセスの発生時期は公表されていない。</p>\n<h2 id=\"7年以上にわたる問い合わせ情報が調査対象に\">7年以上にわたる問い合わせ情報が調査対象に</h2>\n<p>影響範囲は2019年7月29日以降に受け付けたフォームの問い合わせである。氏名、メールアドレス、問い合わせ本文のほか、任意入力のふりがな、電話番号、年齢、性別が含まれる。</p>\n<p>データベースの記録数は3,137件。現時点の調査で外部転送・コピーの記録は見つかっていないが、第三者による閲覧の可能性が残る。会社は原因と影響範囲の調査を続け、個別連絡と問い合わせ機能の復旧を進める。利用者には会社を名乗る不審な連絡への注意を呼びかけている。</p>\n<h2 id=\"問い合わせ受付システムの保有データを見直す\">問い合わせ受付システムの保有データを見直す</h2>\n<p>再発防止策として、同社は利用の必要がなくなった個人情報を削除し、外部専門家とセキュリティ対策を見直す方針を示した。</p>\n<p>問い合わせフォームは、送信時の入力項目だけでなく、受付終了後にどの情報がどこに残るかも管理対象となる。個人情報保護法第22条では、利用の必要がなくなった個人データについて速やかな消去に努めることを求めている。</p>\n<p>サイト運営者は、問い合わせ対応、苦情管理、法令上の記録保存など、保有目的に応じて保存期間を定める。受付データと分析用の集計情報を分離し、対応を終えた記録は必要な保管期間経過後に削除する運用が考えられる。</p>\n<p>また、IPAはWebアプリケーションとデータベースのログ保管、定期確認を推奨する。保守委託先との契約では、脆弱性情報の受領後の調査・隔離・報告の役割に加え、データの閲覧と持ち出しを調査するために必要なログの種類や取得範囲を具体化しておきたい。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.yurikamome.co.jp/company/news/e5bcf34f8b744a8955f78788dd5e833d_2.pdf\" rel=\"noopener\">ゆりかもめ：個人情報漏えいの可能性について（12月29日）</a></li><li><a href=\"https://www.yurikamome.co.jp/company/news/20261226_3801.html\" rel=\"noopener\">ゆりかもめ：公式サイトの一部機能停止（12月26日）</a></li><li><a href=\"https://www.ipa.go.jp/security/vuln/websecurity/sitecheck.html\" rel=\"noopener\">IPA：安全なウェブサイトの運用管理に向けての20ヶ条</a></li><li><a href=\"https://www.ppc.go.jp/all_faq_index/faq1-q5-2/\" rel=\"noopener\">個人情報保護委員会：取得した個人情報は、いつ廃棄しなければなりませんか</a></li></ul>"
+  },
   {
    "id": "20270101-001",
    "title": "豪ウールワース、サイバー攻撃による売上減少は10億豪ドル規模　店舗物流の復旧と通販再開に時間差",

@@ -129,13 +129,13 @@
    "diff": 6
   },
   {
-   "name": "majinahanashi",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nullset",
+   "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "nitrogen",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "team13",
+   "name": "kodot",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -209,15 +209,15 @@
    "diff": 3
   },
   {
-   "name": "Nigeria",
+   "name": "Cambodia",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Japan",
-   "current": 4,
-   "previous": 2,
+   "name": "Norway",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   }
  ],
@@ -271,15 +271,15 @@
    "diff": -4
   },
   {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 60,
-   "diff": -5
-  },
-  {
    "name": "Manufacturing",
    "current": 50,
    "previous": 55,
+   "diff": -5
+  },
+  {
+   "name": "Healthcare",
+   "current": 55,
+   "previous": 60,
    "diff": -5
   }
  ],
