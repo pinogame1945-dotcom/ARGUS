@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 346,
+ "current_total": 348,
  "previous_total": 653,
- "change_pct": -47.0,
+ "change_pct": -46.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,13 +129,13 @@
    "diff": 6
   },
   {
-   "name": "nullset",
+   "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "majinahanashi",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,13 +147,13 @@
    "diff": 5
   },
   {
-   "name": "team13",
+   "name": "kodot",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "kodot",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -197,27 +197,27 @@
    "diff": 4
   },
   {
-   "name": "Australia",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
    "name": "Thailand",
    "current": 6,
    "previous": 3,
    "diff": 3
   },
   {
-   "name": "Cambodia",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
+   "name": "Australia",
+   "current": 5,
+   "previous": 2,
+   "diff": 3
   },
   {
    "name": "Norway",
    "current": 3,
    "previous": 1,
+   "diff": 2
+  },
+  {
+   "name": "Bermuda",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
@@ -229,15 +229,15 @@
    "diff": 2
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 23,
-   "previous": 22,
-   "diff": 1
-  },
-  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 23,
+   "previous": 22,
    "diff": 1
   },
   {
@@ -247,15 +247,15 @@
    "diff": -1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 24,
-   "diff": -2
-  },
-  {
    "name": "Automotive",
    "current": 0,
    "previous": 2,
+   "diff": -2
+  },
+  {
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 24,
    "diff": -2
   },
   {
@@ -265,16 +265,16 @@
    "diff": -3
   },
   {
+   "name": "Agriculture and Food Production",
+   "current": 7,
+   "previous": 11,
+   "diff": -4
+  },
+  {
    "name": "Energy & Utilities",
    "current": 11,
    "previous": 15,
    "diff": -4
-  },
-  {
-   "name": "Manufacturing",
-   "current": 50,
-   "previous": 55,
-   "diff": -5
   },
   {
    "name": "Healthcare",

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T20:44:13.860872+00:00",
+ "generated_at": "2026-12-31T21:21:56.743062+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32335,
-  "recent_30d": 2217,
+  "total": 32337,
+  "recent_30d": 2219,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 696
+    "count": 698
    },
    {
     "name": "不明",
@@ -183,7 +183,7 @@
    },
    {
     "name": "農業・食品",
-    "count": 40
+    "count": 42
    },
    {
     "name": "建設",
@@ -501,16 +501,16 @@
    },
    {
     "month": "2026-12",
-    "count": 2259
+    "count": 2261
    }
   ],
   "jp_total": 222,
-  "country_known_pct": 74.2,
+  "country_known_pct": 74.3,
   "sector_known_pct": 78.7
  },
  "commercial_ok_only": {
-  "total": 17218,
-  "recent_30d": 1260,
+  "total": 17219,
+  "recent_30d": 1261,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 365
+    "count": 366
    },
    {
     "name": "ドイツ",
@@ -690,7 +690,7 @@
    },
    {
     "name": "農業・食品",
-    "count": 16
+    "count": 17
    },
    {
     "name": "建設",
@@ -940,7 +940,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1260
+    "count": 1261
    }
   ],
   "jp_total": 10,
