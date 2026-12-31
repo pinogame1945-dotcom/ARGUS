@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 334,
+ "current_total": 335,
  "previous_total": 653,
- "change_pct": -48.9,
+ "change_pct": -48.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,22 +129,22 @@
    "diff": 6
   },
   {
-   "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "team13",
-   "current": 4,
+   "name": "nullset",
+   "current": 5,
    "previous": 0,
-   "diff": 4
+   "diff": 5
+  },
+  {
+   "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
   },
   {
    "name": "nitrogen",
@@ -153,7 +153,7 @@
    "diff": 4
   },
   {
-   "name": "nullset",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -179,15 +179,15 @@
    "diff": 6
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "South Korea",
    "current": 7,
    "previous": 2,
+   "diff": 5
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
@@ -197,9 +197,9 @@
    "diff": 4
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "Thailand",
+   "current": 5,
+   "previous": 3,
    "diff": 2
   },
   {
@@ -209,29 +209,29 @@
    "diff": 2
   },
   {
-   "name": "Nigeria",
+   "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Thailand",
-   "current": 5,
-   "previous": 3,
+   "name": "Australia",
+   "current": 4,
+   "previous": 2,
    "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Education",
    "current": 18,
    "previous": 17,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -253,15 +253,15 @@
    "diff": -2
   },
   {
-   "name": "Government & Defense",
-   "current": 21,
-   "previous": 24,
-   "diff": -3
-  },
-  {
    "name": "Construction",
    "current": 0,
    "previous": 3,
+   "diff": -3
+  },
+  {
+   "name": "Government & Defense",
+   "current": 21,
+   "previous": 24,
    "diff": -3
   },
   {
@@ -271,15 +271,15 @@
    "diff": -4
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 5,
-   "previous": 11,
-   "diff": -6
-  },
-  {
    "name": "Manufacturing",
    "current": 49,
    "previous": 55,
+   "diff": -6
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 5,
+   "previous": 11,
    "diff": -6
   }
  ],
