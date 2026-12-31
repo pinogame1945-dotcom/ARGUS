@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-12-31T16:23:52.845495+00:00",
- "total": 1882,
- "recent_7d": 15,
+ "generated_at": "2026-12-31T17:22:20.061503+00:00",
+ "total": 1883,
+ "recent_7d": 16,
  "items": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "date_added": "2026-12-31",
+   "due": "2027-01-03",
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+   "ransomware": "Unknown",
+   "epss": 0.01446,
+   "summary_ja": null
+  },
   {
    "cve": "CVE-2026-107105",
    "vendor": "Trellix",
@@ -1289,19 +1302,6 @@
    "ransomware": "Unknown",
    "epss": 0.52501,
    "summary_ja": "Vanderbilt UniversityのREDCapにおけるコードインジェクションにより、認証なしの攻撃者がサーバー上で任意のコードを実行できる脆弱性。有効な公開アンケートのハッシュを知っていることが前提で、公開アンケート経由で意図しないコントローラールートへ細工したHTTPリクエストを送る手口が示されている。"
-  },
-  {
-   "cve": "CVE-2026-90436",
-   "vendor": "Apache",
-   "product": "Axis",
-   "name": "Apache Axis Unsafe Reflection Vulnerability",
-   "date_added": "2026-11-18",
-   "due": "2026-11-21",
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-   "desc": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-   "ransomware": "Unknown",
-   "epss": 0.99685,
-   "summary_ja": "Apache Axisの安全でないリフレクションにより、認証なしのリモート攻撃者が細工したSOAP Faultメッセージで、クラスパス上に適切なクラスがある場合に攻撃者指定のクラスを読み込み生成させ、任意のコードを実行できる脆弱性。対象製品はサポート終了の可能性があり、使用中止または移行が推奨されている。"
   }
  ]
 }

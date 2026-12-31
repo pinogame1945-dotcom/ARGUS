@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 343,
+ "current_total": 344,
  "previous_total": 653,
- "change_pct": -47.5,
+ "change_pct": -47.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,6 +129,12 @@
    "diff": 6
   },
   {
+   "name": "nullset",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "memory hole",
    "current": 5,
    "previous": 0,
@@ -141,19 +147,13 @@
    "diff": 5
   },
   {
-   "name": "nullset",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "team13",
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "nitrogen",
+   "name": "kodot",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -179,15 +179,15 @@
    "diff": 6
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "South Korea",
    "current": 7,
    "previous": 2,
+   "diff": 5
+  },
+  {
+   "name": "MX",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
@@ -197,21 +197,21 @@
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
    "name": "Australia",
    "current": 5,
    "previous": 2,
    "diff": 3
   },
   {
-   "name": "Japan",
-   "current": 4,
-   "previous": 2,
+   "name": "Thailand",
+   "current": 6,
+   "previous": 3,
+   "diff": 3
+  },
+  {
+   "name": "Vietnam",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
@@ -223,15 +223,15 @@
  ],
  "sector_bias": [
   {
+   "name": "Education",
+   "current": 19,
+   "previous": 17,
+   "diff": 2
+  },
+  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Education",
-   "current": 18,
-   "previous": 17,
    "diff": 1
   },
   {
@@ -247,15 +247,15 @@
    "diff": -1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 24,
-   "diff": -2
-  },
-  {
    "name": "Automotive",
    "current": 0,
    "previous": 2,
+   "diff": -2
+  },
+  {
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 24,
    "diff": -2
   },
   {

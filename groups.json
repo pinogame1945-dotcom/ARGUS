@@ -11598,6 +11598,40 @@
   ]
  },
  {
+  "name": "kodot",
+  "total": 4,
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
+  "top_countries": [
+   [
+    "Cambodia",
+    2
+   ],
+   [
+    "Brazil",
+    1
+   ],
+   [
+    "BR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Transportation",
+    1
+   ],
+   [
+    "Education",
+    1
+   ]
+  ]
+ },
+ {
   "name": "bonacigroup",
   "total": 3,
   "first_seen": "2021-10-04",
@@ -12039,32 +12073,6 @@
    [
     "Transportation",
     3
-   ]
-  ]
- },
- {
-  "name": "kodot",
-  "total": 3,
-  "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
-  "top_countries": [
-   [
-    "Cambodia",
-    2
-   ],
-   [
-    "Brazil",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    2
-   ],
-   [
-    "Transportation",
-    1
    ]
   ]
  },
