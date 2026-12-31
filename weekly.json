@@ -147,7 +147,7 @@
    "diff": 5
   },
   {
-   "name": "kodot",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -179,15 +179,15 @@
    "diff": 6
   },
   {
-   "name": "South Korea",
-   "current": 7,
-   "previous": 2,
-   "diff": 5
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "South Korea",
+   "current": 7,
+   "previous": 2,
    "diff": 5
   },
   {
@@ -197,21 +197,21 @@
    "diff": 4
   },
   {
-   "name": "Australia",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
    "name": "Thailand",
    "current": 6,
    "previous": 3,
    "diff": 3
   },
   {
-   "name": "Japan",
-   "current": 4,
+   "name": "Australia",
+   "current": 5,
    "previous": 2,
+   "diff": 3
+  },
+  {
+   "name": "Norway",
+   "current": 3,
+   "previous": 1,
    "diff": 2
   },
   {
@@ -247,15 +247,15 @@
    "diff": -1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 24,
-   "diff": -2
-  },
-  {
    "name": "Automotive",
    "current": 0,
    "previous": 2,
+   "diff": -2
+  },
+  {
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 24,
    "diff": -2
   },
   {
@@ -271,15 +271,15 @@
    "diff": -4
   },
   {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 60,
-   "diff": -5
-  },
-  {
    "name": "Manufacturing",
    "current": 50,
    "previous": 55,
+   "diff": -5
+  },
+  {
+   "name": "Healthcare",
+   "current": 55,
+   "previous": 60,
    "diff": -5
   }
  ],
