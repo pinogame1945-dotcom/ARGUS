@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2211,
+ "current_total": 2213,
  "previous_total": 1237,
- "change_pct": 78.7,
+ "change_pct": 78.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -44,7 +44,7 @@
   },
   {
    "name": "m3rx",
-   "count": 37
+   "count": 38
   },
   {
    "name": "incransom",
@@ -106,9 +106,9 @@
   },
   {
    "name": "m3rx",
-   "current": 37,
+   "current": 38,
    "previous": 0,
-   "diff": 37
+   "diff": 38
   },
   {
    "name": "braincipher",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 237,
+   "current": 238,
    "previous": 0,
-   "diff": 237
+   "diff": 238
   },
   {
    "name": "GB",
@@ -179,15 +179,15 @@
    "diff": 50
   },
   {
-   "name": "Germany",
-   "current": 28,
-   "previous": 0,
-   "diff": 28
-  },
-  {
    "name": "CH",
    "current": 41,
    "previous": 13,
+   "diff": 28
+  },
+  {
+   "name": "Germany",
+   "current": 28,
+   "previous": 0,
    "diff": 28
   },
   {
@@ -230,9 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 246,
+   "current": 247,
    "previous": 158,
-   "diff": 88
+   "diff": 89
   },
   {
    "name": "Professional Services",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 160,
+   "current": 161,
    "previous": 112,
-   "diff": 48
+   "diff": 49
   },
   {
    "name": "Government & Defense",

@@ -3559,9 +3559,9 @@
  },
  {
   "name": "m3rx",
-  "total": 81,
+  "total": 82,
   "first_seen": "2026-04-29",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "top_countries": [
    [
     "US",
@@ -3595,7 +3595,7 @@
    ],
    [
     "Retail & E-Commerce",
-    10
+    11
    ],
    [
     "Not Found",
@@ -9023,6 +9023,56 @@
   ]
  },
  {
+  "name": "spirals",
+  "total": 13,
+  "first_seen": "2026-09-18",
+  "last_seen": "2026-12-31",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "USA",
+    2
+   ],
+   [
+    "OM",
+    1
+   ],
+   [
+    "UG",
+    1
+   ],
+   [
+    "AE",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Transportation",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "shard",
   "total": 13,
   "first_seen": "2026-12-12",
@@ -9106,56 +9156,6 @@
    ],
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "spirals",
-  "total": 12,
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "OM",
-    1
-   ],
-   [
-    "UG",
-    1
-   ],
-   [
-    "AE",
-    1
-   ],
-   [
-    "JP",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Healthcare",
-    3
-   ],
-   [
-    "Transportation",
-    2
-   ],
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Professional Services",
     1
    ]
   ]

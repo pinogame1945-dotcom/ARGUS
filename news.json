@@ -1,7 +1,84 @@
 {
- "generated_at": "2026-12-31T12:27:19.287978+00:00",
- "total": 251,
+ "generated_at": "2026-12-31T14:44:11.906370+00:00",
+ "total": 253,
  "articles": [
+  {
+   "id": "20261231-023",
+   "title": "なないろ生命、不正アクセスで顧客の傷病歴が流出　保険申込みと口座変更を停止",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "なないろ生命は顧客4人の個人情報流出を確認した。うち2人は傷病名・傷病歴を含む。オンライン手続きの一部を停止し、原因と影響範囲を調査している。",
+   "tags": [
+    "\"個人情報漏えい\"",
+    "\"生命保険\"",
+    "\"要配慮個人情報\"",
+    "\"不正アクセス\""
+   ],
+   "sources": [
+    {
+     "name": "なないろ生命保険：12月28日付第一報",
+     "url": "https://www.nanairolife.co.jp/app2/wp-content/uploads/2026/12/20261228.pdf"
+    },
+    {
+     "name": "なないろ生命保険：公式サイトのサービス停止案内",
+     "url": "https://www.nanairolife.co.jp/"
+    },
+    {
+     "name": "個人情報保護委員会：要配慮個人情報の漏えい時の公表",
+     "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-1-q5/"
+    },
+    {
+     "name": "個人情報保護委員会：要配慮個人情報の範囲",
+     "url": "https://www.ppc.go.jp/all_faq_index/faq4-q011/"
+    }
+   ],
+   "created_at": "2026-12-31T21:02:42+09:00",
+   "updated_at": "2026-12-31T21:02:42+09:00",
+   "published_at": "2026-12-31T23:43:28+09:00",
+   "html": "<p>なないろ生命保険は12月28日、第三者による不正アクセスで顧客4人の情報が流出したと公表した。うち2人については、保険加入時に健康状態を申告する告知書の情報が漏えいしている。同社は原因と影響範囲の調査を進めており、Web上での新規申込みや保険料振替口座の変更を停止した。</p>\n<h2 id=\"傷病名や既往歴を含む情報が流出\">傷病名や既往歴を含む情報が流出</h2>\n<p>流出が判明した情報は、申込書2人分と告知書2人分である。申込書には氏名、生年月日、住所、メールアドレスなどが含まれ、1人分には職業や指定代理請求人の情報も含まれていた。告知書には氏名、生年月日、性別に加え、病名や病歴が含まれる。</p>\n<p>口座番号などの金融情報、カード情報、マイナンバーの流出は現時点で確認されていない。同社は対象者に個別連絡する方針で、12月28日の発表時点では二次被害を把握していない。侵入経路や全体の被害範囲は調査中である。</p>\n<h2 id=\"Web手続きの停止期間\">Web手続きの停止期間</h2>\n<p>同社は安全性の確認が済むまで、新規の見積り・申込みと保険料の引落口座登録・変更を停止する。公式サイトでは年末年始の予防措置として、12月31日0時から1月4日6時まで契約者向けマイページなども停止すると案内している。緊急措置による停止の再開日は別途発表される。</p>\n<h2 id=\"病歴の漏えいへの対応\">病歴の漏えいへの対応</h2>\n<p>個人情報保護委員会は病歴を要配慮個人情報の例に挙げている。要配慮個人情報を含む個人データが漏えいした場合、事業者には委員会への報告と本人への通知が求められる。</p>\n<p>保険業務の情報管理では、氏名や連絡先の件数に加えて、告知書など健康状態を記録するデータへのアクセス範囲を調査し、本人が受ける不利益に応じて対応することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.nanairolife.co.jp/app2/wp-content/uploads/2026/12/20261228.pdf\" rel=\"noopener\">なないろ生命保険：12月28日付第一報</a></li><li><a href=\"https://www.nanairolife.co.jp/\" rel=\"noopener\">なないろ生命保険：公式サイトのサービス停止案内</a></li><li><a href=\"https://www.ppc.go.jp/all_fad_index/fad2-1-1-q5/\" rel=\"noopener\">個人情報保護委員会：要配慮個人情報の漏えい時の公表</a></li><li><a href=\"https://www.ppc.go.jp/all_faq_index/faq4-q011/\" rel=\"noopener\">個人情報保護委員会：要配慮個人情報の範囲</a></li></ul>"
+  },
+  {
+   "id": "20261231-024",
+   "title": "Amazon Q Businessのブラウザー拡張に認証情報流出のおそれ　一部利用者は更新後も接続先を再設定",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Amazon Q BusinessのChrome・Firefox向け拡張機能で接続先の検証に不備が見つかった。AWSは修正版への更新に加え、影響版で自動提案されたURLからサインインした利用者に接続先の再設定を求めている。",
+   "tags": [
+    "\"Amazon Q Business\"",
+    "\"AWS\"",
+    "\"ブラウザー拡張\"",
+    "\"CVE-2026-156608\"",
+    "\"認証情報\""
+   ],
+   "sources": [
+    {
+     "name": "AWS：セキュリティ勧告2026-240-AWS",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-240-aws/"
+    },
+    {
+     "name": "CVE Program：Amazon発行のCNA・CISA ADP記録",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156608.json"
+    },
+    {
+     "name": "AWS：Amazon Q Businessブラウザー拡張の管理",
+     "url": "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/configuring-browser-extension.html"
+    },
+    {
+     "name": "AWS：ブラウザー拡張の利用ガイド",
+     "url": "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/using-browser-extension.html"
+    }
+   ],
+   "created_at": "2026-12-31T23:03:10+09:00",
+   "updated_at": "2026-12-31T23:03:10+09:00",
+   "published_at": "2026-12-31T23:43:28+09:00",
+   "html": "<p>AWSは12月31日（日本時間）、企業向け生成AIサービス「Amazon Q Business」のブラウザー拡張機能に、接続先の検証に関する脆弱性（CVE-2026-156608）があると公表した。修正版は1.0.2003.0である。影響を受ける版で自動提案されたURLからサインインした利用者には、更新に加えて接続先の再設定も求めている。</p>\n<h2 id=\"正規の接続先として誤認されるおそれ\">正規の接続先として誤認されるおそれ</h2>\n<p>Amazon Q Businessの拡張機能は、ブラウザーのサイドバーから社内のAIアシスタントを利用できる。組織が用意したWeb画面のURLを自動検出して候補として表示する機能があるが、従来版では検出した接続先がAWSのドメインに属することを十分に検証していなかった。</p>\n<p>利用者が偽の接続先を選んでサインインすると、第三者にセッション用の認証情報が渡り、その利用者の権限で閲覧できる企業データなどにアクセスされるおそれがある。AWSのCNA記録ではCVSS v3.1が8.1、v4.0が8.4であり、攻撃者に事前の認証権限を求めない一方、利用者の操作を必要とする。CISAの12月30日付評価では実際の悪用は確認されていない。</p>\n<h2 id=\"更新後に残る設定も確認\">更新後に残る設定も確認</h2>\n<p>対象はChromeおよびFirefox向けAmazon Q Businessブラウザー拡張機能の1.0.2003.0未満である。AWSは最新の版への更新を推奨する。影響版で拡張機能が提案したURLからサインインした場合は、更新後も保存済みの接続先が残る。このため、拡張機能からサインアウトし、組織が指定した正規URLをサインイン画面で再設定する。すぐに更新できない場合は自動提案されたURLを使わず、管理者から案内されたURLを入力して確認する。</p>\n<p>組織の管理者は、ブラウザーの拡張機能を資産管理の対象に含め、利用端末のバージョンと接続先設定を確認する。疑わしいURLからのサインインが判明した場合は、影響する利用者の認証・アクセス状況を調査し、必要なセッション失効などの対応を判断する。今回の対策では、拡張機能の更新と以前の接続先設定の見直しを別々に管理することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://aws.amazon.com/security/security-bulletins/2026-240-aws/\" rel=\"noopener\">AWS：セキュリティ勧告2026-240-AWS</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156608.json\" rel=\"noopener\">CVE Program：Amazon発行のCNA・CISA ADP記録</a></li><li><a href=\"https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/configuring-browser-extension.html\" rel=\"noopener\">AWS：Amazon Q Businessブラウザー拡張の管理</a></li><li><a href=\"https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/using-browser-extension.html\" rel=\"noopener\">AWS：ブラウザー拡張の利用ガイド</a></li></ul>"
+  },
   {
    "id": "20261231-020",
    "title": "バーチャレクスの社内クラウドから取引先情報が流出　認証情報の不正利用でファイル持ち出し",
