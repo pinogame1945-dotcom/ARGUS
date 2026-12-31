@@ -129,6 +129,12 @@
    "diff": 6
   },
   {
+   "name": "memory hole",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "majinahanashi",
    "current": 5,
    "previous": 0,
@@ -136,12 +142,6 @@
   },
   {
    "name": "nullset",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "memory hole",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -209,9 +209,9 @@
    "diff": 2
   },
   {
-   "name": "Bermuda",
-   "current": 2,
-   "previous": 0,
+   "name": "Japan",
+   "current": 4,
+   "previous": 2,
    "diff": 2
   },
   {
