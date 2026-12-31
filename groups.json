@@ -5068,7 +5068,7 @@
  },
  {
   "name": "whitearmor",
-  "total": 46,
+  "total": 47,
   "first_seen": "2026-10-23",
   "last_seen": "2026-12-31",
   "top_countries": [
@@ -5081,11 +5081,11 @@
     4
    ],
    [
-    "BR",
-    3
+    "USA",
+    4
    ],
    [
-    "USA",
+    "BR",
     3
    ],
    [
@@ -5100,7 +5100,7 @@
    ],
    [
     "Healthcare",
-    7
+    8
    ],
    [
     "Transportation",

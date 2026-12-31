@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T22:21:50.113288+00:00",
+ "generated_at": "2026-12-31T23:22:18.124757+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32357,
-  "recent_30d": 2239,
+  "total": 32358,
+  "recent_30d": 2240,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 701
+    "count": 702
    },
    {
     "name": "不明",
@@ -135,7 +135,7 @@
    },
    {
     "name": "医療",
-    "count": 248
+    "count": 249
    },
    {
     "name": "専門サービス",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2281
+    "count": 2282
    }
   ],
   "jp_total": 222,
@@ -509,8 +509,8 @@
   "sector_known_pct": 78.2
  },
  "commercial_ok_only": {
-  "total": 17239,
-  "recent_30d": 1281,
+  "total": 17240,
+  "recent_30d": 1282,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -580,7 +580,7 @@
    },
    {
     "name": "アメリカ",
-    "count": 369
+    "count": 370
    },
    {
     "name": "ドイツ",
@@ -642,7 +642,7 @@
    },
    {
     "name": "医療",
-    "count": 128
+    "count": 129
    },
    {
     "name": "専門サービス",
@@ -940,11 +940,11 @@
    },
    {
     "month": "2026-12",
-    "count": 1281
+    "count": 1282
    }
   ],
   "jp_total": 10,
   "country_known_pct": 64.1,
-  "sector_known_pct": 64.3
+  "sector_known_pct": 64.4
  }
 }

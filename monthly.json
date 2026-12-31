@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2239,
+ "current_total": 2240,
  "previous_total": 1237,
- "change_pct": 81.0,
+ "change_pct": 81.1,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,15 +111,15 @@
    "diff": 38
   },
   {
-   "name": "braincipher",
-   "current": 53,
-   "previous": 17,
-   "diff": 36
-  },
-  {
    "name": "qilin",
    "current": 110,
    "previous": 74,
+   "diff": 36
+  },
+  {
+   "name": "braincipher",
+   "current": 53,
+   "previous": 17,
    "diff": 36
   },
   {
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 242,
+   "current": 243,
    "previous": 0,
-   "diff": 242
+   "diff": 243
   },
   {
    "name": "GB",
@@ -179,15 +179,15 @@
    "diff": 50
   },
   {
-   "name": "CH",
-   "current": 41,
-   "previous": 13,
-   "diff": 28
-  },
-  {
    "name": "Germany",
    "current": 28,
    "previous": 0,
+   "diff": 28
+  },
+  {
+   "name": "CH",
+   "current": 41,
+   "previous": 13,
    "diff": 28
   },
   {
@@ -230,9 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 248,
+   "current": 249,
    "previous": 158,
-   "diff": 90
+   "diff": 91
   },
   {
    "name": "Professional Services",
