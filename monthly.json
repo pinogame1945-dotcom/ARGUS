@@ -129,13 +129,13 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 234,
+   "current": 235,
    "previous": 0,
-   "diff": 234
+   "diff": 235
   },
   {
    "name": "GB",
@@ -179,15 +179,15 @@
    "diff": 50
   },
   {
-   "name": "Germany",
-   "current": 28,
-   "previous": 0,
-   "diff": 28
-  },
-  {
    "name": "CH",
    "current": 41,
    "previous": 13,
+   "diff": 28
+  },
+  {
+   "name": "Germany",
+   "current": 28,
+   "previous": 0,
    "diff": 28
   },
   {

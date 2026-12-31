@@ -129,13 +129,13 @@
    "diff": 6
   },
   {
-   "name": "nullset",
+   "name": "memory hole",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "memory hole",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -203,15 +203,15 @@
    "diff": 2
   },
   {
-   "name": "Cambodia",
+   "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
+   "name": "Nigeria",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
@@ -271,15 +271,15 @@
    "diff": -4
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 5,
-   "previous": 11,
-   "diff": -6
-  },
-  {
    "name": "Manufacturing",
    "current": 49,
    "previous": 55,
+   "diff": -6
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 5,
+   "previous": 11,
    "diff": -6
   }
  ],
