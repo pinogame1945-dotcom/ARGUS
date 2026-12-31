@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2206,
+ "current_total": 2208,
  "previous_total": 1237,
- "change_pct": 78.3,
+ "change_pct": 78.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,12 +129,6 @@
    "diff": 31
   },
   {
-   "name": "ven0m",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
-  },
-  {
    "name": "memory hole",
    "current": 25,
    "previous": 0,
@@ -142,9 +136,15 @@
   },
   {
    "name": "wasp",
-   "current": 24,
+   "current": 25,
    "previous": 0,
-   "diff": 24
+   "diff": 25
+  },
+  {
+   "name": "ven0m",
+   "current": 25,
+   "previous": 0,
+   "diff": 25
   },
   {
    "name": "emperador",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 235,
+   "current": 236,
    "previous": 0,
-   "diff": 235
+   "diff": 236
   },
   {
    "name": "GB",
@@ -179,15 +179,15 @@
    "diff": 50
   },
   {
+   "name": "CH",
+   "current": 42,
+   "previous": 13,
+   "diff": 29
+  },
+  {
    "name": "Germany",
    "current": 28,
    "previous": 0,
-   "diff": 28
-  },
-  {
-   "name": "CH",
-   "current": 41,
-   "previous": 13,
    "diff": 28
   },
   {
@@ -230,9 +230,9 @@
   },
   {
    "name": "Healthcare",
-   "current": 245,
+   "current": 246,
    "previous": 158,
-   "diff": 87
+   "diff": 88
   },
   {
    "name": "Professional Services",
@@ -254,9 +254,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 76,
+   "current": 77,
    "previous": 32,
-   "diff": 44
+   "diff": 45
   },
   {
    "name": "Financial Services",

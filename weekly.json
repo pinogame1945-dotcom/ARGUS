@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 335,
+ "current_total": 337,
  "previous_total": 653,
- "change_pct": -48.7,
+ "change_pct": -48.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "name": "wasp",
-   "count": 24
+   "count": 25
   },
   {
    "name": "n0n",
@@ -69,15 +69,15 @@
  ],
  "group_contribution": [
   {
+   "name": "wasp",
+   "current": 25,
+   "previous": 0,
+   "diff": 25
+  },
+  {
    "name": "qilin",
    "current": 35,
    "previous": 11,
-   "diff": 24
-  },
-  {
-   "name": "wasp",
-   "current": 24,
-   "previous": 0,
    "diff": 24
   },
   {
@@ -129,12 +129,6 @@
    "diff": 6
   },
   {
-   "name": "nullset",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "memory hole",
    "current": 5,
    "previous": 0,
@@ -142,6 +136,12 @@
   },
   {
    "name": "majinahanashi",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -197,18 +197,6 @@
    "diff": 4
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
-   "name": "Bermuda",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
    "name": "Norway",
    "current": 3,
    "previous": 1,
@@ -219,19 +207,31 @@
    "current": 2,
    "previous": 0,
    "diff": 2
+  },
+  {
+   "name": "Nigeria",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "Thailand",
+   "current": 5,
+   "previous": 3,
+   "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Education",
-   "current": 18,
-   "previous": 17,
-   "diff": 1
-  },
-  {
    "name": "Real Estate",
    "current": 1,
    "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Education",
+   "current": 18,
+   "previous": 17,
    "diff": 1
   },
   {
@@ -254,9 +254,9 @@
   },
   {
    "name": "Government & Defense",
-   "current": 21,
+   "current": 22,
    "previous": 24,
-   "diff": -3
+   "diff": -2
   },
   {
    "name": "Construction",
@@ -271,9 +271,9 @@
    "diff": -4
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 5,
-   "previous": 11,
+   "name": "Healthcare",
+   "current": 54,
+   "previous": 60,
    "diff": -6
   },
   {
