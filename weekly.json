@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 339,
+ "current_total": 340,
  "previous_total": 653,
- "change_pct": -48.1,
+ "change_pct": -47.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -129,6 +129,12 @@
    "diff": 6
   },
   {
+   "name": "majinahanashi",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "nullset",
    "current": 5,
    "previous": 0,
@@ -136,12 +142,6 @@
   },
   {
    "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "majinahanashi",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -209,15 +209,15 @@
    "diff": 2
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
+   "name": "JP",
+   "current": 4,
+   "previous": 2,
    "diff": 2
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
+   "name": "Bermuda",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
@@ -272,9 +272,9 @@
   },
   {
    "name": "Manufacturing",
-   "current": 49,
+   "current": 50,
    "previous": 55,
-   "diff": -6
+   "diff": -5
   },
   {
    "name": "Agriculture and Food Production",
@@ -300,5 +300,5 @@
   "vantacore",
   "wasp"
  ],
- "jp_current": 6
+ "jp_current": 7
 }
