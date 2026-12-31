@@ -5059,6 +5059,56 @@
   ]
  },
  {
+  "name": "whitearmor",
+  "total": 45,
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-31",
+  "top_countries": [
+   [
+    "US",
+    10
+   ],
+   [
+    "CO",
+    4
+   ],
+   [
+    "BR",
+    3
+   ],
+   [
+    "CN",
+    2
+   ],
+   [
+    "USA",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    9
+   ],
+   [
+    "Healthcare",
+    7
+   ],
+   [
+    "Transportation",
+    6
+   ],
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Retail & E-Commerce",
+    5
+   ]
+  ]
+ },
+ {
   "name": "midas",
   "total": 44,
   "first_seen": "2021-11-29",
@@ -5105,56 +5155,6 @@
    [
     "Manufacturing",
     1
-   ]
-  ]
- },
- {
-  "name": "whitearmor",
-  "total": 44,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-12-28",
-  "top_countries": [
-   [
-    "US",
-    10
-   ],
-   [
-    "CO",
-    4
-   ],
-   [
-    "BR",
-    3
-   ],
-   [
-    "CN",
-    2
-   ],
-   [
-    "USA",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    9
-   ],
-   [
-    "Healthcare",
-    7
-   ],
-   [
-    "Transportation",
-    6
-   ],
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Retail & E-Commerce",
-    5
    ]
   ]
  },

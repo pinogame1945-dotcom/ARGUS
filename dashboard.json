@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T15:28:27.191542+00:00",
+ "generated_at": "2026-12-31T16:23:38.766222+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32331,
-  "recent_30d": 2213,
+  "total": 32332,
+  "recent_30d": 2214,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -84,11 +84,11 @@
     "count": 84
    },
    {
-    "name": "カナダ",
-    "count": 56
+    "name": "フランス",
+    "count": 57
    },
    {
-    "name": "フランス",
+    "name": "カナダ",
     "count": 56
    },
    {
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 648
+    "count": 649
    },
    {
     "name": "医療",
@@ -501,7 +501,7 @@
    },
    {
     "month": "2026-12",
-    "count": 2255
+    "count": 2256
    }
   ],
   "jp_total": 222,
@@ -509,8 +509,8 @@
   "sector_known_pct": 78.7
  },
  "commercial_ok_only": {
-  "total": 17214,
-  "recent_30d": 1256,
+  "total": 17215,
+  "recent_30d": 1257,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -615,15 +615,15 @@
     "count": 17
    },
    {
+    "name": "フランス",
+    "count": 15
+   },
+   {
     "name": "メキシコ",
     "count": 15
    },
    {
     "name": "中国",
-    "count": 14
-   },
-   {
-    "name": "フランス",
     "count": 14
    },
    {
@@ -638,7 +638,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 494
+    "count": 495
    },
    {
     "name": "医療",
@@ -940,7 +940,7 @@
    },
    {
     "month": "2026-12",
-    "count": 1256
+    "count": 1257
    }
   ],
   "jp_total": 10,
