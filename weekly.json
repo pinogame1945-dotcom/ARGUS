@@ -129,13 +129,13 @@
    "diff": 6
   },
   {
-   "name": "memory hole",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nullset",
+   "name": "memory hole",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -209,25 +209,19 @@
    "diff": 2
   },
   {
+   "name": "Vietnam",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
+  },
+  {
    "name": "Norway",
    "current": 3,
    "previous": 1,
    "diff": 2
-  },
-  {
-   "name": "Australia",
-   "current": 4,
-   "previous": 2,
-   "diff": 2
   }
  ],
  "sector_bias": [
-  {
-   "name": "Education",
-   "current": 18,
-   "previous": 17,
-   "diff": 1
-  },
   {
    "name": "Real Estate",
    "current": 1,
@@ -235,10 +229,10 @@
    "diff": 1
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 21,
-   "previous": 22,
-   "diff": -1
+   "name": "Education",
+   "current": 18,
+   "previous": 17,
+   "diff": 1
   },
   {
    "name": "Software Development",
@@ -247,15 +241,21 @@
    "diff": -1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 24,
-   "diff": -2
+   "name": "Retail & E-Commerce",
+   "current": 21,
+   "previous": 22,
+   "diff": -1
   },
   {
    "name": "Automotive",
    "current": 0,
    "previous": 2,
+   "diff": -2
+  },
+  {
+   "name": "Government & Defense",
+   "current": 22,
+   "previous": 24,
    "diff": -2
   },
   {
@@ -271,15 +271,15 @@
    "diff": -4
   },
   {
-   "name": "Healthcare",
-   "current": 54,
-   "previous": 60,
-   "diff": -6
-  },
-  {
    "name": "Manufacturing",
    "current": 49,
    "previous": 55,
+   "diff": -6
+  },
+  {
+   "name": "Agriculture and Food Production",
+   "current": 5,
+   "previous": 11,
    "diff": -6
   }
  ],
