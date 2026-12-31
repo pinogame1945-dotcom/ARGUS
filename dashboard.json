@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:44:33.197050+00:00",
+ "generated_at": "2026-12-31T09:23:26.173095+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32329,
@@ -509,8 +509,8 @@
   "sector_known_pct": 78.7
  },
  "commercial_ok_only": {
-  "total": 17211,
-  "recent_30d": 1253,
+  "total": 17212,
+  "recent_30d": 1254,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -533,12 +533,12 @@
     "count": 57
    },
    {
-    "name": "rhysida",
+    "name": "braincipher",
     "count": 30
    },
    {
-    "name": "braincipher",
-    "count": 29
+    "name": "rhysida",
+    "count": 30
    },
    {
     "name": "memory hole",
@@ -650,7 +650,7 @@
    },
    {
     "name": "製造業",
-    "count": 102
+    "count": 103
    },
    {
     "name": "テクノロジー",
@@ -940,10 +940,10 @@
    },
    {
     "month": "2026-12",
-    "count": 1253
+    "count": 1254
    }
   ],
-  "jp_total": 9,
+  "jp_total": 10,
   "country_known_pct": 63.8,
   "sector_known_pct": 65.0
  }
