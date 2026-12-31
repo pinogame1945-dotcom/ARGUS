@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:22:14.352577+00:00",
+ "generated_at": "2026-12-31T01:43:46.821830+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32324,
@@ -69,11 +69,11 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 692
+    "count": 693
    },
    {
     "name": "不明",
-    "count": 573
+    "count": 571
    },
    {
     "name": "イギリス",
@@ -121,7 +121,7 @@
    },
    {
     "name": "中国",
-    "count": 21
+    "count": 22
    },
    {
     "name": "フィリピン",
@@ -505,7 +505,7 @@
    }
   ],
   "jp_total": 221,
-  "country_known_pct": 74.0,
+  "country_known_pct": 74.1,
   "sector_known_pct": 78.6
  },
  "commercial_ok_only": {

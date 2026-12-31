@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:22:30.341774+00:00",
+ "generated_at": "2026-12-31T01:44:02.984940+00:00",
  "total": 1882,
  "recent_7d": 15,
  "items": [
@@ -14,7 +14,7 @@
    "desc": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
    "ransomware": "Unknown",
    "epss": 0.00798,
-   "summary_ja": null
+   "summary_ja": "Trellix HX Consoleにおける代替経路・チャネルを用いた認証回避の脆弱性で、ネットワークアクセスを持つ認証なしのリモート攻撃者が細工したデータを送り、アプリケーションの認可制御を回避してセキュリティコンテンツ更新ディレクトリへ任意のファイルをアップロードできる。CVE-2026-107101およびCVE-2026-13403と連鎖する可能性がある。"
   },
   {
    "cve": "CVE-2026-149566",
@@ -27,7 +27,7 @@
    "desc": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
    "ransomware": "Unknown",
    "epss": 0.01263,
-   "summary_ja": null
+   "summary_ja": "Broadcom VMware vCenterのsendmailワークフローにおけるOSコマンドインジェクションの脆弱性で、管理者権限とネットワークアクセスを持つ認証済み攻撃者がvCenter上で任意のコマンドを実行できる。"
   },
   {
    "cve": "CVE-2026-13403",
@@ -40,7 +40,7 @@
    "desc": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
    "ransomware": "Unknown",
    "epss": 0.00679,
-   "summary_ja": null
+   "summary_ja": "Trellix HX Consoleの認証なしPDF生成エンドポイントにおけるサーバーサイドリクエストフォージェリの脆弱性で、認証なしのリモート攻撃者が任意のコードクエリパラメータを与えてサーバー側リクエストを発生させ、任意のコマンド実行が可能になる。CVE-2026-107101およびCVE-2026-107105と連鎖する可能性がある。"
   },
   {
    "cve": "CVE-2026-107101",
@@ -53,7 +53,7 @@
    "desc": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
    "ransomware": "Unknown",
    "epss": 0.00808,
-   "summary_ja": null
+   "summary_ja": "Trellix HX ConsoleにおけるHostヘッダー検証の不備によるなりすまし認証回避の脆弱性で、認証なしのリモート攻撃者が細工したHostヘッダーを注入して認証を回避し、保護された情報へアクセスできる。CVE-2026-107105およびCVE-2026-13403と連鎖する可能性がある。"
   },
   {
    "cve": "CVE-2026-94182",
@@ -66,7 +66,7 @@
    "desc": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
    "ransomware": "Unknown",
    "epss": 0.0076,
-   "summary_ja": null
+   "summary_ja": "PaperCut NG/MFのRelease Station XML-RPC機能における弱い認証の脆弱性で、認証なしのリモート攻撃者が有効な認証トークンを取得し、保護されたアプリケーション機能へアクセスできる。"
   },
   {
    "cve": "CVE-2026-160616",
@@ -79,7 +79,7 @@
    "desc": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
    "ransomware": "Unknown",
    "epss": 0.0054,
-   "summary_ja": null
+   "summary_ja": "PaperCut NG/MFの外部APIにおけるアクセス制御の粒度不足の脆弱性で、認証済みの非特権攻撃者が制限された構成・セキュリティ設定を変更できる。"
   },
   {
    "cve": "CVE-2026-160618",
@@ -92,7 +92,7 @@
    "desc": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
    "ransomware": "Unknown",
    "epss": 0.00613,
-   "summary_ja": null
+   "summary_ja": "PaperCut MFにおけるファイル名・パスの外部制御の脆弱性で、特権を持つ攻撃者がApplication Serverアカウントで書き込み可能な場所へ攻撃者制御の内容を書き込める。"
   },
   {
    "cve": "CVE-2026-160619",
@@ -105,7 +105,7 @@
    "desc": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
    "ransomware": "Unknown",
    "epss": 0.01479,
-   "summary_ja": null
+   "summary_ja": "PaperCut MFにおける信頼できないデータのデシリアライゼーションの脆弱性で、機密性の高い場所へ細工したファイルを配置できる攻撃者がApplication Server権限で任意のコードを実行できる。"
   },
   {
    "cve": "CVE-2026-161211",
