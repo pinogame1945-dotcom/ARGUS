@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Basecampなどを提供する37signalsは、誤公開した内部キーにより約7万6000アカウントの情報が閲覧されたと発表した。キーは1年以上公開されていた一方、調査可能なログは約1カ月分だった。">
+<link rel="canonical" href="https://argus-jp.com/articles/20270101-008.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="37signals、公開コードに内部キーが1年以上残存　7万6000アカウントの契約・請求情報を閲覧される | ARGUS">
+<meta property="og:description" content="Basecampなどを提供する37signalsは、誤公開した内部キーにより約7万6000アカウントの情報が閲覧されたと発表した。キーは1年以上公開されていた一方、調査可能なログは約1カ月分だった。">
+<meta property="og:url" content="https://argus-jp.com/articles/20270101-008.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>37signals、公開コードに内部キーが1年以上残存　7万6000アカウントの契約・請求情報を閲覧される | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "37signals、公開コードに内部キーが1年以上残存　7万6000アカウントの契約・請求情報を閲覧される", "description": "Basecampなどを提供する37signalsは、誤公開した内部キーにより約7万6000アカウントの情報が閲覧されたと発表した。キーは1年以上公開されていた一方、調査可能なログは約1カ月分だった。", "datePublished": "2027-01-01T08:44:01+09:00", "dateModified": "2027-01-01T07:00:11+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20270101-008.html", "url": "https://argus-jp.com/articles/20270101-008.html", "keywords": ["SaaS", "認証情報", "個人情報", "ログ管理"], "citation": ["https://37signals.com/notice/2026-12-30", "https://37signals.com/policies/security/hecvat/HECVAT_4.html", "https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret", "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>37signals、公開コードに内部キーが1年以上残存　7万6000アカウントの契約・請求情報を閲覧される</h1>
+<div class="sub">2027-01-01　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#複数製品の契約・請求情報に影響">複数製品の契約・請求情報に影響</a></li><li><a href="#公開期間は1年以上-調査できるログは約1カ月">公開期間は1年以上、調査できるログは約1カ月</a></li><li><a href="#認証情報の漏えいに備えた開発・運用対策">認証情報の漏えいに備えた開発・運用対策</a></li></ul></aside><div class="article-content"><section class="article"><p>プロジェクト管理サービス「Basecamp」やメールサービス「HEY」などを提供する米37signalsは12月30日、社内システム用のキーが悪用され、約7万6000アカウントの情報が第三者に閲覧されたと発表した。キーを誤って公開コードに含めたことが原因である。</p>
+<h2 id="複数製品の契約・請求情報に影響">複数製品の契約・請求情報に影響</h2>
+<p>影響を受けたのはBasecamp、HEY、Fizzyおよび旧製品のアカウントである。対象には契約者の氏名とメールアドレス、アカウント名、契約プラン、開設時期が含まれる。一部では以下の情報も閲覧された。</p>
+<ul><li>契約の更新日、請求日と金額、請求先住所</li><li>カードブランド、カード番号の下4桁、有効期限</li><li>最終利用時期、ストレージ使用量</li><li>請求書の追加送信先、請求書の備考、社内の顧客対応メモ</li></ul>
+<p>パスワード、カード番号全体、顧客が各製品に保存したコンテンツへのアクセスは確認されておらず、アカウントの変更も見つかっていない。</p>
+<p>同社は閲覧を確認した当日にキーを失効させ、交換した。請求システムのキーを利用できる接続元も制限した。対象者には閲覧された項目を個別に案内し、データ保護当局への通知も進めている。</p>
+<h2 id="公開期間は1年以上-調査できるログは約1カ月">公開期間は1年以上、調査できるログは約1カ月</h2>
+<p>誤公開されたキーは1年以上にわたり公開されていた。保存されている約1カ月間のログでは、12月30日より前の組織外からの利用は見つかっていない。それ以前は記録がなく、調査可能な範囲に限界がある。</p>
+<p>同社が公開する高等教育機関向けのセキュリティ評価資料（HECVAT）にも、中央のセキュリティ・インフラログの保存期間は30日、検索ログの保存期間は最大28日と記載されている。委託先のセキュリティ評価では、ログの有無とともに、インシデント発生時にどの時点まで遡って調査できるかを確認する必要がある。</p>
+<h2 id="認証情報の漏えいに備えた開発・運用対策">認証情報の漏えいに備えた開発・運用対策</h2>
+<p>GitHubは、公開前の認証情報の検出に加え、過去のコミットや全ブランチを含むシークレットスキャン、漏えいしたキーの失効・交換を推奨している。自社固有の形式を持つキーを含め、検出対象を整えることが重要となる。</p>
+<p>開発組織では、用途・権限・所有者・有効期間をキー単位で管理し、顧客情報にアクセスできるキーの利用記録を十分に保管する。権限の範囲や接続元を限定することで、誤公開が起きた場合の影響を抑えられる。</p>
+<p>利用者は、契約更新や請求の連絡を装う不審なメールに注意する。同社は、顧客側でアカウント設定を変更する必要はないとしている。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://37signals.com/notice/2026-12-30" rel="noopener">37signals：顧客アカウント情報への不正アクセス（12月30日）</a></li><li><a href="https://37signals.com/policies/security/hecvat/HECVAT_4.html" rel="noopener">37signals：Basecamp HECVAT 4（AAAI-11、PCOM-01）</a></li><li><a href="https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret" rel="noopener">GitHub Docs：漏えいした認証情報の対処</a></li><li><a href="https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning" rel="noopener">GitHub Docs：Secret scanning</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261227-024.html">クレディセゾンの内部監視システムに侵入　ログから認証用トークンなど流出のおそれ</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20270101-006.html">ゆりかもめ公式サイトに不正アクセス　2019年以降の問い合わせ3,137件に漏えいのおそれ</a></div><div class="meta">2027-01-01</div></div><div class="row"><div><a href="20261231-007.html">村田製作所の会員ポータル「my Murata」で不正アクセスの疑い　年末の利用停止を前倒し</a></div><div class="meta">2026-12-31</div></div><div class="row"><div><a href="20261230-023.html">TOKIUMの請求書アップロードサイトで情報漏えい　取引先の登録約47万件に影響、9月の不正アクセスも判明</a></div><div class="meta">2026-12-30</div></div><div class="row"><div><a href="20261230-006.html">小学館IDに不正アクセス、約228万人に情報漏えいのおそれ　管理者の認証情報が悪用される</a></div><div class="meta">2026-12-30</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a>　<a href="../privacy.html">プライバシーポリシー</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>
