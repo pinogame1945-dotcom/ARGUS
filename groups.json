@@ -5096,11 +5096,11 @@
   "top_sectors": [
    [
     "Technology",
-    9
+    10
    ],
    [
     "Healthcare",
-    8
+    9
    ],
    [
     "Transportation",
@@ -10550,6 +10550,36 @@
   ]
  },
  {
+  "name": "paradox",
+  "total": 7,
+  "first_seen": "2026-12-23",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    4
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Not Found",
+    2
+   ]
+  ]
+ },
+ {
   "name": "vantacore",
   "total": 7,
   "first_seen": "2026-12-26",
@@ -10811,36 +10841,6 @@
    ],
    [
     "Other",
-    1
-   ]
-  ]
- },
- {
-  "name": "paradox",
-  "total": 6,
-  "first_seen": "2026-12-23",
-  "last_seen": "2027-01-01",
-  "top_countries": [
-   [
-    "US",
-    4
-   ],
-   [
-    "USA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    2
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Not Found",
     1
    ]
   ]
@@ -11480,15 +11480,15 @@
     1
    ],
    [
-    "US",
+    "USA",
     1
    ],
    [
-    "DE",
+    "Germany",
     1
    ],
    [
-    "FR",
+    "France",
     1
    ]
   ],

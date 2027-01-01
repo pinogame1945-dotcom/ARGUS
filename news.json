@@ -1,7 +1,45 @@
 {
- "generated_at": "2027-01-01T08:44:37.097683+00:00",
- "total": 265,
+ "generated_at": "2027-01-01T11:44:03.371898+00:00",
+ "total": 266,
  "articles": [
+  {
+   "id": "20270101-020",
+   "title": "Zapierの社内分析ツールに不正アクセス　削除済みの自動化設定に記載したAPIキーも交換を",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "業務自動化サービスZapierは従業員アカウントを介した社内分析ツールへの不正アクセスを公表。設定に直接入力したAPIキー等に漏えいのおそれがあり、停止済み・削除済みのワークフローも含めた交換を求めている。",
+   "tags": [
+    "Zapier",
+    "APIキー",
+    "認証情報",
+    "業務自動化"
+   ],
+   "sources": [
+    {
+     "name": "Zapier：社内分析ツールへの不正アクセスに関するセキュリティ告知（2026年12月31日）",
+     "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+    },
+    {
+     "name": "Zapier：APIリクエストの方法と認証情報の保存先",
+     "url": "https://help.zapier.com/hc/en-us/articles/44391646192397-Ways-to-make-API-requests-in-Zapier"
+    },
+    {
+     "name": "Zapier：API by Zapierの利用方法・対応プラン",
+     "url": "https://help.zapier.com/hc/en-us/articles/44391660158733-How-to-get-started-with-API-by-Zapier"
+    },
+    {
+     "name": "Zapier：Code by Zapierの安全な認証方法",
+     "url": "https://help.zapier.com/hc/en-us/articles/45405528551181-Using-Code-by-Zapier"
+    }
+   ],
+   "created_at": "2027-01-01T18:03:32+09:00",
+   "updated_at": "2027-01-01T18:03:32+09:00",
+   "published_at": "2027-01-01T20:43:21+09:00",
+   "html": "<p>業務自動化サービスを提供するZapierは2026年12月31日、社内のデータ分析ツールLookerへの不正アクセスを公表した。利用者が自動化処理（Zap）の設定に直接入力したAPIキーやパスワードなどが漏えいした可能性がある。過去に削除したZapも調査対象に含まれる。</p>\n<h2 id=\"従業員アカウントの権限で設定データを照会\">従業員アカウントの権限で設定データを照会</h2>\n<p>第三者は従業員のアカウントを利用し、2026年3月30日から7月27日までの間に、Lookerから顧客情報とZapの設定データを照会していた。顧客の氏名、メールアドレス、ハッシュ化されたパスワード、一部のサポート問い合わせ内容を対象とする不正照会も確認された。影響人数は調査中である。</p>\n<p>Zapierは当該アカウントの利用を停止してセッションを失効させ、社内分析ツールへのアクセスにSSOと多要素認証を必須とした。</p>\n<h2 id=\"認証情報の保存場所によって影響が異なる\">認証情報の保存場所によって影響が異なる</h2>\n<p>Zapierでは外部サービスの認証情報を専用の接続機能（App Connections）に保管できる。一方、Webhooks by ZapierやCode by Zapierの処理設定にキーやトークンを直接記載すると、設定データに平文で保存される。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>利用方法</th><th>今回の影響と対応</th></tr></thead><tbody><tr><td>WebhooksのURLやヘッダー、コード、その他の処理設定への直接入力</td><td>漏えいしたものとして交換・旧認証情報の失効を行う</td></tr><tr><td>標準のApp Connectionsに保存</td><td>現時点で漏えいを示す証拠なし。同じ認証情報を処理設定に直接入力していた場合は交換対象</td></tr><tr><td>Zap実行時に処理する業務データ</td><td>現時点で不正アクセスを示す証拠なし</td></tr></tbody></table></div>\n<p>不正照会の対象には停止・削除済みZapの設定も含まれていた。顧客アカウントへの直接の不正ログインを示す証拠は現在のところ確認されていない。</p>\n<h2 id=\"利用企業に求められる対応\">利用企業に求められる対応</h2>\n<p>Zapierは平文の認証情報を含む可能性のある処理を検出する機能を提供した。ただし、古いバージョンや削除済みZapは検査対象外であり、URLや一般的でないヘッダーなども検出できない場合がある。</p>\n<p>運用担当者は過去のワークフローも含めて直接記載した認証情報を特定し、発行元で再発行・旧情報の失効を行う。利用中の処理は新しい認証情報へ切り替え、連携先の監査ログから不審なAPI利用を確認する。</p>\n<p>Zapierは認証が必要なAPI通信に、認証情報を接続機能に保存するAPI by Zapierや非公開の独自連携アプリを推奨している。API by Zapierは有料プラン向けのベータ機能であるため、移行にあたっては利用条件も確認する。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>業務自動化の監査では、稼働中のワークフローだけでなく、認証情報の発行元・用途・権限・保存場所を管理する必要がある。自動化処理を廃止する際は、外部サービス側で専用キーを失効させる手続きまで含めておくことが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool\" rel=\"noopener\">Zapier：社内分析ツールへの不正アクセスに関するセキュリティ告知（2026年12月31日）</a></li><li><a href=\"https://help.zapier.com/hc/en-us/articles/44391646192397-Ways-to-make-API-requests-in-Zapier\" rel=\"noopener\">Zapier：APIリクエストの方法と認証情報の保存先</a></li><li><a href=\"https://help.zapier.com/hc/en-us/articles/44391660158733-How-to-get-started-with-API-by-Zapier\" rel=\"noopener\">Zapier：API by Zapierの利用方法・対応プラン</a></li><li><a href=\"https://help.zapier.com/hc/en-us/articles/45405528551181-Using-Code-by-Zapier\" rel=\"noopener\">Zapier：Code by Zapierの安全な認証方法</a></li></ul>"
+  },
   {
    "id": "20270101-019",
    "title": "シンガポール警察の電子申請2サービスで200人超の個人情報に不正アクセス　委託先の設定不備が原因",
