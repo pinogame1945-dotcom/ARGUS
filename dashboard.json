@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:22:12.749884+00:00",
+ "generated_at": "2027-01-01T01:43:34.794227+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
   "total": 32363,
@@ -513,8 +513,8 @@
   "sector_known_pct": 77.3
  },
  "commercial_ok_only": {
-  "total": 17240,
-  "recent_30d": 1282,
+  "total": 17242,
+  "recent_30d": 1284,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -545,11 +545,11 @@
     "count": 30
    },
    {
-    "name": "memory hole",
-    "count": 25
+    "name": "wasp",
+    "count": 27
    },
    {
-    "name": "wasp",
+    "name": "memory hole",
     "count": 25
    },
    {
@@ -632,7 +632,7 @@
    },
    {
     "name": "オーストラリア",
-    "count": 13
+    "count": 14
    },
    {
     "name": "スイス",
@@ -646,7 +646,7 @@
    },
    {
     "name": "医療",
-    "count": 129
+    "count": 130
    },
    {
     "name": "専門サービス",
@@ -678,7 +678,7 @@
    },
    {
     "name": "運輸",
-    "count": 33
+    "count": 34
    },
    {
     "name": "教育",
@@ -945,10 +945,14 @@
    {
     "month": "2026-12",
     "count": 1282
+   },
+   {
+    "month": "2027-01",
+    "count": 2
    }
   ],
   "jp_total": 10,
-  "country_known_pct": 64.1,
-  "sector_known_pct": 64.4
+  "country_known_pct": 64.2,
+  "sector_known_pct": 64.5
  }
 }
