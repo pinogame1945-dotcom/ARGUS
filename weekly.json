@@ -135,13 +135,13 @@
    "diff": 6
   },
   {
-   "name": "nullset",
+   "name": "blackledger",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "blackledger",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -153,7 +153,7 @@
    "diff": 4
   },
   {
-   "name": "kodot",
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -173,15 +173,15 @@
    "diff": 5
   },
   {
-   "name": "Russia",
-   "current": 6,
-   "previous": 1,
-   "diff": 5
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "Russia",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
@@ -209,15 +209,15 @@
    "diff": 3
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 6,
+   "name": "Vietnam",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
+   "name": "Taiwan",
+   "current": 6,
+   "previous": 4,
    "diff": 2
   }
  ],
@@ -229,9 +229,9 @@
    "diff": 1
   },
   {
-   "name": "Healthcare",
-   "current": 58,
-   "previous": 57,
+   "name": "Legal",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -241,9 +241,9 @@
    "diff": 1
   },
   {
-   "name": "Legal",
-   "current": 1,
-   "previous": 0,
+   "name": "Healthcare",
+   "current": 58,
+   "previous": 57,
    "diff": 1
   },
   {
@@ -259,15 +259,15 @@
    "diff": -2
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
-  },
-  {
    "name": "Education",
    "current": 16,
    "previous": 18,
+   "diff": -2
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   },
   {
@@ -277,9 +277,9 @@
    "diff": -2
   },
   {
-   "name": "Agriculture and Food Production",
-   "current": 5,
-   "previous": 11,
+   "name": "Financial Services",
+   "current": 23,
+   "previous": 29,
    "diff": -6
   }
  ],

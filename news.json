@@ -1,7 +1,146 @@
 {
- "generated_at": "2027-01-01T13:43:51.406965+00:00",
- "total": 266,
+ "generated_at": "2027-01-01T14:44:25.502114+00:00",
+ "total": 269,
  "articles": [
+  {
+   "id": "20270101-023",
+   "title": "リファスタで最大9万2978人の情報流出　外部接続の制限を戻した後に再び不正アクセス",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "貴金属・ブランド品買取のリファスタで、最大92,978人の顧客情報が流出した。外部接続制限を一度実施したが業務停止により解除し、その後も対策が完了しないまま12月にデータが読み出されていた。",
+   "tags": [
+    "リファスタ",
+    "個人情報漏えい",
+    "アカウント管理",
+    "変更管理"
+   ],
+   "sources": [
+    {
+     "name": "リファスタ：不正アクセスによるお客様情報の漏えい（12月31日、1月1日追記）",
+     "url": "https://kinkaimasu.jp/information/detail/?id=1312"
+    },
+    {
+     "name": "IPA：不正アクセスによる漏えい事案を踏まえた対策（10月9日）",
+     "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261009.html"
+    },
+    {
+     "name": "NCO・IPA：2026年度年末年始のセキュリティ対策",
+     "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+    }
+   ],
+   "created_at": "2027-01-01T21:05:40+09:00",
+   "updated_at": "2027-01-01T21:05:40+09:00",
+   "published_at": "2027-01-01T23:43:47+09:00",
+   "html": "<p>貴金属やブランド品の買取サービス「リファスタ」を運営するラウンジデザイナーズは2026年12月31日、データベースから顧客情報が流出したと発表した。重複を除く対象者は最大92,978人。外部接続制限とアカウント管理の不備が原因で、最初の不正アクセスから把握まで約9カ月を要した。2027年1月1日には、流出した買取実績データの内容などを追記した。</p>\n<h2 id=\"業務への影響で外部接続制限を解除\">業務への影響で外部接続制限を解除</h2>\n<p>同社は2026年5月のクラウド環境の不正利用を受け、6月に外部専門会社へ調査と再発防止の支援を依頼していた。データベースの外部接続について指摘を受け、8月4日に制限を実施したが、業務システムが停止したため当日中に設定を戻した。</p>\n<p>12月23日まで接続制限の再実施が遅れた。30日の記録調査では、3月28日と12月3日に国外から顧客情報が不正に読み出されていたことが判明した。当時は外部接続の異常を検知・通知する仕組みも存在しなかったという。</p>\n<h2 id=\"影響範囲と対応\">影響範囲と対応</h2>\n<p>流出が確認された情報には、マイページ会員最大5,859件の氏名や連絡先、パスワード、店頭受付情報最大11,140件などが含まれる。顧客宛てのメールを含むメール記録235,631件と、買取実績463,641件も対象である。12月31日の調査でメール本文600件に振込先口座番号が記載されていたことが判明し、対象者への通知を行う。1月1日の追記では買取実績に品物の重量、品位、取引金額、日付が含まれることも明記された。</p>\n<p>同社は12月30日にマイページの全パスワードを無効化し、パスワード保存方式を変更した。31日にはデータベースの接続先を自社環境に限定し、不正アクセスに用いられたアカウントなどの認証情報を更新した。接続記録の1年間保存と不審な接続の通知も開始している。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>今回の事案では、接続制限そのものに加え、制限を実施すると業務が停止する構成と、認証情報を共有するプログラムの把握不足が対策の遅れにつながった。同社は今後、アカウントの用途や管理責任者を台帳に登録し、利用実態との自動照合を行う方針である。</p>\n<p>接続制限や認証情報の交換を確実に実施するには、事前に業務システム間の接続関係とアカウントの利用箇所を整理しておく必要がある。変更を取り消した場合には、残存するリスクを記録し、代替策・再実施期限・担当者を明確にして、完了まで追跡することが重要である。IPAも外部公開システムやアカウントの管理状況を点検し、アプリケーションの構成要素ごとに管理を見直すよう求めている。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://kinkaimasu.jp/information/detail/?id=1312\" rel=\"noopener\">リファスタ：不正アクセスによるお客様情報の漏えい（12月31日、1月1日追記）</a></li><li><a href=\"https://www.ipa.go.jp/security/security-alert/2026/alert20261009.html\" rel=\"noopener\">IPA：不正アクセスによる漏えい事案を踏まえた対策（10月9日）</a></li><li><a href=\"https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html\" rel=\"noopener\">NCO・IPA：2026年度年末年始のセキュリティ対策</a></li></ul>"
+  },
+  {
+   "id": "20270101-024",
+   "title": "会員管理サービスknotPLACEで8802件が調査対象　入館・予約まで停止、複数施設に影響",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ATOMicaの会員管理サービスが不正アクセスを受け、登録ユーザー8802件が漏えいまたはそのおそれの調査対象となった。さくらインターネットの運営施設や自治体にも影響が及んだ。",
+   "tags": [
+    "\"ATOMica\"",
+    "\"knotPLACE\"",
+    "\"情報漏えい\"",
+    "\"サプライチェーン\"",
+    "\"アクセス制御\""
+   ],
+   "sources": [
+    {
+     "name": "ATOMica：12月31日公表",
+     "url": "https://atomica.co.jp/news/wxwrii5d16a"
+    },
+    {
+     "name": "ATOMica：knotPLACEの障害・復旧に関する第一報から第三報",
+     "url": "https://notepm.jp/sharing/99380ad9-8a12-4cf9-8fc2-972be052700d"
+    },
+    {
+     "name": "さくらインターネット：Blooming Campの会員情報漏えい",
+     "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/"
+    },
+    {
+     "name": "愛媛県：E:N BASEの会員情報への影響",
+     "url": "https://www.pref.ehime.jp/page/167987.html"
+    },
+    {
+     "name": "山形県：YOZANイノベーションセンターに関する報道発表",
+     "url": "https://www.pref.yamagata.jp/documents/55945/20261231_pressrelease_yozan.pdf"
+    }
+   ],
+   "created_at": "2027-01-01T22:00:14+09:00",
+   "updated_at": "2027-01-01T22:00:14+09:00",
+   "published_at": "2027-01-01T23:43:47+09:00",
+   "html": "<p>株式会社ATOMicaは2026年12月31日、コワーキングスペースの会員・契約管理サービス「knotPLACE」が不正アクセスを受けたと発表した。漏えいまたはそのおそれがある調査対象は登録ユーザー8802件で、重複を精査している。さくらインターネットの運営施設や自治体の施設も影響を公表した。</p>\n<h2 id=\"アカウントの不正利用と画像の取得\">アカウントの不正利用と画像の取得</h2>\n<p>12月29日夜、ATOMicaが異常を検知し、データベースから情報が持ち出された痕跡を確認した。30日の第三報によると、アプリケーションのユーザー情報管理に関する不備が悪用され、一部アカウントへの不正ログインが発生した。画像の保管先にもアクセス制御の不備が見つかった。</p>\n<p>調査対象には氏名や連絡先といった個人情報に加え、利用施設や契約内容、利用履歴、請求先などが含まれる。アカウントの不正利用が疑われているものの、パスワードそのものの流出は確認されていない。決済カード番号は外部の決済代行システムで扱っている。</p>\n<h2 id=\"利用施設ごとに異なる影響\">利用施設ごとに異なる影響</h2>\n<p>さくらインターネットは、同社が運営するBlooming Campについて、請求情報137件とプロフィール画像117件の取得を確認した。請求情報には契約番号や金額、支払い方法などが含まれる。画像は12月17日に取得されており、この施設では12月31日の発表時もknotPLACEの利用を停止している。</p>\n<p>愛媛県の官民共創拠点E:N BASEでは、12月30日18時時点で29人について、氏名や所属、メールアドレスが流出した可能性が高いと推定している。山形県もYOZANイノベーションセンターの登録情報について漏えいのおそれを公表した。</p>\n<h2 id=\"入館・予約管理の継続と復旧\">入館・予約管理の継続と復旧</h2>\n<p>初報では12月29日夜からサービス全体を停止し、予約、入館受付、決済、連携したスマートロックなどが利用不能となった。30日夕方から段階的に復旧したが、第三報時点では新規会員登録の停止が続いていた。施設側には紙の記録による受付・予約管理などへの切り替えが案内された。</p>\n<p>ATOMicaは原因となった処理と画像のアクセス設定を是正し、不正なアカウントや認証情報を無効化した。外部専門機関による調査を進めており、利用者には再開時のパスワード再設定と、他サービスで同じパスワードを使用している場合の変更を求めている。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>会員管理サービスは、個人情報の管理だけでなく施設の利用可否にも関わる。委託先の安全性を確認する際は、会員データや画像のアクセス権限、施設ごとのデータ分離、停止時の代替運用を一体で確認したい。特に無人運営の施設では、管理サービスが止まった際に安全な受付・入退館を誰が担えるかを事前に決め、復旧後には停止中の記録を予約・請求データと照合できるようにしておくことが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://atomica.co.jp/news/wxwrii5d16a\" rel=\"noopener\">ATOMica：12月31日公表</a></li><li><a href=\"https://notepm.jp/sharing/99380ad9-8a12-4cf9-8fc2-972be052700d\" rel=\"noopener\">ATOMica：knotPLACEの障害・復旧に関する第一報から第三報</a></li><li><a href=\"https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/\" rel=\"noopener\">さくらインターネット：Blooming Campの会員情報漏えい</a></li><li><a href=\"https://www.pref.ehime.jp/page/167987.html\" rel=\"noopener\">愛媛県：E:N BASEの会員情報への影響</a></li><li><a href=\"https://www.pref.yamagata.jp/documents/55945/20261231_pressrelease_yozan.pdf\" rel=\"noopener\">山形県：YOZANイノベーションセンターに関する報道発表</a></li></ul>"
+  },
+  {
+   "id": "20270101-025",
+   "title": "Kaseyaが外部連携4件で警告　利用終了済みサービスのAPIキーも失効対象に",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "IT運用管理製品のKaseyaは、MSPbots、Rewst Classic、Simplesat、CloudRadialのセキュリティ事案を受け、連携用認証情報の点検と交換を求めている。顧客環境へのアクセス権を与えた外部サービスが侵害されるリスクに注目が集まる。",
+   "tags": [
+    "MSP",
+    "API",
+    "supply-chain",
+    "credentials"
+   ],
+   "sources": [
+    {
+     "name": "Kaseya：MSPbotsに関する勧告",
+     "url": "https://status.kaseya.com/incidents/6x02m7929zfy"
+    },
+    {
+     "name": "Kaseya：Rewst連携に関する勧告",
+     "url": "https://status.kaseya.com/incidents/nclttjw5jt2y"
+    },
+    {
+     "name": "Kaseya：Simplesatに関する勧告",
+     "url": "https://status.kaseya.com/incidents/hlbswyp3b0b9"
+    },
+    {
+     "name": "Kaseya：CloudRadial連携に関する勧告",
+     "url": "https://status.kaseya.com/incidents/s00kc9qcksgx"
+    },
+    {
+     "name": "MSPbots：サービス状況",
+     "url": "https://mspbots.ai/status"
+    },
+    {
+     "name": "Hudu：MSPbots事案への対応",
+     "url": "https://community.hudu.com/discussions/post/mspbots-security-incident-what-hudu-customers-should-do-now-OoE3U75jzVbArEg"
+    },
+    {
+     "name": "Rewst US：Security Event",
+     "url": "https://status-us.rewst.io/history/fd4f7ee563a73795"
+    },
+    {
+     "name": "Simplesat：連携の権限とデータフロー",
+     "url": "https://help.simplesat.io/en/articles/17732277-integration-security-permissions-and-data-flow"
+    },
+    {
+     "name": "CloudRadial：12月25日付通知",
+     "url": "https://status.cloudradial.com/incident/1166129"
+    },
+    {
+     "name": "CloudRadial：12月27日付通知・31日更新",
+     "url": "https://status.cloudradial.com/incident/1167797"
+    }
+   ],
+   "created_at": "2027-01-01T23:00:14+09:00",
+   "updated_at": "2027-01-01T23:00:14+09:00",
+   "published_at": "2027-01-01T23:43:47+09:00",
+   "html": "<p>IT運用管理製品を提供する米Kaseyaは、2026年12月26日から31日にかけて、自社製品と接続する外部サービス4件についてセキュリティ勧告を掲載した。最新のCloudRadialに関する勧告は日本時間2027年1月1日朝に発表され、調査のため連携を一時停止している。外部サービスへ付与したアクセス権や認証情報が、管理対象の顧客環境にまで影響を及ぼす事案が相次いでいる。</p>\n<h2 id=\"過去の契約や試用環境にも対応を求める\">過去の契約や試用環境にも対応を求める</h2>\n<p>MSPbotsは、IT運用の受託事業者（MSP）が複数のシステムの情報を集約し、レポートや業務の自動化に利用するサービスである。Kaseyaは12月26日、攻撃者がパートナーからMSPbotsに委任されたアクセス権を利用したと報告し、自社製品への同サービスのアクセスを遮断した。</p>\n<p>MSPbots自身も27日付の更新でサービスの停止と調査継続を報告した。復旧時期は未定で、現契約者に加え、過去の利用者や試用ユーザーにも、接続先のAPIキー、トークン、アプリ権限、セッション等を取り消すよう求めている。オンプレミスのエージェントも停止対象である。</p>\n<p>IT文書管理製品のHuduは25日、MSPbots向けに発行したキーの削除を要請した。特に、パスワード保管機能へのアクセス権を持たないキーでも、記事や企業メモに直接記載された資格情報を閲覧できる場合があると注意を促している。</p>\n<h2 id=\"残る3件の状況\">残る3件の状況</h2>\n<ul><li><strong>Rewst Classic</strong>：業務自動化基盤の米国環境で26日に不正アクセスを確認した。同日中にサービスを復旧したが、連携に用いるパスワードやAPIキー、組織変数に格納したシークレットの交換と、26日以降の監査ログの調査を求めている。</li><li><strong>Simplesat</strong>：顧客満足度調査サービスの連携基盤が25日に侵害され、翌日には一部の顧客の接続情報が使われた。Kaseyaは28日、提供を受けた侵害指標に該当する不正接続を確認していないと発表し、予防措置としてAutotaskの関連APIユーザーを無効化した。BMSの利用者も認証情報の交換対象である。</li><li><strong>CloudRadial</strong>：24日に開発環境を経由して請求システムの情報にアクセスされ、27日には自社とパートナーのポータルへの不正ログインを確認した。31日には稼働状況を復旧扱いとしたが、調査は続く。Kaseyaは自社や顧客環境の侵害を示す証拠は確認しておらず、連携を予防的に止めた。</li></ul>\n<h2 id=\"外部サービスの停止時に確認すべき範囲\">外部サービスの停止時に確認すべき範囲</h2>\n<p>APIキーやOAuthトークンを使うサービスでは、連携機能の停止と接続先でのアクセス権の失効をそれぞれ管理する。Simplesatの公式仕様では、連携が許可されたアカウントの権限で接続先のデータを読み書きする。連携画面で機能を停止しても、発行元のサービスに有効な認証情報が残れば、第三者に利用される可能性がある。</p>\n<p>運用担当者は、過去の契約・試用を含む外部連携を棚卸しし、接続先の管理画面で不要な認証情報や委任権限を失効させる。外部サービスが閲覧できた可能性のある資格情報は交換し、監査ログを保全して、代理操作の範囲に含まれる顧客環境も調べる。MSPbotsについてKaseyaは少なくとも12月23日以降の不審な操作を調査するよう求めている。</p>\n<p>レポート作成やチケット処理などの連携停止で生じる未処理業務も把握し、安全に再接続できる段階で実行結果まで照合することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://status.kaseya.com/incidents/6x02m7929zfy\" rel=\"noopener\">Kaseya：MSPbotsに関する勧告</a></li><li><a href=\"https://status.kaseya.com/incidents/nclttjw5jt2y\" rel=\"noopener\">Kaseya：Rewst連携に関する勧告</a></li><li><a href=\"https://status.kaseya.com/incidents/hlbswyp3b0b9\" rel=\"noopener\">Kaseya：Simplesatに関する勧告</a></li><li><a href=\"https://status.kaseya.com/incidents/s00kc9qcksgx\" rel=\"noopener\">Kaseya：CloudRadial連携に関する勧告</a></li><li><a href=\"https://mspbots.ai/status\" rel=\"noopener\">MSPbots：サービス状況</a></li><li><a href=\"https://community.hudu.com/discussions/post/mspbots-security-incident-what-hudu-customers-should-do-now-OoE3U75jzVbArEg\" rel=\"noopener\">Hudu：MSPbots事案への対応</a></li><li><a href=\"https://status-us.rewst.io/history/fd4f7ee563a73795\" rel=\"noopener\">Rewst US：Security Event</a></li><li><a href=\"https://help.simplesat.io/en/articles/17732277-integration-security-permissions-and-data-flow\" rel=\"noopener\">Simplesat：連携の権限とデータフロー</a></li><li><a href=\"https://status.cloudradial.com/incident/1166129\" rel=\"noopener\">CloudRadial：12月25日付通知</a></li><li><a href=\"https://status.cloudradial.com/incident/1167797\" rel=\"noopener\">CloudRadial：12月27日付通知・31日更新</a></li></ul>"
+  },
   {
    "id": "20270101-020",
    "title": "Zapierの社内分析ツールに不正アクセス　削除済みの自動化設定に記載したAPIキーも交換を",
