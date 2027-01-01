@@ -1104,7 +1104,7 @@
    ],
    [
     "Technology",
-    11
+    12
    ],
    [
     "Energy & Utilities",
@@ -11462,6 +11462,48 @@
   ]
  },
  {
+  "name": "blackledger",
+  "total": 5,
+  "first_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "Belgium",
+    1
+   ],
+   [
+    "Canada",
+    1
+   ],
+   [
+    "US",
+    1
+   ],
+   [
+    "DE",
+    1
+   ],
+   [
+    "FR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Transportation",
+    3
+   ],
+   [
+    "Retail & E-Commerce",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ]
+  ]
+ },
+ {
   "name": "shaoleaks",
   "total": 4,
   "first_seen": "2022-10-31",
@@ -12530,28 +12572,6 @@
    ],
    [
     "Financial Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "blackledger",
-  "total": 2,
-  "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
-  "top_countries": [
-   [
-    "Belgium",
-    1
-   ],
-   [
-    "Canada",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
     1
    ]
   ]

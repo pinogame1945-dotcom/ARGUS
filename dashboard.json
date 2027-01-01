@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T00:42:51.471273+00:00",
+ "generated_at": "2027-01-01T01:22:12.749884+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32360,
-  "recent_30d": 2144,
+  "total": 32363,
+  "recent_30d": 2147,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 649
+    "count": 650
    },
    {
     "name": "不明",
@@ -81,11 +81,11 @@
    },
    {
     "name": "ドイツ",
-    "count": 77
+    "count": 78
    },
    {
     "name": "フランス",
-    "count": 56
+    "count": 57
    },
    {
     "name": "ブラジル",
@@ -131,7 +131,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 663
+    "count": 662
    },
    {
     "name": "医療",
@@ -146,11 +146,11 @@
     "count": 191
    },
    {
-    "name": "小売・EC",
-    "count": 155
+    "name": "テクノロジー",
+    "count": 156
    },
    {
-    "name": "テクノロジー",
+    "name": "小売・EC",
     "count": 155
    },
    {
@@ -167,7 +167,7 @@
    },
    {
     "name": "運輸",
-    "count": 64
+    "count": 67
    },
    {
     "name": "教育",
@@ -505,12 +505,12 @@
    },
    {
     "month": "2027-01",
-    "count": 2
+    "count": 5
    }
   ],
   "jp_total": 222,
   "country_known_pct": 73.6,
-  "sector_known_pct": 77.2
+  "sector_known_pct": 77.3
  },
  "commercial_ok_only": {
   "total": 17240,
@@ -642,7 +642,7 @@
   "by_sector_30d": [
    {
     "name": "不明",
-    "count": 513
+    "count": 512
    },
    {
     "name": "医療",
@@ -658,7 +658,7 @@
    },
    {
     "name": "テクノロジー",
-    "count": 75
+    "count": 76
    },
    {
     "name": "金融",

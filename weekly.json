@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 325,
+ "current_total": 328,
  "previous_total": 466,
- "change_pct": -30.3,
+ "change_pct": -29.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -99,15 +99,15 @@
    "diff": 12
   },
   {
-   "name": "payload",
-   "current": 10,
-   "previous": 0,
-   "diff": 10
-  },
-  {
    "name": "qilin",
    "current": 28,
    "previous": 18,
+   "diff": 10
+  },
+  {
+   "name": "payload",
+   "current": 10,
+   "previous": 0,
    "diff": 10
   },
   {
@@ -135,25 +135,25 @@
    "diff": 6
   },
   {
+   "name": "blackledger",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
    "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nitrogen",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
-   "name": "team13",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "kodot",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -185,22 +185,16 @@
    "diff": 5
   },
   {
-   "name": "Austria",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
-  },
-  {
    "name": "Japan",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "Spain",
-   "current": 6,
-   "previous": 4,
-   "diff": 2
+   "name": "Austria",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "Norway",
@@ -209,23 +203,29 @@
    "diff": 2
   },
   {
-   "name": "Vietnam",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
    "name": "India",
    "current": 10,
    "previous": 8,
+   "diff": 2
+  },
+  {
+   "name": "Spain",
+   "current": 6,
+   "previous": 4,
+   "diff": 2
+  },
+  {
+   "name": "Bermuda",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Government & Defense",
-   "current": 20,
-   "previous": 19,
+   "name": "Legal",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -235,9 +235,9 @@
    "diff": 1
   },
   {
-   "name": "Legal",
-   "current": 1,
-   "previous": 0,
+   "name": "Government & Defense",
+   "current": 20,
+   "previous": 19,
    "diff": 1
   },
   {
@@ -247,9 +247,9 @@
    "diff": -1
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
+   "name": "Healthcare",
+   "current": 55,
+   "previous": 57,
    "diff": -2
   },
   {
@@ -259,9 +259,9 @@
    "diff": -2
   },
   {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 57,
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   },
   {

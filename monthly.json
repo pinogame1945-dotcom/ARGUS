@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2144,
+ "current_total": 2147,
  "previous_total": 1317,
- "change_pct": 62.8,
+ "change_pct": 63.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -123,13 +123,13 @@
    "diff": 27
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -192,9 +192,9 @@
   },
   {
    "name": "FR",
-   "current": 45,
+   "current": 46,
    "previous": 20,
-   "diff": 25
+   "diff": 26
   },
   {
    "name": "Brazil",
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 489,
+   "current": 488,
    "previous": 1,
-   "diff": 488
+   "diff": 487
   },
   {
    "name": "Not Found",
@@ -266,9 +266,9 @@
   },
   {
    "name": "Transportation",
-   "current": 64,
+   "current": 67,
    "previous": 37,
-   "diff": 27
+   "diff": 30
   },
   {
    "name": "Agriculture and Food Production",
