@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2181,
+ "current_total": 2191,
  "previous_total": 1317,
- "change_pct": 65.6,
+ "change_pct": 66.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -118,9 +118,9 @@
   },
   {
    "name": "wasp",
-   "current": 28,
+   "current": 29,
    "previous": 0,
-   "diff": 28
+   "diff": 29
   },
   {
    "name": "ven0m",
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 578,
+   "current": 577,
    "previous": 165,
-   "diff": 413
+   "diff": 412
   },
   {
    "name": "USA",
@@ -209,13 +209,13 @@
    "diff": 23
   },
   {
-   "name": "Canada",
+   "name": "China",
    "current": 18,
    "previous": 0,
    "diff": 18
   },
   {
-   "name": "China",
+   "name": "Canada",
    "current": 18,
    "previous": 0,
    "diff": 18
@@ -224,15 +224,21 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 488,
+   "current": 475,
    "previous": 1,
-   "diff": 487
+   "diff": 474
   },
   {
    "name": "Not Found",
-   "current": 187,
+   "current": 190,
    "previous": 111,
-   "diff": 76
+   "diff": 79
+  },
+  {
+   "name": "Government & Defense",
+   "current": 79,
+   "previous": 33,
+   "diff": 46
   },
   {
    "name": "Healthcare",
@@ -241,28 +247,22 @@
    "diff": 45
   },
   {
-   "name": "Government & Defense",
-   "current": 77,
-   "previous": 33,
-   "diff": 44
-  },
-  {
    "name": "Professional Services",
-   "current": 204,
+   "current": 206,
    "previous": 164,
-   "diff": 40
+   "diff": 42
   },
   {
    "name": "Retail & E-Commerce",
-   "current": 155,
+   "current": 157,
    "previous": 118,
-   "diff": 37
+   "diff": 39
   },
   {
    "name": "Financial Services",
-   "current": 112,
+   "current": 114,
    "previous": 79,
-   "diff": 33
+   "diff": 35
   },
   {
    "name": "Transportation",
@@ -272,14 +272,14 @@
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 40,
+   "current": 42,
    "previous": 24,
-   "diff": 16
+   "diff": 18
   },
   {
-   "name": "Energy & Utilities",
-   "current": 47,
-   "previous": 32,
+   "name": "Technology",
+   "current": 163,
+   "previous": 148,
    "diff": 15
   }
  ],

@@ -2941,6 +2941,56 @@
   ]
  },
  {
+  "name": "payload",
+  "total": 110,
+  "first_seen": "2026-02-17",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "DE",
+    24
+   ],
+   [
+    "CH",
+    7
+   ],
+   [
+    "US",
+    5
+   ],
+   [
+    "Germany",
+    5
+   ],
+   [
+    "PH",
+    4
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    35
+   ],
+   [
+    "Retail & E-Commerce",
+    12
+   ],
+   [
+    "Professional Services",
+    11
+   ],
+   [
+    "Technology",
+    6
+   ],
+   [
+    "Financial Services",
+    6
+   ]
+  ]
+ },
+ {
   "name": "booba project",
   "total": 109,
   "first_seen": "2026-07-06",
@@ -2987,56 +3037,6 @@
    [
     "Other",
     9
-   ]
-  ]
- },
- {
-  "name": "payload",
-  "total": 107,
-  "first_seen": "2026-02-17",
-  "last_seen": "2026-12-30",
-  "top_countries": [
-   [
-    "DE",
-    22
-   ],
-   [
-    "CH",
-    7
-   ],
-   [
-    "US",
-    5
-   ],
-   [
-    "Germany",
-    5
-   ],
-   [
-    "PH",
-    4
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    32
-   ],
-   [
-    "Retail & E-Commerce",
-    12
-   ],
-   [
-    "Professional Services",
-    11
-   ],
-   [
-    "Technology",
-    6
-   ],
-   [
-    "Financial Services",
-    6
    ]
   ]
  },
@@ -4317,6 +4317,56 @@
   ]
  },
  {
+  "name": "termite",
+  "total": 59,
+  "first_seen": "2024-11-18",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    30
+   ],
+   [
+    "ZA",
+    1
+   ],
+   [
+    "SE",
+    1
+   ],
+   [
+    "AU",
+    1
+   ],
+   [
+    "CA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    9
+   ],
+   [
+    "Manufacturing",
+    6
+   ],
+   [
+    "Agriculture and Food Production",
+    5
+   ],
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Professional Services",
+    4
+   ]
+  ]
+ },
+ {
   "name": "warlock",
   "total": 59,
   "first_seen": "2025-08-17",
@@ -4463,56 +4513,6 @@
    [
     "Not Found",
     4
-   ]
-  ]
- },
- {
-  "name": "termite",
-  "total": 56,
-  "first_seen": "2024-11-18",
-  "last_seen": "2026-12-17",
-  "top_countries": [
-   [
-    "US",
-    28
-   ],
-   [
-    "ZA",
-    1
-   ],
-   [
-    "SE",
-    1
-   ],
-   [
-    "AU",
-    1
-   ],
-   [
-    "CA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    9
-   ],
-   [
-    "Manufacturing",
-    6
-   ],
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Professional Services",
-    4
-   ],
-   [
-    "Agriculture and Food Production",
-    3
    ]
   ]
  },
@@ -5217,6 +5217,52 @@
   ]
  },
  {
+  "name": "securotrop",
+  "total": 43,
+  "first_seen": "2025-07-22",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    34
+   ],
+   [
+    "CA",
+    6
+   ],
+   [
+    "GB",
+    2
+   ],
+   [
+    "CH",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    20
+   ],
+   [
+    "Professional Services",
+    12
+   ],
+   [
+    "Technology",
+    3
+   ],
+   [
+    "Retail & E-Commerce",
+    3
+   ],
+   [
+    "Transportation",
+    2
+   ]
+  ]
+ },
+ {
   "name": "blackshrantac",
   "total": 43,
   "first_seen": "2025-09-17",
@@ -5363,52 +5409,6 @@
    [
     "Retail & E-Commerce",
     4
-   ]
-  ]
- },
- {
-  "name": "securotrop",
-  "total": 42,
-  "first_seen": "2025-07-22",
-  "last_seen": "2026-09-18",
-  "top_countries": [
-   [
-    "US",
-    33
-   ],
-   [
-    "CA",
-    6
-   ],
-   [
-    "GB",
-    2
-   ],
-   [
-    "CH",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    20
-   ],
-   [
-    "Professional Services",
-    12
-   ],
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Retail & E-Commerce",
-    2
-   ],
-   [
-    "Transportation",
-    2
    ]
   ]
  },
@@ -6552,6 +6552,56 @@
   ]
  },
  {
+  "name": "wasp",
+  "total": 29,
+  "first_seen": "2026-12-27",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    9
+   ],
+   [
+    "USA",
+    4
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "IT",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    9
+   ],
+   [
+    "Healthcare",
+    8
+   ],
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Financial Services",
+    3
+   ],
+   [
+    "Transportation",
+    2
+   ]
+  ]
+ },
+ {
   "name": "onyx",
   "total": 28,
   "first_seen": "2022-04-29",
@@ -6693,56 +6743,6 @@
    ],
    [
     "Financial Services",
-    2
-   ]
-  ]
- },
- {
-  "name": "wasp",
-  "total": 28,
-  "first_seen": "2026-12-27",
-  "last_seen": "2027-01-01",
-  "top_countries": [
-   [
-    "US",
-    9
-   ],
-   [
-    "USA",
-    4
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "IT",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    9
-   ],
-   [
-    "Healthcare",
-    8
-   ],
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Transportation",
     2
    ]
   ]
@@ -8088,10 +8088,22 @@
   "top_sectors": [
    [
     "Technology",
+    6
+   ],
+   [
+    "Not Found",
     3
    ],
    [
-    "Legal",
+    "Professional Services",
+    2
+   ],
+   [
+    "Education",
+    2
+   ],
+   [
+    "Manufacturing",
     1
    ]
   ]
@@ -10888,6 +10900,40 @@
   ]
  },
  {
+  "name": "kodot",
+  "total": 6,
+  "first_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "Cambodia",
+    3
+   ],
+   [
+    "Brazil",
+    2
+   ],
+   [
+    "France",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    3
+   ],
+   [
+    "Education",
+    2
+   ],
+   [
+    "Transportation",
+    1
+   ]
+  ]
+ },
+ {
   "name": "lockdata",
   "total": 5,
   "first_seen": "2021-09-09",
@@ -11727,36 +11773,6 @@
    ],
    [
     "Financial Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "kodot",
-  "total": 4,
-  "first_seen": "2026-12-30",
-  "last_seen": "2026-12-31",
-  "top_countries": [
-   [
-    "Cambodia",
-    2
-   ],
-   [
-    "Brazil",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    2
-   ],
-   [
-    "Transportation",
-    1
-   ],
-   [
-    "Education",
     1
    ]
   ]
