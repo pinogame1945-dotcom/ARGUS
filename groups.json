@@ -649,9 +649,9 @@
  },
  {
   "name": "lockbit5",
-  "total": 430,
+  "total": 434,
   "first_seen": "2025-12-07",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "top_countries": [
    [
     "US",
@@ -685,11 +685,11 @@
    ],
    [
     "Technology",
-    50
+    51
    ],
    [
     "Healthcare",
-    40
+    41
    ],
    [
     "Retail & E-Commerce",
@@ -8880,6 +8880,44 @@
   ]
  },
  {
+  "name": "redpipe",
+  "total": 15,
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "Russia",
+    3
+   ],
+   [
+    "Italy",
+    1
+   ],
+   [
+    "IT",
+    1
+   ],
+   [
+    "RU",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    11
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ]
+  ]
+ },
+ {
   "name": "sparta",
   "total": 14,
   "first_seen": "2022-09-13",
@@ -9114,6 +9152,56 @@
    ],
    [
     "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "handsome boy hacking club",
+  "total": 13,
+  "first_seen": "2026-11-19",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    5
+   ],
+   [
+    "USA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "BR",
+    1
+   ],
+   [
+    "IL",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Other",
+    2
+   ],
+   [
+    "Government & Defense",
+    2
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Manufacturing",
     1
    ]
   ]
@@ -9820,52 +9908,6 @@
    ],
    [
     "Transportation",
-    1
-   ]
-  ]
- },
- {
-  "name": "handsome boy hacking club",
-  "total": 9,
-  "first_seen": "2026-11-19",
-  "last_seen": "2026-12-18",
-  "top_countries": [
-   [
-    "US",
-    5
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "BR",
-    1
-   ],
-   [
-    "IL",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Technology",
-    3
-   ],
-   [
-    "Other",
-    2
-   ],
-   [
-    "Manufacturing",
-    1
-   ],
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Government & Defense",
     1
    ]
   ]

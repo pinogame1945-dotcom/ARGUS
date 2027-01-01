@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2158,
+ "current_total": 2181,
  "previous_total": 1317,
- "change_pct": 63.9,
+ "change_pct": 65.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -123,13 +123,13 @@
    "diff": 28
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -162,15 +162,15 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 568,
+   "current": 578,
    "previous": 165,
-   "diff": 403
+   "diff": 413
   },
   {
    "name": "USA",
-   "current": 249,
+   "current": 252,
    "previous": 0,
-   "diff": 249
+   "diff": 252
   },
   {
    "name": "GB",
@@ -198,9 +198,9 @@
   },
   {
    "name": "Brazil",
-   "current": 23,
+   "current": 24,
    "previous": 0,
-   "diff": 23
+   "diff": 24
   },
   {
    "name": "India",
@@ -216,35 +216,35 @@
   },
   {
    "name": "China",
-   "current": 17,
+   "current": 18,
    "previous": 0,
-   "diff": 17
+   "diff": 18
   }
  ],
  "sector_bias": [
   {
    "name": "不明",
-   "current": 486,
+   "current": 488,
    "previous": 1,
-   "diff": 485
+   "diff": 487
   },
   {
    "name": "Not Found",
-   "current": 175,
+   "current": 187,
    "previous": 111,
-   "diff": 64
+   "diff": 76
   },
   {
    "name": "Healthcare",
-   "current": 227,
+   "current": 228,
    "previous": 183,
-   "diff": 44
+   "diff": 45
   },
   {
    "name": "Government & Defense",
-   "current": 76,
+   "current": 77,
    "previous": 33,
-   "diff": 43
+   "diff": 44
   },
   {
    "name": "Professional Services",
@@ -260,15 +260,15 @@
   },
   {
    "name": "Financial Services",
-   "current": 111,
+   "current": 112,
    "previous": 79,
-   "diff": 32
+   "diff": 33
   },
   {
    "name": "Transportation",
-   "current": 68,
+   "current": 69,
    "previous": 37,
-   "diff": 31
+   "diff": 32
   },
   {
    "name": "Agriculture and Food Production",
@@ -317,6 +317,7 @@
   "osiris2026",
   "paradox",
   "red john",
+  "redpipe",
   "rooklocker",
   "run some wares",
   "rx00rx",

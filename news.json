@@ -1,7 +1,148 @@
 {
- "generated_at": "2027-01-01T14:44:25.502114+00:00",
- "total": 269,
+ "generated_at": "2027-01-01T17:45:42.664735+00:00",
+ "total": 272,
  "articles": [
+  {
+   "id": "20270102-001",
+   "title": "Claudeの会話タイトルなどが不正検知事業者に送信　法人プランも約2年半の対象",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Anthropicは、Claudeの会話・プロジェクト・成果物のタイトルや一部の位置情報を、不正利用検知を委託するSiftへ誤って送信していたと公表した。Web版とDesktop版は法人プランも対象で、モバイルアプリの更新などを求めている。",
+   "tags": [
+    "Claude",
+    "AI",
+    "privacy",
+    "supply-chain"
+   ],
+   "sources": [
+    {
+     "name": "Anthropic：Siftへの誤送信に関する告知",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "name": "Anthropic：不正防止テストの削除",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "name": "Anthropic Trust Center：再委託先一覧",
+     "url": "https://trust.anthropic.com/subprocessors"
+    },
+    {
+     "name": "Reuters：Anthropicのプライバシー対応と委託先の監査",
+     "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+    }
+   ],
+   "created_at": "2027-01-02T00:00:10+09:00",
+   "updated_at": "2027-01-02T00:00:10+09:00",
+   "published_at": "2027-01-02T02:45:01+09:00",
+   "html": "<p>米Anthropicは2026年12月31日、生成AIサービス「Claude」の会話やプロジェクト、成果物（Artifact）のタイトルを、不正アカウントなどの検知を委託する米Siftに意図せず送信していたと明らかにした。Web版とデスクトップ版では2024年6月から2026年12月までの利用が対象となる。TeamやEnterpriseも含まれる。</p>\n<h2 id=\"会話のタイトルとURLから入力内容が伝わる可能性\">会話のタイトルとURLから入力内容が伝わる可能性</h2>\n<p>同社は、会話タイトルにはAIが入力内容から自動生成した短い要約が使われるほか、利用者が入力したプロンプトがそのまま含まれる場合もあると説明している。プロジェクト名や成果物名は利用者自身が編集できる。</p>\n<p>入力済みプロンプトを含むリンクでClaudeを開いた場合も、その文字列がページのURLを通じて送られた可能性がある。開発者向けのClaude Consoleでは検索語、利用状況の絞り込み条件、共有されたPlaygroundのプロンプトの一部などがURLに含まれる場合があったという。同社によると、会話全文やAPIのリクエスト・レスポンスは共有されていない。</p>\n<p>タイトル送信の対象期間は製品ごとに異なる。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>対象</th><th>期間</th></tr></thead><tbody><tr><td>Claude Web・Desktop（全プラン）</td><td>2024年6月～2026年12月</td></tr><tr><td>Claude Code Web</td><td>2026年1～5月</td></tr><tr><td>Claude Code Desktop</td><td>2026年1～12月</td></tr><tr><td>Claude Duet Web・Desktop</td><td>2026年9～12月</td></tr></tbody></table></div>\n<p>Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、ターミナル版Claude Code、第三者サービス経由のDesktopモード、Claude for Governmentからはタイトルの送信は行われていないという。</p>\n<p>2025年9月から2026年7月にリリースされたモバイルアプリでは、位置情報へのアクセスを許可した利用者の端末位置がSiftに取得された可能性もある。影響を受けたアカウントの総数は公表されていない。</p>\n<h2 id=\"デバイス情報収集の試験とは別の事象\">デバイス情報収集の試験とは別の事象</h2>\n<p>Anthropicは先に、12月15日から27日までClaude Desktopの一部の個人プランで不正防止の試験を実施し、端末の識別情報、OSや暗号化・ウイルス対策の設定、ネットワーク接続情報などを収集していたと公表した。この試験の対象は個人プラン利用者の10％未満で、TeamとEnterpriseは対象外だった。同社は試験を終了し、取得済みデータの削除を進めている。今回のSiftへのタイトル送信は期間も対象範囲も異なる。</p>\n<h2 id=\"対応と委託先管理\">対応と委託先管理</h2>\n<p>AnthropicはiOS・Androidアプリを1.260709以降に更新し、Web版のタブを再読み込みし、Desktop版を再起動するよう案内している。Siftはタイトル情報をモデル学習に使用していないと回答したとされ、両社は対象データの削除を進めている。Anthropicは他の委託先に共有するデータについても監査を行う方針である。</p>\n<p>企業が生成AIの利用を管理する際は、入力本文だけでなくタイトルやURLも機密情報を含む可能性があると捉える必要がある。今回の対象製品・期間と自社の利用状況を照合し、顧客名、未発表の案件名、個人情報などを含むタイトルを扱った部門を確認しておきたい。委託先の一覧だけでなく、各社に渡る情報の種類と利用目的、保存期間、削除状況も調達・監査時の確認項目となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\" rel=\"noopener\">Anthropic：Siftへの誤送信に関する告知</a></li><li><a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\" rel=\"noopener\">Anthropic：不正防止テストの削除</a></li><li><a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener\">Anthropic Trust Center：再委託先一覧</a></li><li><a href=\"https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/\" rel=\"noopener\">Reuters：Anthropicのプライバシー対応と委託先の監査</a></li></ul>"
+  },
+  {
+   "id": "20270102-002",
+   "title": "米ニューヨーク州のAI安全法が施行　重大事案は72時間以内、切迫した危険は24時間以内に報告",
+   "category": "policy",
+   "category_label": "制度・政策・規制",
+   "category_raw": "policy",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "米ニューヨーク州のRAISE法が2027年1月1日に施行された。大規模な基盤モデルの開発者に重大な安全上の事案の報告とモデルの透明性確保を義務付ける。大手には安全管理の枠組みの公表や未公開モデルの保護など追加要件も課す。",
+   "tags": [
+    "AI",
+    "RAISE",
+    "regulations",
+    "incident-response"
+   ],
+   "sources": [
+    {
+     "name": "ニューヨーク州金融サービス局（DFS）：開発者向け要件と報告手続き",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+    },
+    {
+     "name": "DFS：一般からの通報・登録済み開発者一覧",
+     "url": "https://www.dfs.ny.gov/digit/public-reporting"
+    },
+    {
+     "name": "州法第1420条：定義",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1420"
+    },
+    {
+     "name": "州法第1421条：透明性要件",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1421"
+    },
+    {
+     "name": "州法第1422条：報告",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1422"
+    },
+    {
+     "name": "州法第1425条：適用範囲",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1425"
+    },
+    {
+     "name": "州法第1426条：例外",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1426"
+    },
+    {
+     "name": "州法第1427条：違反",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1427"
+    },
+    {
+     "name": "州法第1428条：大規模開発者の届出",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1428"
+    }
+   ],
+   "created_at": "2027-01-02T01:00:11+09:00",
+   "updated_at": "2027-01-02T01:00:11+09:00",
+   "published_at": "2027-01-02T02:45:01+09:00",
+   "html": "<p>米ニューヨーク州では2027年1月1日、先端AIモデルの安全性と透明性を規制するRAISE法が施行された。州金融サービス局（DFS）内の専門部署DIGITが報告を受け付ける。公式の登録済み開発者一覧には、Anthropic、Google、Meta、Microsoft、OpenAI、SpaceX Super Intelligenceの6社が掲載されている。</p>\n<h2 id=\"どのような事案を報告するのか\">どのような事案を報告するのか</h2>\n<p>対象となるフロンティアモデルは、学習時の計算量が10の26乗回を超える基盤モデルである。追加学習などの計算量も算入し、州内で全部または一部が開発・展開・稼働するモデルに適用される。</p>\n<p>第1422条では重大な安全上の事案について、発生を判断した時点、または発生したと合理的に判断できる事実を知った時点から72時間以内の報告を要求する。人命や重大な身体的損傷への危険が切迫している場合は、管轄する警察や公的安全機関などに24時間以内に通知する。</p>\n<p>重大事案の定義には、モデルの学習済みパラメータへの不正アクセスや改変・窃取が死傷につながった場合、重大なリスクが現実化した場合、モデルの制御喪失による死傷、評価試験の外でモデルが監視や制御を欺いて重大リスクを実質的に高めた場合などが含まれる。</p>\n<p>初報には事案の日時、概要、重大事案に該当する理由、内部利用との関係、モデル名・バージョンなどを記載する。追加情報が得られた場合は修正報告が可能である。</p>\n<h2 id=\"大手には評価と安全管理の公表も要求\">大手には評価と安全管理の公表も要求</h2>\n<p>前年の年間総収入が関連会社との合計で5億ドルを超えるフロンティア開発者には、通常の報告に加えて登録、安全管理の枠組みの公表、年1回以上の見直しなどが求められる。枠組みでは未公開モデルのパラメータの不正持ち出し・改変を防ぐ対策、第三者によるリスク評価、導入前の評価結果の審査、事故対応、内部統制を明らかにする。内部利用に起因する重大リスクの評価結果も原則四半期ごとに提出する。</p>\n<p>新規モデルや大幅に変更されたモデルを展開する際は透明性報告を公開する。大規模開発者はリスク評価の結果や第三者評価の関与についても記載する。利用企業にとっては、調達時の安全性評価に使える情報が増えることになる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.dfs.ny.gov/digit/Frontier-Developers\" rel=\"noopener\">ニューヨーク州金融サービス局（DFS）：開発者向け要件と報告手続き</a></li><li><a href=\"https://www.dfs.ny.gov/digit/public-reporting\" rel=\"noopener\">DFS：一般からの通報・登録済み開発者一覧</a></li><li><a href=\"https://www.nysenate.gov/legislation/laws/GBS/1420\" rel=\"noopener\">州法第1420条：定義</a></li><li><a href=\"https://www.nysenate.gov/legislation/laws/GBS/1421\" rel=\"noopener\">州法第1421条：透明性要件</a></li><li><a href=\"https://www.nysenate.gov/legislation/laws/GBS/1422\" rel=\"noopener\">州法第1422条：報告</a></li><li><a href=\"https://www.nysenate.gov/legislation/laws/GBS/1425\" rel=\"noopener\">州法第1425条：適用範囲</a></li><li><a href=\"https://www.nysenate.gov/legislation/laws/GBS/1426\" rel=\"noopener\">州法第1426条：例外</a></li><li><a href=\"https://www.nysenate.gov/legislation/laws/GBS/1427\" rel=\"noopener\">州法第1427条：違反</a></li><li><a href=\"https://www.nysenate.gov/legislation/laws/GBS/1428\" rel=\"noopener\">州法第1428条：大規模開発者の届出</a></li></ul>"
+  },
+  {
+   "id": "20270102-003",
+   "title": "暗号資産の中継サービスRelayが全対応チェーンで一時停止　Binance Walletは既存の権限取り消しを推奨",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Relayのセキュリティ事案で資産交換・移転が停止し、段階的な復旧に移った。Binance WalletはRelayへの新規権限付与を遮断し、既存の承認の確認・取り消しを呼びかけた。",
+   "tags": [
+    "cryptocurrency",
+    "third-party-risk",
+    "incident"
+   ],
+   "sources": [
+    {
+     "name": "Relay：障害報告",
+     "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6"
+    },
+    {
+     "name": "Binance Wallet：公式セキュリティ告知",
+     "url": "https://www.binance.com/en-PH/square/post/405131840721979"
+    },
+    {
+     "name": "Relay：サービスの仕組み",
+     "url": "https://docs.relay.link/how-relay-works"
+    },
+    {
+     "name": "Relay：入金アドレス仕様",
+     "url": "https://docs.relay.link/features/deposit-addresses"
+    },
+    {
+     "name": "Binance：ブロックチェーン上の承認と管理方法",
+     "url": "https://www.binance.com/en/support/faq/detail/78def429ca0c470abb60a852f8fbef75"
+    },
+    {
+     "name": "Reuters：1月1日の報道",
+     "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
+    }
+   ],
+   "created_at": "2027-01-02T02:04:44+09:00",
+   "updated_at": "2027-01-02T02:04:44+09:00",
+   "published_at": "2027-01-02T02:45:01+09:00",
+   "html": "<p>異なるブロックチェーン間の暗号資産交換・移転を仲介するRelayは2027年1月1日、セキュリティ事案を受け、すべての対応チェーンでサービスを一時停止した。公式稼働状況ページには67の影響対象コンポーネントが掲載され、段階的な復旧に移っている。</p>\n<h2 id=\"Binance-Walletは新規承認を遮断\">Binance Walletは新規承認を遮断</h2>\n<p>Binance Walletは同日、Relay経由の資産移転を停止し、問題のあるスマートコントラクトへの新たな承認（Approval）を遮断したと発表した。同社の調査では、失われた資産はRelayが管理するコントラクト内にあり、Binance Walletのチェーン間移転サービスの利用者に資産損失は確認されていない。Relayも利用者の資産に危険はないと説明している。事案の具体的な原因や損失額は、両社の確認時点の公式発表では明らかになっていない。</p>\n<h2 id=\"過去に付与した権限と入金先を確認\">過去に付与した権限と入金先を確認</h2>\n<p>Relayは利用者や連携アプリから資産交換・移転の依頼を受け、取引経路を仲介する。ウォレットからスマートコントラクトへトークンを移動する権限を付与した場合、承認が残存することがある。</p>\n<p>Relayは承認の取り消しは不要としているが、Binance Walletは予防措置として、過去にRelayに付与した権限をウォレット内の承認管理機能で確認し、該当する承認を取り消すよう案内している。</p>\n<p>Relayにはウォレットを接続せず、指定アドレスへの送金によって取引を依頼できる仕組みもある。今回の復旧に関する告知では、既存の入金アドレスへの送金を控え、利用再開時に新しいアドレスを取得するよう求めている。送金済みで着金していない利用者には、公式サポートに取引ハッシュを提示するよう案内している。</p>\n<p>Relayを決済や資産移転に組み込む事業者は、利用中の経路と復旧状況、保存済みの入金アドレス、処理途中の取引を確認する。画面上のサービス停止と、ブロックチェーン上に残る承認、既に案内済みの入金先は分けて管理する必要がある。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6\" rel=\"noopener\">Relay：障害報告</a></li><li><a href=\"https://www.binance.com/en-PH/square/post/405131840721979\" rel=\"noopener\">Binance Wallet：公式セキュリティ告知</a></li><li><a href=\"https://docs.relay.link/how-relay-works\" rel=\"noopener\">Relay：サービスの仕組み</a></li><li><a href=\"https://docs.relay.link/features/deposit-addresses\" rel=\"noopener\">Relay：入金アドレス仕様</a></li><li><a href=\"https://www.binance.com/en/support/faq/detail/78def429ca0c470abb60a852f8fbef75\" rel=\"noopener\">Binance：ブロックチェーン上の承認と管理方法</a></li><li><a href=\"https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/\" rel=\"noopener\">Reuters：1月1日の報道</a></li></ul>"
+  },
   {
    "id": "20270101-023",
    "title": "リファスタで最大9万2978人の情報流出　外部接続の制限を戻した後に再び不正アクセス",
