@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2150,
+ "current_total": 2155,
  "previous_total": 1317,
- "change_pct": 63.2,
+ "change_pct": 63.6,
  "change_note": null,
  "group_ranking": [
   {
@@ -52,7 +52,7 @@
   },
   {
    "name": "incransom",
-   "count": 33
+   "count": 34
   },
   {
    "name": "redwire",
@@ -118,9 +118,9 @@
   },
   {
    "name": "wasp",
-   "current": 27,
+   "current": 28,
    "previous": 0,
-   "diff": 27
+   "diff": 28
   },
   {
    "name": "ven0m",
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 243,
+   "current": 247,
    "previous": 0,
-   "diff": 243
+   "diff": 247
   },
   {
    "name": "GB",
@@ -185,15 +185,15 @@
    "diff": 28
   },
   {
-   "name": "FR",
-   "current": 46,
-   "previous": 20,
-   "diff": 26
-  },
-  {
    "name": "CH",
    "current": 40,
    "previous": 14,
+   "diff": 26
+  },
+  {
+   "name": "FR",
+   "current": 46,
+   "previous": 20,
    "diff": 26
   },
   {
@@ -224,9 +224,9 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 488,
+   "current": 489,
    "previous": 1,
-   "diff": 487
+   "diff": 488
   },
   {
    "name": "Not Found",
@@ -235,16 +235,16 @@
    "diff": 63
   },
   {
+   "name": "Healthcare",
+   "current": 226,
+   "previous": 183,
+   "diff": 43
+  },
+  {
    "name": "Government & Defense",
    "current": 76,
    "previous": 33,
    "diff": 43
-  },
-  {
-   "name": "Healthcare",
-   "current": 224,
-   "previous": 183,
-   "diff": 41
   },
   {
    "name": "Professional Services",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Energy & Utilities",
-   "current": 46,
+   "current": 47,
    "previous": 32,
-   "diff": 14
+   "diff": 15
   }
  ],
  "new_groups": [

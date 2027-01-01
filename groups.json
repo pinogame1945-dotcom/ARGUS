@@ -251,9 +251,9 @@
  },
  {
   "name": "incransom",
-  "total": 1021,
+  "total": 1022,
   "first_seen": "2023-08-11",
-  "last_seen": "2026-12-28",
+  "last_seen": "2027-01-01",
   "top_countries": [
    [
     "US",
@@ -287,7 +287,7 @@
    ],
    [
     "Healthcare",
-    98
+    99
    ],
    [
     "Technology",
@@ -2584,9 +2584,9 @@
  },
  {
   "name": "anubis",
-  "total": 122,
+  "total": 123,
   "first_seen": "2025-08-13",
-  "last_seen": "2026-12-27",
+  "last_seen": "2027-01-01",
   "top_countries": [
    [
     "US",
@@ -6698,6 +6698,56 @@
   ]
  },
  {
+  "name": "wasp",
+  "total": 28,
+  "first_seen": "2026-12-27",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    9
+   ],
+   [
+    "USA",
+    4
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "IT",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    9
+   ],
+   [
+    "Healthcare",
+    8
+   ],
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Transportation",
+    2
+   ]
+  ]
+ },
+ {
   "name": "climax inc",
   "total": 27,
   "first_seen": "2026-11-10",
@@ -6743,56 +6793,6 @@
    ],
    [
     "Not Found",
-    2
-   ]
-  ]
- },
- {
-  "name": "wasp",
-  "total": 27,
-  "first_seen": "2026-12-27",
-  "last_seen": "2027-01-01",
-  "top_countries": [
-   [
-    "US",
-    9
-   ],
-   [
-    "USA",
-    3
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "IT",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    9
-   ],
-   [
-    "Healthcare",
-    7
-   ],
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Transportation",
     2
    ]
   ]
@@ -10203,6 +10203,52 @@
   ]
  },
  {
+  "name": "osiris2026",
+  "total": 8,
+  "first_seen": "2026-12-15",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    3
+   ],
+   [
+    "USA",
+    3
+   ],
+   [
+    "RW",
+    1
+   ],
+   [
+    "Spain",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Other",
+    2
+   ],
+   [
+    "Energy & Utilities",
+    2
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Healthcare",
+    1
+   ],
+   [
+    "Professional Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "karma",
   "total": 7,
   "first_seen": "2021-10-04",
@@ -10719,48 +10765,6 @@
    ],
    [
     "Agriculture and Food Production",
-    1
-   ]
-  ]
- },
- {
-  "name": "osiris2026",
-  "total": 6,
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-28",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "USA",
-    2
-   ],
-   [
-    "RW",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Other",
-    2
-   ],
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Energy & Utilities",
-    1
-   ],
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Professional Services",
     1
    ]
   ]

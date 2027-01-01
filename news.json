@@ -1,7 +1,41 @@
 {
- "generated_at": "2027-01-01T05:49:34.265996+00:00",
- "total": 264,
+ "generated_at": "2027-01-01T08:44:37.097683+00:00",
+ "total": 265,
  "articles": [
+  {
+   "id": "20270101-019",
+   "title": "シンガポール警察の電子申請2サービスで200人超の個人情報に不正アクセス　委託先の設定不備が原因",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "シンガポール警察は電子申請サービス2件で200人を超える個人情報への不正アクセスを確認した。委託先の設定不備が原因で、10月から複数日にわたりアクセスが発生していた。",
+   "tags": [
+    "個人情報漏えい",
+    "設定不備",
+    "委託先管理",
+    "シンガポール"
+   ],
+   "sources": [
+    {
+     "name": "シンガポール警察（SPF）：電子サービス2件に関するセキュリティ事案（2026年12月30日）",
+     "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261230_police_update_on_cybersecurity_incident_involving_two_police_eservices"
+    },
+    {
+     "name": "シンガポールサイバーセキュリティ庁（CSA）：WebアプリケーションとAPIのセキュリティ対策（2026年12月1日）",
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-018/"
+    },
+    {
+     "name": "CSA：組織の経営者に向けたサイバー脅威に関する公開書簡（2026年12月23日）",
+     "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/"
+    }
+   ],
+   "created_at": "2027-01-01T17:01:54+09:00",
+   "updated_at": "2027-01-01T17:01:54+09:00",
+   "published_at": "2027-01-01T17:43:52+09:00",
+   "html": "<p>シンガポール警察（SPF）は2026年12月30日、運転免許関連の電子サービスと金融取引などの法定報告に使用される電子サービスで、200人を超える個人情報への不正アクセスを確認したと発表した。原因はシステムベンダーによる設定不備である。</p>\n<h2 id=\"異常なリクエスト数から発覚\">異常なリクエスト数から発覚</h2>\n<p>警察は12月26日、2つのサービスで通常より著しく多いリクエストが発生していることを検知し、当該リクエストを停止した。調査では運転免許関連サービスへの不正アクセスが10月5日にも発生していたことが判明した。</p>\n<p>影響を受けたシステムと情報は次のとおりである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>サービス</th><th>確認された不正アクセス日</th><th>アクセスされた情報</th></tr></thead><tbody><tr><td>EDDIES（運転免許の申請・照会など）</td><td>10月5日、12月3・25・26日</td><td>氏名、身分証番号（NRIC／FIN）、生年月日、免許の区分・有効期限・状態、停止・資格喪失・取消などの記録</td></tr><tr><td>SONAR（事業者による疑わしい取引や現金の越境移動等の報告）</td><td>12月25・26日</td><td>氏名、生年月日、NRIC番号、メールアドレス、会社の住所</td></tr></tbody></table></div>\n<p>警察によると、上記以外のデータへの侵害は確認されておらず、設定不備は修正済みで、現在は全電子サービスが正常に稼働している。対象者には電子メールとSMSで個別に通知し、身に覚えのない連絡やフィッシングへの注意を求めている。</p>\n<h2 id=\"委託先の設定と運用監視\">委託先の設定と運用監視</h2>\n<p>シンガポールサイバーセキュリティ庁（CSA）は12月1日、WebアプリケーションやAPIの安全性について、委託開発・運用を含む対策指針を公表した。ベンダーに対して公開前のセキュリティ検証と修正の証跡を求めるほか、認証・アクセス制御の失敗、管理操作、APIリクエスト等のログを集約して監視することを推奨している。</p>\n<p>同庁は23日の公開書簡でサイバー脅威の警戒レベルを引き上げたことを明らかにし、インターネット公開資産の継続的な点検、外部委託先の安全管理、脆弱性への迅速な対応を経営者に求めた。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>今回の事案では、用途が異なる2サービスが委託先の設定不備によって影響を受け、リクエスト数の異常をきっかけに過去約3カ月の不正アクセスが判明した。</p>\n<p>委託先が管理する公開サービスでは、納品時の試験結果に加え、実際の本番設定を誰が承認・確認するかを明確にしたい。設定変更後もアクセス権限と公開範囲を確認する仕組みを設ける。監視では、通信量だけでなく、利用者ごとの参照件数やアクセス制御の記録を確認できるようにし、異常が発生した際にどの情報が参照されたかを特定するためのログを確保することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.police.gov.sg/media-hub/news/2026/12/20261230_police_update_on_cybersecurity_incident_involving_two_police_eservices\" rel=\"noopener\">シンガポール警察（SPF）：電子サービス2件に関するセキュリティ事案（2026年12月30日）</a></li><li><a href=\"https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-018/\" rel=\"noopener\">シンガポールサイバーセキュリティ庁（CSA）：WebアプリケーションとAPIのセキュリティ対策（2026年12月1日）</a></li><li><a href=\"https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/\" rel=\"noopener\">CSA：組織の経営者に向けたサイバー脅威に関する公開書簡（2026年12月23日）</a></li></ul>"
+  },
   {
    "id": "20270101-014",
    "title": "香港警察の採用アプリに約540アカウントの不正ログイン　運用停止、採用試験は継続",
