@@ -10812,6 +10812,36 @@
   ]
  },
  {
+  "name": "paradox",
+  "total": 6,
+  "first_seen": "2026-12-23",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    4
+   ],
+   [
+    "USA",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Not Found",
+    1
+   ]
+  ]
+ },
+ {
   "name": "lockdata",
   "total": 5,
   "first_seen": "2021-09-09",
@@ -11343,36 +11373,6 @@
    ],
    [
     "Professional Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "paradox",
-  "total": 5,
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-29",
-  "top_countries": [
-   [
-    "US",
-    3
-   ],
-   [
-    "USA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Not Found",
     1
    ]
   ]

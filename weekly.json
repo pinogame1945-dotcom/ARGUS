@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 328,
+ "current_total": 329,
  "previous_total": 466,
- "change_pct": -29.6,
+ "change_pct": -29.4,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,13 +135,13 @@
    "diff": 6
   },
   {
-   "name": "blackledger",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nullset",
+   "name": "blackledger",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -167,9 +167,9 @@
    "diff": 12
   },
   {
-   "name": "MX",
-   "current": 5,
-   "previous": 0,
+   "name": "South Korea",
+   "current": 7,
+   "previous": 2,
    "diff": 5
   },
   {
@@ -179,9 +179,9 @@
    "diff": 5
   },
   {
-   "name": "South Korea",
-   "current": 7,
-   "previous": 2,
+   "name": "MX",
+   "current": 5,
+   "previous": 0,
    "diff": 5
   },
   {
@@ -197,25 +197,25 @@
    "diff": 4
   },
   {
-   "name": "China",
-   "current": 8,
-   "previous": 6,
-   "diff": 2
-  },
-  {
    "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Taiwan",
-   "current": 6,
-   "previous": 4,
+   "name": "Bermuda",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   },
   {
-   "name": "Norway",
+   "name": "Cambodia",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "JP",
    "current": 3,
    "previous": 1,
    "diff": 2
@@ -229,15 +229,15 @@
    "diff": 1
   },
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Government & Defense",
    "current": 20,
    "previous": 19,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -245,12 +245,6 @@
    "current": 0,
    "previous": 1,
    "diff": -1
-  },
-  {
-   "name": "Healthcare",
-   "current": 55,
-   "previous": 57,
-   "diff": -2
   },
   {
    "name": "Automotive",
@@ -265,15 +259,21 @@
    "diff": -2
   },
   {
-   "name": "Education",
-   "current": 14,
-   "previous": 18,
-   "diff": -4
+   "name": "Healthcare",
+   "current": 55,
+   "previous": 57,
+   "diff": -2
   },
   {
    "name": "Energy & Utilities",
    "current": 10,
    "previous": 14,
+   "diff": -4
+  },
+  {
+   "name": "Education",
+   "current": 14,
+   "previous": 18,
    "diff": -4
   },
   {
