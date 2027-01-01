@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 329,
+ "current_total": 330,
  "previous_total": 466,
- "change_pct": -29.4,
+ "change_pct": -29.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,25 +135,25 @@
    "diff": 6
   },
   {
-   "name": "nullset",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "blackledger",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nitrogen",
+   "name": "nullset",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "team13",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "team13",
+   "name": "nitrogen",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -173,22 +173,16 @@
    "diff": 5
   },
   {
-   "name": "South Korea",
-   "current": 7,
-   "previous": 2,
-   "diff": 5
-  },
-  {
    "name": "MX",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "Japan",
-   "current": 4,
-   "previous": 0,
-   "diff": 4
+   "name": "South Korea",
+   "current": 7,
+   "previous": 2,
+   "diff": 5
   },
   {
    "name": "Austria",
@@ -197,25 +191,31 @@
    "diff": 4
   },
   {
+   "name": "Japan",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "Vietnam",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "China",
+   "current": 8,
+   "previous": 6,
+   "diff": 2
+  },
+  {
    "name": "India",
    "current": 10,
    "previous": 8,
    "diff": 2
   },
   {
-   "name": "Norway",
-   "current": 3,
-   "previous": 1,
-   "diff": 2
-  },
-  {
    "name": "Bermuda",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
-  },
-  {
-   "name": "Vietnam",
    "current": 2,
    "previous": 0,
    "diff": 2
@@ -247,6 +247,12 @@
    "diff": -1
   },
   {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
+   "diff": -2
+  },
+  {
    "name": "Healthcare",
    "current": 55,
    "previous": 57,
@@ -259,21 +265,15 @@
    "diff": -2
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
+   "name": "Energy & Utilities",
+   "current": 11,
+   "previous": 14,
+   "diff": -3
   },
   {
    "name": "Education",
    "current": 14,
    "previous": 18,
-   "diff": -4
-  },
-  {
-   "name": "Energy & Utilities",
-   "current": 10,
-   "previous": 14,
    "diff": -4
   },
   {

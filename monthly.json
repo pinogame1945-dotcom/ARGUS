@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2148,
+ "current_total": 2149,
  "previous_total": 1317,
- "change_pct": 63.1,
+ "change_pct": 63.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -185,15 +185,15 @@
    "diff": 28
   },
   {
-   "name": "FR",
-   "current": 46,
-   "previous": 20,
-   "diff": 26
-  },
-  {
    "name": "CH",
    "current": 40,
    "previous": 14,
+   "diff": 26
+  },
+  {
+   "name": "FR",
+   "current": 46,
+   "previous": 20,
    "diff": 26
   },
   {
@@ -278,9 +278,9 @@
   },
   {
    "name": "Energy & Utilities",
-   "current": 45,
+   "current": 46,
    "previous": 32,
-   "diff": 13
+   "diff": 14
   }
  ],
  "new_groups": [
