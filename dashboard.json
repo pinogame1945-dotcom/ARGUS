@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T21:22:13.812188+00:00",
+ "generated_at": "2027-01-01T23:45:26.647251+00:00",
  "note": "掲載は攻撃グループの主張であり、侵害の確認ではない",
  "all_sources": {
-  "total": 32407,
-  "recent_30d": 2191,
+  "total": 32411,
+  "recent_30d": 2195,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -69,7 +69,7 @@
   "by_country_30d": [
    {
     "name": "アメリカ",
-    "count": 663
+    "count": 665
    },
    {
     "name": "不明",
@@ -100,12 +100,12 @@
     "count": 44
    },
    {
-    "name": "インド",
+    "name": "イタリア",
     "count": 42
    },
    {
-    "name": "イタリア",
-    "count": 41
+    "name": "インド",
+    "count": 42
    },
    {
     "name": "オーストラリア",
@@ -139,7 +139,7 @@
    },
    {
     "name": "専門サービス",
-    "count": 206
+    "count": 208
    },
    {
     "name": "製造業",
@@ -174,11 +174,11 @@
     "count": 63
    },
    {
-    "name": "エネルギー・公益",
-    "count": 47
+    "name": "宿泊・観光",
+    "count": 49
    },
    {
-    "name": "宿泊・観光",
+    "name": "エネルギー・公益",
     "count": 47
    },
    {
@@ -505,16 +505,16 @@
    },
    {
     "month": "2027-01",
-    "count": 49
+    "count": 53
    }
   ],
   "jp_total": 222,
   "country_known_pct": 73.7,
-  "sector_known_pct": 78.3
+  "sector_known_pct": 78.4
  },
  "commercial_ok_only": {
-  "total": 17276,
-  "recent_30d": 1318,
+  "total": 17280,
+  "recent_30d": 1322,
   "by_group_30d": [
    {
     "name": "bavacai",
@@ -584,11 +584,11 @@
    },
    {
     "name": "アメリカ",
-    "count": 379
+    "count": 380
    },
    {
     "name": "ドイツ",
-    "count": 42
+    "count": 44
    },
    {
     "name": "カナダ",
@@ -650,11 +650,11 @@
    },
    {
     "name": "専門サービス",
-    "count": 112
+    "count": 113
    },
    {
     "name": "製造業",
-    "count": 105
+    "count": 108
    },
    {
     "name": "テクノロジー",
@@ -948,11 +948,11 @@
    },
    {
     "month": "2027-01",
-    "count": 36
+    "count": 40
    }
   ],
   "jp_total": 10,
-  "country_known_pct": 64.4,
-  "sector_known_pct": 66.4
+  "country_known_pct": 64.5,
+  "sector_known_pct": 66.5
  }
 }

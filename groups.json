@@ -2948,18 +2948,18 @@
   "top_countries": [
    [
     "DE",
-    24
+    22
    ],
    [
     "CH",
     7
    ],
    [
-    "US",
-    5
+    "Germany",
+    7
    ],
    [
-    "Germany",
+    "US",
     5
    ],
    [
@@ -5038,43 +5038,14 @@
   ]
  },
  {
-  "name": "ransomblognoname",
-  "total": 47,
-  "first_seen": "2022-11-15",
-  "last_seen": "2025-05-30",
-  "top_countries": [],
-  "top_sectors": [
-   [
-    "Financial Services",
-    1
-   ],
-   [
-    "Hospitality",
-    1
-   ],
-   [
-    "Technology",
-    1
-   ],
-   [
-    "Agriculture and Food Production",
-    1
-   ],
-   [
-    "Legal",
-    1
-   ]
-  ]
- },
- {
   "name": "whitearmor",
-  "total": 47,
+  "total": 48,
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "top_countries": [
    [
     "US",
-    10
+    11
    ],
    [
     "CO",
@@ -5113,6 +5084,35 @@
    [
     "Retail & E-Commerce",
     5
+   ]
+  ]
+ },
+ {
+  "name": "ransomblognoname",
+  "total": 47,
+  "first_seen": "2022-11-15",
+  "last_seen": "2025-05-30",
+  "top_countries": [],
+  "top_sectors": [
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Hospitality",
+    1
+   ],
+   [
+    "Technology",
+    1
+   ],
+   [
+    "Agriculture and Food Production",
+    1
+   ],
+   [
+    "Legal",
+    1
    ]
   ]
  },
@@ -9307,6 +9307,56 @@
   ]
  },
  {
+  "name": "h4x0r laab",
+  "total": 12,
+  "first_seen": "2026-12-04",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "GB",
+    2
+   ],
+   [
+    "IT",
+    2
+   ],
+   [
+    "DE",
+    2
+   ],
+   [
+    "US",
+    1
+   ],
+   [
+    "FR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Hospitality",
+    4
+   ],
+   [
+    "Other",
+    3
+   ],
+   [
+    "Retail & E-Commerce",
+    2
+   ],
+   [
+    "Not Found",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "tempest",
   "total": 12,
   "first_seen": "2026-12-16",
@@ -9773,56 +9823,6 @@
    ],
    [
     "Technology",
-    1
-   ]
-  ]
- },
- {
-  "name": "h4x0r laab",
-  "total": 10,
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05",
-  "top_countries": [
-   [
-    "GB",
-    2
-   ],
-   [
-    "DE",
-    2
-   ],
-   [
-    "US",
-    1
-   ],
-   [
-    "FR",
-    1
-   ],
-   [
-    "IT",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Other",
-    3
-   ],
-   [
-    "Retail & E-Commerce",
-    2
-   ],
-   [
-    "Not Found",
-    2
-   ],
-   [
-    "Hospitality",
-    2
-   ],
-   [
-    "Financial Services",
     1
    ]
   ]
@@ -10303,6 +10303,36 @@
   ]
  },
  {
+  "name": "paradox",
+  "total": 8,
+  "first_seen": "2026-12-23",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    4
+   ],
+   [
+    "USA",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Not Found",
+    2
+   ]
+  ]
+ },
+ {
   "name": "karma",
   "total": 7,
   "first_seen": "2021-10-04",
@@ -10600,36 +10630,6 @@
    [
     "Technology",
     1
-   ]
-  ]
- },
- {
-  "name": "paradox",
-  "total": 7,
-  "first_seen": "2026-12-23",
-  "last_seen": "2027-01-01",
-  "top_countries": [
-   [
-    "US",
-    4
-   ],
-   [
-    "USA",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Professional Services",
-    2
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Not Found",
-    2
    ]
   ]
  },

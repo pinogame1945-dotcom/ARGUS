@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2191,
+ "current_total": 2195,
  "previous_total": 1317,
- "change_pct": 66.4,
+ "change_pct": 66.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,25 +111,25 @@
    "diff": 36
   },
   {
-   "name": "redwire",
-   "current": 30,
-   "previous": 1,
-   "diff": 29
-  },
-  {
    "name": "wasp",
    "current": 29,
    "previous": 0,
    "diff": 29
   },
   {
-   "name": "ven0m",
+   "name": "redwire",
+   "current": 30,
+   "previous": 1,
+   "diff": 29
+  },
+  {
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 252,
+   "current": 253,
    "previous": 0,
-   "diff": 252
+   "diff": 253
   },
   {
    "name": "GB",
@@ -180,9 +180,9 @@
   },
   {
    "name": "Germany",
-   "current": 29,
+   "current": 31,
    "previous": 0,
-   "diff": 29
+   "diff": 31
   },
   {
    "name": "CH",
@@ -209,13 +209,13 @@
    "diff": 23
   },
   {
-   "name": "Canada",
+   "name": "China",
    "current": 18,
    "previous": 0,
    "diff": 18
   },
   {
-   "name": "China",
+   "name": "Canada",
    "current": 18,
    "previous": 0,
    "diff": 18
@@ -248,9 +248,9 @@
   },
   {
    "name": "Professional Services",
-   "current": 206,
+   "current": 208,
    "previous": 164,
-   "diff": 42
+   "diff": 44
   },
   {
    "name": "Retail & E-Commerce",
@@ -277,9 +277,9 @@
    "diff": 18
   },
   {
-   "name": "Education",
-   "current": 63,
-   "previous": 48,
+   "name": "Energy & Utilities",
+   "current": 47,
+   "previous": 32,
    "diff": 15
   }
  ],
