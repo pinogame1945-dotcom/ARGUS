@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 337,
+ "current_total": 339,
  "previous_total": 466,
- "change_pct": -27.7,
+ "change_pct": -27.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -135,13 +135,13 @@
    "diff": 6
   },
   {
-   "name": "blackledger",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nullset",
+   "name": "blackledger",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -167,15 +167,15 @@
    "diff": 12
   },
   {
-   "name": "Russia",
-   "current": 6,
-   "previous": 1,
-   "diff": 5
-  },
-  {
    "name": "South Korea",
    "current": 7,
    "previous": 2,
+   "diff": 5
+  },
+  {
+   "name": "Russia",
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
@@ -203,9 +203,15 @@
    "diff": 3
   },
   {
-   "name": "Bermuda",
-   "current": 2,
-   "previous": 0,
+   "name": "India",
+   "current": 11,
+   "previous": 8,
+   "diff": 3
+  },
+  {
+   "name": "China",
+   "current": 8,
+   "previous": 6,
    "diff": 2
   },
   {
@@ -213,27 +219,9 @@
    "current": 3,
    "previous": 1,
    "diff": 2
-  },
-  {
-   "name": "India",
-   "current": 10,
-   "previous": 8,
-   "diff": 2
   }
  ],
  "sector_bias": [
-  {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
-   "name": "Legal",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
   {
    "name": "Government & Defense",
    "current": 20,
@@ -244,6 +232,18 @@
    "name": "Healthcare",
    "current": 58,
    "previous": 57,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
+   "diff": 1
+  },
+  {
+   "name": "Legal",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -265,15 +265,15 @@
    "diff": -2
   },
   {
-   "name": "Energy & Utilities",
-   "current": 12,
-   "previous": 14,
-   "diff": -2
-  },
-  {
    "name": "Education",
    "current": 16,
    "previous": 18,
+   "diff": -2
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 12,
+   "previous": 14,
    "diff": -2
   },
   {

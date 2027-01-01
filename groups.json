@@ -5167,6 +5167,56 @@
   ]
  },
  {
+  "name": "eclipse",
+  "total": 44,
+  "first_seen": "2026-08-16",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    7
+   ],
+   [
+    "SG",
+    6
+   ],
+   [
+    "IN",
+    4
+   ],
+   [
+    "USA",
+    3
+   ],
+   [
+    "IT",
+    2
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Manufacturing",
+    11
+   ],
+   [
+    "Transportation",
+    7
+   ],
+   [
+    "Other",
+    5
+   ],
+   [
+    "Technology",
+    4
+   ],
+   [
+    "Professional Services",
+    3
+   ]
+  ]
+ },
+ {
   "name": "blackshrantac",
   "total": 43,
   "first_seen": "2025-09-17",
@@ -5359,56 +5409,6 @@
    [
     "Transportation",
     2
-   ]
-  ]
- },
- {
-  "name": "eclipse",
-  "total": 42,
-  "first_seen": "2026-08-16",
-  "last_seen": "2026-12-24",
-  "top_countries": [
-   [
-    "US",
-    7
-   ],
-   [
-    "SG",
-    6
-   ],
-   [
-    "IN",
-    4
-   ],
-   [
-    "IT",
-    2
-   ],
-   [
-    "JP",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Manufacturing",
-    10
-   ],
-   [
-    "Transportation",
-    6
-   ],
-   [
-    "Other",
-    5
-   ],
-   [
-    "Technology",
-    4
-   ],
-   [
-    "Professional Services",
-    3
    ]
   ]
  },
