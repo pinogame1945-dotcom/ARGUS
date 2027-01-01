@@ -1,29 +1,25 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 369,
- "previous_total": 653,
- "change_pct": -43.5,
+ "current_total": 325,
+ "previous_total": 466,
+ "change_pct": -30.3,
  "change_note": null,
  "group_ranking": [
   {
    "name": "qilin",
-   "count": 35
-  },
-  {
-   "name": "thegentlemen",
-   "count": 25
+   "count": 28
   },
   {
    "name": "wasp",
-   "count": 25
-  },
-  {
-   "name": "n0n",
-   "count": 21
+   "count": 27
   },
   {
    "name": "exodus",
+   "count": 20
+  },
+  {
+   "name": "n0n",
    "count": 20
   },
   {
@@ -35,12 +31,12 @@
    "count": 16
   },
   {
-   "name": "gunra",
-   "count": 12
+   "name": "thegentlemen",
+   "count": 13
   },
   {
-   "name": "rhysida",
-   "count": 11
+   "name": "gunra",
+   "count": 12
   },
   {
    "name": "safepay",
@@ -63,6 +59,10 @@
    "count": 8
   },
   {
+   "name": "rhysida",
+   "count": 8
+  },
+  {
    "name": "vantacore",
    "count": 7
   }
@@ -70,15 +70,9 @@
  "group_contribution": [
   {
    "name": "wasp",
-   "current": 25,
+   "current": 27,
    "previous": 0,
-   "diff": 25
-  },
-  {
-   "name": "qilin",
-   "current": 35,
-   "previous": 11,
-   "diff": 24
+   "diff": 27
   },
   {
    "name": "exodus",
@@ -108,6 +102,12 @@
    "name": "payload",
    "current": 10,
    "previous": 0,
+   "diff": 10
+  },
+  {
+   "name": "qilin",
+   "current": 28,
+   "previous": 18,
    "diff": 10
   },
   {
@@ -141,19 +141,19 @@
    "diff": 5
   },
   {
-   "name": "memory hole",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
-   "name": "majinahanashi",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "nitrogen",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "team13",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
+  },
+  {
+   "name": "kodot",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -168,20 +168,8 @@
   },
   {
    "name": "Russia",
-   "current": 7,
-   "previous": 0,
-   "diff": 7
-  },
-  {
-   "name": "Taiwan",
-   "current": 8,
-   "previous": 2,
-   "diff": 6
-  },
-  {
-   "name": "South Korea",
-   "current": 7,
-   "previous": 2,
+   "current": 6,
+   "previous": 1,
    "diff": 5
   },
   {
@@ -191,47 +179,53 @@
    "diff": 5
   },
   {
+   "name": "South Korea",
+   "current": 7,
+   "previous": 2,
+   "diff": 5
+  },
+  {
    "name": "Austria",
    "current": 4,
    "previous": 0,
    "diff": 4
   },
   {
-   "name": "Thailand",
-   "current": 6,
-   "previous": 3,
-   "diff": 3
-  },
-  {
-   "name": "USA",
-   "current": 122,
-   "previous": 119,
-   "diff": 3
-  },
-  {
-   "name": "Australia",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
+   "name": "Japan",
+   "current": 4,
+   "previous": 0,
+   "diff": 4
   },
   {
    "name": "Spain",
-   "current": 7,
-   "previous": 5,
+   "current": 6,
+   "previous": 4,
+   "diff": 2
+  },
+  {
+   "name": "Norway",
+   "current": 3,
+   "previous": 1,
+   "diff": 2
+  },
+  {
+   "name": "Vietnam",
+   "current": 2,
+   "previous": 0,
+   "diff": 2
+  },
+  {
+   "name": "India",
+   "current": 10,
+   "previous": 8,
    "diff": 2
   }
  ],
  "sector_bias": [
   {
-   "name": "Education",
-   "current": 19,
-   "previous": 17,
-   "diff": 2
-  },
-  {
-   "name": "Legal",
-   "current": 1,
-   "previous": 0,
+   "name": "Government & Defense",
+   "current": 20,
+   "previous": 19,
    "diff": 1
   },
   {
@@ -241,9 +235,9 @@
    "diff": 1
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 23,
-   "previous": 22,
+   "name": "Legal",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -253,38 +247,43 @@
    "diff": -1
   },
   {
-   "name": "Government & Defense",
-   "current": 22,
-   "previous": 24,
-   "diff": -2
-  },
-  {
    "name": "Automotive",
    "current": 0,
    "previous": 2,
    "diff": -2
   },
   {
-   "name": "Construction",
-   "current": 0,
-   "previous": 3,
-   "diff": -3
+   "name": "Retail & E-Commerce",
+   "current": 20,
+   "previous": 22,
+   "diff": -2
   },
   {
    "name": "Healthcare",
-   "current": 57,
-   "previous": 60,
-   "diff": -3
+   "current": 55,
+   "previous": 57,
+   "diff": -2
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 10,
+   "previous": 14,
+   "diff": -4
+  },
+  {
+   "name": "Education",
+   "current": 14,
+   "previous": 18,
+   "diff": -4
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 7,
+   "current": 5,
    "previous": 11,
-   "diff": -4
+   "diff": -6
   }
  ],
  "new_groups": [
-  "ammit",
   "atlas",
   "blackledger",
   "cuckleaks",

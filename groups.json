@@ -6748,6 +6748,56 @@
   ]
  },
  {
+  "name": "wasp",
+  "total": 27,
+  "first_seen": "2026-12-27",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    9
+   ],
+   [
+    "USA",
+    3
+   ],
+   [
+    "CA",
+    2
+   ],
+   [
+    "CH",
+    1
+   ],
+   [
+    "IT",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Government & Defense",
+    9
+   ],
+   [
+    "Healthcare",
+    7
+   ],
+   [
+    "Professional Services",
+    3
+   ],
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Transportation",
+    2
+   ]
+  ]
+ },
+ {
   "name": "kelvinsecurity",
   "total": 26,
   "first_seen": "2022-04-01",
@@ -7195,56 +7245,6 @@
    ],
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "wasp",
-  "total": 25,
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-31",
-  "top_countries": [
-   [
-    "US",
-    9
-   ],
-   [
-    "USA",
-    3
-   ],
-   [
-    "CA",
-    2
-   ],
-   [
-    "CH",
-    1
-   ],
-   [
-    "IT",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Government & Defense",
-    9
-   ],
-   [
-    "Healthcare",
-    6
-   ],
-   [
-    "Professional Services",
-    3
-   ],
-   [
-    "Financial Services",
-    2
-   ],
-   [
-    "Education",
     1
    ]
   ]

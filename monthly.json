@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2240,
- "previous_total": 1237,
- "change_pct": 81.1,
+ "current_total": 2144,
+ "previous_total": 1317,
+ "change_pct": 62.8,
  "change_note": null,
  "group_ranking": [
   {
@@ -15,20 +15,20 @@
    "count": 205
   },
   {
-   "name": "n0n",
-   "count": 183
-  },
-  {
    "name": "2027 dataleaks",
    "count": 149
   },
   {
-   "name": "qilin",
-   "count": 110
+   "name": "n0n",
+   "count": 138
   },
   {
    "name": "medusalocker",
    "count": 100
+  },
+  {
+   "name": "qilin",
+   "count": 99
   },
   {
    "name": "braincipher",
@@ -47,23 +47,23 @@
    "count": 38
   },
   {
-   "name": "vortex",
-   "count": 36
-  },
-  {
-   "name": "incransom",
-   "count": 34
-  },
-  {
    "name": "booba project",
    "count": 34
   },
   {
+   "name": "incransom",
+   "count": 33
+  },
+  {
    "name": "redwire",
-   "count": 31
+   "count": 30
   },
   {
    "name": "play",
+   "count": 29
+  },
+  {
+   "name": "safepay",
    "count": 29
   }
  ],
@@ -93,12 +93,6 @@
    "diff": 70
   },
   {
-   "name": "n0n",
-   "current": 183,
-   "previous": 122,
-   "diff": 61
-  },
-  {
    "name": "alduin",
    "current": 40,
    "previous": 0,
@@ -111,12 +105,6 @@
    "diff": 38
   },
   {
-   "name": "qilin",
-   "current": 110,
-   "previous": 74,
-   "diff": 36
-  },
-  {
    "name": "braincipher",
    "current": 53,
    "previous": 17,
@@ -124,24 +112,24 @@
   },
   {
    "name": "redwire",
-   "current": 31,
-   "previous": 0,
-   "diff": 31
-  },
-  {
-   "name": "memory hole",
-   "current": 25,
-   "previous": 0,
-   "diff": 25
+   "current": 30,
+   "previous": 1,
+   "diff": 29
   },
   {
    "name": "wasp",
+   "current": 27,
+   "previous": 0,
+   "diff": 27
+  },
+  {
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -157,14 +145,26 @@
    "current": 20,
    "previous": 0,
    "diff": 20
+  },
+  {
+   "name": "sanguis",
+   "current": 18,
+   "previous": 0,
+   "diff": 18
+  },
+  {
+   "name": "bluewhale",
+   "current": 17,
+   "previous": 0,
+   "diff": 17
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 577,
-   "previous": 160,
-   "diff": 417
+   "current": 567,
+   "previous": 165,
+   "diff": 402
   },
   {
    "name": "USA",
@@ -174,15 +174,9 @@
   },
   {
    "name": "GB",
-   "current": 94,
-   "previous": 44,
-   "diff": 50
-  },
-  {
-   "name": "CH",
-   "current": 41,
-   "previous": 13,
-   "diff": 28
+   "current": 91,
+   "previous": 45,
+   "diff": 46
   },
   {
    "name": "Germany",
@@ -191,10 +185,16 @@
    "diff": 28
   },
   {
+   "name": "CH",
+   "current": 40,
+   "previous": 14,
+   "diff": 26
+  },
+  {
    "name": "FR",
-   "current": 46,
-   "previous": 19,
-   "diff": 27
+   "current": 45,
+   "previous": 20,
+   "diff": 25
   },
   {
    "name": "Brazil",
@@ -229,58 +229,58 @@
    "diff": 488
   },
   {
-   "name": "Healthcare",
-   "current": 249,
-   "previous": 158,
-   "diff": 91
-  },
-  {
-   "name": "Professional Services",
-   "current": 221,
-   "previous": 147,
-   "diff": 74
-  },
-  {
    "name": "Not Found",
-   "current": 178,
+   "current": 174,
    "previous": 111,
-   "diff": 67
-  },
-  {
-   "name": "Retail & E-Commerce",
-   "current": 162,
-   "previous": 112,
-   "diff": 50
+   "diff": 63
   },
   {
    "name": "Government & Defense",
-   "current": 77,
-   "previous": 32,
-   "diff": 45
+   "current": 76,
+   "previous": 33,
+   "diff": 43
   },
   {
-   "name": "Financial Services",
-   "current": 116,
-   "previous": 77,
+   "name": "Healthcare",
+   "current": 224,
+   "previous": 183,
+   "diff": 41
+  },
+  {
+   "name": "Professional Services",
+   "current": 203,
+   "previous": 164,
    "diff": 39
   },
   {
-   "name": "Transportation",
-   "current": 67,
-   "previous": 34,
-   "diff": 33
+   "name": "Retail & E-Commerce",
+   "current": 155,
+   "previous": 118,
+   "diff": 37
   },
   {
-   "name": "Technology",
-   "current": 164,
-   "previous": 140,
-   "diff": 24
+   "name": "Financial Services",
+   "current": 110,
+   "previous": 79,
+   "diff": 31
+  },
+  {
+   "name": "Transportation",
+   "current": 64,
+   "previous": 37,
+   "diff": 27
   },
   {
    "name": "Agriculture and Food Production",
-   "current": 42,
-   "previous": 22,
-   "diff": 20
+   "current": 40,
+   "previous": 24,
+   "diff": 16
+  },
+  {
+   "name": "Energy & Utilities",
+   "current": 45,
+   "previous": 32,
+   "diff": 13
   }
  ],
  "new_groups": [
@@ -317,7 +317,6 @@
   "osiris2026",
   "paradox",
   "red john",
-  "redwire",
   "rooklocker",
   "run some wares",
   "rx00rx",
