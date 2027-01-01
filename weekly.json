@@ -147,13 +147,13 @@
    "diff": 6
   },
   {
-   "name": "blackledger",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nullset",
+   "name": "blackledger",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -167,15 +167,15 @@
    "diff": 12
   },
   {
-   "name": "Russia",
-   "current": 9,
-   "previous": 1,
-   "diff": 8
-  },
-  {
    "name": "不明",
    "current": 24,
    "previous": 16,
+   "diff": 8
+  },
+  {
+   "name": "Russia",
+   "current": 9,
+   "previous": 1,
    "diff": 8
   },
   {
@@ -203,6 +203,12 @@
    "diff": 4
   },
   {
+   "name": "Spain",
+   "current": 7,
+   "previous": 4,
+   "diff": 3
+  },
+  {
    "name": "Cambodia",
    "current": 3,
    "previous": 0,
@@ -212,12 +218,6 @@
    "name": "India",
    "current": 11,
    "previous": 8,
-   "diff": 3
-  },
-  {
-   "name": "Spain",
-   "current": 7,
-   "previous": 4,
    "diff": 3
   }
  ],
@@ -241,15 +241,15 @@
    "diff": 2
   },
   {
-   "name": "Real Estate",
-   "current": 1,
-   "previous": 0,
-   "diff": 1
-  },
-  {
    "name": "Education",
    "current": 19,
    "previous": 18,
+   "diff": 1
+  },
+  {
+   "name": "Real Estate",
+   "current": 1,
+   "previous": 0,
    "diff": 1
   },
   {
@@ -265,15 +265,15 @@
    "diff": -1
   },
   {
-   "name": "Automotive",
-   "current": 0,
-   "previous": 2,
-   "diff": -2
-  },
-  {
    "name": "Energy & Utilities",
    "current": 12,
    "previous": 14,
+   "diff": -2
+  },
+  {
+   "name": "Automotive",
+   "current": 0,
+   "previous": 2,
    "diff": -2
   },
   {

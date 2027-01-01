@@ -209,13 +209,13 @@
    "diff": 23
   },
   {
-   "name": "China",
+   "name": "Canada",
    "current": 18,
    "previous": 0,
    "diff": 18
   },
   {
-   "name": "Canada",
+   "name": "China",
    "current": 18,
    "previous": 0,
    "diff": 18
@@ -277,9 +277,9 @@
    "diff": 18
   },
   {
-   "name": "Technology",
-   "current": 163,
-   "previous": 148,
+   "name": "Education",
+   "current": 63,
+   "previous": 48,
    "diff": 15
   }
  ],
