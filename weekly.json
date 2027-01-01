@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 330,
+ "current_total": 331,
  "previous_total": 466,
- "change_pct": -29.2,
+ "change_pct": -29.0,
  "change_note": null,
  "group_ranking": [
   {
@@ -99,15 +99,15 @@
    "diff": 12
   },
   {
-   "name": "payload",
-   "current": 10,
-   "previous": 0,
-   "diff": 10
-  },
-  {
    "name": "qilin",
    "current": 28,
    "previous": 18,
+   "diff": 10
+  },
+  {
+   "name": "payload",
+   "current": 10,
+   "previous": 0,
    "diff": 10
   },
   {
@@ -135,19 +135,19 @@
    "diff": 6
   },
   {
-   "name": "blackledger",
-   "current": 5,
-   "previous": 0,
-   "diff": 5
-  },
-  {
    "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nitrogen",
+   "name": "blackledger",
+   "current": 5,
+   "previous": 0,
+   "diff": 5
+  },
+  {
+   "name": "kodot",
    "current": 4,
    "previous": 0,
    "diff": 4
@@ -197,13 +197,19 @@
    "diff": 4
   },
   {
+   "name": "JP",
+   "current": 3,
+   "previous": 1,
+   "diff": 2
+  },
+  {
    "name": "Bermuda",
    "current": 2,
    "previous": 0,
    "diff": 2
   },
   {
-   "name": "Vietnam",
+   "name": "Cambodia",
    "current": 2,
    "previous": 0,
    "diff": 2
@@ -213,15 +219,15 @@
    "current": 10,
    "previous": 8,
    "diff": 2
-  },
-  {
-   "name": "Cambodia",
-   "current": 2,
-   "previous": 0,
-   "diff": 2
   }
  ],
  "sector_bias": [
+  {
+   "name": "Government & Defense",
+   "current": 20,
+   "previous": 19,
+   "diff": 1
+  },
   {
    "name": "Real Estate",
    "current": 1,
@@ -235,16 +241,16 @@
    "diff": 1
   },
   {
-   "name": "Government & Defense",
-   "current": 20,
-   "previous": 19,
-   "diff": 1
-  },
-  {
    "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 20,
+   "previous": 22,
+   "diff": -2
   },
   {
    "name": "Automotive",
@@ -259,22 +265,16 @@
    "diff": -2
   },
   {
-   "name": "Retail & E-Commerce",
-   "current": 20,
-   "previous": 22,
-   "diff": -2
+   "name": "Education",
+   "current": 15,
+   "previous": 18,
+   "diff": -3
   },
   {
    "name": "Energy & Utilities",
    "current": 11,
    "previous": 14,
    "diff": -3
-  },
-  {
-   "name": "Education",
-   "current": 14,
-   "previous": 18,
-   "diff": -4
   },
   {
    "name": "Agriculture and Food Production",

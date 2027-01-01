@@ -1,7 +1,151 @@
 {
- "generated_at": "2027-01-01T04:24:49.922938+00:00",
- "total": 261,
+ "generated_at": "2027-01-01T05:49:34.265996+00:00",
+ "total": 264,
  "articles": [
+  {
+   "id": "20270101-014",
+   "title": "香港警察の採用アプリに約540アカウントの不正ログイン　運用停止、採用試験は継続",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "香港警務処は採用用アプリHKPF Recruitで約540アカウントの不正ログインを確認した。アプリを停止し、利用者への個別連絡と原因調査を進めている。新規応募は公務員事務局のWebサイトで受け付ける。",
+   "tags": [
+    "香港",
+    "不正ログイン",
+    "採用システム",
+    "個人情報"
+   ],
+   "sources": [
+    {
+     "name": "香港特別行政区政府：香港警察招募Appのサイバーセキュリティ事案（12月31日）",
+     "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100709.htm"
+    },
+    {
+     "name": "香港警務処：HKPF Recruit公式案内",
+     "url": "https://www.police.gov.hk/ppp_en/15_recruit/rec_app.html"
+    },
+    {
+     "name": "香港警務処：HKPF Recruitの機能紹介（2025年11月14日）",
+     "url": "https://www.police.gov.hk/offbeat120/police-introduction/53_police-recruitment-app.html"
+    },
+    {
+     "name": "香港警務処：採用応募方法",
+     "url": "https://www.police.gov.hk/ppp_en/15_recruit/how_to_apply.html"
+    }
+   ],
+   "created_at": "2027-01-01T12:01:45+09:00",
+   "updated_at": "2027-01-01T12:01:45+09:00",
+   "published_at": "2027-01-01T14:48:47+09:00",
+   "html": "<p>香港警務処は2026年12月31日22時21分（香港時間）、警察官の採用手続きを行うスマートフォンアプリ「HKPF Recruit」で不正ログインが発生したと発表した。30日午後に発覚し、初期調査による影響範囲は約540アカウントである。同日中にアプリを停止し、原因を調査している。</p>\n<h2 id=\"応募者の個人情報と選考状況を管理\">応募者の個人情報と選考状況を管理</h2>\n<p>HKPF Recruitは、警察官や補助警察官などへの応募、面接の日程確認、選考結果の照会、採用関連イベントへの参加申し込みに利用される。応募と選考進捗の確認には、香港政府のデジタル本人確認サービス「iAM Smart（智方便）」による登録・ログインが求められる。</p>\n<p>アプリでは学歴、職歴、資格を証明する文書なども提出できる。今回、不正ログインにより閲覧された情報の種類や取得件数、認証処理のどこに問題があったかは公表されていない。</p>\n<p>警務処は対象アカウントの利用者に順次連絡し、登録された個人情報の真偽を確認するとともに、不審な電話やメッセージへの警戒を呼びかけている。他のシステムへの影響は発表時点で確認されていない。</p>\n<h2 id=\"応募受付は別経路で継続\">応募受付は別経路で継続</h2>\n<p>新たに応募する人は公務員事務局のWebサイトを利用でき、既に進行中の選考手続きも通常どおり継続すると警務処は説明する。通常の運用ではWebサイトから応募した場合もアプリで最新の選考状況を確認する仕組みとなっているため、停止中の進捗照会については警察招募組の案内を参照する。</p>\n<p>採用システムを運営する組織は、アカウントの復旧に加え、登録情報や選考記録の変更有無を確認し、応募者との連絡経路を確保しておくことが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.info.gov.hk/gia/general/202612/31/P2026123100709.htm\" rel=\"noopener\">香港特別行政区政府：香港警察招募Appのサイバーセキュリティ事案（12月31日）</a></li><li><a href=\"https://www.police.gov.hk/ppp_en/15_recruit/rec_app.html\" rel=\"noopener\">香港警務処：HKPF Recruit公式案内</a></li><li><a href=\"https://www.police.gov.hk/offbeat120/police-introduction/53_police-recruitment-app.html\" rel=\"noopener\">香港警務処：HKPF Recruitの機能紹介（2025年11月14日）</a></li><li><a href=\"https://www.police.gov.hk/ppp_en/15_recruit/how_to_apply.html\" rel=\"noopener\">香港警務処：採用応募方法</a></li></ul>"
+  },
+  {
+   "id": "20270101-015",
+   "title": "Vimでテキストを開くだけでコマンド実行のおそれ　年末の6件の修正、Linux配布版も確認を",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Vimは12月27日に6件の脆弱性を修正した。中でも端末版のファイル内設定に起因するCVE-2026-160591はCVSS 8.5で、利用者が不審なテキストを開くだけでOSコマンドが実行されるおそれがある。",
+   "tags": [
+    "\"Vim\"",
+    "\"Linux\"",
+    "\"CVE-2026-160591\"",
+    "\"CVE-2026-160592\"",
+    "\"脆弱性\""
+   ],
+   "sources": [
+    {
+     "name": "Vimメンテナー：12月27日の6件の修正告知",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/27/2"
+    },
+    {
+     "name": "Vim：CVE-2026-160591",
+     "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+    },
+    {
+     "name": "Vim：CVE-2026-160592",
+     "url": "https://github.com/vim/vim/security/advisories/GHSA-jjw7-3x6c-rj82"
+    },
+    {
+     "name": "香港中文大学ITSC：12月29日の注意喚起",
+     "url": "https://www.itsc.cuhk.edu.hk/all-it/information-security/information-security-alerts/vim-os-command-injection-vulnerabilities-cve-2026-160591-cve-2026-160592/"
+    },
+    {
+     "name": "Ubuntu：CVE-2026-160591",
+     "url": "https://ubuntu.com/security/CVE-2026-160591"
+    },
+    {
+     "name": "Ubuntu：CVE-2026-160592",
+     "url": "https://ubuntu.com/security/CVE-2026-160592"
+    },
+    {
+     "name": "Debian：CVE-2026-160591",
+     "url": "https://security-tracker.debian.org/tracker/CVE-2026-160591"
+    },
+    {
+     "name": "Debian：CVE-2026-160592",
+     "url": "https://security-tracker.debian.org/tracker/CVE-2026-160592"
+    },
+    {
+     "name": "CVE Program：CVE-2026-160591（CNA・CISA ADP）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160591.json"
+    },
+    {
+     "name": "CVE Program：CVE-2026-160592（CNA・CISA ADP）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160592.json"
+    }
+   ],
+   "created_at": "2027-01-01T13:00:14+09:00",
+   "updated_at": "2027-01-01T13:00:14+09:00",
+   "published_at": "2027-01-01T14:48:47+09:00",
+   "html": "<p>LinuxやmacOSなどで利用されるテキストエディターVimの開発チームは2026年12月27日、6件の脆弱性を修正したと発表した。特に深刻度が高いCVE-2026-160591（CVSS v4.0：8.5）では、細工されたテキストファイルを端末版Vimで開くだけで、利用者の権限によるOSコマンド実行につながるおそれがある。香港中文大学も29日、学内のシステム管理者に更新を呼びかけた。</p>\n<h2 id=\"ファイルの表示・探索処理に潜む2つの弱点\">ファイルの表示・探索処理に潜む2つの弱点</h2>\n<p>Vimには、ファイル内に記された設定を読み込んでインデント幅などを変更するmodelineという機能がある。CVE-2026-160591は、この機能で変更できる端末のキー入力に関する設定の制限が不十分だったことに起因する。端末から自動的に返される応答が意図しない操作として解釈され、コマンドの実行につながる。通常ユーザーの標準設定にも影響し、modelineを厳格に制限する設定だけでは防げない。GUI版は対象外である。</p>\n<p>もう一つのCVE-2026-160592（CVSS v4.0：5.7）は、Unix系OSでファイルを探索する際、ディレクトリー名をOSのシェルに渡す処理の不備である。信頼できないリポジトリや展開済みのアーカイブ内のファイルをVimで開いたり、移動したりした際にコマンドが実行されるおそれがある。modelineの無効化ではこの問題を防げない。</p>\n<p>両脆弱性とも実行時の利用者権限が影響範囲となる。例えば開発者の端末で悪用されれば、その利用者が読み書きできるソースコード、設定ファイル、認証情報などが危険にさらされる。CISAの12月29日付の評価では、両件とも実際の悪用は確認されていない。</p>\n<h2 id=\"修正版とパッケージの更新状況\">修正版とパッケージの更新状況</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>CVE</th><th>修正版（開発元）</th></tr></thead><tbody><tr><td>CVE-2026-160591</td><td>9.2.1608</td></tr><tr><td>CVE-2026-160592</td><td>9.2.1609</td></tr></tbody></table></div>\n<p>同日の発表にはRubyファイルやファイル管理機能netrwなどに関する別の4件の修正も含まれる。開発元から直接導入している場合は、今回の6件をすべて修正した9.2.1611以降へ更新する。</p>\n<p>Linuxディストリビューションから導入している場合、配布元が旧バージョンに修正を適用することもあるため、各社のセキュリティ情報とパッケージの修正状況を確認する。1月1日確認時点でDebian 12・13は上記2件とも影響ありとされている。UbuntuではCVE-2026-160591は評価中、CVE-2026-160592は24.04 LTSと22.04 LTSで影響ありとされている。</p>\n<p>更新までの間は、取得元不明のファイルやリポジトリを業務端末のVimで開くことを避ける。modelineの無効化はCVE-2026-160591の一部経路を遮断するが、別の制限処理にも不備があるため修正が必要となる。管理者権限の利用を最小限にし、開発・運用端末に加え、サーバーに導入されたVimも更新対象に含める。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.openwall.com/lists/oss-security/2026/12/27/2\" rel=\"noopener\">Vimメンテナー：12月27日の6件の修正告知</a></li><li><a href=\"https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh\" rel=\"noopener\">Vim：CVE-2026-160591</a></li><li><a href=\"https://github.com/vim/vim/security/advisories/GHSA-jjw7-3x6c-rj82\" rel=\"noopener\">Vim：CVE-2026-160592</a></li><li><a href=\"https://www.itsc.cuhk.edu.hk/all-it/information-security/information-security-alerts/vim-os-command-injection-vulnerabilities-cve-2026-160591-cve-2026-160592/\" rel=\"noopener\">香港中文大学ITSC：12月29日の注意喚起</a></li><li><a href=\"https://ubuntu.com/security/CVE-2026-160591\" rel=\"noopener\">Ubuntu：CVE-2026-160591</a></li><li><a href=\"https://ubuntu.com/security/CVE-2026-160592\" rel=\"noopener\">Ubuntu：CVE-2026-160592</a></li><li><a href=\"https://security-tracker.debian.org/tracker/CVE-2026-160591\" rel=\"noopener\">Debian：CVE-2026-160591</a></li><li><a href=\"https://security-tracker.debian.org/tracker/CVE-2026-160592\" rel=\"noopener\">Debian：CVE-2026-160592</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160591.json\" rel=\"noopener\">CVE Program：CVE-2026-160591（CNA・CISA ADP）</a></li><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/160xxx/CVE-2026-160592.json\" rel=\"noopener\">CVE Program：CVE-2026-160592（CNA・CISA ADP）</a></li></ul>"
+  },
+  {
+   "id": "20270101-016",
+   "title": "Foxit管理コンソールから顧客の連携認証情報が流出　Entra IDの75テナントで不正認証を確認",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Foxitは管理コンソールの顧客間アクセス制御の不備により、SAML SSOやEntra IDのディレクトリ同期に使う認証情報が取得されたと発表した。Huntressの初期調査では100テナントへの試行、75テナントでの不正認証成功を確認した。",
+   "tags": [
+    "\"Foxit\"",
+    "\"Microsoft Entra ID\"",
+    "\"SaaS\"",
+    "\"認証情報\"",
+    "\"不正アクセス\""
+   ],
+   "sources": [
+    {
+     "name": "Foxit：12月31日公式発表（Business Wire配信・StreetInsider掲載）",
+     "url": "https://new.streetinsider.com/Business%2BWire/Foxit%2BProvides%2BNotice%2Bof%2BCoordinated%2BCyberattack%2BAffecting%2BFoxit%2BSystems/27531783.html"
+    },
+    {
+     "name": "Huntress：12月31日観測・対応報告",
+     "url": "https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit"
+    },
+    {
+     "name": "Microsoft：サービスプリンシパルのサインインログ",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-service-principal-sign-ins"
+    },
+    {
+     "name": "Microsoft：アプリケーションのサインイン無効化",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal"
+    },
+    {
+     "name": "Microsoft：アプリケーションIDの保護と侵害時の対応",
+     "url": "https://learn.microsoft.com/en-us/security/saf/scenarios/minimize-damage/ai-enabled-attacks-secure-app-identities"
+    }
+   ],
+   "created_at": "2027-01-01T14:01:09+09:00",
+   "updated_at": "2027-01-01T14:01:09+09:00",
+   "published_at": "2027-01-01T14:48:47+09:00",
+   "html": "<p>PDF関連製品を提供するFoxitは2026年12月31日（米国時間）、法人向けの管理コンソール「Foxit Admin Console」へのサイバー攻撃を公表した。顧客ごとに分離されるべき連携設定へのアクセス制御に不備があり、SAMLによるシングルサインオン（SSO）の認証情報や、Microsoft Entra IDのディレクトリ同期に使われる一部のクライアントシークレットが取得された。連携先のEntra IDでも不正なサインインが確認されている。</p>\n<h2 id=\"顧客側のクラウドにも及んだ影響\">顧客側のクラウドにも及んだ影響</h2>\n<p>Foxitは12月29日に管理コンソールの異常を検知し、11月24日の偵察活動との関連を確認した。30日に緊急修正を適用し、内部システムへのアクセス制限や一部の認証情報の更新を進めている。顧客自身のFoxit Admin Consoleへ直接サインインされた証拠は現時点で見つかっていない。影響顧客数は公表されていない。</p>\n<p>一方、セキュリティ事業者Huntressは、12月31日16時ごろから16時34分まで（日本時間）、Foxitと連携する複数のEntra ID環境でクライアントシークレットを使った不正認証を観測した。初期調査では100テナントに対する試行のうち、75テナントでサインインに成功していた。その後の調査でさらに対象が見つかっており、総数は確定していない。</p>\n<p>Huntressによると、攻撃者はMicrosoft Graphのほか、Azure Resource Manager、Key Vault、Storage、Exchange Onlineなどへのアクセストークンを要求していた。実際に何の情報が閲覧・取得されたかは確認中である。</p>\n<h2 id=\"連携アプリに与えた権限が被害範囲を左右する\">連携アプリに与えた権限が被害範囲を左右する</h2>\n<p>クライアントシークレットはアプリケーション自身が認証を受けるための秘密情報である。利用者がログインしていない状態でも、アプリに事前に付与された権限でクラウド上のサービスにアクセスできる。</p>\n<p>ディレクトリの読み取り権限があれば、従業員やグループ、その所属関係などの情報が対象となる。メールやAzureリソースの操作権限まで付与している環境では、調査すべき範囲はさらに広がる。企業側では、一般利用者のサインイン履歴に加え、アプリケーション用のサービスプリンシパルのサインイン履歴を調べる必要がある。</p>\n<h2 id=\"顧客側で必要な対応\">顧客側で必要な対応</h2>\n<p>Foxitはディレクトリ同期を利用する顧客に、不審な活動の有無にかかわらず同期用シークレットを削除し、同社が安全性を確認するまで再発行・同期再開を控えるよう求めている。影響が疑われるアプリは一時停止し、次の点を確認する。</p>\n<ul><li>サービスプリンシパルのサインインログから、Huntressが報告したIPアドレス（149.88.98.71）や通常と異なる接続元、認証先へのアクセスを調べる。</li><li>アプリに付与されたAPI権限、Entra IDの管理ロール、Azureのロール割り当て、Key Vaultのアクセス権を棚卸しする。メールや書き込み権限を持つ場合は優先調査する。</li><li>Entra ID監査ログ、収集済みのMicrosoft Graphアクティビティログ、Azureの操作ログを保全し、認証情報の追加や権限変更、データアクセスの痕跡を確認する。</li></ul>\n<p>SAML SSOの連携設定についても、IDプロバイダーの管理者と影響のある認証情報を確認することが必要である。ディレクトリ同期とSSOは別の連携であるため、それぞれの認証情報と再開条件を管理する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://new.streetinsider.com/Business%2BWire/Foxit%2BProvides%2BNotice%2Bof%2BCoordinated%2BCyberattack%2BAffecting%2BFoxit%2BSystems/27531783.html\" rel=\"noopener\">Foxit：12月31日公式発表（Business Wire配信・StreetInsider掲載）</a></li><li><a href=\"https://support.huntress.io/hc/en-us/articles/59151618217235-2026-December-Foxit\" rel=\"noopener\">Huntress：12月31日観測・対応報告</a></li><li><a href=\"https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-service-principal-sign-ins\" rel=\"noopener\">Microsoft：サービスプリンシパルのサインインログ</a></li><li><a href=\"https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal\" rel=\"noopener\">Microsoft：アプリケーションのサインイン無効化</a></li><li><a href=\"https://learn.microsoft.com/en-us/security/saf/scenarios/minimize-damage/ai-enabled-attacks-secure-app-identities\" rel=\"noopener\">Microsoft：アプリケーションIDの保護と侵害時の対応</a></li></ul>"
+  },
   {
    "id": "20270101-010",
    "title": "Citrix NetScalerの認証回避を悪用、94接続先で不正セッション取得　修正公開から4カ月後も被害",

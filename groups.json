@@ -7745,6 +7745,56 @@
   ]
  },
  {
+  "name": "osiris",
+  "total": 20,
+  "first_seen": "2025-12-18",
+  "last_seen": "2027-01-01",
+  "top_countries": [
+   [
+    "US",
+    12
+   ],
+   [
+    "DE",
+    2
+   ],
+   [
+    "PH",
+    1
+   ],
+   [
+    "GB",
+    1
+   ],
+   [
+    "TW",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Healthcare",
+    4
+   ],
+   [
+    "Manufacturing",
+    3
+   ],
+   [
+    "Technology",
+    2
+   ],
+   [
+    "Professional Services",
+    2
+   ],
+   [
+    "Education",
+    2
+   ]
+  ]
+ },
+ {
   "name": "helix",
   "total": 20,
   "first_seen": "2026-08-07",
@@ -8004,56 +8054,6 @@
    ],
    [
     "Technology",
-    2
-   ]
-  ]
- },
- {
-  "name": "osiris",
-  "total": 19,
-  "first_seen": "2025-12-18",
-  "last_seen": "2027-01-01",
-  "top_countries": [
-   [
-    "US",
-    11
-   ],
-   [
-    "DE",
-    2
-   ],
-   [
-    "PH",
-    1
-   ],
-   [
-    "GB",
-    1
-   ],
-   [
-    "TW",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Healthcare",
-    4
-   ],
-   [
-    "Manufacturing",
-    3
-   ],
-   [
-    "Technology",
-    2
-   ],
-   [
-    "Professional Services",
-    2
-   ],
-   [
-    "Energy & Utilities",
     2
    ]
   ]
