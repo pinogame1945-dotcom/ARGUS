@@ -9056,6 +9056,56 @@
   ]
  },
  {
+  "name": "h4x0r laab",
+  "total": 14,
+  "first_seen": "2026-12-04",
+  "last_seen": "2027-01-02",
+  "top_countries": [
+   [
+    "GB",
+    2
+   ],
+   [
+    "IT",
+    2
+   ],
+   [
+    "DE",
+    2
+   ],
+   [
+    "US",
+    1
+   ],
+   [
+    "FR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Retail & E-Commerce",
+    4
+   ],
+   [
+    "Hospitality",
+    4
+   ],
+   [
+    "Other",
+    3
+   ],
+   [
+    "Not Found",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "booba team",
   "total": 14,
   "first_seen": "2026-12-14",
@@ -9214,56 +9264,6 @@
    ],
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "h4x0r laab",
-  "total": 13,
-  "first_seen": "2026-12-04",
-  "last_seen": "2027-01-02",
-  "top_countries": [
-   [
-    "GB",
-    2
-   ],
-   [
-    "IT",
-    2
-   ],
-   [
-    "DE",
-    2
-   ],
-   [
-    "US",
-    1
-   ],
-   [
-    "FR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Hospitality",
-    4
-   ],
-   [
-    "Retail & E-Commerce",
-    3
-   ],
-   [
-    "Other",
-    3
-   ],
-   [
-    "Not Found",
-    2
-   ],
-   [
-    "Financial Services",
     1
    ]
   ]

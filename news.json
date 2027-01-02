@@ -1,7 +1,142 @@
 {
- "generated_at": "2027-01-02T05:45:14.958999+00:00",
- "total": 281,
+ "generated_at": "2027-01-02T08:45:06.438652+00:00",
+ "total": 284,
  "articles": [
+  {
+   "id": "20270102-017",
+   "title": "IoT管理基盤ThingsBoard Cloudで機密情報流出　保存された認証情報と暗号鍵が窃取される",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ThingsBoardは1月1日、米国リージョンの顧客データが窃取されたと発表した。一部の外部連携用シークレットと暗号鍵、デバイス資格情報、AI関連データが含まれ、発行元サービスでの失効・交換が必要である。",
+   "tags": [
+    "iot",
+    "cloud",
+    "credentials",
+    "incident"
+   ],
+   "sources": [
+    {
+     "name": "ThingsBoard：セキュリティインシデント公表（1月1日）",
+     "url": "https://thingsboard.io/blog/thingsboard-cloud-security-incident/"
+    },
+    {
+     "name": "ThingsBoard Cloud：Secrets Storage",
+     "url": "https://thingsboard.io/docs/paas/user-guide/security/secrets-storage/"
+    },
+    {
+     "name": "ThingsBoard Cloud：IoT機器の接続ガイド",
+     "url": "https://thingsboard.io/docs/paas/user-guide/connectivity-guide/"
+    },
+    {
+     "name": "ThingsBoard Cloud：監査ログ",
+     "url": "https://thingsboard.io/docs/paas/user-guide/security/audit-log/"
+    },
+    {
+     "name": "ThingsBoard：監査ログの記録対象",
+     "url": "https://thingsboard.io/docs/pe/user-guide/security/audit-log/"
+    }
+   ],
+   "created_at": "2027-01-02T15:04:02+09:00",
+   "updated_at": "2027-01-02T15:04:02+09:00",
+   "published_at": "2027-01-02T17:44:33+09:00",
+   "html": "<p>IoT機器やセンサーの管理サービスを提供するThingsBoardは2027年1月1日、ThingsBoard Cloudの米国リージョンで顧客データが第三者に窃取されたと発表した。顧客が保存していた外部連携の認証情報の一部と、それを保護する暗号鍵も流出した。利用企業にはクラウド上の設定だけでなく、認証情報の発行元や接続機器での対応が求められる。</p>\n<h2 id=\"機器の資格情報-AIの会話内容も被害に\">機器の資格情報、AIの会話内容も被害に</h2>\n<p>同社は2026年12月31日17時ごろ（UTC）に攻撃を発見し、封じ込めに着手した。最後に把握した不正な活動は同日19時18分である。今回確認された窃取データは次の通りである。</p>\n<ul><li>一部顧客のSecrets Storageに保存された機密情報と、それを保護する暗号鍵</li><li>一部のデバイス認証情報</li><li>一部のAIアシスタントの会話とAIサービスのログ</li></ul>\n<p>米国リージョンのデータベースにも不正アクセスが及んでおり、利用者の氏名やメールアドレス、パスワードのハッシュ、二要素認証設定、APIキー、機器データなどが読み取られた可能性がある。顧客データの改変を示す兆候は確認されておらず、読み取られた範囲や影響件数の調査が続く。</p>\n<p>EUリージョンでは内部監視システムまで到達されたものの、顧客データベースやシークレットへのアクセスは確認されていない。同社によると顧客データの窃取はなく、自社環境にインストールして運用するThingsBoardも今回の事案の対象外である。</p>\n<h2 id=\"外部サービスと機器の認証情報を交換\">外部サービスと機器の認証情報を交換</h2>\n<p>ThingsBoardのSecrets Storageは外部システムとの連携に用いるAPIキーやパスワードなどを一元管理する機能である。管理画面上で参照するシークレットを更新すると、複数の連携設定に反映できる仕組みを備える。</p>\n<p>今回、米国リージョンではこの保存情報と暗号鍵がともに窃取された。開発元は該当する情報を漏えいしたものとして扱い、米国リージョンの利用者全体に以下の対応を求めている。</p>\n<ul><li>AWSやGitHub、メール・SMS配信など、連携先で既存の資格情報を失効させ、新しい情報に差し替える。</li><li>デバイス用トークンや認証情報を交換する。業務上重要な機器から優先して対応する。</li><li>ThingsBoardのパスワードとAPIキーを更新し、二要素認証を設定する。既に認証アプリや復旧コードを利用している場合も再設定する。</li><li>12月31日以降のユーザー管理、監査ログ、外部連携先の活動を調べる。AIの会話やGitリポジトリに資格情報を記載していた場合も対応対象に含める。</li></ul>\n<p>機器の認証情報の交換では、通信に必要な情報を更新してから、古い資格情報の失効と機器の再接続を確認する。監査ログはユーザー操作の調査に役立つが、機器から送信されたテレメトリーや自動処理の活動は別の記録で確認する必要がある。</p>\n<p>同社は攻撃経路の遮断、両リージョンへのセキュリティ更新、内部資格情報と暗号鍵の交換を行った。両リージョンのレポート機能は予防的に停止しており、米国のAIアシスタントは再開済みである。次回の公表は1月10日までを予定している。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://thingsboard.io/blog/thingsboard-cloud-security-incident/\" rel=\"noopener\">ThingsBoard：セキュリティインシデント公表（1月1日）</a></li><li><a href=\"https://thingsboard.io/docs/paas/user-guide/security/secrets-storage/\" rel=\"noopener\">ThingsBoard Cloud：Secrets Storage</a></li><li><a href=\"https://thingsboard.io/docs/paas/user-guide/connectivity-guide/\" rel=\"noopener\">ThingsBoard Cloud：IoT機器の接続ガイド</a></li><li><a href=\"https://thingsboard.io/docs/paas/user-guide/security/audit-log/\" rel=\"noopener\">ThingsBoard Cloud：監査ログ</a></li><li><a href=\"https://thingsboard.io/docs/pe/user-guide/security/audit-log/\" rel=\"noopener\">ThingsBoard：監査ログの記録対象</a></li></ul>"
+  },
+  {
+   "id": "20270102-018",
+   "title": "請求書処理サービスBaswareで取引先の口座情報などが流出　利用企業は支払い停止や確認強化",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Baswareへの侵入で請求書や取引先の銀行口座情報が流出した。複数の利用企業が支払いの一時停止や振込先の確認強化を実施している。",
+   "tags": [
+    "Basware",
+    "サプライチェーン",
+    "情報漏えい",
+    "不正送金"
+   ],
+   "sources": [
+    {
+     "name": "Basware：顧客向けFAQ（12月27日版、JCDecaux公式ページから案内）",
+     "url": "https://go.fluxym.com/hubfs/Basware%20Customer%20FAQ%20and%20Update.pdf"
+    },
+    {
+     "name": "BASF：取引先向け通知（12月30日更新）",
+     "url": "https://www.basf.com/global/en/who-we-are/organization/suppliers-and-partners/accounts-payable/basware"
+    },
+    {
+     "name": "Huhtamaki：取引先への支払い一時停止",
+     "url": "https://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/"
+    },
+    {
+     "name": "Metsähallitus：12月29日の続報",
+     "url": "https://www.metsa.fi/tiedotteet/baswareen-kohdistunut-tietomurto-ei-edellyta-toimenpiteita-metsahallituksen-toimittajilta/"
+    },
+    {
+     "name": "JCDecaux：12月30日の通知",
+     "url": "https://www.jcdecaux.com/security-incident-affecting-basware"
+    },
+    {
+     "name": "Peab：12月30日更新のFAQ",
+     "url": "https://www.peab.com/news/security-incident-at-peabs-service-provider-basware/"
+    },
+    {
+     "name": "Metsä Group：12月29日の通知",
+     "url": "https://www.metsagroup.com/news-and-publications/news/2026/precautionary-measures-following-baswares-cybersecurity-incident-may-cause-minor-delays-in-payments/"
+    }
+   ],
+   "created_at": "2027-01-02T16:00:15+09:00",
+   "updated_at": "2027-01-02T16:00:15+09:00",
+   "published_at": "2027-01-02T17:44:33+09:00",
+   "html": "<p>企業の購買・請求書処理を支援するBaswareで不正アクセスが発生し、取引先情報や請求書、金融情報が外部に持ち出された。利用企業のBASFやHuhtamaki、JCDecauxなどが取引先に注意を呼び掛けている。支払いを再開する企業の間でも、口座情報の確認や不正送金防止策が重視されている。</p>\n<h2 id=\"侵入は12月15日から\">侵入は12月15日から</h2>\n<p>Baswareが2026年12月27日付の顧客向けFAQで示した経緯によると、不正アクセスは15日に始まり、21日に発覚した。同社は影響を受けたシステムを停止し、侵入に使われた脆弱性の修正、不正な変更の復元、認証情報と鍵の交換を実施した。22日にはシステムを復旧した。侵入経路の詳細は調査中である。</p>\n<p>顧客ごとの影響調査では、持ち出されたデータや変更されたデータを種類別に件数で報告している。流出の対象には構造化された請求書データに加え、PDFやスキャン画像、添付書類が含まれる場合がある。</p>\n<p>フィンランドの国有地を管理するMetsähallitusは29日、発注・請求書情報、取引先の連絡先と銀行口座情報、利用者の個人情報が影響を受けたと発表した。同組織が利用するシステムは28日に再開した。</p>\n<h2 id=\"支払いを止めた企業と継続した企業\">支払いを止めた企業と継続した企業</h2>\n<p>包装資材メーカーのHuhtamakiは、Basware経由の取引先への支払いを一時停止した。取引先の銀行口座情報や請求書情報などの流出が判明したためで、不正送金を防ぐ措置を確認した後に再開するとしている。</p>\n<p>BASFは30日、振込先口座の確認手続きを強化し、請求書処理や支払いが遅れる可能性を取引先に伝えた。広告大手JCDecauxは同日、15日から22日14時30分（中央欧州時間）までに提出された請求書に影響範囲を絞り込んだと説明した。従来の不正防止手続きを維持し、請求書の処理と支払いを継続する方針である。</p>\n<p>建設会社Peabは26日から通常運用に戻った一方、Metsä Groupは29日時点でBaswareとの接続を停止していた。サービス提供元の復旧後も、各社は独自の安全確認を進めている。</p>\n<h2 id=\"復旧時に確認すべきこと\">復旧時に確認すべきこと</h2>\n<p>Baswareは顧客に、ERPなど他システムとの連携で使うパスワードの変更を推奨している。また、12月15日以降に変更された取引先の銀行口座情報は、支払い前に信頼できる連絡経路で再確認するよう求めている。</p>\n<p>企業の経理部門と情報システム部門は、次の作業を分担して進めたい。</p>\n<ul><li>取引先マスターの更新履歴を確認し、変更申請・承認記録と照合する。</li><li>口座の変更依頼は既知の電話番号や担当者を通じて確認する。</li><li>請求書の受信・承認・支払いの各段階で滞留した取引を把握し、二重処理を防ぐ。</li><li>ERPとの連携認証情報を交換し、接続先や連携権限を確認してから再接続する。</li></ul>\n<p>今回のような会計関連サービスでの情報流出は、利用企業だけでなく、その取引先にも影響が及ぶ。委託先から障害や侵害の連絡を受けた際、システム担当者に加えて経理・購買担当者にも情報が届く連絡体制が重要となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://go.fluxym.com/hubfs/Basware%20Customer%20FAQ%20and%20Update.pdf\" rel=\"noopener\">Basware：顧客向けFAQ（12月27日版、JCDecaux公式ページから案内）</a></li><li><a href=\"https://www.basf.com/global/en/who-we-are/organization/suppliers-and-partners/accounts-payable/basware\" rel=\"noopener\">BASF：取引先向け通知（12月30日更新）</a></li><li><a href=\"https://www.huhtamaki.com/en/highlights/recent/cybersecurity-incident-at-service-provider-basware-related-supplier-payments-temporarily-paused/\" rel=\"noopener\">Huhtamaki：取引先への支払い一時停止</a></li><li><a href=\"https://www.metsa.fi/tiedotteet/baswareen-kohdistunut-tietomurto-ei-edellyta-toimenpiteita-metsahallituksen-toimittajilta/\" rel=\"noopener\">Metsähallitus：12月29日の続報</a></li><li><a href=\"https://www.jcdecaux.com/security-incident-affecting-basware\" rel=\"noopener\">JCDecaux：12月30日の通知</a></li><li><a href=\"https://www.peab.com/news/security-incident-at-peabs-service-provider-basware/\" rel=\"noopener\">Peab：12月30日更新のFAQ</a></li><li><a href=\"https://www.metsagroup.com/news-and-publications/news/2026/precautionary-measures-following-baswares-cybersecurity-incident-may-cause-minor-delays-in-payments/\" rel=\"noopener\">Metsä Group：12月29日の通知</a></li></ul>"
+  },
+  {
+   "id": "20270102-019",
+   "title": "Foxit、約1万1000組織のサインオン設定に漏えいのおそれ　電子署名920アカウントへの不正アクセスも確認",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Foxitが1月1日時点の調査結果を公表した。約4500〜5000組織でID基盤との連携認証情報が流出した可能性があり、電子署名サービスとFoxit Accountにも影響が拡大している。",
+   "tags": [
+    "Foxit",
+    "電子署名",
+    "SaaS",
+    "認証情報",
+    "不正アクセス"
+   ],
+   "sources": [
+    {
+     "name": "Foxit：1月1日時点の調査結果（Business Wire配信）",
+     "url": "https://www.sttinfo.fi/tiedote/72624725/foxit-provides-update-on-cybersecurity-incident-investigation-identifies-additional-affected-services?publisherId=58763726"
+    },
+    {
+     "name": "Foxit：セキュリティ勧告",
+     "url": "https://www.foxit.com/support/security-advisories/"
+    },
+    {
+     "name": "Foxit：eSign APIの概要",
+     "url": "https://app.developer-api.foxit.com/reference/tag/esign-api-overview"
+    },
+    {
+     "name": "Foxit：eSign API製品資料",
+     "url": "https://www.foxit.com/api/software-vendor/"
+    },
+    {
+     "name": "Foxit：サービス状況",
+     "url": "https://status.foxit.com/history/inci_EjaXR3OZucx42A"
+    }
+   ],
+   "created_at": "2027-01-02T17:00:14+09:00",
+   "updated_at": "2027-01-02T17:00:14+09:00",
+   "published_at": "2027-01-02T17:44:33+09:00",
+   "html": "<p>PDF関連製品を提供するFoxitは、2027年1月1日時点のサイバー攻撃の調査結果を公表した。法人向け管理コンソールで、約1万1000組織のサインオン設定情報が閲覧された可能性がある。そのうち約4500〜5000組織では、連携するID基盤の認証情報が流出したおそれがあるという。電子署名サービスとFoxit Accountにも新たな被害が判明し、封じ込めが続いている。</p>\n<h2 id=\"Microsoft以外のID基盤にも影響\">Microsoft以外のID基盤にも影響</h2>\n<p>2026年12月31日の第一報では、顧客間のアクセス制御に不備があったFoxit Admin Consoleから、SAML SSOの認証情報やMicrosoft Entra IDの同期用クライアントシークレットが取得されたことが判明していた。</p>\n<p>今回の続報では、Microsoftに加えてGoogle、Oktaなどとの連携に使われる認証情報も影響範囲に含まれることが明らかになった。顧客側の少なくとも114組織から、認証情報の不正利用またはその試行が報告されている。</p>\n<h2 id=\"電子署名とアカウントへの被害\">電子署名とアカウントへの被害</h2>\n<p>電子署名サービスFoxit eSignでは、920アカウントへの不正アクセスが確認された。このうち約889件は試用アカウントである。社内テスト用アカウントから52件の文書が不正にダウンロードされたことも判明した。これらの文書に顧客情報は含まれていなかったとFoxitは説明している。</p>\n<p>一部のAPI認証情報が実際に不正利用されたことも確認されており、顧客文書への追加のアクセスやAPIキーの流出範囲を調べている。eSignのAPIは文書の登録や署名依頼、処理済み文書の取得などを業務システムから行う機能を備えている。</p>\n<p>Foxit Accountでは顧客のメールアドレスと一部のサインイントークンへの不正アクセスが確認された。影響アカウント数は未確定で、同社はトークンの無効化を進めている。社内システムでも従業員情報や認証情報が保存された環境への不正アクセスが判明した。</p>\n<h2 id=\"利用形態別に認証情報を交換する\">利用形態別に認証情報を交換する</h2>\n<p>Foxitは今回の続報で、次の対応を呼び掛けている。</p>\n<ul><li>管理コンソール：Entra IDのディレクトリ同期用シークレットは旧・再発行分を含め削除し、安全性の確認まで同期の再開を控える。SAML、Google、Oktaなどの連携についても影響を受けた認証情報を失効させる。</li><li>Foxit Account・eSign：各アカウントのパスワードを変更し、利用可能な環境では多要素認証を有効にする。共通パスワードを使っていた他サービスでも変更する。</li><li>eSign API：既存のAPIキーとアクセストークンを交換する。影響のある連携は停止し、Foxitと安全な再接続方法を確認する。</li></ul>\n<p>企業の管理者は、SSOとディレクトリ同期、電子署名APIを別々の連携として棚卸しし、それぞれの認証履歴や文書の閲覧・ダウンロード記録を保全することが重要である。電子契約の管理担当者とも情報を共有し、影響のあるアカウントが取り扱っていた文書の種類や業務上の重要度を確認する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.sttinfo.fi/tiedote/72624725/foxit-provides-update-on-cybersecurity-incident-investigation-identifies-additional-affected-services?publisherId=58763726\" rel=\"noopener\">Foxit：1月1日時点の調査結果（Business Wire配信）</a></li><li><a href=\"https://www.foxit.com/support/security-advisories/\" rel=\"noopener\">Foxit：セキュリティ勧告</a></li><li><a href=\"https://app.developer-api.foxit.com/reference/tag/esign-api-overview\" rel=\"noopener\">Foxit：eSign APIの概要</a></li><li><a href=\"https://www.foxit.com/api/software-vendor/\" rel=\"noopener\">Foxit：eSign API製品資料</a></li><li><a href=\"https://status.foxit.com/history/inci_EjaXR3OZucx42A\" rel=\"noopener\">Foxit：サービス状況</a></li></ul>"
+  },
   {
    "id": "20270102-013",
    "title": "IVRy、不正ログインで営業先の個人情報4665件も漏えい　侵害指標を公開",
