@@ -1,7 +1,86 @@
 {
- "generated_at": "2027-01-02T11:44:18.717939+00:00",
- "total": 286,
+ "generated_at": "2027-01-02T14:46:34.395768+00:00",
+ "total": 288,
  "articles": [
+  {
+   "id": "20270102-023",
+   "title": "物流大手キューネ・アンド・ナーゲルで不正なデータアクセス　業務は継続、影響範囲を調査",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "国際物流大手Kuehne+Nagelは1月1日、不正なデータアクセスを確認したと発表した。事案を封じ込め、サービスは通常稼働しているという。情報の外部流出の有無を含め調査中だ。",
+   "tags": [
+    "不正アクセス",
+    "物流",
+    "サプライチェーン"
+   ],
+   "sources": [
+    {
+     "name": "Kuehne+Nagel：1月1日の公式発表",
+     "url": "https://newsroom.kuehne-nagel.com/statement-on-contained-unauthorised-third-party-data-access/"
+    },
+    {
+     "name": "キューネ・アンド・ナーゲル：日本向け事業案内",
+     "url": "https://www.kuehne-nagel.com/jp"
+    },
+    {
+     "name": "キューネ・アンド・ナーゲル：myKNの出荷管理機能",
+     "url": "https://www.kuehne-nagel.com/jp/digital-services/mykn"
+    },
+    {
+     "name": "キューネ・アンド・ナーゲル：配送プランナーガイド",
+     "url": "https://www.kuehne-nagel.com/jp/digital-services/mykn/delivery-planner"
+    }
+   ],
+   "created_at": "2027-01-02T21:00:45+09:00",
+   "updated_at": "2027-01-02T21:00:45+09:00",
+   "published_at": "2027-01-02T23:45:46+09:00",
+   "html": "<p>スイスの国際物流大手キューネ・アンド・ナーゲル（Kuehne+Nagel）は1月1日、第三者による不正なデータアクセスがあったと発表した。事案は封じ込め済みで、業務やサービスは通常どおり稼働しているという。情報が外部に流出した可能性を含め、影響範囲を調査している。</p>\n<h2 id=\"対象システムや流出情報は調査中\">対象システムや流出情報は調査中</h2>\n<p>同社は個人情報保護当局と法執行機関に報告した。発表では、侵入経路、発生期間、アクセスを受けたシステム、データの種類や件数を明らかにしていない。</p>\n<p>同グループは世界約100カ国で約1300拠点を展開し、日本でも航空・海上・陸上輸送や通関、倉庫管理などを提供している。顧客向けの貨物管理基盤「myKN」では、輸送経路・貨物の見積もりや予約、追跡、輸送・商業書類の確認、他システムとのデータ連携が可能である。配送日時や場所の変更依頼も扱う。今回の発表でmyKN自体への侵害は特定されていない。</p>\n<h2 id=\"利用企業は物流・決済の変更依頼に注意\">利用企業は物流・決済の変更依頼に注意</h2>\n<p>取引企業は物流委託先に渡している情報とシステム連携を把握し、自社に関係するデータの有無、対象期間、必要な対処について契約窓口を通じて確認したい。配送先や請求先、振込口座などの変更依頼が届いた場合は、既存の連絡先で依頼者を確認する。物流部門と経理部門、情報セキュリティ担当で事案情報を共有し、既存の注文記録や配送・支払いの変更履歴を照合することも重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://newsroom.kuehne-nagel.com/statement-on-contained-unauthorised-third-party-data-access/\" rel=\"noopener\">Kuehne+Nagel：1月1日の公式発表</a></li><li><a href=\"https://www.kuehne-nagel.com/jp\" rel=\"noopener\">キューネ・アンド・ナーゲル：日本向け事業案内</a></li><li><a href=\"https://www.kuehne-nagel.com/jp/digital-services/mykn\" rel=\"noopener\">キューネ・アンド・ナーゲル：myKNの出荷管理機能</a></li><li><a href=\"https://www.kuehne-nagel.com/jp/digital-services/mykn/delivery-planner\" rel=\"noopener\">キューネ・アンド・ナーゲル：配送プランナーガイド</a></li></ul>"
+  },
+  {
+   "id": "20270102-025",
+   "title": "豪クイーンズランド大学、偽ITサポートで窃取された1万4861件が公開　Teamsの外部通話を制限",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "豪州のクイーンズランド大学は1月1日、TeamsでIT担当者を装った攻撃者が取得した1万4861件の記録が公開されたと発表した。職員・学生の情報が含まれ、大学は外部ユーザーとの直接のチャットや通話を制限した。",
+   "tags": [
+    "Microsoft Teams",
+    "ソーシャルエンジニアリング",
+    "情報漏えい",
+    "大学"
+   ],
+   "sources": [
+    {
+     "name": "クイーンズランド大学：インシデント対応状況（1月1日更新）",
+     "url": "https://about.uq.edu.au/safety-and-security/incident-response"
+    },
+    {
+     "name": "クイーンズランド大学：偽ITサポートへの注意喚起",
+     "url": "https://my.uq.edu.au/information-and-services/information-technology/cyber-security/cyber-security-uq/fake-it-support-scams"
+    },
+    {
+     "name": "豪州サイバーセキュリティセンター：偽ITサポートの通話に関する警告（12月10日）",
+     "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls"
+    },
+    {
+     "name": "Microsoft Learn：外部アクセスの管理",
+     "url": "https://learn.microsoft.com/en-us/microsoftteams/trusted-organizations-external-meetings-chat"
+    },
+    {
+     "name": "Microsoft Learn：外部アクセスとゲストアクセス",
+     "url": "https://learn.microsoft.com/en-us/microsoftteams/communicate-with-users-from-other-organizations"
+    }
+   ],
+   "created_at": "2027-01-02T23:01:46+09:00",
+   "updated_at": "2027-01-02T23:01:46+09:00",
+   "published_at": "2027-01-02T23:45:46+09:00",
+   "html": "<p>豪州のクイーンズランド大学は1月1日、TeamsでIT担当者を装った攻撃者が取得した1万4861件の記録が公開されたと発表した。職員・学生の情報が含まれ、大学は外部ユーザーとの直接のチャットや通話を制限した。</p>\n<h2 id=\"職員1人のアカウントから情報が流出\">職員1人のアカウントから情報が流出</h2>\n<p>大学によると、攻撃者はMicrosoft Teamsの通話で大学のIT部門を名乗り、職員のアカウントへの不正アクセスに成功した。2026年12月24日の報告時点で対象アカウントは保護済みで、他のアカウントや学内システムへの影響を示す証拠は見つかっていなかった。その後、外部の専門家が1月1日に窃取データの公開を確認した。</p>\n<p>流出資料の初期調査で、氏名や学内ID、学内の安全管理に関する報告書、学生の予防接種記録、過去の職員給与を含む財務資料などが見つかった。1万4861件は窃取された記録の数であり、影響を受ける人数は調査中である。</p>\n<h2 id=\"外部との連絡手段を絞り-共同作業は維持\">外部との連絡手段を絞り、共同作業は維持</h2>\n<p>大学はTeamsで学外ユーザーと職員が新規に直接チャットしたり通話したりする機能を双方向で制限した。一方、予定された学外関係者との会議、Teams Phoneによる外線電話、既に付与されているSharePointやTeamsチャネルのアクセス権は維持している。</p>\n<p>豪州サイバーセキュリティセンター（ACSC）は2026年12月10日にも、TeamsでIT担当者を装って従業員に接触する事案への警戒を促した。別の観測事例では、接触から情報窃取まで10分未満だったという。従業員が突然の遠隔サポートを求められた場合、正式な窓口を通じて依頼の真偽を確かめる運用を推奨している。</p>\n<h2 id=\"自社のTeams設定とサポート手順を確認\">自社のTeams設定とサポート手順を確認</h2>\n<p>Microsoftの管理者向け資料によると、Teamsの外部アクセスは通信相手の組織ドメインを許可・拒否する設定や、組織管理下にないアカウントとのやり取りを制限する設定で管理できる。利用者ごとのポリシーも設定可能である。外部連携の必要性を業務ごとに洗い出し、必要な相手や利用者に限定するとよい。ゲストアクセスや匿名の会議参加は別の設定であるため、併せて確認する。</p>\n<p>ITサポートの本人確認を利用者の判断だけに任せず、正式な窓口への確認、遠隔操作ソフトウェアの許可制、疑わしい通話の報告をルールとして定める。ACSCはMicrosoft 365やSharePoint、OneDriveにおける異常なダウンロードの監視と、認証基盤・Microsoft 365の監査ログの保全も推奨している。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://about.uq.edu.au/safety-and-security/incident-response\" rel=\"noopener\">クイーンズランド大学：インシデント対応状況（1月1日更新）</a></li><li><a href=\"https://my.uq.edu.au/information-and-services/information-technology/cyber-security/cyber-security-uq/fake-it-support-scams\" rel=\"noopener\">クイーンズランド大学：偽ITサポートへの注意喚起</a></li><li><a href=\"https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls\" rel=\"noopener\">豪州サイバーセキュリティセンター：偽ITサポートの通話に関する警告（12月10日）</a></li><li><a href=\"https://learn.microsoft.com/en-us/microsoftteams/trusted-organizations-external-meetings-chat\" rel=\"noopener\">Microsoft Learn：外部アクセスの管理</a></li><li><a href=\"https://learn.microsoft.com/en-us/microsoftteams/communicate-with-users-from-other-organizations\" rel=\"noopener\">Microsoft Learn：外部アクセスとゲストアクセス</a></li></ul>"
+  },
   {
    "id": "20270102-020",
    "title": "検索基盤Meilisearch Cloudでマスターキー流出　全プロジェクトを書き込み制限、APIキーの再発行も必要",

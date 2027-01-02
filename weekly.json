@@ -1,9 +1,9 @@
 {
  "label": "週間",
  "days": 7,
- "current_total": 291,
+ "current_total": 292,
  "previous_total": 476,
- "change_pct": -38.9,
+ "change_pct": -38.7,
  "change_note": null,
  "group_ranking": [
   {
@@ -111,13 +111,13 @@
    "diff": 6
   },
   {
-   "name": "blackledger",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nullset",
+   "name": "blackledger",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -147,24 +147,24 @@
    "diff": 3
   },
   {
-   "name": "payoutsking",
-   "current": 5,
-   "previous": 2,
-   "diff": 3
-  },
-  {
    "name": "m3rx",
    "current": 3,
    "previous": 0,
+   "diff": 3
+  },
+  {
+   "name": "payoutsking",
+   "current": 5,
+   "previous": 2,
    "diff": 3
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 25,
+   "current": 26,
    "previous": 11,
-   "diff": 14
+   "diff": 15
   },
   {
    "name": "MX",
@@ -209,7 +209,7 @@
    "diff": 2
   },
   {
-   "name": "Trinidad and Tobago",
+   "name": "Sweden",
    "current": 1,
    "previous": 0,
    "diff": 1
@@ -235,13 +235,13 @@
    "diff": 4
   },
   {
-   "name": "Software Development",
+   "name": "Automotive",
    "current": 0,
    "previous": 1,
    "diff": -1
   },
   {
-   "name": "Automotive",
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
@@ -265,21 +265,21 @@
    "diff": -7
   },
   {
-   "name": "不明",
+   "name": "Energy & Utilities",
    "current": 8,
+   "previous": 16,
+   "diff": -8
+  },
+  {
+   "name": "不明",
+   "current": 7,
    "previous": 15,
-   "diff": -7
+   "diff": -8
   },
   {
    "name": "Hospitality",
    "current": 9,
    "previous": 18,
-   "diff": -9
-  },
-  {
-   "name": "Energy & Utilities",
-   "current": 7,
-   "previous": 16,
    "diff": -9
   }
  ],

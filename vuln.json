@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:44:17.129011+00:00",
+ "generated_at": "2027-01-02T14:46:32.720881+00:00",
  "total": 1883,
  "recent_7d": 16,
  "items": [
@@ -130,7 +130,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
    "ransomware": "Unknown",
-   "epss": 0.06258,
+   "epss": 0.06489,
    "summary_ja": "Validator Nu.Validatorのコード生成制御の不備により、認証なしのリモート攻撃者がチェッカーのWebサービスへ悪意のあるスキーマを送り、サービス実行ユーザーの権限で任意のコマンドを実行できる脆弱性。"
   },
   {
@@ -143,7 +143,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
    "ransomware": "Unknown",
-   "epss": 0.02113,
+   "epss": 0.02401,
    "summary_ja": "pluginsGLPI GenericObjectのオブジェクト種別名の処理におけるコード生成制御の不備により、オブジェクト種別を更新できる認証済みユーザーが生成されるロケールファイルへPHPコードを注入し、Webサーバーの権限で任意のコードを実行できる脆弱性。別の認可の弱点と組み合わせて認証なしのリモートコード実行に至る悪用が確認されている。"
   },
   {
@@ -156,7 +156,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
    "ransomware": "Unknown",
-   "epss": 0.69753,
+   "epss": 0.70535,
    "summary_ja": "Teclib GLPIのpluginimage.send.phpエンドポイントにおける外部からアクセス可能なファイル・ディレクトリの脆弱性により、認証なしのリモート攻撃者が細工したパラメータでファイルディレクトリを保護する.htaccessを削除し、ログやユーザーセッションなどの機密ファイルが露出して管理者セッション資格情報が盗まれるおそれがある。"
   },
   {
@@ -169,7 +169,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
    "ransomware": "Unknown",
-   "epss": null,
+   "epss": 0.02265,
    "summary_ja": "CAREL boss監視装置における弱い資格情報の使用により、Web管理インターフェースへアクセスできるリモート攻撃者が組み込み特権アカウントの推測可能な資格情報を使って管理者アクセスを取得し、監視データの露出や設定値・スケジュール・アラームの変更により冷蔵・空調監視が妨害されるおそれがある。"
   },
   {
@@ -273,7 +273,7 @@
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
    "ransomware": "Unknown",
-   "epss": 0.03327,
+   "epss": 0.08344,
    "summary_ja": "ServiceNow AI Platformで外部入力によるクラス・コード選択（安全でないリフレクション）が可能で、認証なしのリモート攻撃者がスクリプトのサンドボックス制限を回避し、対象インスタンス上で任意のコードを実行できる脆弱性。"
   },
   {
