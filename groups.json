@@ -2386,6 +2386,56 @@
   ]
  },
  {
+  "name": "payoutsking",
+  "total": 133,
+  "first_seen": "2025-07-07",
+  "last_seen": "2027-01-02",
+  "top_countries": [
+   [
+    "US",
+    88
+   ],
+   [
+    "DE",
+    15
+   ],
+   [
+    "GB",
+    11
+   ],
+   [
+    "IT",
+    5
+   ],
+   [
+    "FR",
+    3
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Not Found",
+    53
+   ],
+   [
+    "Manufacturing",
+    28
+   ],
+   [
+    "Professional Services",
+    11
+   ],
+   [
+    "Technology",
+    10
+   ],
+   [
+    "Healthcare",
+    7
+   ]
+  ]
+ },
+ {
   "name": "direwolf",
   "total": 129,
   "first_seen": "2025-07-08",
@@ -2432,56 +2482,6 @@
    [
     "Financial Services",
     11
-   ]
-  ]
- },
- {
-  "name": "payoutsking",
-  "total": 128,
-  "first_seen": "2025-07-07",
-  "last_seen": "2026-12-21",
-  "top_countries": [
-   [
-    "US",
-    82
-   ],
-   [
-    "DE",
-    15
-   ],
-   [
-    "GB",
-    9
-   ],
-   [
-    "IT",
-    5
-   ],
-   [
-    "FR",
-    3
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Not Found",
-    46
-   ],
-   [
-    "Manufacturing",
-    28
-   ],
-   [
-    "Professional Services",
-    11
-   ],
-   [
-    "Technology",
-    10
-   ],
-   [
-    "Healthcare",
-    7
    ]
   ]
  },
@@ -5413,36 +5413,10 @@
   ]
  },
  {
-  "name": "revil",
-  "total": 41,
-  "first_seen": "2021-09-09",
-  "last_seen": "2022-11-28",
-  "top_countries": [
-   [
-    "US",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Legal",
-    1
-   ],
-   [
-    "Manufacturing",
-    1
-   ],
-   [
-    "Education",
-    1
-   ]
-  ]
- },
- {
   "name": "majinahanashi",
-  "total": 41,
+  "total": 42,
   "first_seen": "2026-08-12",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-02",
   "top_countries": [
    [
     "IT",
@@ -5450,7 +5424,7 @@
    ],
    [
     "US",
-    5
+    6
    ],
    [
     "DE",
@@ -5485,6 +5459,32 @@
    [
     "Not Found",
     3
+   ]
+  ]
+ },
+ {
+  "name": "revil",
+  "total": 41,
+  "first_seen": "2021-09-09",
+  "last_seen": "2022-11-28",
+  "top_countries": [
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Legal",
+    1
+   ],
+   [
+    "Manufacturing",
+    1
+   ],
+   [
+    "Education",
+    1
    ]
   ]
  },

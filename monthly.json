@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2154,
+ "current_total": 2160,
  "previous_total": 1334,
- "change_pct": 61.5,
+ "change_pct": 61.9,
  "change_note": null,
  "group_ranking": [
   {
@@ -117,13 +117,13 @@
    "diff": 29
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -153,7 +153,7 @@
    "diff": 17
   },
   {
-   "name": "redpipe",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 573,
+   "current": 570,
    "previous": 164,
-   "diff": 409
+   "diff": 406
   },
   {
    "name": "USA",
@@ -174,9 +174,9 @@
   },
   {
    "name": "GB",
-   "current": 89,
+   "current": 91,
    "previous": 46,
-   "diff": 43
+   "diff": 45
   },
   {
    "name": "Germany",
@@ -224,15 +224,15 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 476,
+   "current": 472,
    "previous": 1,
-   "diff": 475
+   "diff": 471
   },
   {
    "name": "Not Found",
-   "current": 188,
+   "current": 195,
    "previous": 110,
-   "diff": 78
+   "diff": 85
   },
   {
    "name": "Government & Defense",
@@ -248,9 +248,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 113,
+   "current": 114,
    "previous": 78,
-   "diff": 35
+   "diff": 36
   },
   {
    "name": "Retail & E-Commerce",
@@ -266,9 +266,9 @@
   },
   {
    "name": "Transportation",
-   "current": 64,
+   "current": 66,
    "previous": 42,
-   "diff": 22
+   "diff": 24
   },
   {
    "name": "Agriculture and Food Production",

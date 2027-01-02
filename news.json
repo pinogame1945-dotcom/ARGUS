@@ -1,7 +1,82 @@
 {
- "generated_at": "2027-01-02T10:30:01.268552+00:00",
- "total": 284,
+ "generated_at": "2027-01-02T11:44:18.717939+00:00",
+ "total": 286,
  "articles": [
+  {
+   "id": "20270102-020",
+   "title": "検索基盤Meilisearch Cloudでマスターキー流出　全プロジェクトを書き込み制限、APIキーの再発行も必要",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "Meilisearchは2026年12月31日、クラウド検索基盤のマスターキーが窃取されたと公表した。検索機能は維持しつつ書き込みを制限しており、利用企業にはマスターキーの交換と、それに伴うAPIキーやアプリケーション設定の更新が求められる。",
+   "tags": [
+    "cloud",
+    "credentials",
+    "search",
+    "incident"
+   ],
+   "sources": [
+    {
+     "name": "Meilisearch Cloud：セキュリティ事案（12月31日）",
+     "url": "https://status.meilisearch.com/en/incident/1171339?mp=true"
+    },
+    {
+     "name": "Meilisearch：マスターキーとAPIキー",
+     "url": "https://www.meilisearch.com/docs/resources/self_hosting/security/master_api_keys"
+    },
+    {
+     "name": "Meilisearch：マスターキーの再設定",
+     "url": "https://www.meilisearch.com/docs/resources/self_hosting/security/resetting_master_key"
+    },
+    {
+     "name": "Meilisearch Cloud：Vercelとの連携",
+     "url": "https://www.meilisearch.com/docs/getting_started/integrations/vercel"
+    },
+    {
+     "name": "Meilisearch：マルチテナントと検索トークン",
+     "url": "https://www.meilisearch.com/docs/capabilities/security/getting_started"
+    },
+    {
+     "name": "Meilisearch：テナントトークンの仕様",
+     "url": "https://www.meilisearch.com/docs/capabilities/security/advanced/tenant_token_payload"
+    }
+   ],
+   "created_at": "2027-01-02T18:00:16+09:00",
+   "updated_at": "2027-01-02T18:00:16+09:00",
+   "published_at": "2027-01-02T20:43:33+09:00",
+   "html": "<p>Webサイトや業務アプリケーションに検索機能を提供するMeilisearchは、2026年12月31日18時59分（UTC、日本時間1月1日3時59分）にセキュリティ事案を公表した。社内システムへの不正アクセスにより、クラウドサービスのプロジェクトを管理するマスターキーを含むデータが窃取された。日本を含む各リージョンのサービスに影響が及んでいる。</p>\n<h2 id=\"検索は継続-データや設定の更新を停止\">検索は継続、データや設定の更新を停止</h2>\n<p>同社は侵入元を特定し、不正アクセスを遮断したと報告している。被害拡大を防ぐため、全プロジェクトを読み取り専用とする措置を開始した。利用者による検索は継続できる一方、検索対象となる文書の追加・更新や設定変更は制限される。1月2日時点で調査は継続しており、窃取されたキーの数や顧客の検索データに対する不正アクセスの範囲は公表されていない。</p>\n<p>Meilisearchのマスターキーは、検索専用のAPIキーとは異なり、検索基盤全体の管理権限を持つ。企業が複数の顧客向けに検索サービスを提供する場合、通常は検索トークンなどで閲覧できるデータを制限する。マスターキーの流出は、こうしたアクセス制御を管理する側の認証情報が侵害されたことを意味する。検索対象に社内文書や顧客情報を含む企業では、検索インデックスに保存されていた情報を対象に影響調査を進める必要がある。</p>\n<h2 id=\"キー交換は検索アプリケーションにも影響\">キー交換は検索アプリケーションにも影響</h2>\n<p>書き込み機能を復旧するにはマスターキーの交換が必要である。クラウド版の利用企業は、管理画面などの正規のサポート経路を通じて対応する。</p>\n<p>公式ドキュメントでは、マスターキーを再設定すると従来のAPIキーがすべて無効になり、クラウド版では標準のAPIキーが再生成されると説明している。このため、データ登録を行うバックエンドだけでなく、フロントエンドの検索機能や、検索トークンを発行するアプリケーションにも対応が及ぶ。</p>\n<ul><li>アプリケーション、バッチ処理、CI/CD、外部サービスに設定されたMeilisearch用のキーを棚卸しする。</li><li>独自に作成していたAPIキーを必要な権限で再発行し、検索・文書登録・テナント別アクセス制御を確認する。</li><li>書き込み停止中に登録できなかったデータを把握し、復旧後に元のデータと検索インデックスを照合する。ECサイトであれば価格や在庫情報の反映遅延にも注意する。</li></ul>\n<p>Vercelとの連携機能などでは、APIキーが環境変数に設定される。公式ガイドによると、キーの変更後は利用企業が環境変数を更新し、必要な再デプロイを行う仕組みである。復旧時には、キーを利用している各サービスの動作確認まで計画に含めたい。</p>\n<p>一方、同社は検索用のベクトル生成に使用するOpenAIなど外部プロバイダーのAPIキーについて、今回の流出対象から除外している。交換対象となるMeilisearchのAPIキーと、外部サービスの認証情報を区別して対応することが重要である。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://status.meilisearch.com/en/incident/1171339?mp=true\" rel=\"noopener\">Meilisearch Cloud：セキュリティ事案（12月31日）</a></li><li><a href=\"https://www.meilisearch.com/docs/resources/self_hosting/security/master_api_keys\" rel=\"noopener\">Meilisearch：マスターキーとAPIキー</a></li><li><a href=\"https://www.meilisearch.com/docs/resources/self_hosting/security/resetting_master_key\" rel=\"noopener\">Meilisearch：マスターキーの再設定</a></li><li><a href=\"https://www.meilisearch.com/docs/getting_started/integrations/vercel\" rel=\"noopener\">Meilisearch Cloud：Vercelとの連携</a></li><li><a href=\"https://www.meilisearch.com/docs/capabilities/security/getting_started\" rel=\"noopener\">Meilisearch：マルチテナントと検索トークン</a></li><li><a href=\"https://www.meilisearch.com/docs/capabilities/security/advanced/tenant_token_payload\" rel=\"noopener\">Meilisearch：テナントトークンの仕様</a></li></ul>"
+  },
+  {
+   "id": "20270102-022",
+   "title": "京都宇治土産.com、延べ2万5589人の情報漏えいのおそれ　贈答品の配送先情報も調査対象",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "宇治商工会議所の通販サイトで不正アクセスが確認された。会員登録情報は2012年以降、注文情報は2019年以降が対象となり、電話・FAXを含む新規注文を停止している。",
+   "tags": [
+    "不正アクセス",
+    "個人情報漏えい",
+    "EC"
+   ],
+   "sources": [
+    {
+     "name": "宇治商工会議所：京都宇治土産.com 不正アクセス第一報",
+     "url": "https://www.ujimiyage.com/news/01.html"
+    },
+    {
+     "name": "京都宇治土産.com：利用者への案内・FAQ",
+     "url": "https://www.ujimiyage.com/"
+    }
+   ],
+   "created_at": "2027-01-02T20:02:44+09:00",
+   "updated_at": "2027-01-02T20:02:44+09:00",
+   "published_at": "2027-01-02T20:43:33+09:00",
+   "html": "<p>宇治商工会議所は2026年12月28日、運営する通販サイト「京都宇治土産.com」が不正アクセスを受け、延べ2万5589人の顧客情報が漏えいした可能性があると発表した。会員登録時の情報に加え、注文者や贈答品の配送先に関する情報も調査対象に含まれる。サイトは12月19日から停止している。</p>\n<h2 id=\"約14年分の会員登録情報が対象\">約14年分の会員登録情報が対象</h2>\n<p>商工会議所は12月19日、システムの運用を委託している会社から不正アクセスの報告を受け、サイトへの接続を遮断した。専門機関と原因や影響範囲を調べており、侵入経路は公表されていない。</p>\n<p>調査対象として示されたデータの範囲は次のとおりである。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>データの種類</th><th>対象期間</th></tr></thead><tbody><tr><td>会員登録情報</td><td>2012年4月23日～2026年12月4日</td></tr><tr><td>注文情報</td><td>2019年8月21日～2026年12月5日10時22分</td></tr></tbody></table></div>\n<p>会員IDや氏名、住所、電話番号、メールアドレスのほか、購入した商品や購入額、自由入力欄の内容が対象となる。注文時に指定された差出人・届け先の氏名、住所、電話番号も含まれる可能性があり、会員登録をせずに商品を購入した人も対象である。</p>\n<p>商工会議所はカード番号全桁、有効期限、セキュリティコードを保有していないと説明している。12月28日時点でパスワードの漏えいのおそれや情報の悪用による二次被害は確認されておらず、決済への影響についても調査を続けている。</p>\n<h2 id=\"新規受注は電話・FAXも停止\">新規受注は電話・FAXも停止</h2>\n<p>既に受け付けた注文の発送は順次進めている。一方、電話やFAX、請求書払いによるものも含め、新規受注を停止した。公式サイトでは再開時期を明らかにしておらず、発送済みの注文については発送案内に記載された配送業者の問い合わせ番号で確認するよう案内している。</p>\n<p>対象顧客へのメール連絡は12月28日から開始した。個人情報保護委員会や警察への報告も行っている。専用の問い合わせ窓口は1月3日までは毎日、1月4日から29日までは土日祝日を除き対応する。</p>\n<h2 id=\"注文者以外の情報も管理対象となる\">注文者以外の情報も管理対象となる</h2>\n<p>通販サイトの情報管理では、会員情報や決済情報だけでなく、注文時に入力された第三者の情報も確認対象となる。本件では会員登録情報の対象期間が約14年に及ぶ。EC事業者は、退会済み会員の情報、過去の注文履歴、配送先情報などについても保存目的と保存期間を整理し、必要なくなったデータの削除を運用に組み込むことが重要である。</p>\n<p>利用者は、商品や配送先を把握した第三者からの連絡にも注意したい。配送や支払いに関する連絡を受けた場合は、メールやSMSのリンクを使わず、公式サイトや既存の注文確認メールから確認する。商工会議所は、他サービスで同じパスワードを使用している場合には変更を呼びかけている。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://www.ujimiyage.com/news/01.html\" rel=\"noopener\">宇治商工会議所：京都宇治土産.com 不正アクセス第一報</a></li><li><a href=\"https://www.ujimiyage.com/\" rel=\"noopener\">京都宇治土産.com：利用者への案内・FAQ</a></li></ul>"
+  },
   {
    "id": "20270102-017",
    "title": "IoT管理基盤ThingsBoard Cloudで機密情報流出　保存された認証情報と暗号鍵が窃取される",
