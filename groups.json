@@ -12253,6 +12253,32 @@
   ]
  },
  {
+  "name": "cuckleaks",
+  "total": 3,
+  "first_seen": "2026-12-30",
+  "last_seen": "2027-01-02",
+  "top_countries": [
+   [
+    "USA",
+    2
+   ],
+   [
+    "US",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Financial Services",
+    2
+   ],
+   [
+    "Retail & E-Commerce",
+    1
+   ]
+  ]
+ },
+ {
   "name": "ragnarok",
   "total": 2,
   "first_seen": "2021-09-09",
@@ -12612,28 +12638,6 @@
    ],
    [
     "Professional Services",
-    1
-   ]
-  ]
- },
- {
-  "name": "cuckleaks",
-  "total": 2,
-  "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
-  "top_countries": [
-   [
-    "USA",
-    2
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Retail & E-Commerce",
-    1
-   ],
-   [
-    "Financial Services",
     1
    ]
   ]

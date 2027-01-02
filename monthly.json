@@ -1,7 +1,7 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2150,
+ "current_total": 2151,
  "previous_total": 1334,
  "change_pct": 61.2,
  "change_note": null,
@@ -153,7 +153,7 @@
    "diff": 17
   },
   {
-   "name": "gorgona",
+   "name": "red john",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -248,9 +248,9 @@
   },
   {
    "name": "Financial Services",
-   "current": 112,
+   "current": 113,
    "previous": 78,
-   "diff": 34
+   "diff": 35
   },
   {
    "name": "Healthcare",
