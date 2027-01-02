@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2153,
+ "current_total": 2154,
  "previous_total": 1334,
- "change_pct": 61.4,
+ "change_pct": 61.5,
  "change_note": null,
  "group_ranking": [
   {
@@ -117,13 +117,13 @@
    "diff": 29
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -153,7 +153,7 @@
    "diff": 17
   },
   {
-   "name": "gorgona",
+   "name": "redpipe",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -162,9 +162,9 @@
  "country_bias": [
   {
    "name": "不明",
-   "current": 572,
+   "current": 573,
    "previous": 164,
-   "diff": 408
+   "diff": 409
   },
   {
    "name": "USA",
@@ -230,9 +230,9 @@
   },
   {
    "name": "Not Found",
-   "current": 187,
+   "current": 188,
    "previous": 110,
-   "diff": 77
+   "diff": 78
   },
   {
    "name": "Government & Defense",

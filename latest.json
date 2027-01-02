@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:44:52.813964+00:00",
+ "generated_at": "2027-01-02T10:29:36.567990+00:00",
  "by_day_14d": [
   {
    "date": "2026-12-20",
@@ -55,7 +55,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 5
+   "count": 6
   }
  ],
  "active_groups_7d": [
@@ -81,7 +81,7 @@
   },
   {
    "name": "redpipe",
-   "count": 15
+   "count": 16
   },
   {
    "name": "thegentlemen",
