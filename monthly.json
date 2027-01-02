@@ -117,13 +117,13 @@
    "diff": 29
   },
   {
-   "name": "memory hole",
+   "name": "ven0m",
    "current": 25,
    "previous": 0,
    "diff": 25
   },
   {
-   "name": "ven0m",
+   "name": "memory hole",
    "current": 25,
    "previous": 0,
    "diff": 25
@@ -153,7 +153,7 @@
    "diff": 17
   },
   {
-   "name": "red john",
+   "name": "gorgona",
    "current": 16,
    "previous": 0,
    "diff": 16
@@ -191,15 +191,15 @@
    "diff": 26
   },
   {
-   "name": "CH",
-   "current": 39,
-   "previous": 15,
-   "diff": 24
-  },
-  {
    "name": "Brazil",
    "current": 24,
    "previous": 0,
+   "diff": 24
+  },
+  {
+   "name": "CH",
+   "current": 39,
+   "previous": 15,
    "diff": 24
   },
   {
@@ -209,13 +209,13 @@
    "diff": 23
   },
   {
-   "name": "China",
+   "name": "Canada",
    "current": 18,
    "previous": 0,
    "diff": 18
   },
   {
-   "name": "Canada",
+   "name": "China",
    "current": 18,
    "previous": 0,
    "diff": 18

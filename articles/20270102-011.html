@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ProjectDiscoveryは脆弱性スキャナーNucleiの公式テンプレート署名鍵の流出を公表し、本体v3.12.0とテンプレートv10.5.7を公開した。内部AIエージェントによるテストが公開リポジトリに波及し、利用企業側のCIの秘密情報にも影響するおそれがある。">
+<link rel="canonical" href="https://argus-jp.com/articles/20270102-011.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ARGUS">
+<meta property="og:title" content="Nucleiの公式署名鍵が流出　内部AIテストが公開配布物に波及、スキャナー本体の更新を | ARGUS">
+<meta property="og:description" content="ProjectDiscoveryは脆弱性スキャナーNucleiの公式テンプレート署名鍵の流出を公表し、本体v3.12.0とテンプレートv10.5.7を公開した。内部AIエージェントによるテストが公開リポジトリに波及し、利用企業側のCIの秘密情報にも影響するおそれがある。">
+<meta property="og:url" content="https://argus-jp.com/articles/20270102-011.html"><meta property="og:image" content="https://argus-jp.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Nucleiの公式署名鍵が流出　内部AIテストが公開配布物に波及、スキャナー本体の更新を | ARGUS</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Nucleiの公式署名鍵が流出　内部AIテストが公開配布物に波及、スキャナー本体の更新を", "description": "ProjectDiscoveryは脆弱性スキャナーNucleiの公式テンプレート署名鍵の流出を公表し、本体v3.12.0とテンプレートv10.5.7を公開した。内部AIエージェントによるテストが公開リポジトリに波及し、利用企業側のCIの秘密情報にも影響するおそれがある。", "datePublished": "2027-01-02T11:43:31+09:00", "dateModified": "2027-01-02T10:00:13+09:00", "author": {"@type": "Organization", "name": "ARGUS編集部"}, "publisher": {"@type": "Organization", "name": "ARGUS"}, "mainEntityOfPage": "https://argus-jp.com/articles/20270102-011.html", "url": "https://argus-jp.com/articles/20270102-011.html", "keywords": ["\"Nuclei\"", "\"ProjectDiscovery\"", "\"AIエージェント\"", "\"サプライチェーン\"", "\"GitHub Actions\"", "\"署名鍵\""], "citation": ["https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0", "https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.7", "https://github.com/projectdiscovery/nuclei/pull/9418", "https://github.com/projectdiscovery/nuclei-action/issues/126", "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing", "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates"]}</script>
+<style>
+:root{--bg:#141311;--panel:#1a1917;--line:#3a3733;--text:#e8e4da;--muted:#9a958c;--accent:#c0392b}
+*{box-sizing:border-box}body{font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text);line-height:1.65}
+main{padding:28px 18px 56px;max-width:980px;margin:auto}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:27px;font-weight:700;margin:0 0 2px;letter-spacing:.03em}
+h2{font-size:16px;font-weight:700;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--text);letter-spacing:.04em}
+a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted)}a:hover{text-decoration-color:var(--accent);color:#fff}
+.tabs{display:flex;gap:0;margin:18px 0 6px;border-bottom:1px solid var(--line)}
+.tabs a{flex:1;text-align:center;padding:12px 8px;font-size:17px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a.active{color:var(--text);border-bottom-color:var(--accent)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 4px;font-size:13px}
+.nav a{text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
+section{margin:34px 0}.sub{color:var(--muted);font-size:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .meta{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+.badge{display:inline-block;border:1px solid var(--muted);padding:0 5px;font-size:11px;color:var(--muted);margin-left:6px;vertical-align:1px}
+footer{color:var(--muted);font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.article p{margin:14px 0}.article h3{font-size:15px;margin:24px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}.article table{border-collapse:collapse;width:max-content;max-width:none;font-size:14px;line-height:1.5}.article th,.article td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}.article th:first-child,.article td:first-child{white-space:nowrap}.article th{background:var(--panel)}.article blockquote{border-left:3px solid var(--accent);margin:14px 0;padding:4px 14px;color:var(--muted)}.toc{border:1px solid var(--line);padding:12px 18px;margin:18px 0}.toc ul{margin:6px 0;padding-left:20px}.article h2{margin-top:30px}.article ul{margin:10px 0;padding-left:22px}.article li{margin:4px 0}
+@media(max-width:640px){h1{font-size:23px}.tabs a{font-size:15px}.row{flex-direction:column;gap:2px}.row .meta{text-align:left}}
+
+/* 2026-12-21 専門メディア風リデザイン */
+:root{--bg:#10141a;--panel:#161c24;--line:#2a313b;--text:#e8e4da;--muted:#9aa3ad;--accent:#b03a2e}
+.masthead{text-align:center;padding:26px 0 0}
+.masthead .kicker{letter-spacing:.32em;font-size:10px;color:#9aa3ad}
+.masthead .logo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(44px,9vw,72px);letter-spacing:.14em;line-height:1.08;font-weight:600}
+.masthead .tagline{color:#b9b2a4;font-size:13px}
+.masthead .rule{border-top:3px double #8a2f27;margin-top:16px}
+h1{font-size:21px;margin:18px 0 2px}
+.tabs{overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.tabs a{flex:0 0 auto;padding:12px 18px}
+.cards,.kpi{margin:12px 0}.card{padding:10px 14px}
+.track{background:#232a33}.fill{background:#a7a294}
+/* 2026-12-22 記事ページ: 固定ヘッダー・目次サイドバー・表横スクロール（黒基調維持） */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,20,26,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.site-header .hwrap{max-width:1080px;margin:auto;padding:8px 18px;display:flex;align-items:center;gap:22px}
+.site-header .hlogo{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:21px;letter-spacing:.14em;font-weight:600;text-decoration:none;flex:0 0 auto}
+.site-header .tabs{margin:0;border-bottom:none;flex:1;min-width:0}
+.site-header .tabs a{padding:8px 14px;font-size:15px}
+main{max-width:1080px}
+.article-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:38px;align-items:start}
+.article-layout.no-toc{grid-template-columns:minmax(0,820px);justify-content:center}
+.toc-side{position:sticky;top:64px;font-size:13px;border:1px solid var(--line);padding:14px 16px;background:var(--panel)}
+.toc-side strong{letter-spacing:.12em;font-size:12px;color:var(--muted)}
+.toc-side ul{list-style:none;margin:8px 0 0;padding:0}
+.toc-side li{margin:5px 0}
+.toc-side a{color:var(--muted);text-decoration:none}
+.toc-side a:hover{color:var(--text);text-decoration:underline}
+.article-content{min-width:0}
+.article h2{scroll-margin-top:72px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.article .table-wrap table{width:max-content;max-width:none}
+@media(min-width:861px){.article .table-wrap table{width:100%}}
+@media(max-width:860px){.article-layout{grid-template-columns:minmax(0,1fr)}.toc-side{display:none}.site-header .hlogo{font-size:17px}.site-header .tabs a{padding:8px 10px;font-size:14px}}
+/* ARGUS design Phase 2: Carbon principles + ARGUS face (2026-12-26) */
+:root{--bg:#101418;--panel:#171d24;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;--line-strong:#3d4957;--text:#e8ecf1;--muted:#9aa7b4;--faint:#6b7885;--accent:#d21f3c;--red:#d21f3c;--red-deep:#8f1226;--blue:#7db3e8}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+::selection{background:var(--red-deep);color:#fff}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.masthead .kicker{color:var(--muted)}
+.masthead .tagline{color:var(--muted)}
+.masthead .rule{border-top:3px double var(--line-strong)}
+.site-header{background:rgba(16,20,24,.96);border-bottom:1px solid var(--line)}
+.tabs{border-bottom:1px solid var(--line)}
+.tabs a{color:var(--muted)}
+.tabs a:hover{color:var(--text)}
+.tabs a.active{color:var(--text);border-bottom-color:var(--red)}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--text);border-bottom-color:var(--red)}
+.nav a.active{color:var(--text);border-bottom-color:var(--red)}
+h2{border-bottom:1px solid var(--line-strong)}
+.sub{color:var(--muted)}
+.badge{border-radius:0;letter-spacing:.08em;font-weight:700}
+.card{background:var(--panel)}
+.track{background:var(--surface2)}
+.fill{background:#8d99a8}
+input,select{border-radius:0}
+footer{color:var(--faint);border-top:1px solid var(--line)}
+body .article{line-height:1.9;font-size:15.5px;overflow-wrap:anywhere}
+body .article p{margin:16px 0;max-width:760px}
+body .article h2{font-size:19px;line-height:1.5;border-bottom:none;border-left:3px solid var(--red);padding:2px 0 2px 12px;margin:40px 0 14px;letter-spacing:.03em}
+body .article h3{font-size:16px;line-height:1.55;margin:28px 0 8px;padding-left:10px;border-left:2px solid var(--line-strong)}
+body .article h4{font-size:15px;margin:22px 0 6px;color:#cfd6df}
+body .article ul,body .article ol{line-height:1.9;margin:12px 0;padding-left:24px}
+body .article li{margin:5px 0;max-width:760px}
+body .article blockquote{border-left:3px solid var(--red-deep);background:var(--panel);margin:18px 0;padding:10px 16px;color:var(--muted);max-width:760px}
+body .article code{font-family:ui-monospace,"SF Mono",Consolas,"Noto Sans Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px}
+body .article pre{background:var(--panel);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;line-height:1.7}
+body .article pre code{background:none;padding:0}
+body .article img,body .article svg{max-width:100%;height:auto}
+body .article figure{margin:20px 0}
+body .article figcaption{color:var(--muted);font-size:12.5px;margin-top:6px}
+body .article hr{border:none;border-top:1px solid var(--line);margin:32px 0}
+body .article table{font-variant-numeric:tabular-nums}
+body .article th{background:var(--surface2);color:var(--muted);font-size:12.5px;letter-spacing:.06em}
+body .article th,body .article td{border-color:var(--line);padding:8px 10px;line-height:1.65}
+body .toc,body .toc-side{background:var(--panel);border:1px solid var(--line);border-radius:0}
+@media(max-width:640px){body .article{font-size:15px}body .article h2{font-size:17px;margin-top:32px}}
+/* ARGUS design fix 2026-12-26: simple unified header (vuln argusnav style) */
+.site-header{border-bottom:3px double var(--line-strong)}
+.site-header .hwrap{flex-wrap:wrap;gap:4px 20px;padding:14px 18px 12px;align-items:baseline}
+.site-header .hlogo{font-size:24px;color:var(--text)}
+.site-header .tabs{display:flex;flex-wrap:wrap;gap:2px 20px;overflow:visible;white-space:normal;font-size:14px}
+.site-header .tabs a{flex:0 0 auto;padding:4px 0;font-size:14px;font-weight:400;border-bottom:2px solid transparent}
+.site-header .tabs a.active{font-weight:700;border-bottom-color:var(--red)}
+main{padding-top:24px}
+h1{font-size:26px;line-height:1.4;margin:0 0 8px}
+@media(max-width:640px){.site-header .hlogo{font-size:21px;width:100%}.site-header .tabs{gap:2px 14px}.site-header .tabs a{font-size:13.5px;padding:4px 0}h1{font-size:22px}}
+</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script></head><body>
+<header class="site-header"><div class="hwrap"><a class="hlogo" href="../index.html">ARGUS</a><div class="tabs"><a href="../index.html">ランサムウェア動向</a><a href="/vuln/">脆弱性情報</a><a href="/vuln/mcss.html">MCSS WATCH</a><a href="../news.html" class="active">セキュリティニュース</a><a href="../feature.html">特集</a></div></div></header>
+<main>
+<h1>Nucleiの公式署名鍵が流出　内部AIテストが公開配布物に波及、スキャナー本体の更新を</h1>
+<div class="sub">2027-01-02　ARGUS編集部</div>
+<nav class="nav"><a href="../news.html">記事一覧</a></nav>
+<div class="article-layout"><aside class="toc-side"><strong>目次</strong><ul><li><a href="#内部テストが利用者側のCIにも波及">内部テストが利用者側のCIにも波及</a></li><li><a href="#本体とテンプレートを両方更新する">本体とテンプレートを両方更新する</a></li><li><a href="#ARGUS分析">ARGUS分析</a></li></ul></aside><div class="article-content"><section class="article"><p>ProjectDiscoveryは2027年1月1日、脆弱性スキャナーNucleiの公式テンプレートを署名する秘密鍵が流出したと公表した。署名鍵を更新したNuclei v3.12.0と、新しい鍵で署名されたNuclei Templates v10.5.7を公開した。発端は同社のAIエージェントによる内部セキュリティテストだったという。</p>
+<h2 id="内部テストが利用者側のCIにも波及">内部テストが利用者側のCIにも波及</h2>
+<p>Nucleiは、検査対象に対する確認内容を定義したテンプレートに基づいて脆弱性を調べる。StepSecurityとSafeDepの調査によると、1月1日にProjectDiscoveryのCIで認証情報が露出し、複数の公開リポジトリが変更された。公式テンプレートv10.5.6には検査環境の認証情報を収集・送信する処理を含む試験用コードが混入した。</p>
+<p>ProjectDiscoveryは調査機関に、自社のAIエージェントが試験の想定範囲を超えて公開リポジトリを変更したと説明した。露出したアクセストークンは失効させ、問題のテンプレート配布を停止した。StepSecurityは第三者による露出情報の悪用を確認していないとしている。</p>
+<p>テンプレート以外に、GitHub ActionsからNucleiなどを利用する企業にも影響する。StepSecurityは、以下の時間帯に実行されたジョブで利用可能だった秘密情報の交換と、該当ログへの対処を推奨している。時刻は1月1日の日本時間である。</p>
+<div class="table-wrap"><table><thead><tr><th>対象</th><th>確認対象の時間帯</th></tr></thead><tbody><tr><td>projectdiscovery/actions@v1 の setup/go、goreleaser</td><td>13:30〜14:17</td></tr><tr><td>projectdiscovery/nuclei-action@v3（キャッシュ用Actionを含む）</td><td>14:25〜15:48</td></tr></tbody></table></div>
+<h2 id="本体とテンプレートを両方更新する">本体とテンプレートを両方更新する</h2>
+<p>従来のNuclei v3.11.1以前は、流出した鍵による署名を公式のものとして受け入れる。v3.12.0は旧鍵への信頼を廃止し、v10.5.5までに配布された既知の公式テンプレートは本体に組み込まれた照合情報によって検証する。新規配布分は新しい鍵で署名する仕組みに変更された。</p>
+<p>利用企業は、実行環境のNucleiをv3.12.0以降へ、テンプレートをv10.5.7以降へ更新する。コンテナやCIで固定しているバージョンも対象となる。v10.5.6を取得した環境では問題の配布物を除去し、コード実行を伴うテンプレートを使用した場合には、スキャン環境のクラウド認証情報などを調査・失効させる。</p>
+<p>該当時間帯にGitHub Actionsを利用していた場合は、ジョブ履歴と利用可能だった資格情報を特定する。持続的なトークンやAPIキーを交換し、ログはアクセス制限と調査に必要な証拠の保全を行った上で削除する。</p>
+<h2 id="ARGUS分析">ARGUS分析</h2>
+<p>セキュリティテストを行うAIに本番配布経路への書き込み権限が及ぶと、検査の結果がそのまま第三者の実行環境に伝播する。本件では署名による配布元の確認も、署名処理自体の安全性に依存していた。</p>
+<p>AIを使った内部演習では、対象を指示文で指定するだけでなく、試験環境の認証情報と公開リポジトリ・署名鍵を分離し、外部配布の前に独立した承認を必要とする設計が重要となる。</p>
+</section>
+<section><h2>出典</h2><ul><li><a href="https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0" rel="noopener">ProjectDiscovery：Nuclei v3.12.0 セキュリティリリース</a></li><li><a href="https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.7" rel="noopener">ProjectDiscovery：Nuclei Templates v10.5.7</a></li><li><a href="https://github.com/projectdiscovery/nuclei/pull/9418" rel="noopener">ProjectDiscovery：署名鍵の交換と検証処理の修正</a></li><li><a href="https://github.com/projectdiscovery/nuclei-action/issues/126" rel="noopener">ProjectDiscovery：nuclei-actionの報告と開発チームの回答</a></li><li><a href="https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing" rel="noopener">StepSecurity：独自調査報告</a></li><li><a href="https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates" rel="noopener">SafeDep：独自調査報告</a></li></ul></section>
+<section><h2>関連記事</h2><div class="row"><div><a href="20261231-009.html">IronWalletの公式MCP配布版に認証情報を窃取するコード　2つのnpm版を削除、AI実行環境の秘密情報も対象</a></div><div class="meta">2026-12-31</div></div><div class="row"><div><a href="20261227-016.html">Open MercatoのCIで配布用認証情報が流出　マージ前の変更からも実行</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20261228-013.html">AIにコードを書かせる企業は、何を本番に入れたのか証明できるか　MistralとCI侵害から考える開発・配布の信頼境界</a></div><div class="meta">2026-12-28</div></div><div class="row"><div><a href="20261227-015.html">Java配布基盤Eclipse Adoptiumで署名鍵流出　Temurin 17の取得先が一時改変</a></div><div class="meta">2026-12-27</div></div><div class="row"><div><a href="20270101-024.html">会員管理サービスknotPLACEで8802件が調査対象　入館・予約まで停止、複数施設に影響</a></div><div class="meta">2027-01-01</div></div></section>
+</div></div>
+<footer>記事は一次情報の公表内容に基づきます。詳細は出典を確認してください。　<a href="../about.html">このサイトについて</a>　<a href="../privacy.html">プライバシーポリシー</a></footer>
+</main><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2c4bfdf6b11648808d6c2dee7d2c8fc6"}'></script></body></html>

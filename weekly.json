@@ -111,13 +111,13 @@
    "diff": 6
   },
   {
-   "name": "blackledger",
+   "name": "nullset",
    "current": 5,
    "previous": 0,
    "diff": 5
   },
   {
-   "name": "nullset",
+   "name": "blackledger",
    "current": 5,
    "previous": 0,
    "diff": 5
@@ -135,7 +135,7 @@
    "diff": 3
   },
   {
-   "name": "h4x0r laab",
+   "name": "m3rx",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -147,15 +147,15 @@
    "diff": 3
   },
   {
-   "name": "m3rx",
+   "name": "h4x0r laab",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "paradox",
-   "current": 5,
-   "previous": 3,
+   "name": "sub-rosa",
+   "current": 2,
+   "previous": 0,
    "diff": 2
   }
  ],
@@ -179,13 +179,13 @@
    "diff": 4
   },
   {
-   "name": "Cambodia",
+   "name": "JP",
    "current": 3,
    "previous": 0,
    "diff": 3
   },
   {
-   "name": "JP",
+   "name": "Cambodia",
    "current": 3,
    "previous": 0,
    "diff": 3
@@ -209,13 +209,13 @@
    "diff": 2
   },
   {
-   "name": "MC",
-   "current": 1,
-   "previous": 0,
+   "name": "Brazil",
+   "current": 4,
+   "previous": 3,
    "diff": 1
   },
   {
-   "name": "Costa Rica",
+   "name": "Sweden",
    "current": 1,
    "previous": 0,
    "diff": 1
@@ -235,12 +235,6 @@
    "diff": 1
   },
   {
-   "name": "Software Development",
-   "current": 0,
-   "previous": 1,
-   "diff": -1
-  },
-  {
    "name": "Real Estate",
    "current": 0,
    "previous": 1,
@@ -248,6 +242,12 @@
   },
   {
    "name": "Automotive",
+   "current": 0,
+   "previous": 1,
+   "diff": -1
+  },
+  {
+   "name": "Software Development",
    "current": 0,
    "previous": 1,
    "diff": -1
@@ -271,15 +271,15 @@
    "diff": -7
   },
   {
-   "name": "Hospitality",
-   "current": 9,
-   "previous": 18,
-   "diff": -9
-  },
-  {
    "name": "Energy & Utilities",
    "current": 7,
    "previous": 16,
+   "diff": -9
+  },
+  {
+   "name": "Hospitality",
+   "current": 9,
+   "previous": 18,
    "diff": -9
   }
  ],

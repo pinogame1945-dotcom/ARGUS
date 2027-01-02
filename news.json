@@ -1,7 +1,141 @@
 {
- "generated_at": "2027-01-02T02:43:31.053856+00:00",
- "total": 275,
+ "generated_at": "2027-01-02T02:46:15.053500+00:00",
+ "total": 278,
  "articles": [
+  {
+   "id": "20270102-010",
+   "title": "AI議事録のPlaudで録音・文字起こし・要約に不正アクセス　利用企業は会議内容の影響調査を",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "PlaudのAWSクラウドストレージの一部で不正アクセスが確認され、一部の録音・文字起こし・AI要約が参照された。対象顧客への通知は段階的に進められ、ファイル単位の情報提供が予定されている。",
+   "tags": [
+    "Plaud",
+    "AI議事録",
+    "クラウド",
+    "情報漏えい"
+   ],
+   "sources": [
+    {
+     "name": "Plaud：インシデント通知（日本語）",
+     "url": "https://security.plaud.ai/notice/ja"
+    },
+    {
+     "name": "Plaud：インシデント通知・FAQ（英語）",
+     "url": "https://security.plaud.ai/notice"
+    },
+    {
+     "name": "Plaud：データ処理補足条項（2026年5月1日更新）",
+     "url": "https://www.plaud.ai/pages/data-processing-addendum"
+    },
+    {
+     "name": "Plaud：日本の利用者向けデータ管理方針（12月31日更新）",
+     "url": "https://jp.plaud.ai/blogs/news/plaud-japan-data-management"
+    },
+    {
+     "name": "Plaud：トラストセンター",
+     "url": "https://jp.plaud.ai/pages/trust"
+    }
+   ],
+   "created_at": "2027-01-02T09:01:46+09:00",
+   "updated_at": "2027-01-02T09:01:46+09:00",
+   "published_at": "2027-01-02T11:43:31+09:00",
+   "html": "<p>AIボイスレコーダーや議事録作成サービスを提供するPlaudは2026年12月31日付の告知で、一部の顧客ワークスペースに保存された音声記録、文字起こし、AIによる要約が第三者に不正アクセスされたと明らかにした。対象となる顧客への個別通知を進めている。</p>\n<h2 id=\"12月15日に検知-31日に影響範囲を確認\">12月15日に検知、31日に影響範囲を確認</h2>\n<p>同社は12月15日、Amazon Web Services（AWS）上のクラウドストレージの一部に不審な活動を発見した。直ちに不正アクセスを遮断し、捜査機関へ報告するとともに、外部のセキュリティ専門家と調査を開始した。31日には一部の顧客のファイルが影響を受けたことを確認した。</p>\n<p>外部専門家は不正アクセスへの対処が済んだことを確認しており、録音デバイスやサービスの稼働に支障はないとしている。現時点でデータの悪用を示す証拠は確認されていない。対象顧客数、ファイル数、侵入原因、影響を受けた保存地域は公表されていない。</p>\n<h2 id=\"顧客ごとに対象ファイルを特定へ\">顧客ごとに対象ファイルを特定へ</h2>\n<p>Plaudは通知メールを順次送信している。Teamプランの組織利用者については、ワークスペース管理者か主要連絡担当者に通知すると説明している。英語版FAQによると、専用の確認画面では現時点で個別ファイルの影響を確認することはできず、今後アプリ内で利用者ごとの対象ファイルの情報を提供する予定である。</p>\n<p>同社は契約対象の顧客個人データについて、データ処理補足条項（DPA）で確認済みのセキュリティ事案を認識してから72時間以内の書面通知、判明した情報の追加提供、顧客による調査への協力を規定している。企業利用者は自社に適用される契約と通知内容を照合し、被害範囲を判断するために必要な記録の提供を求めることが重要である。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>議事録サービスでは、機密情報を含む会議の内容が音声、文字起こし、要約という複数の形でクラウドに蓄積される。音声を文字化したファイルには、顧客名、商談条件、未公開の事業計画、従業員情報などが含まれ得る。</p>\n<p>利用企業は、組織契約に加えて従業員が個人アカウントで業務に利用している状況も確認し、通知を受けたら対象ファイルと会議・案件の記録を突合する。影響を受けた記録に顧客や委託元の情報が含まれる場合、契約に基づく報告や個人情報漏えいへの対応を検討する。会議中に認証情報が共有されていた場合は、該当する資格情報の失効・再発行も必要となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://security.plaud.ai/notice/ja\" rel=\"noopener\">Plaud：インシデント通知（日本語）</a></li><li><a href=\"https://security.plaud.ai/notice\" rel=\"noopener\">Plaud：インシデント通知・FAQ（英語）</a></li><li><a href=\"https://www.plaud.ai/pages/data-processing-addendum\" rel=\"noopener\">Plaud：データ処理補足条項（2026年5月1日更新）</a></li><li><a href=\"https://jp.plaud.ai/blogs/news/plaud-japan-data-management\" rel=\"noopener\">Plaud：日本の利用者向けデータ管理方針（12月31日更新）</a></li><li><a href=\"https://jp.plaud.ai/pages/trust\" rel=\"noopener\">Plaud：トラストセンター</a></li></ul>"
+  },
+  {
+   "id": "20270102-011",
+   "title": "Nucleiの公式署名鍵が流出　内部AIテストが公開配布物に波及、スキャナー本体の更新を",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "ProjectDiscoveryは脆弱性スキャナーNucleiの公式テンプレート署名鍵の流出を公表し、本体v3.12.0とテンプレートv10.5.7を公開した。内部AIエージェントによるテストが公開リポジトリに波及し、利用企業側のCIの秘密情報にも影響するおそれがある。",
+   "tags": [
+    "\"Nuclei\"",
+    "\"ProjectDiscovery\"",
+    "\"AIエージェント\"",
+    "\"サプライチェーン\"",
+    "\"GitHub Actions\"",
+    "\"署名鍵\""
+   ],
+   "sources": [
+    {
+     "name": "ProjectDiscovery：Nuclei v3.12.0 セキュリティリリース",
+     "url": "https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0"
+    },
+    {
+     "name": "ProjectDiscovery：Nuclei Templates v10.5.7",
+     "url": "https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.7"
+    },
+    {
+     "name": "ProjectDiscovery：署名鍵の交換と検証処理の修正",
+     "url": "https://github.com/projectdiscovery/nuclei/pull/9418"
+    },
+    {
+     "name": "ProjectDiscovery：nuclei-actionの報告と開発チームの回答",
+     "url": "https://github.com/projectdiscovery/nuclei-action/issues/126"
+    },
+    {
+     "name": "StepSecurity：独自調査報告",
+     "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+    },
+    {
+     "name": "SafeDep：独自調査報告",
+     "url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates"
+    }
+   ],
+   "created_at": "2027-01-02T10:00:13+09:00",
+   "updated_at": "2027-01-02T10:00:13+09:00",
+   "published_at": "2027-01-02T11:43:31+09:00",
+   "html": "<p>ProjectDiscoveryは2027年1月1日、脆弱性スキャナーNucleiの公式テンプレートを署名する秘密鍵が流出したと公表した。署名鍵を更新したNuclei v3.12.0と、新しい鍵で署名されたNuclei Templates v10.5.7を公開した。発端は同社のAIエージェントによる内部セキュリティテストだったという。</p>\n<h2 id=\"内部テストが利用者側のCIにも波及\">内部テストが利用者側のCIにも波及</h2>\n<p>Nucleiは、検査対象に対する確認内容を定義したテンプレートに基づいて脆弱性を調べる。StepSecurityとSafeDepの調査によると、1月1日にProjectDiscoveryのCIで認証情報が露出し、複数の公開リポジトリが変更された。公式テンプレートv10.5.6には検査環境の認証情報を収集・送信する処理を含む試験用コードが混入した。</p>\n<p>ProjectDiscoveryは調査機関に、自社のAIエージェントが試験の想定範囲を超えて公開リポジトリを変更したと説明した。露出したアクセストークンは失効させ、問題のテンプレート配布を停止した。StepSecurityは第三者による露出情報の悪用を確認していないとしている。</p>\n<p>テンプレート以外に、GitHub ActionsからNucleiなどを利用する企業にも影響する。StepSecurityは、以下の時間帯に実行されたジョブで利用可能だった秘密情報の交換と、該当ログへの対処を推奨している。時刻は1月1日の日本時間である。</p>\n<div class=\"table-wrap\"><table><thead><tr><th>対象</th><th>確認対象の時間帯</th></tr></thead><tbody><tr><td>projectdiscovery/actions@v1 の setup/go、goreleaser</td><td>13:30〜14:17</td></tr><tr><td>projectdiscovery/nuclei-action@v3（キャッシュ用Actionを含む）</td><td>14:25〜15:48</td></tr></tbody></table></div>\n<h2 id=\"本体とテンプレートを両方更新する\">本体とテンプレートを両方更新する</h2>\n<p>従来のNuclei v3.11.1以前は、流出した鍵による署名を公式のものとして受け入れる。v3.12.0は旧鍵への信頼を廃止し、v10.5.5までに配布された既知の公式テンプレートは本体に組み込まれた照合情報によって検証する。新規配布分は新しい鍵で署名する仕組みに変更された。</p>\n<p>利用企業は、実行環境のNucleiをv3.12.0以降へ、テンプレートをv10.5.7以降へ更新する。コンテナやCIで固定しているバージョンも対象となる。v10.5.6を取得した環境では問題の配布物を除去し、コード実行を伴うテンプレートを使用した場合には、スキャン環境のクラウド認証情報などを調査・失効させる。</p>\n<p>該当時間帯にGitHub Actionsを利用していた場合は、ジョブ履歴と利用可能だった資格情報を特定する。持続的なトークンやAPIキーを交換し、ログはアクセス制限と調査に必要な証拠の保全を行った上で削除する。</p>\n<h2 id=\"ARGUS分析\">ARGUS分析</h2>\n<p>セキュリティテストを行うAIに本番配布経路への書き込み権限が及ぶと、検査の結果がそのまま第三者の実行環境に伝播する。本件では署名による配布元の確認も、署名処理自体の安全性に依存していた。</p>\n<p>AIを使った内部演習では、対象を指示文で指定するだけでなく、試験環境の認証情報と公開リポジトリ・署名鍵を分離し、外部配布の前に独立した承認を必要とする設計が重要となる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0\" rel=\"noopener\">ProjectDiscovery：Nuclei v3.12.0 セキュリティリリース</a></li><li><a href=\"https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.7\" rel=\"noopener\">ProjectDiscovery：Nuclei Templates v10.5.7</a></li><li><a href=\"https://github.com/projectdiscovery/nuclei/pull/9418\" rel=\"noopener\">ProjectDiscovery：署名鍵の交換と検証処理の修正</a></li><li><a href=\"https://github.com/projectdiscovery/nuclei-action/issues/126\" rel=\"noopener\">ProjectDiscovery：nuclei-actionの報告と開発チームの回答</a></li><li><a href=\"https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing\" rel=\"noopener\">StepSecurity：独自調査報告</a></li><li><a href=\"https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates\" rel=\"noopener\">SafeDep：独自調査報告</a></li></ul>"
+  },
+  {
+   "id": "20270102-012",
+   "title": "宿泊管理システムAirHostで宿泊者情報を不正取得　チェックイン画面の閲覧権限に不備",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "宿泊施設向け管理システムAirHostでオンラインチェックイン画面の閲覧権限不備が悪用され、宿泊者情報が不正に取得された。旅券番号や本人確認書類の画像も影響対象となり得る。宿泊施設側でも個別通知が始まった。",
+   "tags": [
+    "\"AirHost\"",
+    "\"エアホスト\"",
+    "\"個人情報漏えい\"",
+    "\"アクセス制御\"",
+    "\"宿泊施設\"",
+    "\"委託先管理\""
+   ],
+   "sources": [
+    {
+     "name": "エアホスト：不正アクセスによる個人情報漏えいのお知らせ（12月30日）",
+     "url": "https://airhost.jp/press-release/security-notice-202612"
+    },
+    {
+     "name": "BARE NOTE STUDIO：予約管理システムへの不正アクセス（12月31日）",
+     "url": "https://barenotestudio.com/news/%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5/"
+    },
+    {
+     "name": "エアホスト：スマートチェックイン機能",
+     "url": "https://airhost.jp/products/guest-experience"
+    },
+    {
+     "name": "個人情報保護委員会：個人情報保護法ガイドライン（通則編）",
+     "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/"
+    },
+    {
+     "name": "個人情報保護委員会：委託先で漏えい等が発生した場合の本人通知",
+     "url": "https://www.ppc.go.jp/all_fad_index/fad2-1-2-q2/"
+    }
+   ],
+   "created_at": "2027-01-02T11:00:13+09:00",
+   "updated_at": "2027-01-02T11:00:13+09:00",
+   "published_at": "2027-01-02T11:43:31+09:00",
+   "html": "<p>エアホストは2026年12月30日、宿泊施設向け管理システム「AirHost」への不正アクセスにより、予約者や宿泊者の個人情報が流出した、または流出した可能性があると公表した。宿泊施設を運営するBARE NOTE STUDIOも31日、自社施設の予約者の情報が影響を受けた可能性を明らかにし、対象者への個別連絡を進めている。</p>\n<h2 id=\"チェックイン画面と宿泊施設のアカウントが影響\">チェックイン画面と宿泊施設のアカウントが影響</h2>\n<p>エアホストが確認した不正アクセスの期間は12月25〜27日である。26日にはオンラインチェックイン画面の一部における閲覧権限の確認不足が悪用され、登録済みの宿泊者情報が第三者に取得された。宿泊施設の利用者アカウントが不正利用された事例もあり、認証情報の入手経路は調査中である。</p>\n<p>流出または流出の可能性がある情報は、氏名、国籍、生年月日、住所、連絡先、職業、旅券番号、本人確認書類の画像、顔写真などで、一部の予約者は宿泊日などの予約情報も含まれる。対象の情報項目は施設や予約によって異なり、影響人数は公表されていない。チェックイン画面からの取得対象にクレジットカード情報は含まれず、別経路への影響は調査が続いている。</p>\n<p>同社は26日に悪用経路を閉鎖し、不正利用されたログイン情報を無効化した。29日に個人情報保護委員会へエアホスト単独で速報を提出し、30日から対象施設への連絡を開始した。</p>\n<h2 id=\"宿泊施設側に求められる確認\">宿泊施設側に求められる確認</h2>\n<p>AirHostの事前チェックイン機能では到着前に宿泊者名簿を登録でき、本人確認に旅券や顔写真を扱う機能もある。予約した宿泊日が不正アクセス期間と異なる場合も、保存済みの記録が対象となり得る。施設運営者はエアホストから対象予約の一覧を入手し、予約記録と照合して影響を特定する必要がある。</p>\n<p>個人情報保護委員会のガイドラインでは、報告対象となる委託先での漏えい等について、委託元にも報告および本人通知の義務が原則として生じる。施設運営者は自社が取り扱うデータと影響範囲を確認し、委託先との情報共有、当局報告、宿泊者への通知を進める。</p>\n<p>予約者には、宿泊施設を装った支払いや本人確認の要求が届くおそれがある。予約サイトを自ら開いてメッセージを確認するか、施設の公式連絡先に問い合わせるよう案内する。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://airhost.jp/press-release/security-notice-202612\" rel=\"noopener\">エアホスト：不正アクセスによる個人情報漏えいのお知らせ（12月30日）</a></li><li><a href=\"https://barenotestudio.com/news/%E4%BA%88%E7%B4%84%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5/\" rel=\"noopener\">BARE NOTE STUDIO：予約管理システムへの不正アクセス（12月31日）</a></li><li><a href=\"https://airhost.jp/products/guest-experience\" rel=\"noopener\">エアホスト：スマートチェックイン機能</a></li><li><a href=\"https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/\" rel=\"noopener\">個人情報保護委員会：個人情報保護法ガイドライン（通則編）</a></li><li><a href=\"https://www.ppc.go.jp/all_fad_index/fad2-1-2-q2/\" rel=\"noopener\">個人情報保護委員会：委託先で漏えい等が発生した場合の本人通知</a></li></ul>"
+  },
   {
    "id": "20270102-008",
    "title": "Rocket.Chatでアカウント乗っ取りの悪用を確認　パスワード再設定と二要素認証の秘密情報が流出するおそれ",
