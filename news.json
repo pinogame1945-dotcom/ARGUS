@@ -1,7 +1,116 @@
 {
- "generated_at": "2027-01-02T02:46:15.053500+00:00",
- "total": 278,
+ "generated_at": "2027-01-02T05:45:14.958999+00:00",
+ "total": 281,
  "articles": [
+  {
+   "id": "20270102-013",
+   "title": "IVRy、不正ログインで営業先の個人情報4665件も漏えい　侵害指標を公開",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "IVRyは12月30日、不正ログインに関する調査結果を更新した。従来公表していた登録情報125件と顧客13社の保存データに加え、自社の営業活動で取得した個人情報4665件の漏えいを確認した。",
+   "tags": [
+    "不正ログイン",
+    "情報漏えい",
+    "IVRy"
+   ],
+   "sources": [
+    {
+     "name": "IVRy：情報漏えいに関するお知らせ（12月30日更新）",
+     "url": "https://ivry.jp/corporate/news/q41w0mkyn/"
+    },
+    {
+     "name": "IVRy：製品・サービス概要",
+     "url": "https://ivry.jp/corporate/service/"
+    }
+   ],
+   "created_at": "2027-01-02T12:00:12+09:00",
+   "updated_at": "2027-01-02T12:00:12+09:00",
+   "published_at": "2027-01-02T14:44:27+09:00",
+   "html": "<p>IVRyは2026年12月30日、対話AIサービスへの不正ログインに関する調査結果を更新し、営業活動を通じて取得した個人情報4665件の漏えいを公表した。これまでに確認されていたサービス登録情報125件と、顧客13社の保存データに加わる被害である。</p>\n<h2 id=\"営業先にも影響が拡大\">営業先にも影響が拡大</h2>\n<p>12月16日、安全性が損なわれたパスワードを利用して第三者が従業員アカウントに不正ログインした。従業員向け管理画面から対話AI「アイブリー」の登録情報にアクセスされたほか、企業の通話やメールなどを集約する「IVRy Context Hub」に保管されていた顧客データも漏えいした。</p>\n<p>今回新たに判明した4665件は、IVRyが自社業務で利用するサービス環境に保管していた問い合わせ、資料請求、展示会、商談などの情報である。氏名、会社名、役職、住所、メールアドレス、電話番号、FAX番号が含まれる。サービスを契約していない企業でも、過去に資料請求や商談を行っていれば対象となり得る。</p>\n<h2 id=\"侵害指標の公開-取引先も警戒を\">侵害指標の公開、取引先も警戒を</h2>\n<p>同社は侵害されたアカウントの権限とパスワードを無効化し、セッションを終了させた。リスクの高いログインにはメールによる追加認証を導入し、一部機能では二段階認証を必須とした。現在は各サービスを通常どおり利用できる。</p>\n<p>12月30日の更新では、攻撃に関連したIPアドレスなどの侵害指標（IoC）も公開した。セキュリティ担当者は公開された指標を自社の通信・認証ログと照合し、不審なアクセスを調べることができる。</p>\n<p>営業先の連絡先や役職が漏えいしているため、同社や取引先を装った連絡にも注意が必要だ。企業は請求先変更や認証情報の入力を求める連絡を受けた場合、既知の連絡経路で確認する。IVRyからパスワード再設定の案内を受けた利用者は、通常のログイン画面から手続きし、二段階認証を有効にする。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://ivry.jp/corporate/news/q41w0mkyn/\" rel=\"noopener\">IVRy：情報漏えいに関するお知らせ（12月30日更新）</a></li><li><a href=\"https://ivry.jp/corporate/service/\" rel=\"noopener\">IVRy：製品・サービス概要</a></li></ul>"
+  },
+  {
+   "id": "20270102-015",
+   "title": "WordPressの翻訳プラグインTranslatePressに重大な脆弱性　パスワード再設定リンクが漏えいするおそれ",
+   "category": "vulnerability",
+   "category_label": "脆弱性・悪用",
+   "category_raw": "vulnerability",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "TranslatePress 3.4.3以前で、認証を受けていない第三者がパスワード再設定に使う情報を取得し、アカウントを乗っ取るおそれがある。修正版は3.4.4以降である。",
+   "tags": [
+    "wordpress",
+    "translatepress",
+    "CVE-2026-156503",
+    "account-takeover"
+   ],
+   "sources": [
+    {
+     "name": "CVE Program：Wordfence CNAレコード（CVE-2026-156503）",
+     "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156503.json"
+    },
+    {
+     "name": "TranslatePress：無料版変更履歴",
+     "url": "https://translatepress.com/docs/translatepress-free-changelog/"
+    },
+    {
+     "name": "WordPress.org：TranslatePressプラグイン",
+     "url": "https://wordpress.org/plugins/translatepress-multilingual/"
+    },
+    {
+     "name": "WordPress：認証・パスワード再設定の管理ガイド",
+     "url": "https://developer.wordpress.org/advanced-administration/security/logging-in/"
+    },
+    {
+     "name": "WordPress：サイトのセキュリティチェック",
+     "url": "https://developer.wordpress.org/news/2024/09/website-security-checks-wp-cli-for-site-owners-and-administrators/"
+    },
+    {
+     "name": "CISA：KEVカタログ",
+     "url": "https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json"
+    }
+   ],
+   "created_at": "2027-01-02T13:00:14+09:00",
+   "updated_at": "2027-01-02T13:00:14+09:00",
+   "published_at": "2027-01-02T14:44:27+09:00",
+   "html": "<p>WordPress向け多言語化プラグイン「TranslatePress」に、管理者を含むアカウントの乗っ取りにつながる重大な脆弱性（CVE-2026-156503）が公表された。Wordfenceが2027年1月1日に公開したCVEレコードによると、対象は3.4.3以前で、CVSS v3.1の基本値は9.8である。WordPress.orgでは40万以上の有効インストールが登録されている。</p>\n<h2 id=\"翻訳用のデータに再設定情報が残る\">翻訳用のデータに再設定情報が残る</h2>\n<p>TranslatePressはWebページの表示内容やメールなどを翻訳し、翻訳用の文字列をサイトのデータベースで管理する。今回の問題は、パスワードを忘れた利用者に送る再設定メールの内容が翻訳辞書に保存されることと、データベースへの問い合わせ処理に不備があることに起因する。</p>\n<p>通常、パスワード再設定リンクは登録先のメールアドレスへ送られ、受信者が新しいパスワードを設定するために利用する。今回の脆弱性では、認証済みアカウントを持たない第三者に再設定用の秘密情報が漏えいし、利用者本人に代わってパスワードを変更されるおそれがある。</p>\n<p>管理者が乗っ取られれば、記事やサイト設定の改変、利用者情報の閲覧、管理権限の不正な付与などにつながり得る。通販サイトで利用している場合は注文情報や顧客情報への影響も調査対象となる。</p>\n<h2 id=\"影響を受ける環境\">影響を受ける環境</h2>\n<ul><li>対象：TranslatePress 3.4.3以前</li><li>修正版：3.4.4以降</li><li>Wordfenceが示した影響環境：Apacheで稼働し、WordPressの標準的な設定ファイル構成を採用し、翻訳先の言語が少なくとも1つ設定されているサイト</li></ul>\n<p>1月2日時点で確認したCVEレコードには実環境での悪用報告は記載されていない。12月31日版のCISA KEVカタログにも掲載はない。</p>\n<h2 id=\"更新と管理者アカウントの確認を\">更新と管理者アカウントの確認を</h2>\n<p>開発元の変更履歴では3.4.4で機密情報漏えいの問題を修正している。追加のクロスサイトスクリプティング対策を含む3.4.5も提供済みであり、利用企業は最新版へ更新する。</p>\n<p>企業のWebサイトでは、制作会社が構築した環境や海外向けの多言語サイトも含め、プラグインの稼働版を棚卸しする。即時更新できない場合は、サイトの外部公開を一時的に制限するか、翻訳機能への影響を確認したうえで対象プラグインの停止を検討する。</p>\n<p>旧版を外部に公開していたサイトでは、パスワード再設定メール、認証記録、管理者一覧、サイト設定・ファイルの変更履歴を確認する。意図しないパスワード変更や管理者の追加が見つかった場合は、証拠を保全し、不正な権限の無効化、資格情報の変更、セッションの失効、改変の調査を進める。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/156xxx/CVE-2026-156503.json\" rel=\"noopener\">CVE Program：Wordfence CNAレコード（CVE-2026-156503）</a></li><li><a href=\"https://translatepress.com/docs/translatepress-free-changelog/\" rel=\"noopener\">TranslatePress：無料版変更履歴</a></li><li><a href=\"https://wordpress.org/plugins/translatepress-multilingual/\" rel=\"noopener\">WordPress.org：TranslatePressプラグイン</a></li><li><a href=\"https://developer.wordpress.org/advanced-administration/security/logging-in/\" rel=\"noopener\">WordPress：認証・パスワード再設定の管理ガイド</a></li><li><a href=\"https://developer.wordpress.org/news/2024/09/website-security-checks-wp-cli-for-site-owners-and-administrators/\" rel=\"noopener\">WordPress：サイトのセキュリティチェック</a></li><li><a href=\"https://github.com/cisagov/kev-data/blob/develop/known_exploited_vulnerabilities.json\" rel=\"noopener\">CISA：KEVカタログ</a></li></ul>"
+  },
+  {
+   "id": "20270102-016",
+   "title": "ショップサーブ、管理画面の再開目標を1月3日に延期　カートと店舗サイトは段階復旧へ",
+   "category": "incident",
+   "category_label": "不正アクセス・情報漏えい",
+   "category_raw": "incident",
+   "type": "NEWS",
+   "author": "ARGUS編集部",
+   "summary": "不正アクセスで12月24日から停止中のショップサーブは、1月2日の更新で管理画面の再開目標を1月3日とした。新環境を構築し、管理画面、カート、店舗サイトの順で復旧を進める。",
+   "tags": [
+    "incident",
+    "ecommerce",
+    "business-continuity",
+    "recovery"
+   ],
+   "sources": [
+    {
+     "name": "ショップサーブ：店舗向け最新状況（1月2日10:30更新）",
+     "url": "https://help.shopserve.jp/htmlmail/maintenance/20261224.html"
+    },
+    {
+     "name": "Eストアー：不正アクセスと情報漏えいの可能性（12月28日）",
+     "url": "https://estore.jp/press/20261228/"
+    },
+    {
+     "name": "ショップサーブ：管理画面の機能",
+     "url": "https://help.shopserve.jp/manual/203/"
+    }
+   ],
+   "created_at": "2027-01-02T14:04:28+09:00",
+   "updated_at": "2027-01-02T14:04:28+09:00",
+   "published_at": "2027-01-02T14:44:27+09:00",
+   "html": "<p>Eストアーは1月2日10時30分、サイバー攻撃で停止しているECサイト構築サービス「ショップサーブ」の管理画面について、3日の再開を目指すと公表した。当初は2026年中の再開を予定していたが、復旧作業が長引いている。具体的な再開時刻は確定していない。</p>\n<h2 id=\"管理機能を先行し-注文受付は後から\">管理機能を先行し、注文受付は後から</h2>\n<p>12月30日に示した復旧計画では、新たなシステム環境の構築を進め、次の順序で機能を戻す。</p>\n<ol><li>店舗の管理画面を復旧する。</li><li>管理画面の安定稼働を確認し、カート機能を再開する。</li><li>カートの再開後、購入者向け店舗サイトを公開する。</li></ol>\n<p>管理画面では受注や在庫、商品情報を管理できる。先に店舗側の業務を再開し、安全性と安定性を確認してから購入者向けの機能を戻す方針である。</p>\n<p>ショップサーブは12月24日16時から停止しており、9日近く経過した。情報流出の可能性についても調査が続いている。店舗向けに提供された停止前の未発送注文データは1月15日18時まで取得できる。</p>\n<h2 id=\"店舗側は再開までの準備を\">店舗側は再開までの準備を</h2>\n<p>代替サイトで販売を続けている店舗では、停止中に発生した受注・配送・決済の記録を整理する。管理画面が戻った段階で既存注文と在庫を照合し、カート再開前に価格や在庫数、配送条件を確認しておくとよい。</p>\n<p>外部の在庫・配送管理システムとAPIで連携している店舗では、連携機能の再開状況を別途確かめ、停止中に蓄積された処理の重複や欠落を防ぐ。店舗サイトの公開後に広告や販促を再開する判断も必要になる。</p>\n<h2 id=\"参考情報\">参考情報</h2>\n<ul><li><a href=\"https://help.shopserve.jp/htmlmail/maintenance/20261224.html\" rel=\"noopener\">ショップサーブ：店舗向け最新状況（1月2日10:30更新）</a></li><li><a href=\"https://estore.jp/press/20261228/\" rel=\"noopener\">Eストアー：不正アクセスと情報漏えいの可能性（12月28日）</a></li><li><a href=\"https://help.shopserve.jp/manual/203/\" rel=\"noopener\">ショップサーブ：管理画面の機能</a></li></ul>"
+  },
   {
    "id": "20270102-010",
    "title": "AI議事録のPlaudで録音・文字起こし・要約に不正アクセス　利用企業は会議内容の影響調査を",

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2151,
+ "current_total": 2152,
  "previous_total": 1334,
- "change_pct": 61.2,
+ "change_pct": 61.3,
  "change_note": null,
  "group_ranking": [
   {
@@ -168,9 +168,9 @@
   },
   {
    "name": "USA",
-   "current": 254,
+   "current": 256,
    "previous": 0,
-   "diff": 254
+   "diff": 256
   },
   {
    "name": "GB",
@@ -209,13 +209,13 @@
    "diff": 23
   },
   {
-   "name": "Canada",
+   "name": "China",
    "current": 18,
    "previous": 0,
    "diff": 18
   },
   {
-   "name": "China",
+   "name": "Canada",
    "current": 18,
    "previous": 0,
    "diff": 18
@@ -253,15 +253,15 @@
    "diff": 35
   },
   {
-   "name": "Healthcare",
-   "current": 220,
-   "previous": 187,
-   "diff": 33
-  },
-  {
    "name": "Retail & E-Commerce",
    "current": 154,
    "previous": 121,
+   "diff": 33
+  },
+  {
+   "name": "Healthcare",
+   "current": 220,
+   "previous": 187,
    "diff": 33
   },
   {
