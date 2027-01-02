@@ -101,9 +101,9 @@
  },
  {
   "name": "thegentlemen",
-  "total": 1369,
+  "total": 1370,
   "first_seen": "2025-09-09",
-  "last_seen": "2026-12-28",
+  "last_seen": "2027-01-02",
   "top_countries": [
    [
     "US",
@@ -9219,6 +9219,56 @@
   ]
  },
  {
+  "name": "h4x0r laab",
+  "total": 13,
+  "first_seen": "2026-12-04",
+  "last_seen": "2027-01-02",
+  "top_countries": [
+   [
+    "GB",
+    2
+   ],
+   [
+    "IT",
+    2
+   ],
+   [
+    "DE",
+    2
+   ],
+   [
+    "US",
+    1
+   ],
+   [
+    "FR",
+    1
+   ]
+  ],
+  "top_sectors": [
+   [
+    "Hospitality",
+    4
+   ],
+   [
+    "Retail & E-Commerce",
+    3
+   ],
+   [
+    "Other",
+    3
+   ],
+   [
+    "Not Found",
+    2
+   ],
+   [
+    "Financial Services",
+    1
+   ]
+  ]
+ },
+ {
   "name": "shard",
   "total": 13,
   "first_seen": "2026-12-12",
@@ -9302,56 +9352,6 @@
    ],
    [
     "Manufacturing",
-    1
-   ]
-  ]
- },
- {
-  "name": "h4x0r laab",
-  "total": 12,
-  "first_seen": "2026-12-04",
-  "last_seen": "2027-01-01",
-  "top_countries": [
-   [
-    "GB",
-    2
-   ],
-   [
-    "IT",
-    2
-   ],
-   [
-    "DE",
-    2
-   ],
-   [
-    "US",
-    1
-   ],
-   [
-    "FR",
-    1
-   ]
-  ],
-  "top_sectors": [
-   [
-    "Hospitality",
-    4
-   ],
-   [
-    "Other",
-    3
-   ],
-   [
-    "Retail & E-Commerce",
-    2
-   ],
-   [
-    "Not Found",
-    2
-   ],
-   [
-    "Financial Services",
     1
    ]
   ]

@@ -1,9 +1,9 @@
 {
  "label": "月間",
  "days": 30,
- "current_total": 2195,
- "previous_total": 1317,
- "change_pct": 66.7,
+ "current_total": 2150,
+ "previous_total": 1334,
+ "change_pct": 61.2,
  "change_note": null,
  "group_ranking": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 205
+   "count": 206
   },
   {
    "name": "2027 dataleaks",
@@ -28,7 +28,7 @@
   },
   {
    "name": "qilin",
-   "count": 99
+   "count": 92
   },
   {
    "name": "braincipher",
@@ -47,16 +47,8 @@
    "count": 38
   },
   {
-   "name": "booba project",
-   "count": 34
-  },
-  {
    "name": "incransom",
-   "count": 34
-  },
-  {
-   "name": "redwire",
-   "count": 30
+   "count": 32
   },
   {
    "name": "play",
@@ -65,6 +57,14 @@
   {
    "name": "safepay",
    "count": 29
+  },
+  {
+   "name": "wasp",
+   "count": 29
+  },
+  {
+   "name": "redwire",
+   "count": 27
   }
  ],
  "group_contribution": [
@@ -82,9 +82,9 @@
   },
   {
    "name": "thegentlemen",
-   "current": 205,
+   "current": 206,
    "previous": 110,
-   "diff": 95
+   "diff": 96
   },
   {
    "name": "medusalocker",
@@ -117,12 +117,6 @@
    "diff": 29
   },
   {
-   "name": "redwire",
-   "current": 30,
-   "previous": 1,
-   "diff": 29
-  },
-  {
    "name": "memory hole",
    "current": 25,
    "previous": 0,
@@ -135,10 +129,10 @@
    "diff": 25
   },
   {
-   "name": "emperador",
-   "current": 23,
-   "previous": 2,
-   "diff": 21
+   "name": "redwire",
+   "current": 27,
+   "previous": 4,
+   "diff": 23
   },
   {
    "name": "exodus",
@@ -157,26 +151,32 @@
    "current": 17,
    "previous": 0,
    "diff": 17
+  },
+  {
+   "name": "gorgona",
+   "current": 16,
+   "previous": 0,
+   "diff": 16
   }
  ],
  "country_bias": [
   {
    "name": "不明",
-   "current": 577,
-   "previous": 165,
-   "diff": 412
+   "current": 572,
+   "previous": 164,
+   "diff": 408
   },
   {
    "name": "USA",
-   "current": 253,
+   "current": 254,
    "previous": 0,
-   "diff": 253
+   "diff": 254
   },
   {
    "name": "GB",
-   "current": 91,
-   "previous": 45,
-   "diff": 46
+   "current": 89,
+   "previous": 46,
+   "diff": 43
   },
   {
    "name": "Germany",
@@ -185,16 +185,16 @@
    "diff": 31
   },
   {
-   "name": "CH",
-   "current": 40,
-   "previous": 14,
+   "name": "FR",
+   "current": 45,
+   "previous": 19,
    "diff": 26
   },
   {
-   "name": "FR",
-   "current": 45,
-   "previous": 20,
-   "diff": 25
+   "name": "CH",
+   "current": 39,
+   "previous": 15,
+   "diff": 24
   },
   {
    "name": "Brazil",
@@ -224,51 +224,51 @@
  "sector_bias": [
   {
    "name": "不明",
-   "current": 475,
+   "current": 476,
    "previous": 1,
-   "diff": 474
+   "diff": 475
   },
   {
    "name": "Not Found",
-   "current": 190,
-   "previous": 111,
-   "diff": 79
+   "current": 187,
+   "previous": 110,
+   "diff": 77
   },
   {
    "name": "Government & Defense",
-   "current": 79,
-   "previous": 33,
-   "diff": 46
-  },
-  {
-   "name": "Healthcare",
-   "current": 228,
-   "previous": 183,
-   "diff": 45
+   "current": 76,
+   "previous": 35,
+   "diff": 41
   },
   {
    "name": "Professional Services",
-   "current": 208,
+   "current": 203,
    "previous": 164,
-   "diff": 44
-  },
-  {
-   "name": "Retail & E-Commerce",
-   "current": 157,
-   "previous": 118,
    "diff": 39
   },
   {
    "name": "Financial Services",
-   "current": 114,
-   "previous": 79,
-   "diff": 35
+   "current": 112,
+   "previous": 78,
+   "diff": 34
+  },
+  {
+   "name": "Healthcare",
+   "current": 220,
+   "previous": 187,
+   "diff": 33
+  },
+  {
+   "name": "Retail & E-Commerce",
+   "current": 154,
+   "previous": 121,
+   "diff": 33
   },
   {
    "name": "Transportation",
-   "current": 69,
-   "previous": 37,
-   "diff": 32
+   "current": 64,
+   "previous": 42,
+   "diff": 22
   },
   {
    "name": "Agriculture and Food Production",
@@ -278,9 +278,9 @@
   },
   {
    "name": "Energy & Utilities",
-   "current": 47,
-   "previous": 32,
-   "diff": 15
+   "current": 46,
+   "previous": 33,
+   "diff": 13
   }
  ],
  "new_groups": [
@@ -338,5 +338,5 @@
   "wasp",
   "x corp"
  ],
- "jp_current": 18
+ "jp_current": 17
 }

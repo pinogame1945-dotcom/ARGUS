@@ -1,10 +1,6 @@
 {
- "generated_at": "2027-01-01T23:45:26.986311+00:00",
+ "generated_at": "2027-01-02T01:43:40.260693+00:00",
  "by_day_14d": [
-  {
-   "date": "2026-12-19",
-   "count": 87
-  },
   {
    "date": "2026-12-20",
    "count": 19
@@ -56,6 +52,10 @@
   {
    "date": "2027-01-01",
    "count": 53
+  },
+  {
+   "date": "2027-01-02",
+   "count": 2
   }
  ],
  "active_groups_7d": [
@@ -64,16 +64,12 @@
    "count": 29
   },
   {
-   "name": "qilin",
-   "count": 28
-  },
-  {
-   "name": "exodus",
-   "count": 20
-  },
-  {
    "name": "n0n",
    "count": 20
+  },
+  {
+   "name": "qilin",
+   "count": 18
   },
   {
    "name": "bluewhale",
@@ -88,28 +84,12 @@
    "count": 15
   },
   {
-   "name": "payload",
-   "count": 13
-  },
-  {
    "name": "thegentlemen",
-   "count": 13
+   "count": 14
   },
   {
-   "name": "lockbit5",
-   "count": 12
-  },
-  {
-   "name": "gunra",
-   "count": 12
-  },
-  {
-   "name": "safepay",
+   "name": "payload",
    "count": 10
-  },
-  {
-   "name": "silentvault",
-   "count": 9
   },
   {
    "name": "mimori",
@@ -118,6 +98,26 @@
   {
    "name": "rhysida",
    "count": 8
+  },
+  {
+   "name": "exodus",
+   "count": 7
+  },
+  {
+   "name": "booba team",
+   "count": 6
+  },
+  {
+   "name": "booba project",
+   "count": 6
+  },
+  {
+   "name": "kodot",
+   "count": 6
+  },
+  {
+   "name": "paradox",
+   "count": 5
   }
  ]
 }
